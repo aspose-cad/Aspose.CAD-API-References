@@ -3,6 +3,10 @@ title: Семейство продуктов Aspose.CAD
 additionalTitle: Ссылки на API Aspose
 description: "Aspose.CAD позволяет разработчикам открывать, читать и обрабатывать AutoCAD DWG, DXF, DWT и другие форматы файлов CAD и BIM, такие как: DGN, DWF, DWFX, IFC, STL, IGES, PLT, CF2, OBJ, HPGL, IGS."
 type: docs
+layout: family
+family: cad
+family_translated: [net]
+family_english: ["net/aspose.cad.fileformats.cgm.commands", "net/aspose.cad.fileformats.dwf.eplotinterface/dwfpageeplot", "net/aspose.cad.fileformats.glb/glbdata", "net/aspose.cad.fileformats.ifc.ifc4x3.entities", "net/aspose.cad.fileformats.ifc.ifc4x3.types"]
 weight: 10
 url: /ru/
 ---

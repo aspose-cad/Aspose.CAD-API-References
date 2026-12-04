@@ -3,6 +3,10 @@ title: Aspose.CAD 产品系列
 additionalTitle: Aspose API 参考
 description: "Aspose.CAD 允许开发人员打开、读取和处理 AutoCAD DWG、DXF、DWT 和其他 CAD 和 BIM 文件格式，例如：DGN、DWF、DWFX、IFC、STL、IGES、PLT、CF2、OBJ、HPGL、IGS。"
 type: docs
+layout: family
+family: cad
+family_translated: [net]
+family_english: ["net/aspose.cad.fileformats.cgm.commands", "net/aspose.cad.fileformats.dwf.eplotinterface/dwfpageeplot", "net/aspose.cad.fileformats.glb/glbdata", "net/aspose.cad.fileformats.ifc.ifc4x3.entities", "net/aspose.cad.fileformats.ifc.ifc4x3.types"]
 weight: 10
 url: /zh/
 ---
