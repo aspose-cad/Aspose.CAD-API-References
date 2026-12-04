@@ -3,6 +3,8 @@ title: Aspose.CAD Product Family
 additionalTitle: Aspose API References
 description: "Aspose.CAD allows developers to open, read and process AutoCAD DWG, DXF, DWT and other CAD and BIM file formats, such as: DGN, DWF, DWFX, IFC, STL, IGES, PLT, CF2, OBJ, HPGL, IGS."
 type: docs
+layout: family
+family: cad
 weight: 10
 url: /
 ---
