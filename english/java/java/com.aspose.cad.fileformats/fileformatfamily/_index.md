@@ -1,0 +1,171 @@
+---
+title: "FileFormatFamily Enum"
+linktitle: "FileFormatFamily"
+articleTitle: "FileFormatFamily"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.FileFormatFamily enum. Represents available image families"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats/fileformatfamily/"
+product_version: "26.10"
+---
+## FileFormatFamily enumeration
+
+Represents available image families
+
+```java
+public enum FileFormatFamily extends Enum<FileFormatFamily>
+```
+
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Dxf |  | Dxf format |
+| Dwg |  | Dwg format |
+| Dwt |  | DWT format |
+| Dgn |  | Dgn format |
+| Dwf |  | Dwf format |
+| Ifc |  | Ifc format |
+| Stl |  | Stl format |
+| IGES |  | IGES format |
+| CF2 |  | CF2 format |
+| SVG |  | SVG format |
+| FBX |  | FBX format |
+| PLT |  | PLT(PCL) format |
+| DXB |  | DXB (AutoDesk DXB 1.0) format |
+| Stp |  | Stl format |
+| Cgm |  | Cgm format |
+| Glb |  | Glb format |
+| Gltf |  | Glb format |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static FileFormatFamily valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static FileFormatFamily[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats](../../com.aspose.cad.fileformats/)
+* assembly [Aspose.CAD](../../)
+
