@@ -1,0 +1,170 @@
+---
+title: "IfcTableRow4 Class"
+linktitle: "IfcTableRow4"
+articleTitle: "IfcTableRow4"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.ifc.ifc4.entities.IfcTableRow4 class. IfcTableRow"
+type: docs
+weight: 6980
+url: "/java/com.aspose.cad.fileformats.ifc.ifc4.entities/ifctablerow4/"
+keywords: "IfcTableRow4, com.aspose.cad.fileformats.ifc.ifc4.entities, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## IfcTableRow4 class
+
+IfcTableRow
+
+```java
+public class IfcTableRow4 extends IfcEntityBase
+```
+
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| [IfcTableRow4](#constructor)() | Initializes a new instance of the IfcTableRow4 class. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getEntityLabel](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#getentitylabel)() | Returns the entity label. Each entity has its label, which is unique and represents it in the file |
+| [getId](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getRowCells](#getrowcells)() |  |
+| [hashCode](#hashcode)() |  |
+| [isHeading](#isheading)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| static [op_Equality](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#op_equality)(IfcEntityBase, IfcEntityBase) | Implements the operator ==. Used to compare two entities for equal |
+| static [op_Inequality](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#op_inequality)(IfcEntityBase, IfcEntityBase) | Implements the operator !=. Used to compare two entities to does not equal |
+| [setHeading](#setheading)(IfcBoolean4) |  |
+| [setRowCells](#setrowcells)(IfcCollection&lt;IfcValue4&gt;) |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+
+### IfcTableRow4() {#constructor}
+
+Initializes a new instance of the IfcTableRow4 class.
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getRowCells() {#getrowcells}
+
+```java
+public final IfcCollection<IfcValue4> getRowCells()
+```
+
+**Returns:** [IfcCollection](../../com.aspose.cad.fileformats.ifc/ifccollection/)<[IfcValue4](../../com.aspose.cad.fileformats.ifc.ifc4.types/ifcvalue4/)>
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isHeading() {#isheading}
+
+```java
+public final IfcBoolean4 isHeading()
+```
+
+**Returns:** [IfcBoolean4](../../com.aspose.cad.fileformats.ifc.ifc4.types/ifcboolean4/)
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setHeading(IfcBoolean4) {#setheading}
+
+```java
+public final void setHeading(IfcBoolean4 value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IfcBoolean4 |  |
+
+### setRowCells(IfcCollection&lt;IfcValue4&gt;) {#setrowcells}
+
+```java
+public final void setRowCells(IfcCollection<IfcValue4> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IfcCollection<IfcValue4> |  |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [IfcEntityBase](../../com.aspose.cad.fileformats.ifc/ifcentitybase/)
+* namespace [com.aspose.cad.fileformats.ifc.ifc4.entities](../../com.aspose.cad.fileformats.ifc.ifc4.entities/)
+* assembly [Aspose.CAD](../../)
+
