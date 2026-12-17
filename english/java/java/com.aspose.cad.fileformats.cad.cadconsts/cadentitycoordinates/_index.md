@@ -1,0 +1,129 @@
+---
+title: "CadEntityCoordinates Class"
+linktitle: "CadEntityCoordinates"
+articleTitle: "CadEntityCoordinates"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadEntityCoordinates class. The Cad entity coordinates."
+type: docs
+weight: 110
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadentitycoordinates/"
+keywords: "CadEntityCoordinates, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadEntityCoordinates class
+
+The Cad entity coordinates.
+
+```java
+public final class CadEntityCoordinates extends com.aspose.ms.System.Enum
+```
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Cad10 | The Cad 10. |
+| static Cad11 | The Cad 11. |
+| static Cad12 | The Cad 12. |
+| static Cad13 | The Cad 13. |
+| static Cad14 | The Cad 14. |
+| static Cad15 | The Cad 15. |
+| static Cad16 | The Cad 16. |
+| static Cad17 | The Cad 17. |
+| static Cad18 | The Cad 18. |
+| static Cad210 | The Cad 210. |
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
+
