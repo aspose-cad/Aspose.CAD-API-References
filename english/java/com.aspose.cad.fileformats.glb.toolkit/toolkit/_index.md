@@ -28,8 +28,8 @@ public final class Toolkit
 
 | Name | Description |
 | --- | --- |
-| static [copyChannelsTo](#copychannelsto)(Material, MaterialBuilder, ) |  |
-| static [copyChannelsTo](#copychannelsto_1)(MaterialBuilder, Material, ) |  |
+| static [copyChannelsTo](#copychannelsto)(Material, MaterialBuilder, String...) |  |
+| static [copyChannelsTo](#copychannelsto_1)(MaterialBuilder, Material, String...) |  |
 | static [copyTo](#copyto)(Material, MaterialBuilder) |  |
 | static [copyTo](#copyto_1)(MaterialChannel, ChannelBuilder) |  |
 | static [copyTo](#copyto_2)(MaterialBuilder, Material) |  |
@@ -101,8 +101,8 @@ public final class Toolkit
 | static [withScaleAnimation](#withscaleanimation)(Node, String, ICurveSampler&lt;Vector3&gt;) |  |
 | static [withScaleAnimation](#withscaleanimation_1)(Node, String, IGenericDictionary&lt;Float,Vector3&gt;) |  |
 | static [withSkin](#withskin)(Node, Skin) |  |
-| static [withSkinBinding](#withskinbinding)(Node, Matrix4x4, ) |  |
-| static [withSkinnedMesh](#withskinnedmesh)(Node, Mesh, Matrix4x4, ) |  |
+| static [withSkinBinding](#withskinbinding)(Node, Matrix4x4, Node...) |  |
+| static [withSkinnedMesh](#withskinnedmesh)(Node, Mesh, Matrix4x4, Node...) |  |
 | static [withSparseMorphingAnimation](#withsparsemorphinganimation)(Node, String, ICurveSampler&lt;SparseWeight8&gt;) |  |
 | static [withSpotCone](#withspotcone)(PunctualLight, float, float) | Sets the cone angles for the [`PunctualLightType.Spot`](../../com.aspose.cad.fileformats.glb/punctuallighttype/) light. |
 | static [withTranslationAnimation](#withtranslationanimation)(Node, String, ICurveSampler&lt;Vector3&gt;) |  |
@@ -118,7 +118,7 @@ public final class Toolkit
 
 Initializes a new instance of the Toolkit class.
 
-### copyChannelsTo(Material, MaterialBuilder, ) {#copychannelsto}
+### copyChannelsTo(Material, MaterialBuilder, String...) {#copychannelsto}
 
 ```java
 public static void copyChannelsTo(Material srcMaterial, MaterialBuilder dstMaterial, String... channelKeys)
@@ -128,9 +128,9 @@ public static void copyChannelsTo(Material srcMaterial, MaterialBuilder dstMater
 | --- | --- | --- |
 | srcMaterial | Material |  |
 | dstMaterial | MaterialBuilder |  |
-| channelKeys |  |  |
+| channelKeys | String... |  |
 
-### copyChannelsTo(MaterialBuilder, Material, ) {#copychannelsto_1}
+### copyChannelsTo(MaterialBuilder, Material, String...) {#copychannelsto_1}
 
 ```java
 public static void copyChannelsTo(MaterialBuilder srcMaterial, Material dstMaterial, String... channelKeys)
@@ -140,7 +140,7 @@ public static void copyChannelsTo(MaterialBuilder srcMaterial, Material dstMater
 | --- | --- | --- |
 | srcMaterial | MaterialBuilder |  |
 | dstMaterial | Material |  |
-| channelKeys |  |  |
+| channelKeys | String... |  |
 
 ### copyTo(Material, MaterialBuilder) {#copyto}
 
@@ -1068,7 +1068,7 @@ public static Node withSkin(Node node, Skin skin)
 
 **Returns:** [Node](../../com.aspose.cad.fileformats.glb/node/)
 
-### withSkinBinding(Node, Matrix4x4, ) {#withskinbinding}
+### withSkinBinding(Node, Matrix4x4, Node...) {#withskinbinding}
 
 ```java
 public static Node withSkinBinding(Node node, Matrix4x4 meshPoseTransform, Node... joints)
@@ -1078,11 +1078,11 @@ public static Node withSkinBinding(Node node, Matrix4x4 meshPoseTransform, Node.
 | --- | --- | --- |
 | node | Node |  |
 | meshPoseTransform | Matrix4x4 |  |
-| joints |  |  |
+| joints | Node... |  |
 
 **Returns:** [Node](../../com.aspose.cad.fileformats.glb/node/)
 
-### withSkinnedMesh(Node, Mesh, Matrix4x4, ) {#withskinnedmesh}
+### withSkinnedMesh(Node, Mesh, Matrix4x4, Node...) {#withskinnedmesh}
 
 ```java
 public static Node withSkinnedMesh(Node node, Mesh mesh, Matrix4x4 meshPoseTransform, Node... joints)
@@ -1093,7 +1093,7 @@ public static Node withSkinnedMesh(Node node, Mesh mesh, Matrix4x4 meshPoseTrans
 | node | Node |  |
 | mesh | Mesh |  |
 | meshPoseTransform | Matrix4x4 |  |
-| joints |  |  |
+| joints | Node... |  |
 
 **Returns:** [Node](../../com.aspose.cad.fileformats.glb/node/)
 

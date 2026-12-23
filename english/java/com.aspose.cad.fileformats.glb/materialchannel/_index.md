@@ -29,7 +29,7 @@ public final class MaterialChannel extends com.aspose.ms.lang.Struct<MaterialCha
 | Name | Description |
 | --- | --- |
 | [MaterialChannel](#constructor)() | Initializes a new instance of the MaterialChannel class. |
-| [MaterialChannel](#constructor_1)(Material, String, TextureInfo&gt;, ) | Initializes a new instance of the MaterialChannel class. |
+| [MaterialChannel](#constructor_1)(Material, String, TextureInfo&gt;, IMaterialParameter...) | Initializes a new instance of the MaterialChannel class. |
 
 ## Methods
 
@@ -77,7 +77,7 @@ public final class MaterialChannel extends com.aspose.ms.lang.Struct<MaterialCha
 
 Initializes a new instance of the MaterialChannel class.
 
-### MaterialChannel(Material, String, TextureInfo&gt;, ) {#constructor_1}
+### MaterialChannel(Material, String, TextureInfo&gt;, IMaterialParameter...) {#constructor_1}
 
 Initializes a new instance of the MaterialChannel class.
 
@@ -86,7 +86,7 @@ Initializes a new instance of the MaterialChannel class.
 | m | Material |  |
 | key | String |  |
 | texInfo | TextureInfo> |  |
-| parameters |  |  |
+| parameters | IMaterialParameter... |  |
 
 ### Clone() {#clone}
 

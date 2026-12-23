@@ -106,7 +106,7 @@ public class DwgImage extends CadImage
 | [getWatermarkGuardService](../../com.aspose.cad/image/#getwatermarkguardservice)() | Returns the watermark service associated with this drawing. |
 | [getWidth](../../com.aspose.cad.fileformats.cad/cadimage/#getwidth)() | Returns the image width. |
 | [hashCode](#hashcode)() |  |
-| [insertBlock](#insertblock)(String, ) | Inserts a block into the drawing at the specified points. |
+| [insertBlock](#insertblock)(String, Cad3DPoint...) | Inserts a block into the drawing at the specified points. |
 | [isCached](../../com.aspose.cad.fileformats.cad/cadimage/#iscached)() | Returns a value indicating whether object's data is cached currently and no data reading is required. |
 | static [load](../../com.aspose.cad/image/#load)(String, LoadOptions) | Loads a drawing from a file using the specified options. |
 | static [load](../../com.aspose.cad/image/#load)(String) | Loads a drawing from a file using default `LoadOptions`. |
@@ -422,7 +422,7 @@ public int hashCode()
 
 **Returns:** int
 
-### insertBlock(String, ) {#insertblock}
+### insertBlock(String, Cad3DPoint...) {#insertblock}
 
 Inserts a block into the drawing at the specified points.
 
@@ -433,7 +433,7 @@ public final void insertBlock(String blockName, Cad3DPoint... insertPoints)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | blockName | String | The name of the block to insert. |
-| insertPoints |  | The insertion points for the block. |
+| insertPoints | Cad3DPoint... | The insertion points for the block. |
 
 | Exception | Condition |
 | --- | --- |

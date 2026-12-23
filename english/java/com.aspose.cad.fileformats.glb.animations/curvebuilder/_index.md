@@ -48,12 +48,12 @@ public abstract class CurveBuilder<T> implements ICurveSampler<T>, com.aspose.ca
 | [wait](#wait_1)(long) |  |
 | [wait](#wait_2)(long, int) |  |
 | [withIncomingTangent](#withincomingtangent)(float, T) |  |
-| [withIncomingTangent](#withincomingtangent_1)(float, ) |  |
+| [withIncomingTangent](#withincomingtangent_1)(float, float...) |  |
 | [withOutgoingTangent](#withoutgoingtangent)(float, T) |  |
-| [withOutgoingTangent](#withoutgoingtangent_1)(float, ) |  |
+| [withOutgoingTangent](#withoutgoingtangent_1)(float, float...) |  |
 | [withPoint](#withpoint)(float, T) |  |
 | [withPoint](#withpoint_1)(float, T, boolean) |  |
-| [withPoint](#withpoint_2)(float, ) |  |
+| [withPoint](#withpoint_2)(float, float...) |  |
 
 ### clear() {#clear}
 
@@ -280,7 +280,7 @@ public final CurveBuilder<T> withIncomingTangent(float offset, T tangent)
 
 **Returns:** [CurveBuilder](../../com.aspose.cad.fileformats.glb.animations/curvebuilder/)<T>
 
-### withIncomingTangent(float, ) {#withincomingtangent_1}
+### withIncomingTangent(float, float...) {#withincomingtangent_1}
 
 ```java
 public final CurveBuilder<T> withIncomingTangent(float offset, float... values)
@@ -289,7 +289,7 @@ public final CurveBuilder<T> withIncomingTangent(float offset, float... values)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | offset | float |  |
-| values |  |  |
+| values | float... |  |
 
 **Returns:** [CurveBuilder](../../com.aspose.cad.fileformats.glb.animations/curvebuilder/)<T>
 
@@ -306,7 +306,7 @@ public final CurveBuilder<T> withOutgoingTangent(float offset, T tangent)
 
 **Returns:** [CurveBuilder](../../com.aspose.cad.fileformats.glb.animations/curvebuilder/)<T>
 
-### withOutgoingTangent(float, ) {#withoutgoingtangent_1}
+### withOutgoingTangent(float, float...) {#withoutgoingtangent_1}
 
 ```java
 public final CurveBuilder<T> withOutgoingTangent(float offset, float... values)
@@ -315,7 +315,7 @@ public final CurveBuilder<T> withOutgoingTangent(float offset, float... values)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | offset | float |  |
-| values |  |  |
+| values | float... |  |
 
 **Returns:** [CurveBuilder](../../com.aspose.cad.fileformats.glb.animations/curvebuilder/)<T>
 
@@ -346,7 +346,7 @@ public final CurveBuilder<T> withPoint(float offset, T value, boolean isLinear)
 
 **Returns:** [CurveBuilder](../../com.aspose.cad.fileformats.glb.animations/curvebuilder/)<T>
 
-### withPoint(float, ) {#withpoint_2}
+### withPoint(float, float...) {#withpoint_2}
 
 ```java
 public final CurveBuilder<T> withPoint(float offset, float... values)
@@ -355,7 +355,7 @@ public final CurveBuilder<T> withPoint(float offset, float... values)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | offset | float |  |
-| values |  |  |
+| values | float... |  |
 
 **Returns:** [CurveBuilder](../../com.aspose.cad.fileformats.glb.animations/curvebuilder/)<T>
 

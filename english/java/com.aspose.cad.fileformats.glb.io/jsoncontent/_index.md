@@ -48,8 +48,8 @@ public final class JsonContent extends com.aspose.ms.lang.Struct<JsonContent> im
 | [equals](#equals_1)(JsonContent) |  |
 | [getClass](#getclass)() |  |
 | [getContent](#getcontent)() | Returns the dynamic json structure. |
-| [getNode](#getnode)() |  |
-| [getValue](#getvalue)() |  |
+| [getNode](#getnode)(IConvertible...) |  |
+| [getValue](#getvalue)(IConvertible...) |  |
 | [hashCode](#hashcode)() |  |
 | static [isEquals](#isequals)(JsonContent, JsonContent) |  |
 | static [isJsonSerializable](#isjsonserializable)(Object) |  |
@@ -215,7 +215,7 @@ public final Object getContent()
 
 **Returns:** the dynamic json structure. The possible value types can be: - An `IConvertible` object. - A non empty `IGenericList{T}` object. - A non empty `IGenericDictionary{String, Object}` object.
 
-### getNode() {#getnode}
+### getNode(IConvertible...) {#getnode}
 
 ```java
 public JsonContent getNode(com.aspose.ms.System.IConvertible... path)
@@ -223,11 +223,11 @@ public JsonContent getNode(com.aspose.ms.System.IConvertible... path)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| path |  |  |
+| path | IConvertible... |  |
 
 **Returns:** [JsonContent](../../com.aspose.cad.fileformats.glb.io/jsoncontent/)
 
-### getValue() {#getvalue}
+### getValue(IConvertible...) {#getvalue}
 
 ```java
 public <T extends com.aspose.ms.System.IConvertible> T getValue(com.aspose.ms.System.IConvertible... path)
@@ -235,7 +235,7 @@ public <T extends com.aspose.ms.System.IConvertible> T getValue(com.aspose.ms.Sy
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| path |  |  |
+| path | IConvertible... |  |
 
 **Returns:** IConvertible> T
 

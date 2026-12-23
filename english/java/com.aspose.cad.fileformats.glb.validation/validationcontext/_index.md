@@ -46,8 +46,8 @@ public final class ValidationContext implements Cloneable
 | [getRoot](#getroot)() |  |
 | [getTryFix](#gettryfix)() |  |
 | [hashCode](#hashcode)() |  |
-| [isAnyOf](#isanyof)(ValueLocation, T, ) |  |
-| [isAnyOf](#isanyof_1)(ValueLocation, AttributeFormat, ) |  |
+| [isAnyOf](#isanyof)(ValueLocation, T, T...) |  |
+| [isAnyOf](#isanyof_1)(ValueLocation, AttributeFormat, AttributeFormat...) |  |
 | [isDefaultOrWithin](#isdefaultorwithin)(ValueLocation, Nullable&lt;TValue&gt;, TValue, TValue) |  |
 | [isDefined](#isdefined)(ValueLocation, T) |  |
 | [isDefined](#isdefined_1)(ValueLocation, Nullable&lt;T&gt;) |  |
@@ -75,7 +75,7 @@ public final class ValidationContext implements Cloneable
 | [isNullOrMatrix4x3](#isnullormatrix4x3)(ValueLocation, Matrix4x4) |  |
 | [isNullOrMatrix4x3](#isnullormatrix4x3_1)(ValueLocation, Matrix4x4, boolean) |  |
 | [isNullOrMatrix4x3](#isnullormatrix4x3_2)(ValueLocation, Matrix4x4, boolean, boolean) |  |
-| [isNullOrValidURI](#isnullorvaliduri)(ValueLocation, String, ) |  |
+| [isNullOrValidURI](#isnullorvaliduri)(ValueLocation, String, String...) |  |
 | [isPosition](#isposition)(ValueLocation, Vector3) |  |
 | [isRotation](#isrotation)(ValueLocation, Quaternion) |  |
 | [isSetCollection](#issetcollection)(ValueLocation, IGenericEnumerable&lt;T&gt;) |  |
@@ -83,7 +83,7 @@ public final class ValidationContext implements Cloneable
 | [isTrue](#istrue_1)(ValueLocation, boolean, String, ExceptionSeverity) |  |
 | [isUndefined](#isundefined)(ValueLocation, T) |  |
 | [isUndefined](#isundefined_1)(ValueLocation, Nullable&lt;T&gt;) |  |
-| [isValidURI](#isvaliduri)(ValueLocation, String, ) |  |
+| [isValidURI](#isvaliduri)(ValueLocation, String, String...) |  |
 | [mustBeNull](#mustbenull)(ValueLocation, Object) |  |
 | [nonNegative](#nonnegative)(ValueLocation, Nullable&lt;Integer&gt;) |  |
 | [notNull](#notnull)(ValueLocation, Object) |  |
@@ -297,7 +297,7 @@ public int hashCode()
 
 **Returns:** int
 
-### isAnyOf(ValueLocation, T, ) {#isanyof}
+### isAnyOf(ValueLocation, T, T...) {#isanyof}
 
 ```java
 public final <T> ValidationContext isAnyOf(ValueLocation parameterName, T value, T... values)
@@ -307,11 +307,11 @@ public final <T> ValidationContext isAnyOf(ValueLocation parameterName, T value,
 | --- | --- | --- |
 | parameterName | ValueLocation |  |
 | value | T |  |
-| values |  |  |
+| values | T... |  |
 
 **Returns:** <T> ValidationContext
 
-### isAnyOf(ValueLocation, AttributeFormat, ) {#isanyof_1}
+### isAnyOf(ValueLocation, AttributeFormat, AttributeFormat...) {#isanyof_1}
 
 ```java
 public final ValidationContext isAnyOf(ValueLocation parameterName, AttributeFormat value, AttributeFormat... values)
@@ -321,7 +321,7 @@ public final ValidationContext isAnyOf(ValueLocation parameterName, AttributeFor
 | --- | --- | --- |
 | parameterName | ValueLocation |  |
 | value | AttributeFormat |  |
-| values |  |  |
+| values | AttributeFormat... |  |
 
 **Returns:** [ValidationContext](../../com.aspose.cad.fileformats.glb.validation/validationcontext/)
 
@@ -703,7 +703,7 @@ public final ValidationContext isNullOrMatrix4x3(ValueLocation pname, Matrix4x4 
 
 **Returns:** [ValidationContext](../../com.aspose.cad.fileformats.glb.validation/validationcontext/)
 
-### isNullOrValidURI(ValueLocation, String, ) {#isnullorvaliduri}
+### isNullOrValidURI(ValueLocation, String, String...) {#isnullorvaliduri}
 
 ```java
 public final ValidationContext isNullOrValidURI(ValueLocation parameterName, String gltfURI, String... validHeaders)
@@ -713,7 +713,7 @@ public final ValidationContext isNullOrValidURI(ValueLocation parameterName, Str
 | --- | --- | --- |
 | parameterName | ValueLocation |  |
 | gltfURI | String |  |
-| validHeaders |  |  |
+| validHeaders | String... |  |
 
 **Returns:** [ValidationContext](../../com.aspose.cad.fileformats.glb.validation/validationcontext/)
 
@@ -811,7 +811,7 @@ public final <T> ValidationContext isUndefined(ValueLocation parameterName, com.
 
 **Returns:** <T> ValidationContext
 
-### isValidURI(ValueLocation, String, ) {#isvaliduri}
+### isValidURI(ValueLocation, String, String...) {#isvaliduri}
 
 ```java
 public final ValidationContext isValidURI(ValueLocation parameterName, String gltfURI, String... validHeaders)
@@ -821,7 +821,7 @@ public final ValidationContext isValidURI(ValueLocation parameterName, String gl
 | --- | --- | --- |
 | parameterName | ValueLocation |  |
 | gltfURI | String |  |
-| validHeaders |  |  |
+| validHeaders | String... |  |
 
 **Returns:** [ValidationContext](../../com.aspose.cad.fileformats.glb.validation/validationcontext/)
 

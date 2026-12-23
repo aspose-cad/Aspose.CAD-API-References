@@ -24,8 +24,8 @@ public final class Skin extends LogicalChildOfRoot
 | --- | --- |
 | [_SetLogicalParent](../../com.aspose.cad.fileformats.glb/logicalchildofroot/#_setlogicalparent)(GlbData, int) |  |
 | [_SetLogicalParent](../../com.aspose.cad.fileformats.glb.collections/ichildof/)(TParent, int) |  |
-| [bindJoints](#bindjoints)() |  |
-| [bindJoints](#bindjoints_1)(Matrix4x4, ) | Binds a bone armature of [`Node`](../node/) to the associated skinned mesh. |
+| [bindJoints](#bindjoints)(Node...) |  |
+| [bindJoints](#bindjoints_1)(Matrix4x4, Node...) | Binds a bone armature of [`Node`](../node/) to the associated skinned mesh. |
 | [equals](#equals)(Object) |  |
 | [getClass](#getclass)() |  |
 | [getExtension](../../com.aspose.cad.fileformats.glb/extraproperties/#getextension)(Class&lt;T&gt;) |  |
@@ -54,7 +54,7 @@ public final class Skin extends LogicalChildOfRoot
 | [wait](#wait_1)(long) |  |
 | [wait](#wait_2)(long, int) |  |
 
-### bindJoints() {#bindjoints}
+### bindJoints(Node...) {#bindjoints}
 
 ```java
 public void bindJoints(Node... joints)
@@ -62,9 +62,9 @@ public void bindJoints(Node... joints)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| joints |  |  |
+| joints | Node... |  |
 
-### bindJoints(Matrix4x4, ) {#bindjoints_1}
+### bindJoints(Matrix4x4, Node...) {#bindjoints_1}
 
 Binds a bone armature of [`Node`](../node/) to the associated skinned mesh.
 
@@ -75,7 +75,7 @@ public void bindJoints(Matrix4x4 meshBindTransform, Node... joints)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | meshBindTransform | Matrix4x4 | The world transform matrix of the mesh at the time of binding. |
-| joints |  | A collection of [`Node`](../node/) joints. |
+| joints | Node... | A collection of [`Node`](../node/) joints. |
 
 ### equals(Object) {#equals}
 
