@@ -1,23 +1,30 @@
-﻿---
-title: "IPartialPixelLoader"
-linktitle: "IPartialPixelLoader"
-second_title: "Aspose.CAD for Java"
-description: "Conforms to the pixels loaded partially."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/ipartialpixelloader/
 ---
+title: "IPartialPixelLoader Interface"
+linktitle: "IPartialPixelLoader"
+articleTitle: "IPartialPixelLoader"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IPartialPixelLoader interface. Conforms to the pixels loaded partially."
+type: docs
+weight: 460
+url: "/java/com.aspose.cad/ipartialpixelloader/"
+product_version: "26.10"
+---
+## IPartialPixelLoader interface
 
 Conforms to the pixels loaded partially.
 
+```java
+public interface IPartialPixelLoader
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [process(com.aspose.cad.Rectangle pixelsRectangle, com.aspose.cad.Color[] pixels, com.aspose.cad.Point start, com.aspose.cad.Point end)](#process-com.aspose.cad.Rectangle-com.aspose.cad.Color:A-com.aspose.cad.Point-com.aspose.cad.Point) |  |
+| process(Rectangle, Color[], Point, Point) |  |
 
-### process(com.aspose.cad.Rectangle pixelsRectangle, com.aspose.cad.Color[] pixels, com.aspose.cad.Point start, com.aspose.cad.Point end) {#process-com.aspose.cad.Rectangle-com.aspose.cad.Color:A-com.aspose.cad.Point-com.aspose.cad.Point}
-```java
-void process(com.aspose.cad.Rectangle pixelsRectangle, com.aspose.cad.Color[] pixels, com.aspose.cad.Point start, com.aspose.cad.Point end)
-```
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

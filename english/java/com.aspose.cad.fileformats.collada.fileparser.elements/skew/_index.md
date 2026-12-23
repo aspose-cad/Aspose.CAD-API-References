@@ -1,66 +1,174 @@
-﻿---
-title: "Skew"
-linktitle: "Skew"
-second_title: "Aspose.CAD for Java"
-description: "The skew."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/skew/
 ---
+title: "Skew Class"
+linktitle: "Skew"
+articleTitle: "Skew"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Skew class. The skew. The skew element contains an angle and two mathematical vectors that represent t..."
+type: docs
+weight: 1060
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/skew/"
+keywords: "Skew, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Skew class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The skew.
+The skew element contains an angle and two mathematical vectors that represent the axis of rotation and the axis of translation.
 
-The skew. The skew element contains an angle and two mathematical vectors that represent the axis of rotation and the axis of translation.
+```java
+public class Skew extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Skew()](#Skew) |  |
+| [Skew](#constructor)() | Initializes a new instance of the Skew class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSid()](#getSid) | Gets or sets the sid. |
-| [setSid(String value)](#setSid-java.lang.String) | Gets or sets the sid. |
-| [getText()](#getText) | Gets or sets the value float7 as text. |
-| [setText(String value)](#setText-java.lang.String) | Gets or sets the value float7 as text. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getSid](#getsid)() | Returns the sid. |
+| [getText](#gettext)() | Returns the value float7 as text. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setSid](#setsid)(String) | Sets the sid. |
+| [setText](#settext)(String) | Sets the value float7 as text. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Skew() {#Skew}
+### Skew() {#constructor}
+
+Initializes a new instance of the Skew class.
+
+### equals(Object) {#equals}
+
 ```java
-public Skew()
+public boolean equals(Object arg0)
 ```
 
-### getSid() {#getSid}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getSid() {#getsid}
+
+Returns the sid.
+
 ```java
 public final String getSid()
 ```
 
-Gets or sets the sid.
+**Returns:** the sid.
 
-**Returns:** String
+### getText() {#gettext}
 
-### setSid(String value) {#setSid-java.lang.String}
-```java
-public final void setSid(String value)
-```
+Returns the value float7 as text.
 
-Gets or sets the sid.
-
-### getText() {#getText}
 ```java
 public final String getText()
 ```
 
-Gets or sets the value float7 as text.
+**Returns:** the value float7 as text.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setText(String value) {#setText-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setSid(String) {#setsid}
+
+Sets the sid.
+
+```java
+public final void setSid(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the sid. |
+
+### setText(String) {#settext}
+
+Sets the value float7 as text.
+
 ```java
 public final void setText(String value)
 ```
 
-Gets or sets the value float7 as text.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

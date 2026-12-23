@@ -1,159 +1,133 @@
-﻿---
-title: "CadPlotLayoutFlag"
-linktitle: "CadPlotLayoutFlag"
-second_title: "Aspose.CAD for Java"
-description: "Plot layout flag."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadplotlayoutflag/
 ---
+title: "CadPlotLayoutFlag Class"
+linktitle: "CadPlotLayoutFlag"
+articleTitle: "CadPlotLayoutFlag"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadPlotLayoutFlag class. Flags that control plot layout behavior."
+type: docs
+weight: 420
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadplotlayoutflag/"
+keywords: "CadPlotLayoutFlag, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadPlotLayoutFlag class
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+Flags that control plot layout behavior.
 
-Plot layout flag. CadPlotSettings.PlotLayoutFlag
+```java
+public final class CadPlotLayoutFlag extends com.aspose.ms.System.Enum
+```
 
-## Enum Values
+## Methods
 
-| Field | Description |
+| Name | Description |
 | --- | --- |
-| [PlotViewportBorders](#PlotViewportBorders) | The plot viewport borders |
-| [ShowPlotStyles](#ShowPlotStyles) | The show plot styles |
-| [PlotCentered](#PlotCentered) | The plot centered |
-| [PlotHidden](#PlotHidden) | The plot hidden |
-| [UseStandardScale](#UseStandardScale) | The use standard scale |
-| [PlotPlotStyles](#PlotPlotStyles) | The plot plot styles |
-| [ScaleLineWeights](#ScaleLineWeights) | The scale line weights |
-| [PrintLineWeights](#PrintLineWeights) | The print line weights |
-| [DrawViewportsFirst](#DrawViewportsFirst) | The draw viewports first |
-| [ModelType](#ModelType) | The model type |
-| [UpdatePaper](#UpdatePaper) | The update paper |
-| [ZoomToPaperOnUpdate](#ZoomToPaperOnUpdate) | The zoom to paper on update |
-| [Initializing](#Initializing) | The initializing |
-| [PrevPlotInit](#PrevPlotInit) | The previous plot initialize |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### PlotViewportBorders {#PlotViewportBorders}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static DrawViewportsFirst | The draw viewports first |
+| static Initializing | The initializing |
+| static ModelType | The model type |
+| static PlotCentered | The plot centered |
+| static PlotHidden | The plot hidden |
+| static PlotPlotStyles | The plot plot styles |
+| static PlotViewportBorders | The plot viewport borders |
+| static PrevPlotInit | The previous plot initialize |
+| static PrintLineWeights | The print line weights |
+| static ScaleLineWeights | The scale line weights |
+| static ShowPlotStyles | The show plot styles |
+| static UpdatePaper | The update paper |
+| static UseStandardScale | The use standard scale |
+| static ZoomToPaperOnUpdate | The zoom to paper on update |
+
+### equals(Object) {#equals}
+
 ```java
-public static final short PlotViewportBorders
+public boolean equals(Object arg0)
 ```
 
-The plot viewport borders
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### ShowPlotStyles {#ShowPlotStyles}
+### getClass() {#getclass}
+
 ```java
-public static final short ShowPlotStyles
+public final Class getClass()
 ```
 
-The show plot styles
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### PlotCentered {#PlotCentered}
 ```java
-public static final short PlotCentered
+public int hashCode()
 ```
 
-The plot centered
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### PlotHidden {#PlotHidden}
 ```java
-public static final short PlotHidden
+public final void notify()
 ```
 
-The plot hidden
+### notifyAll() {#notifyall}
 
-**Returns:** short
-
-### UseStandardScale {#UseStandardScale}
 ```java
-public static final short UseStandardScale
+public final void notifyAll()
 ```
 
-The use standard scale
+### toString() {#tostring}
 
-**Returns:** short
-
-### PlotPlotStyles {#PlotPlotStyles}
 ```java
-public static final short PlotPlotStyles
+public String toString()
 ```
 
-The plot plot styles
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** short
+### wait() {#wait}
 
-### ScaleLineWeights {#ScaleLineWeights}
 ```java
-public static final short ScaleLineWeights
+public final void wait()
 ```
 
-The scale line weights
+### wait(long) {#wait_1}
 
-**Returns:** short
-
-### PrintLineWeights {#PrintLineWeights}
 ```java
-public static final short PrintLineWeights
+public final void wait(long arg0)
 ```
 
-The print line weights
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** short
+### wait(long, int) {#wait_2}
 
-### DrawViewportsFirst {#DrawViewportsFirst}
 ```java
-public static final short DrawViewportsFirst
+public final void wait(long arg0, int arg1)
 ```
 
-The draw viewports first
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** short
+### See Also
 
-### ModelType {#ModelType}
-```java
-public static final short ModelType
-```
-
-The model type
-
-**Returns:** short
-
-### UpdatePaper {#UpdatePaper}
-```java
-public static final short UpdatePaper
-```
-
-The update paper
-
-**Returns:** short
-
-### ZoomToPaperOnUpdate {#ZoomToPaperOnUpdate}
-```java
-public static final short ZoomToPaperOnUpdate
-```
-
-The zoom to paper on update
-
-**Returns:** short
-
-### Initializing {#Initializing}
-```java
-public static final short Initializing
-```
-
-The initializing
-
-**Returns:** short
-
-### PrevPlotInit {#PrevPlotInit}
-```java
-public static final short PrevPlotInit
-```
-
-The previous plot initialize
-
-**Returns:** short
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,68 +1,176 @@
-﻿---
-title: "Altitude"
-linktitle: "Altitude"
-second_title: "Aspose.CAD for Java"
-description: "The altitude."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/altitude/
 ---
+title: "Altitude Class"
+linktitle: "Altitude"
+articleTitle: "Altitude"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Altitude class. The altitude. Altitude is always given in meters. If the mode is \"absolute\", then the ..."
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/altitude/"
+keywords: "Altitude, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Altitude class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The altitude.
+Altitude is always given in meters.
+If the mode is "absolute", then the value is interpreted as meters from mean sea level.
+If the mode is "relativeToGround" then the value is interpreted as meters above the actual ground elevation at that particular location.
 
-The altitude. Altitude is always given in meters. If the mode is "absolute", then the value is interpreted as meters from mean sea level. If the mode is "relativeToGround" then the value is interpreted as meters above the actual ground elevation at that particular location.
+```java
+public class Altitude extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Altitude()](#Altitude) | Initializes a new instance of the Altitude class. |
+| [Altitude](#constructor)() | Initializes a new instance of the `Altitude` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getMode()](#getMode) | Gets or sets the mode. |
-| [setMode(String value)](#setMode-java.lang.String) | Gets or sets the mode. |
-| [getValue()](#getValue) | Gets or sets the value. |
-| [setValue(String value)](#setValue-java.lang.String) | Gets or sets the value. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getMode](#getmode)() | Returns the mode. |
+| [getValue](#getvalue)() | Returns the value. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setMode](#setmode)(String) | Sets the mode. |
+| [setValue](#setvalue)(String) | Sets the value. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Altitude() {#Altitude}
+### Altitude() {#constructor}
+
+Initializes a new instance of the [`Altitude`](../altitude/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public Altitude()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the Altitude class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getMode() {#getMode}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getMode() {#getmode}
+
+Returns the mode.
+
 ```java
 public final String getMode()
 ```
 
-Gets or sets the mode.
+**Returns:** the mode.
 
-**Returns:** String
+### getValue() {#getvalue}
 
-### setMode(String value) {#setMode-java.lang.String}
-```java
-public final void setMode(String value)
-```
+Returns the value.
 
-Gets or sets the mode.
-
-### getValue() {#getValue}
 ```java
 public final String getValue()
 ```
 
-Gets or sets the value.
+**Returns:** the value.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setValue(String value) {#setValue-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setMode(String) {#setmode}
+
+Sets the mode.
+
+```java
+public final void setMode(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the mode. |
+
+### setValue(String) {#setvalue}
+
+Sets the value.
+
 ```java
 public final void setValue(String value)
 ```
 
-Gets or sets the value.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

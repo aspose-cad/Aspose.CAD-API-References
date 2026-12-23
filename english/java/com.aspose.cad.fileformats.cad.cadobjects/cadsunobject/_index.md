@@ -1,254 +1,441 @@
-﻿---
-title: "CadSunObject"
-linktitle: "CadSunObject"
-second_title: "Aspose.CAD for Java"
-description: "The Cad sun object."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadsunobject/
 ---
-
-**Inheritance:** java.lang.Object, CadBaseObject
+title: "CadSunObject Class"
+linktitle: "CadSunObject"
+articleTitle: "CadSunObject"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadSunObject class. The Cad sun object."
+type: docs
+weight: 1290
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadsunobject/"
+keywords: "CadSunObject, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadSunObject class
 
 The Cad sun object.
 
+```java
+public class CadSunObject extends CadBaseObject
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadSunObject()](#CadSunObject) | Initializes a new instance of the CadSunObject class. |
+| [CadSunObject](#constructor)() | Initializes a new instance of the `CadSunObject` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAttribute421()](#getAttribute421) | Gets or sets the attribute421. |
-| [setAttribute421(Integer value)](#setAttribute421-java.lang.Integer) | Gets or sets the attribute421. |
-| [getColor()](#getColor) | Gets or sets the color. |
-| [setColor(short value)](#setColor-short) | Gets or sets the color. |
-| [getDaylightSavings()](#getDaylightSavings) | Gets or sets a value indicating whether daylight savings. |
-| [setDaylightSavings(boolean value)](#setDaylightSavings-boolean) | Gets or sets a value indicating whether daylight savings. |
-| [getIntensity()](#getIntensity) | Gets or sets the intensity. |
-| [setIntensity(double value)](#setIntensity-double) | Gets or sets the intensity. |
-| [getJulianDay()](#getJulianDay) | Gets or sets the julian day. |
-| [setJulianDay(int value)](#setJulianDay-int) | Gets or sets the julian day. |
-| [getShadowMapSize()](#getShadowMapSize) | Gets or sets the shadow map size. |
-| [setShadowMapSize(short value)](#setShadowMapSize-short) | Gets or sets the shadow map size. |
-| [getShadowSoftness()](#getShadowSoftness) | Gets or sets the shadow softness. |
-| [setShadowSoftness(short value)](#setShadowSoftness-short) | Gets or sets the shadow softness. |
-| [getShadowType()](#getShadowType) | Gets or sets the shadow type. |
-| [setShadowType(short value)](#setShadowType-short) | Gets or sets the shadow type. |
-| [getShadows()](#getShadows) | Gets or sets a value indicating whether shadows. |
-| [setShadows(boolean value)](#setShadows-boolean) | Gets or sets a value indicating whether shadows. |
-| [getStatus()](#getStatus) | Gets or sets a value indicating whether status. |
-| [setStatus(boolean value)](#setStatus-boolean) | Gets or sets a value indicating whether status. |
-| [getTime()](#getTime) | Gets or sets the time. |
-| [setTime(int value)](#setTime-int) | Gets or sets the time. |
-| [getVersionNumber()](#getVersionNumber) | Gets or sets the version number. |
-| [setVersionNumber(int value)](#setVersionNumber-int) | Gets or sets the version number. |
+| [equals](#equals)(Object) |  |
+| [getApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getapplicationcodescontainer)() | Returns the application defined codes container. |
+| [getAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattribute102values)() | Returns the attribute102 values. |
+| [getAttribute421](#getattribute421)() | Returns the attribute421. |
+| [getAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattributes)() | Returns the attributes. |
+| [getChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#getchildobjects)() | Returns the child objects. |
+| [getClass](#getclass)() |  |
+| [getColor](#getcolor)() | Returns the color. |
+| [getDaylightSavings](#getdaylightsavings)() | Returns a value indicating whether daylight savings. |
+| [getEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getembeddedobjectscontainer)() | Returns the embedded objects container. |
+| [getHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#gethardowner)() | Returns the hard owner. |
+| [getIntensity](#getintensity)() | Returns the intensity. |
+| [getJulianDay](#getjulianday)() | Returns the julian day. |
+| [getNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getnumreactors)() | The Numreactors. |
+| [getObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getobjecthandle)() | Returns the object handle. |
+| [getReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getreactors)() | Get or sets the reactors handle. |
+| [getShadowMapSize](#getshadowmapsize)() | Returns the shadow map size. |
+| [getShadowSoftness](#getshadowsoftness)() | Returns the shadow softness. |
+| [getShadowType](#getshadowtype)() | Returns the shadow type. |
+| [getShadows](#getshadows)() | Returns a value indicating whether shadows. |
+| [getSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getsoftowner)() | Returns the soft owner. |
+| [getStatus](#getstatus)() | Returns a value indicating whether status. |
+| [getStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getstorageflag)() | Returns a value indicating that this entity has associated binary data in the data store. |
+| [getTime](#gettime)() | Returns the time. |
+| [getTypeName](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#gettypename)() | Returns the name of the type. |
+| [getUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getuid)() | Identifier to use if object handle doesn't work. Done as method not to disturb FileComparer's property comparer |
+| [getVersionNumber](#getversionnumber)() | Returns the version number. |
+| [getXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getxdatacontainer)() | Returns the xdata container. |
+| [hashCode](#hashcode)() |  |
+| [isSoftOwnerSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#issoftownerset)() | Returns a value indicating whether soft owner is set. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application defined codes container. |
+| [setAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattribute102values)(List&lt;CadCodeValue&gt;) | Sets the attribute102 values. |
+| [setAttribute421](#setattribute421)(Integer) | Sets the attribute421. |
+| [setAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattributes)(List&lt;CadObjectAttribute&gt;) | Sets the attributes. |
+| [setChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#setchildobjects)(List&lt;CadObjectBase&gt;) | Sets the child objects. |
+| [setColor](#setcolor)(short) | Sets the color. |
+| [setDaylightSavings](#setdaylightsavings)(boolean) | Sets a value indicating whether daylight savings. |
+| [setEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setembeddedobjectscontainer)(CadEmbeddedObjectContainer) | Sets the embedded objects container. |
+| [setHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#sethardowner)(String) | Sets the hard owner. |
+| [setIntensity](#setintensity)(double) | Sets the intensity. |
+| [setJulianDay](#setjulianday)(int) | Sets the julian day. |
+| [setNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setnumreactors)(int) | The Numreactors |
+| [setObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setobjecthandle)(String) | Sets the object handle. |
+| [setReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setreactors)(List&lt;String&gt;) | Get or sets the reactors handle |
+| [setShadowMapSize](#setshadowmapsize)(short) | Sets the shadow map size. |
+| [setShadowSoftness](#setshadowsoftness)(short) | Sets the shadow softness. |
+| [setShadowType](#setshadowtype)(short) | Sets the shadow type. |
+| [setShadows](#setshadows)(boolean) | Sets a value indicating whether shadows. |
+| [setSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setsoftowner)(String) | Sets the soft owner. |
+| [setStatus](#setstatus)(boolean) | Sets a value indicating whether status. |
+| [setStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setstorageflag)(boolean) | Sets a value indicating that this entity has associated binary data in the data store. |
+| [setTime](#settime)(int) | Sets the time. |
+| [setUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setuid)(String) | Sets |
+| [setVersionNumber](#setversionnumber)(int) | Sets the version number. |
+| [setXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setxdatacontainer)(CadXdataContainer) | Sets the xdata container. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadSunObject() {#CadSunObject}
+### CadSunObject() {#constructor}
+
+Initializes a new instance of the [`CadSunObject`](../cadsunobject/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadSunObject()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadSunObject class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getAttribute421() {#getAttribute421}
+**Returns:** boolean
+
+### getAttribute421() {#getattribute421}
+
+Returns the attribute421.
+
 ```java
 public final Integer getAttribute421()
 ```
 
-Gets or sets the attribute421.
+**Returns:** The attribute421.
 
-**Returns:** Integer - The attribute421.
+### getClass() {#getclass}
 
-### setAttribute421(Integer value) {#setAttribute421-java.lang.Integer}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getColor() {#getcolor}
+
+Returns the color.
+
+```java
+public final short getColor()
+```
+
+**Returns:** the color.
+
+### getDaylightSavings() {#getdaylightsavings}
+
+Returns a value indicating whether daylight savings.
+
+```java
+public final boolean getDaylightSavings()
+```
+
+**Returns:** a value indicating whether daylight savings.
+
+### getIntensity() {#getintensity}
+
+Returns the intensity.
+
+```java
+public final double getIntensity()
+```
+
+**Returns:** the intensity.
+
+### getJulianDay() {#getjulianday}
+
+Returns the julian day.
+
+```java
+public final int getJulianDay()
+```
+
+**Returns:** the julian day.
+
+### getShadowMapSize() {#getshadowmapsize}
+
+Returns the shadow map size.
+
+```java
+public final short getShadowMapSize()
+```
+
+**Returns:** the shadow map size.
+
+### getShadowSoftness() {#getshadowsoftness}
+
+Returns the shadow softness.
+
+```java
+public final short getShadowSoftness()
+```
+
+**Returns:** the shadow softness.
+
+### getShadowType() {#getshadowtype}
+
+Returns the shadow type.
+
+```java
+public final short getShadowType()
+```
+
+**Returns:** the shadow type.
+
+### getShadows() {#getshadows}
+
+Returns a value indicating whether shadows.
+
+```java
+public final boolean getShadows()
+```
+
+**Returns:** a value indicating whether shadows.
+
+### getStatus() {#getstatus}
+
+Returns a value indicating whether status.
+
+```java
+public final boolean getStatus()
+```
+
+**Returns:** a value indicating whether status.
+
+### getTime() {#gettime}
+
+Returns the time.
+
+```java
+public final int getTime()
+```
+
+**Returns:** the time.
+
+### getVersionNumber() {#getversionnumber}
+
+Returns the version number.
+
+```java
+public final int getVersionNumber()
+```
+
+**Returns:** the version number.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAttribute421(Integer) {#setattribute421}
+
+Sets the attribute421.
+
 ```java
 public final void setAttribute421(Integer value)
 ```
-
-Gets or sets the attribute421.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Integer | The attribute421. |
 
-### getColor() {#getColor}
-```java
-public final short getColor()
-```
+### setColor(short) {#setcolor}
 
-Gets or sets the color.
+Sets the color.
 
-**Returns:** short
-
-### setColor(short value) {#setColor-short}
 ```java
 public final void setColor(short value)
 ```
 
-Gets or sets the color.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the color. |
 
-### getDaylightSavings() {#getDaylightSavings}
-```java
-public final boolean getDaylightSavings()
-```
+### setDaylightSavings(boolean) {#setdaylightsavings}
 
-Gets or sets a value indicating whether daylight savings.
+Sets a value indicating whether daylight savings.
 
-**Returns:** boolean
-
-### setDaylightSavings(boolean value) {#setDaylightSavings-boolean}
 ```java
 public final void setDaylightSavings(boolean value)
 ```
 
-Gets or sets a value indicating whether daylight savings.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | a value indicating whether daylight savings. |
 
-### getIntensity() {#getIntensity}
-```java
-public final double getIntensity()
-```
+### setIntensity(double) {#setintensity}
 
-Gets or sets the intensity.
+Sets the intensity.
 
-**Returns:** double
-
-### setIntensity(double value) {#setIntensity-double}
 ```java
 public final void setIntensity(double value)
 ```
 
-Gets or sets the intensity.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the intensity. |
 
-### getJulianDay() {#getJulianDay}
-```java
-public final int getJulianDay()
-```
+### setJulianDay(int) {#setjulianday}
 
-Gets or sets the julian day.
+Sets the julian day.
 
-**Returns:** int
-
-### setJulianDay(int value) {#setJulianDay-int}
 ```java
 public final void setJulianDay(int value)
 ```
 
-Gets or sets the julian day.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | the julian day. |
 
-### getShadowMapSize() {#getShadowMapSize}
-```java
-public final short getShadowMapSize()
-```
+### setShadowMapSize(short) {#setshadowmapsize}
 
-Gets or sets the shadow map size.
+Sets the shadow map size.
 
-**Returns:** short
-
-### setShadowMapSize(short value) {#setShadowMapSize-short}
 ```java
 public final void setShadowMapSize(short value)
 ```
 
-Gets or sets the shadow map size.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the shadow map size. |
 
-### getShadowSoftness() {#getShadowSoftness}
-```java
-public final short getShadowSoftness()
-```
+### setShadowSoftness(short) {#setshadowsoftness}
 
-Gets or sets the shadow softness.
+Sets the shadow softness.
 
-**Returns:** short
-
-### setShadowSoftness(short value) {#setShadowSoftness-short}
 ```java
 public final void setShadowSoftness(short value)
 ```
 
-Gets or sets the shadow softness.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the shadow softness. |
 
-### getShadowType() {#getShadowType}
-```java
-public final short getShadowType()
-```
+### setShadowType(short) {#setshadowtype}
 
-Gets or sets the shadow type.
+Sets the shadow type.
 
-**Returns:** short
-
-### setShadowType(short value) {#setShadowType-short}
 ```java
 public final void setShadowType(short value)
 ```
 
-Gets or sets the shadow type.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the shadow type. |
 
-### getShadows() {#getShadows}
-```java
-public final boolean getShadows()
-```
+### setShadows(boolean) {#setshadows}
 
-Gets or sets a value indicating whether shadows.
+Sets a value indicating whether shadows.
 
-**Returns:** boolean
-
-### setShadows(boolean value) {#setShadows-boolean}
 ```java
 public final void setShadows(boolean value)
 ```
 
-Gets or sets a value indicating whether shadows.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | a value indicating whether shadows. |
 
-### getStatus() {#getStatus}
-```java
-public final boolean getStatus()
-```
+### setStatus(boolean) {#setstatus}
 
-Gets or sets a value indicating whether status.
+Sets a value indicating whether status.
 
-**Returns:** boolean
-
-### setStatus(boolean value) {#setStatus-boolean}
 ```java
 public final void setStatus(boolean value)
 ```
 
-Gets or sets a value indicating whether status.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | a value indicating whether status. |
 
-### getTime() {#getTime}
-```java
-public final int getTime()
-```
+### setTime(int) {#settime}
 
-Gets or sets the time.
+Sets the time.
 
-**Returns:** int
-
-### setTime(int value) {#setTime-int}
 ```java
 public final void setTime(int value)
 ```
 
-Gets or sets the time.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | the time. |
 
-### getVersionNumber() {#getVersionNumber}
-```java
-public final int getVersionNumber()
-```
+### setVersionNumber(int) {#setversionnumber}
 
-Gets or sets the version number.
+Sets the version number.
 
-**Returns:** int
-
-### setVersionNumber(int value) {#setVersionNumber-int}
 ```java
 public final void setVersionNumber(int value)
 ```
 
-Gets or sets the version number.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | the version number. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadBaseObject](../cadbaseobject/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

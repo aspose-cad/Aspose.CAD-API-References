@@ -1,87 +1,165 @@
-﻿---
-title: "Metered"
-linktitle: "Metered"
-second_title: "Aspose.CAD for Java"
-description: ""
-type: docs
-weight: 10
-url: /java/com.aspose.cad/metered/
 ---
+title: "Metered Class"
+linktitle: "Metered"
+articleTitle: "Metered"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.Metered class."
+type: docs
+weight: 650
+url: "/java/com.aspose.cad/metered/"
+keywords: "Metered, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Metered class
+
+
+
+```java
+public final class Metered
+```
+
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| [Metered](#constructor)() | Initializes a new instance of this class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [setMeteredKey(String publicKey, String privateKey)](#setMeteredKey-java.lang.String-java.lang.String) | Sets metered public and private key |
-| [getConsumptionQuantity()](#getConsumptionQuantity) | Gets consumption file size |
-| [isEvaluation()](#isEvaluation) | Gets evaluation status |
-| [increaseCount(double uploadMeteringSize)](#increaseCount-double) | Increases data counter for absolute value |
-| [resetMeteredKey()](#resetMeteredKey) | Removes previously setup license |
-| [getConsumptionCredit()](#getConsumptionCredit) | Gets consumption credit |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| static [getProductName](#getproductname)() | Returns product name |
+| [hashCode](#hashcode)() |  |
+| static [isMeteredLicensed](#ismeteredlicensed)() | Check whether metered is licensed |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setMeteredKey](#setmeteredkey)(String, String) | Sets metered public and private key |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### setMeteredKey(String publicKey, String privateKey) {#setMeteredKey-java.lang.String-java.lang.String}
+### Metered() {#constructor}
+
+Initializes a new instance of this class.
+
+### equals(Object) {#equals}
+
 ```java
-public static void setMeteredKey(String publicKey, String privateKey)
+public boolean equals(Object arg0)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getProductName() {#getproductname}
+
+Returns product name
+
+```java
+public static String getProductName()
+```
+
+**Returns:** Return product name
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isMeteredLicensed() {#ismeteredlicensed}
+
+Check whether metered is licensed
+
+```java
+public static boolean isMeteredLicensed()
+```
+
+**Returns:** `true` or false
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setMeteredKey(String, String) {#setmeteredkey}
 
 Sets metered public and private key
 
-**Parameters:**
+```java
+public void setMeteredKey(String publicKey, String privateKey)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | publicKey | String | public key |
 | privateKey | String | private key |
 
-**Throws:**
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | if publicKey is null or privateKey is null or publicKey is empty or privateKey is empty |
+| InvalidOperationException | Authentication failed. |
 
-- `com.aspose.ms.System.ArgumentNullException` - if publicKey is null or privateKey is null or publicKey is empty or privateKey is empty
-- `com.aspose.ms.System.InvalidOperationException` - Authentication failed.
+### toString() {#tostring}
 
-### getConsumptionQuantity() {#getConsumptionQuantity}
 ```java
-public static BigDecimal getConsumptionQuantity()
+public String toString()
 ```
 
-Gets consumption file size
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** BigDecimal - consumption quantity
+### wait() {#wait}
 
-### isEvaluation() {#isEvaluation}
 ```java
-public static boolean isEvaluation()
+public final void wait()
 ```
 
-Gets evaluation status
+### wait(long) {#wait_1}
 
-**Returns:** boolean - Determines whether product is under evaluation or not
-
-### increaseCount(double uploadMeteringSize) {#increaseCount-double}
 ```java
-public static void increaseCount(double uploadMeteringSize)
+public final void wait(long arg0)
 ```
-
-Increases data counter for absolute value
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uploadMeteringSize | double | number of bytes to increase |
+| arg0 | long |  |
 
-### resetMeteredKey() {#resetMeteredKey}
+### wait(long, int) {#wait_2}
+
 ```java
-public static void resetMeteredKey()
+public final void wait(long arg0, int arg1)
 ```
 
-Removes previously setup license
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-### getConsumptionCredit() {#getConsumptionCredit}
-```java
-public static BigDecimal getConsumptionCredit()
-```
+### See Also
 
-Gets consumption credit
-
-**Returns:** BigDecimal - consumption quantity
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

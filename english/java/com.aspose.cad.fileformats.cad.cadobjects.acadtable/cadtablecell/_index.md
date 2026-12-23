@@ -1,1036 +1,1156 @@
-﻿---
-title: "CadTableCell"
-linktitle: "CadTableCell"
-second_title: "Aspose.CAD for Java"
-description: "The TableStyleCell data"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.acadtable/cadtablecell/
 ---
+title: "CadTableCell Class"
+linktitle: "CadTableCell"
+articleTitle: "CadTableCell"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.acadtable.CadTableCell class. The TableStyleCell data"
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.acadtable/cadtablecell/"
+keywords: "CadTableCell, com.aspose.cad.fileformats.cad.cadobjects.acadtable, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadTableCell class
 
 The TableStyleCell data
 
+```java
+public class CadTableCell
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadTableCell()](#CadTableCell) |  |
+| [CadTableCell](#constructor)() | Initializes a new instance of the CadTableCell class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCellContentColor()](#getCellContentColor) | Gets or sets the color of the cell content. |
-| [setCellContentColor(short value)](#setCellContentColor-short) | Gets or sets the color of the cell content. |
-| [getCellContentBackgroundColor()](#getCellContentBackgroundColor) | Gets or sets the color of the сell content background. |
-| [setCellContentBackgroundColor(short value)](#setCellContentBackgroundColor-short) | Gets or sets the color of the сell content background. |
-| [getCellTopBorderColor()](#getCellTopBorderColor) | Gets or sets the color of the cell top border. |
-| [setCellTopBorderColor(short value)](#setCellTopBorderColor-short) | Gets or sets the color of the cell top border. |
-| [getCellRightBorderColor()](#getCellRightBorderColor) | Gets or sets the color of the cell right border. |
-| [setCellRightBorderColor(short value)](#setCellRightBorderColor-short) | Gets or sets the color of the cell right border. |
-| [getCellBottomBorderColor()](#getCellBottomBorderColor) | Gets or sets the color of the cell bottom border. |
-| [setCellBottomBorderColor(short value)](#setCellBottomBorderColor-short) | Gets or sets the color of the cell bottom border. |
-| [getCellLeftBorderColor()](#getCellLeftBorderColor) | Gets or sets the color of the cell left border. |
-| [setCellLeftBorderColor(short value)](#setCellLeftBorderColor-short) | Gets or sets the color of the cell left border. |
-| [getCellTopBorderLineweight()](#getCellTopBorderLineweight) | Gets or sets the cell top border lineweight. |
-| [setCellTopBorderLineweight(short value)](#setCellTopBorderLineweight-short) | Gets or sets the cell top border lineweight. |
-| [getCellRightBorderLineweight()](#getCellRightBorderLineweight) | Gets or sets the cell right border lineweight. |
-| [setCellRightBorderLineweight(short value)](#setCellRightBorderLineweight-short) | Gets or sets the cell right border lineweight. |
-| [getCellBottomBorderLineweight()](#getCellBottomBorderLineweight) | Gets or sets the cell bottom border lineweight. |
-| [setCellBottomBorderLineweight(short value)](#setCellBottomBorderLineweight-short) | Gets or sets the cell bottom border lineweight. |
-| [getCellLeftBorderLineweight()](#getCellLeftBorderLineweight) | Gets or sets the сell left border lineweight. |
-| [setCellLeftBorderLineweight(short value)](#setCellLeftBorderLineweight-short) | Gets or sets the сell left border lineweight. |
-| [getFillColorFlag()](#getFillColorFlag) | Gets or sets the fill color flag. |
-| [setFillColorFlag(short value)](#setFillColorFlag-short) | Gets or sets the fill color flag. |
-| [getTopBorderVisibilityFlag()](#getTopBorderVisibilityFlag) | Gets or sets the top border visibility flag. |
-| [setTopBorderVisibilityFlag(short value)](#setTopBorderVisibilityFlag-short) | Gets or sets the top border visibility flag. |
-| [getRightBorderVisibilityFlag()](#getRightBorderVisibilityFlag) | Gets or sets the right border visibility flag. |
-| [setRightBorderVisibilityFlag(short value)](#setRightBorderVisibilityFlag-short) | Gets or sets the right border visibility flag. |
-| [getBottomBorderVisibilityFlag()](#getBottomBorderVisibilityFlag) | Gets or sets the bottom border visibility flag. |
-| [setBottomBorderVisibilityFlag(short value)](#setBottomBorderVisibilityFlag-short) | Gets or sets the bottom border visibility flag. |
-| [getLeftBorderVisibilityFlag()](#getLeftBorderVisibilityFlag) | Gets or sets the left border visibility flag. |
-| [setLeftBorderVisibilityFlag(short value)](#setLeftBorderVisibilityFlag-short) | Gets or sets the left border visibility flag. |
-| [getTextStyleName()](#getTextStyleName) | Gets or sets the name of the text style. |
-| [setTextStyleName(String value)](#setTextStyleName-java.lang.String) | Gets or sets the name of the text style. |
-| [getAttribDefSoftPointer()](#getAttribDefSoftPointer) | Gets or sets the attribute definition soft pointer. |
-| [setAttribDefSoftPointer(String value)](#setAttribDefSoftPointer-java.lang.String) | Gets or sets the attribute definition soft pointer. |
-| [getAttributeDefinitionsCount()](#getAttributeDefinitionsCount) | Gets or sets the attribute definitions count. |
-| [setAttributeDefinitionsCount(short value)](#setAttributeDefinitionsCount-short) | Gets or sets the attribute definitions count. |
-| [getHardPointerId()](#getHardPointerId) | Gets or sets the hard pointer identifier. |
-| [setHardPointerId(String value)](#setHardPointerId-java.lang.String) | Gets or sets the hard pointer identifier. |
-| [getBlockScale()](#getBlockScale) | Gets or sets the block scale. |
-| [setBlockScale(String value)](#setBlockScale-java.lang.String) | Gets or sets the block scale. |
-| [getCellAlignment()](#getCellAlignment) | Gets or sets the cell alignment. |
-| [setCellAlignment(short value)](#setCellAlignment-short) | Gets or sets the cell alignment. |
-| [getCellType()](#getCellType) | Gets or sets the type of the cell. |
-| [setCellType(short value)](#setCellType-short) | Gets or sets the type of the cell. |
-| [getCellFlagValue()](#getCellFlagValue) | Gets or sets the cell flag value. |
-| [setCellFlagValue(short value)](#setCellFlagValue-short) | Gets or sets the cell flag value. |
-| [getCellMergedValue()](#getCellMergedValue) | Gets or sets the cell merged value. |
-| [setCellMergedValue(short value)](#setCellMergedValue-short) | Gets or sets the cell merged value. |
-| [getBooleanFlag()](#getBooleanFlag) | Gets or sets the boolean flag. |
-| [setBooleanFlag(short value)](#setBooleanFlag-short) | Gets or sets the boolean flag. |
-| [getCellBorderWidth()](#getCellBorderWidth) | Gets or sets the width of the cell border. |
-| [setCellBorderWidth(short value)](#setCellBorderWidth-short) | Gets or sets the width of the cell border. |
-| [getCellBorderHeight()](#getCellBorderHeight) | Gets or sets the height of the cell border. |
-| [setCellBorderHeight(short value)](#setCellBorderHeight-short) | Gets or sets the height of the cell border. |
-| [getCellOverrideFlag()](#getCellOverrideFlag) | Gets or sets the cell override flag. |
-| [setCellOverrideFlag(int value)](#setCellOverrideFlag-int) | Gets or sets the cell override flag. |
-| [getVirtualEdgeFlagValue()](#getVirtualEdgeFlagValue) | Gets or sets the virtual edge flag value. |
-| [setVirtualEdgeFlagValue(short value)](#setVirtualEdgeFlagValue-short) | Gets or sets the virtual edge flag value. |
-| [getRotationValue()](#getRotationValue) | Gets or sets the rotation value. |
-| [setRotationValue(short value)](#setRotationValue-short) | Gets or sets the rotation value. |
-| [getHardPointerToField()](#getHardPointerToField) | Gets or sets the hard pointer to field. |
-| [setHardPointerToField(String value)](#setHardPointerToField-java.lang.String) | Gets or sets the hard pointer to field. |
-| [getTextHeightValue()](#getTextHeightValue) | Gets or sets the text height value. |
-| [setTextHeightValue(double value)](#setTextHeightValue-double) | Gets or sets the text height value. |
-| [getExtendedCellFlag()](#getExtendedCellFlag) | Gets or sets the extended cell flag. |
-| [setExtendedCellFlag(short value)](#setExtendedCellFlag-short) | Gets or sets the extended cell flag. |
-| [getCellValueBlockBegin()](#getCellValueBlockBegin) | Gets or sets the cell value block begin. |
-| [setCellValueBlockBegin(String value)](#setCellValueBlockBegin-java.lang.String) | Gets or sets the cell value block begin. |
-| [getAttribute93()](#getAttribute93) | Gets or sets the attribute93. |
-| [setAttribute93(short value)](#setAttribute93-short) | Gets or sets the attribute93. |
-| [getAttribute90()](#getAttribute90) | Gets or sets the attribute90. |
-| [setAttribute90(short value)](#setAttribute90-short) | Gets or sets the attribute90. |
-| [getTextString()](#getTextString) | Gets or sets the text string. |
-| [setTextString(String value)](#setTextString-java.lang.String) | Gets or sets the text string. |
-| [getAdditionalString()](#getAdditionalString) | Gets or sets the additional string. |
-| [setAdditionalString(String value)](#setAdditionalString-java.lang.String) | Gets or sets the additional string. |
-| [getAttribute94()](#getAttribute94) | Gets or sets the attribute94. |
-| [setAttribute94(short value)](#setAttribute94-short) | Gets or sets the attribute94. |
-| [getAttributeDefinitionTextString()](#getAttributeDefinitionTextString) | Gets or sets the attribute definition text string. |
-| [setAttributeDefinitionTextString(String value)](#setAttributeDefinitionTextString-java.lang.String) | Gets or sets the attribute definition text string. |
-| [getTextStringInCell()](#getTextStringInCell) | Gets or sets the text string in cell. |
-| [setTextStringInCell(String value)](#setTextStringInCell-java.lang.String) | Gets or sets the text string in cell. |
-| [getAttribute304()](#getAttribute304) | Gets or sets the attribute304. |
-| [setAttribute304(String value)](#setAttribute304-java.lang.String) | Gets or sets the attribute304. |
+| [equals](#equals)(Object) |  |
+| [getAdditionalString](#getadditionalstring)() | Returns the additional string. |
+| [getAttribDefSoftPointer](#getattribdefsoftpointer)() | Returns the attribute definition soft pointer. |
+| [getAttribute304](#getattribute304)() | Returns the attribute304. |
+| [getAttribute90](#getattribute90)() | Returns the attribute90. |
+| [getAttribute93](#getattribute93)() | Returns the attribute93. |
+| [getAttribute94](#getattribute94)() | Returns the attribute94. |
+| [getAttributeDefinitionTextString](#getattributedefinitiontextstring)() | Returns the attribute definition text string. |
+| [getAttributeDefinitionsCount](#getattributedefinitionscount)() | Returns the attribute definitions count. |
+| [getAttributeDefinitionsIndex](#getattributedefinitionsindex)() | Returns the attribute definitions index. |
+| [getBlockScale](#getblockscale)() | Returns the block scale. |
+| [getBooleanFlag](#getbooleanflag)() | Returns the boolean flag. |
+| [getBottomBorderVisibilityFlag](#getbottombordervisibilityflag)() | Returns the bottom border visibility flag. |
+| [getCellAlignment](#getcellalignment)() | Returns the cell alignment. |
+| [getCellBorderHeight](#getcellborderheight)() | Returns the height of the cell border. |
+| [getCellBorderWidth](#getcellborderwidth)() | Returns the width of the cell border. |
+| [getCellBottomBorderColor](#getcellbottombordercolor)() | Returns the color of the cell bottom border. |
+| [getCellBottomBorderLineweight](#getcellbottomborderlineweight)() | Returns the cell bottom border lineweight. |
+| [getCellContentBackgroundColor](#getcellcontentbackgroundcolor)() | Returns the color of the сell content background. |
+| [getCellContentColor](#getcellcontentcolor)() | Returns the color of the cell content. |
+| [getCellFlagValue](#getcellflagvalue)() | Returns the cell flag value. |
+| [getCellLeftBorderColor](#getcellleftbordercolor)() | Returns the color of the cell left border. |
+| [getCellLeftBorderLineweight](#getcellleftborderlineweight)() | Returns the сell left border lineweight. |
+| [getCellMergedValue](#getcellmergedvalue)() | Returns the cell merged value. |
+| [getCellOverrideFlag](#getcelloverrideflag)() | Returns the cell override flag. |
+| [getCellRightBorderColor](#getcellrightbordercolor)() | Returns the color of the cell right border. |
+| [getCellRightBorderLineweight](#getcellrightborderlineweight)() | Returns the cell right border lineweight. |
+| [getCellTopBorderColor](#getcelltopbordercolor)() | Returns the color of the cell top border. |
+| [getCellTopBorderLineweight](#getcelltopborderlineweight)() | Returns the cell top border lineweight. |
+| [getCellType](#getcelltype)() | Returns the type of the cell. |
+| [getCellValueBlockBegin](#getcellvalueblockbegin)() | Returns the cell value block begin. |
+| [getClass](#getclass)() |  |
+| [getExtendedCellFlag](#getextendedcellflag)() | Returns the extended cell flag. |
+| [getFillColorFlag](#getfillcolorflag)() | Returns the fill color flag. |
+| [getHardPointerId](#gethardpointerid)() | Returns the hard pointer identifier. |
+| [getHardPointerToField](#gethardpointertofield)() | Returns the hard pointer to field. |
+| [getLeftBorderVisibilityFlag](#getleftbordervisibilityflag)() | Returns the left border visibility flag. |
+| [getRightBorderVisibilityFlag](#getrightbordervisibilityflag)() | Returns the right border visibility flag. |
+| [getRotationValue](#getrotationvalue)() | Returns the rotation value. |
+| [getTextHeightValue](#gettextheightvalue)() | Returns the text height value. |
+| [getTextString](#gettextstring)() | Returns the text string. |
+| [getTextStringInCell](#gettextstringincell)() | Returns the text string in cell. |
+| [getTextStyleName](#gettextstylename)() | Returns the name of the text style. |
+| [getTopBorderVisibilityFlag](#gettopbordervisibilityflag)() | Returns the top border visibility flag. |
+| [getVirtualEdgeFlagValue](#getvirtualedgeflagvalue)() | Returns the virtual edge flag value. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAdditionalString](#setadditionalstring)(String) | Sets the additional string. |
+| [setAttribDefSoftPointer](#setattribdefsoftpointer)(String) | Sets the attribute definition soft pointer. |
+| [setAttribute304](#setattribute304)(String) | Sets the attribute304. |
+| [setAttribute90](#setattribute90)(short) | Sets the attribute90. |
+| [setAttribute93](#setattribute93)(short) | Sets the attribute93. |
+| [setAttribute94](#setattribute94)(short) | Sets the attribute94. |
+| [setAttributeDefinitionTextString](#setattributedefinitiontextstring)(String) | Sets the attribute definition text string. |
+| [setAttributeDefinitionsCount](#setattributedefinitionscount)(short) | Sets the attribute definitions count. |
+| [setAttributeDefinitionsIndex](#setattributedefinitionsindex)(short) | Sets the attribute definitions index. |
+| [setBlockScale](#setblockscale)(String) | Sets the block scale. |
+| [setBooleanFlag](#setbooleanflag)(short) | Sets the boolean flag. |
+| [setBottomBorderVisibilityFlag](#setbottombordervisibilityflag)(short) | Sets the bottom border visibility flag. |
+| [setCellAlignment](#setcellalignment)(short) | Sets the cell alignment. |
+| [setCellBorderHeight](#setcellborderheight)(short) | Sets the height of the cell border. |
+| [setCellBorderWidth](#setcellborderwidth)(short) | Sets the width of the cell border. |
+| [setCellBottomBorderColor](#setcellbottombordercolor)(short) | Sets the color of the cell bottom border. |
+| [setCellBottomBorderLineweight](#setcellbottomborderlineweight)(short) | Sets the cell bottom border lineweight. |
+| [setCellContentBackgroundColor](#setcellcontentbackgroundcolor)(short) | Sets the color of the сell content background. |
+| [setCellContentColor](#setcellcontentcolor)(short) | Sets the color of the cell content. |
+| [setCellFlagValue](#setcellflagvalue)(short) | Sets the cell flag value. |
+| [setCellLeftBorderColor](#setcellleftbordercolor)(short) | Sets the color of the cell left border. |
+| [setCellLeftBorderLineweight](#setcellleftborderlineweight)(short) | Sets the сell left border lineweight. |
+| [setCellMergedValue](#setcellmergedvalue)(short) | Sets the cell merged value. |
+| [setCellOverrideFlag](#setcelloverrideflag)(int) | Sets the cell override flag. |
+| [setCellRightBorderColor](#setcellrightbordercolor)(short) | Sets the color of the cell right border. |
+| [setCellRightBorderLineweight](#setcellrightborderlineweight)(short) | Sets the cell right border lineweight. |
+| [setCellTopBorderColor](#setcelltopbordercolor)(short) | Sets the color of the cell top border. |
+| [setCellTopBorderLineweight](#setcelltopborderlineweight)(short) | Sets the cell top border lineweight. |
+| [setCellType](#setcelltype)(short) | Sets the type of the cell. |
+| [setCellValueBlockBegin](#setcellvalueblockbegin)(String) | Sets the cell value block begin. |
+| [setExtendedCellFlag](#setextendedcellflag)(short) | Sets the extended cell flag. |
+| [setFillColorFlag](#setfillcolorflag)(short) | Sets the fill color flag. |
+| [setHardPointerId](#sethardpointerid)(String) | Sets the hard pointer identifier. |
+| [setHardPointerToField](#sethardpointertofield)(String) | Sets the hard pointer to field. |
+| [setLeftBorderVisibilityFlag](#setleftbordervisibilityflag)(short) | Sets the left border visibility flag. |
+| [setRightBorderVisibilityFlag](#setrightbordervisibilityflag)(short) | Sets the right border visibility flag. |
+| [setRotationValue](#setrotationvalue)(short) | Sets the rotation value. |
+| [setTextHeightValue](#settextheightvalue)(double) | Sets the text height value. |
+| [setTextString](#settextstring)(String) | Sets the text string. |
+| [setTextStringInCell](#settextstringincell)(String) | Sets the text string in cell. |
+| [setTextStyleName](#settextstylename)(String) | Sets the name of the text style. |
+| [setTopBorderVisibilityFlag](#settopbordervisibilityflag)(short) | Sets the top border visibility flag. |
+| [setVirtualEdgeFlagValue](#setvirtualedgeflagvalue)(short) | Sets the virtual edge flag value. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadTableCell() {#CadTableCell}
+### CadTableCell() {#constructor}
+
+Initializes a new instance of the CadTableCell class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadTableCell()
+public boolean equals(Object arg0)
 ```
-
-### getCellContentColor() {#getCellContentColor}
-```java
-public final short getCellContentColor()
-```
-
-Gets or sets the color of the cell content.
-
-**Returns:** short - The color of the cell content.
-
-### setCellContentColor(short value) {#setCellContentColor-short}
-```java
-public final void setCellContentColor(short value)
-```
-
-Gets or sets the color of the cell content.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | short | The color of the cell content. |
+| arg0 | Object |  |
 
-### getCellContentBackgroundColor() {#getCellContentBackgroundColor}
-```java
-public final short getCellContentBackgroundColor()
-```
+**Returns:** boolean
 
-Gets or sets the color of the сell content background.
+### getAdditionalString() {#getadditionalstring}
 
-**Returns:** short - The color of the сell content background.
+Returns the additional string.
 
-### setCellContentBackgroundColor(short value) {#setCellContentBackgroundColor-short}
-```java
-public final void setCellContentBackgroundColor(short value)
-```
-
-Gets or sets the color of the сell content background.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The color of the сell content background. |
-
-### getCellTopBorderColor() {#getCellTopBorderColor}
-```java
-public final short getCellTopBorderColor()
-```
-
-Gets or sets the color of the cell top border.
-
-**Returns:** short - The color of the cell top border.
-
-### setCellTopBorderColor(short value) {#setCellTopBorderColor-short}
-```java
-public final void setCellTopBorderColor(short value)
-```
-
-Gets or sets the color of the cell top border.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The color of the cell top border. |
-
-### getCellRightBorderColor() {#getCellRightBorderColor}
-```java
-public final short getCellRightBorderColor()
-```
-
-Gets or sets the color of the cell right border.
-
-**Returns:** short - The color of the cell right border.
-
-### setCellRightBorderColor(short value) {#setCellRightBorderColor-short}
-```java
-public final void setCellRightBorderColor(short value)
-```
-
-Gets or sets the color of the cell right border.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The color of the cell right border. |
-
-### getCellBottomBorderColor() {#getCellBottomBorderColor}
-```java
-public final short getCellBottomBorderColor()
-```
-
-Gets or sets the color of the cell bottom border.
-
-**Returns:** short - The color of the cell bottom border.
-
-### setCellBottomBorderColor(short value) {#setCellBottomBorderColor-short}
-```java
-public final void setCellBottomBorderColor(short value)
-```
-
-Gets or sets the color of the cell bottom border.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The color of the cell bottom border. |
-
-### getCellLeftBorderColor() {#getCellLeftBorderColor}
-```java
-public final short getCellLeftBorderColor()
-```
-
-Gets or sets the color of the cell left border.
-
-**Returns:** short - The color of the cell left border.
-
-### setCellLeftBorderColor(short value) {#setCellLeftBorderColor-short}
-```java
-public final void setCellLeftBorderColor(short value)
-```
-
-Gets or sets the color of the cell left border.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The color of the cell left border. |
-
-### getCellTopBorderLineweight() {#getCellTopBorderLineweight}
-```java
-public final short getCellTopBorderLineweight()
-```
-
-Gets or sets the cell top border lineweight.
-
-**Returns:** short - The cell top border lineweight.
-
-### setCellTopBorderLineweight(short value) {#setCellTopBorderLineweight-short}
-```java
-public final void setCellTopBorderLineweight(short value)
-```
-
-Gets or sets the cell top border lineweight.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The cell top border lineweight. |
-
-### getCellRightBorderLineweight() {#getCellRightBorderLineweight}
-```java
-public final short getCellRightBorderLineweight()
-```
-
-Gets or sets the cell right border lineweight.
-
-**Returns:** short - The cell right border lineweight.
-
-### setCellRightBorderLineweight(short value) {#setCellRightBorderLineweight-short}
-```java
-public final void setCellRightBorderLineweight(short value)
-```
-
-Gets or sets the cell right border lineweight.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The cell right border lineweight. |
-
-### getCellBottomBorderLineweight() {#getCellBottomBorderLineweight}
-```java
-public final short getCellBottomBorderLineweight()
-```
-
-Gets or sets the cell bottom border lineweight.
-
-**Returns:** short - The cell bottom border lineweight.
-
-### setCellBottomBorderLineweight(short value) {#setCellBottomBorderLineweight-short}
-```java
-public final void setCellBottomBorderLineweight(short value)
-```
-
-Gets or sets the cell bottom border lineweight.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The cell bottom border lineweight. |
-
-### getCellLeftBorderLineweight() {#getCellLeftBorderLineweight}
-```java
-public final short getCellLeftBorderLineweight()
-```
-
-Gets or sets the сell left border lineweight.
-
-**Returns:** short - The сell left border lineweight.
-
-### setCellLeftBorderLineweight(short value) {#setCellLeftBorderLineweight-short}
-```java
-public final void setCellLeftBorderLineweight(short value)
-```
-
-Gets or sets the сell left border lineweight.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The сell left border lineweight. |
-
-### getFillColorFlag() {#getFillColorFlag}
-```java
-public final short getFillColorFlag()
-```
-
-Gets or sets the fill color flag.
-
-**Returns:** short - The fill color flag.
-
-### setFillColorFlag(short value) {#setFillColorFlag-short}
-```java
-public final void setFillColorFlag(short value)
-```
-
-Gets or sets the fill color flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The fill color flag. |
-
-### getTopBorderVisibilityFlag() {#getTopBorderVisibilityFlag}
-```java
-public final short getTopBorderVisibilityFlag()
-```
-
-Gets or sets the top border visibility flag.
-
-**Returns:** short - The top border visibility flag.
-
-### setTopBorderVisibilityFlag(short value) {#setTopBorderVisibilityFlag-short}
-```java
-public final void setTopBorderVisibilityFlag(short value)
-```
-
-Gets or sets the top border visibility flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The top border visibility flag. |
-
-### getRightBorderVisibilityFlag() {#getRightBorderVisibilityFlag}
-```java
-public final short getRightBorderVisibilityFlag()
-```
-
-Gets or sets the right border visibility flag.
-
-**Returns:** short - The right border visibility flag.
-
-### setRightBorderVisibilityFlag(short value) {#setRightBorderVisibilityFlag-short}
-```java
-public final void setRightBorderVisibilityFlag(short value)
-```
-
-Gets or sets the right border visibility flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The right border visibility flag. |
-
-### getBottomBorderVisibilityFlag() {#getBottomBorderVisibilityFlag}
-```java
-public final short getBottomBorderVisibilityFlag()
-```
-
-Gets or sets the bottom border visibility flag.
-
-**Returns:** short - The bottom border visibility flag.
-
-### setBottomBorderVisibilityFlag(short value) {#setBottomBorderVisibilityFlag-short}
-```java
-public final void setBottomBorderVisibilityFlag(short value)
-```
-
-Gets or sets the bottom border visibility flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The bottom border visibility flag. |
-
-### getLeftBorderVisibilityFlag() {#getLeftBorderVisibilityFlag}
-```java
-public final short getLeftBorderVisibilityFlag()
-```
-
-Gets or sets the left border visibility flag.
-
-**Returns:** short - The left border visibility flag.
-
-### setLeftBorderVisibilityFlag(short value) {#setLeftBorderVisibilityFlag-short}
-```java
-public final void setLeftBorderVisibilityFlag(short value)
-```
-
-Gets or sets the left border visibility flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The left border visibility flag. |
-
-### getTextStyleName() {#getTextStyleName}
-```java
-public final String getTextStyleName()
-```
-
-Gets or sets the name of the text style.
-
-**Returns:** String - The name of the text style.
-
-### setTextStyleName(String value) {#setTextStyleName-java.lang.String}
-```java
-public final void setTextStyleName(String value)
-```
-
-Gets or sets the name of the text style.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the text style. |
-
-### getAttribDefSoftPointer() {#getAttribDefSoftPointer}
-```java
-public final String getAttribDefSoftPointer()
-```
-
-Gets or sets the attribute definition soft pointer.
-
-**Returns:** String - The attribute definition soft pointer.
-
-### setAttribDefSoftPointer(String value) {#setAttribDefSoftPointer-java.lang.String}
-```java
-public final void setAttribDefSoftPointer(String value)
-```
-
-Gets or sets the attribute definition soft pointer.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The attribute definition soft pointer. |
-
-### getAttributeDefinitionsCount() {#getAttributeDefinitionsCount}
-```java
-public final short getAttributeDefinitionsCount()
-```
-
-Gets or sets the attribute definitions count.
-
-**Returns:** short - The attribute definitions count.
-
-### setAttributeDefinitionsCount(short value) {#setAttributeDefinitionsCount-short}
-```java
-public final void setAttributeDefinitionsCount(short value)
-```
-
-Gets or sets the attribute definitions count.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The attribute definitions count. |
-
-### getHardPointerId() {#getHardPointerId}
-```java
-public final String getHardPointerId()
-```
-
-Gets or sets the hard pointer identifier.
-
-**Returns:** String - The hard pointer identifier.
-
-### setHardPointerId(String value) {#setHardPointerId-java.lang.String}
-```java
-public final void setHardPointerId(String value)
-```
-
-Gets or sets the hard pointer identifier.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The hard pointer identifier. |
-
-### getBlockScale() {#getBlockScale}
-```java
-public final String getBlockScale()
-```
-
-Gets or sets the block scale.
-
-**Returns:** String - The block scale.
-
-### setBlockScale(String value) {#setBlockScale-java.lang.String}
-```java
-public final void setBlockScale(String value)
-```
-
-Gets or sets the block scale.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The block scale. |
-
-### getCellAlignment() {#getCellAlignment}
-```java
-public final short getCellAlignment()
-```
-
-Gets or sets the cell alignment.
-
-**Returns:** short - The cell alignment.
-
-### setCellAlignment(short value) {#setCellAlignment-short}
-```java
-public final void setCellAlignment(short value)
-```
-
-Gets or sets the cell alignment.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The cell alignment. |
-
-### getCellType() {#getCellType}
-```java
-public final short getCellType()
-```
-
-Gets or sets the type of the cell.
-
-**Returns:** short - The type of the cell.
-
-### setCellType(short value) {#setCellType-short}
-```java
-public final void setCellType(short value)
-```
-
-Gets or sets the type of the cell.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The type of the cell. |
-
-### getCellFlagValue() {#getCellFlagValue}
-```java
-public final short getCellFlagValue()
-```
-
-Gets or sets the cell flag value.
-
-**Returns:** short - The cell flag value.
-
-### setCellFlagValue(short value) {#setCellFlagValue-short}
-```java
-public final void setCellFlagValue(short value)
-```
-
-Gets or sets the cell flag value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The cell flag value. |
-
-### getCellMergedValue() {#getCellMergedValue}
-```java
-public final short getCellMergedValue()
-```
-
-Gets or sets the cell merged value.
-
-**Returns:** short - The cell merged value.
-
-### setCellMergedValue(short value) {#setCellMergedValue-short}
-```java
-public final void setCellMergedValue(short value)
-```
-
-Gets or sets the cell merged value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The cell merged value. |
-
-### getBooleanFlag() {#getBooleanFlag}
-```java
-public final short getBooleanFlag()
-```
-
-Gets or sets the boolean flag.
-
-**Returns:** short - The boolean flag.
-
-### setBooleanFlag(short value) {#setBooleanFlag-short}
-```java
-public final void setBooleanFlag(short value)
-```
-
-Gets or sets the boolean flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The boolean flag. |
-
-### getCellBorderWidth() {#getCellBorderWidth}
-```java
-public final short getCellBorderWidth()
-```
-
-Gets or sets the width of the cell border.
-
-**Returns:** short - The width of the cell border.
-
-### setCellBorderWidth(short value) {#setCellBorderWidth-short}
-```java
-public final void setCellBorderWidth(short value)
-```
-
-Gets or sets the width of the cell border.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The width of the cell border. |
-
-### getCellBorderHeight() {#getCellBorderHeight}
-```java
-public final short getCellBorderHeight()
-```
-
-Gets or sets the height of the cell border.
-
-**Returns:** short - The height of the cell border.
-
-### setCellBorderHeight(short value) {#setCellBorderHeight-short}
-```java
-public final void setCellBorderHeight(short value)
-```
-
-Gets or sets the height of the cell border.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The height of the cell border. |
-
-### getCellOverrideFlag() {#getCellOverrideFlag}
-```java
-public final int getCellOverrideFlag()
-```
-
-Gets or sets the cell override flag.
-
-**Returns:** int - The cell override flag.
-
-### setCellOverrideFlag(int value) {#setCellOverrideFlag-int}
-```java
-public final void setCellOverrideFlag(int value)
-```
-
-Gets or sets the cell override flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The cell override flag. |
-
-### getVirtualEdgeFlagValue() {#getVirtualEdgeFlagValue}
-```java
-public final short getVirtualEdgeFlagValue()
-```
-
-Gets or sets the virtual edge flag value.
-
-**Returns:** short - The virtual edge flag value.
-
-### setVirtualEdgeFlagValue(short value) {#setVirtualEdgeFlagValue-short}
-```java
-public final void setVirtualEdgeFlagValue(short value)
-```
-
-Gets or sets the virtual edge flag value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The virtual edge flag value. |
-
-### getRotationValue() {#getRotationValue}
-```java
-public final short getRotationValue()
-```
-
-Gets or sets the rotation value.
-
-**Returns:** short - The rotation value.
-
-### setRotationValue(short value) {#setRotationValue-short}
-```java
-public final void setRotationValue(short value)
-```
-
-Gets or sets the rotation value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The rotation value. |
-
-### getHardPointerToField() {#getHardPointerToField}
-```java
-public final String getHardPointerToField()
-```
-
-Gets or sets the hard pointer to field.
-
-**Returns:** String - The hard pointer to field.
-
-### setHardPointerToField(String value) {#setHardPointerToField-java.lang.String}
-```java
-public final void setHardPointerToField(String value)
-```
-
-Gets or sets the hard pointer to field.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The hard pointer to field. |
-
-### getTextHeightValue() {#getTextHeightValue}
-```java
-public final double getTextHeightValue()
-```
-
-Gets or sets the text height value.
-
-**Returns:** double - The text height value.
-
-### setTextHeightValue(double value) {#setTextHeightValue-double}
-```java
-public final void setTextHeightValue(double value)
-```
-
-Gets or sets the text height value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | double | The text height value. |
-
-### getExtendedCellFlag() {#getExtendedCellFlag}
-```java
-public final short getExtendedCellFlag()
-```
-
-Gets or sets the extended cell flag.
-
-**Returns:** short - The extended cell flag.
-
-### setExtendedCellFlag(short value) {#setExtendedCellFlag-short}
-```java
-public final void setExtendedCellFlag(short value)
-```
-
-Gets or sets the extended cell flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The extended cell flag. |
-
-### getCellValueBlockBegin() {#getCellValueBlockBegin}
-```java
-public final String getCellValueBlockBegin()
-```
-
-Gets or sets the cell value block begin.
-
-**Returns:** String - The cell value block begin.
-
-### setCellValueBlockBegin(String value) {#setCellValueBlockBegin-java.lang.String}
-```java
-public final void setCellValueBlockBegin(String value)
-```
-
-Gets or sets the cell value block begin.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The cell value block begin. |
-
-### getAttribute93() {#getAttribute93}
-```java
-public final short getAttribute93()
-```
-
-Gets or sets the attribute93.
-
-**Returns:** short - The attribute93.
-
-### setAttribute93(short value) {#setAttribute93-short}
-```java
-public final void setAttribute93(short value)
-```
-
-Gets or sets the attribute93.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The attribute93. |
-
-### getAttribute90() {#getAttribute90}
-```java
-public final short getAttribute90()
-```
-
-Gets or sets the attribute90.
-
-**Returns:** short - The attribute90.
-
-### setAttribute90(short value) {#setAttribute90-short}
-```java
-public final void setAttribute90(short value)
-```
-
-Gets or sets the attribute90.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The attribute90. |
-
-### getTextString() {#getTextString}
-```java
-public final String getTextString()
-```
-
-Gets or sets the text string.
-
-**Returns:** String - The text string.
-
-### setTextString(String value) {#setTextString-java.lang.String}
-```java
-public final void setTextString(String value)
-```
-
-Gets or sets the text string.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The text string. |
-
-### getAdditionalString() {#getAdditionalString}
 ```java
 public final String getAdditionalString()
 ```
 
-Gets or sets the additional string.
+**Returns:** The additional string.
 
-**Returns:** String - The additional string.
+### getAttribDefSoftPointer() {#getattribdefsoftpointer}
 
-### setAdditionalString(String value) {#setAdditionalString-java.lang.String}
+Returns the attribute definition soft pointer.
+
+```java
+public final String getAttribDefSoftPointer()
+```
+
+**Returns:** The attribute definition soft pointer.
+
+### getAttribute304() {#getattribute304}
+
+Returns the attribute304.
+
+```java
+public final String getAttribute304()
+```
+
+**Returns:** The attribute304.
+
+### getAttribute90() {#getattribute90}
+
+Returns the attribute90.
+
+```java
+public final short getAttribute90()
+```
+
+**Returns:** The attribute90.
+
+### getAttribute93() {#getattribute93}
+
+Returns the attribute93.
+
+```java
+public final short getAttribute93()
+```
+
+**Returns:** The attribute93.
+
+### getAttribute94() {#getattribute94}
+
+Returns the attribute94.
+
+```java
+public final short getAttribute94()
+```
+
+**Returns:** The attribute94.
+
+### getAttributeDefinitionTextString() {#getattributedefinitiontextstring}
+
+Returns the attribute definition text string.
+
+```java
+public final String getAttributeDefinitionTextString()
+```
+
+**Returns:** The attribute definition text string.
+
+### getAttributeDefinitionsCount() {#getattributedefinitionscount}
+
+Returns the attribute definitions count.
+
+```java
+public final short getAttributeDefinitionsCount()
+```
+
+**Returns:** The attribute definitions count.
+
+### getAttributeDefinitionsIndex() {#getattributedefinitionsindex}
+
+Returns the attribute definitions index.
+
+```java
+public final short getAttributeDefinitionsIndex()
+```
+
+**Returns:** The attribute definitions index.
+
+### getBlockScale() {#getblockscale}
+
+Returns the block scale.
+
+```java
+public final String getBlockScale()
+```
+
+**Returns:** The block scale.
+
+### getBooleanFlag() {#getbooleanflag}
+
+Returns the boolean flag.
+
+```java
+public final short getBooleanFlag()
+```
+
+**Returns:** The boolean flag.
+
+### getBottomBorderVisibilityFlag() {#getbottombordervisibilityflag}
+
+Returns the bottom border visibility flag.
+
+```java
+public final short getBottomBorderVisibilityFlag()
+```
+
+**Returns:** The bottom border visibility flag.
+
+### getCellAlignment() {#getcellalignment}
+
+Returns the cell alignment.
+
+```java
+public final short getCellAlignment()
+```
+
+**Returns:** The cell alignment.
+
+### getCellBorderHeight() {#getcellborderheight}
+
+Returns the height of the cell border.
+
+```java
+public final short getCellBorderHeight()
+```
+
+**Returns:** The height of the cell border.
+
+### getCellBorderWidth() {#getcellborderwidth}
+
+Returns the width of the cell border.
+
+```java
+public final short getCellBorderWidth()
+```
+
+**Returns:** The width of the cell border.
+
+### getCellBottomBorderColor() {#getcellbottombordercolor}
+
+Returns the color of the cell bottom border.
+
+```java
+public final short getCellBottomBorderColor()
+```
+
+**Returns:** The color of the cell bottom border.
+
+### getCellBottomBorderLineweight() {#getcellbottomborderlineweight}
+
+Returns the cell bottom border lineweight.
+
+```java
+public final short getCellBottomBorderLineweight()
+```
+
+**Returns:** The cell bottom border lineweight.
+
+### getCellContentBackgroundColor() {#getcellcontentbackgroundcolor}
+
+Returns the color of the сell content background.
+
+```java
+public final short getCellContentBackgroundColor()
+```
+
+**Returns:** The color of the сell content background.
+
+### getCellContentColor() {#getcellcontentcolor}
+
+Returns the color of the cell content.
+
+```java
+public final short getCellContentColor()
+```
+
+**Returns:** The color of the cell content.
+
+### getCellFlagValue() {#getcellflagvalue}
+
+Returns the cell flag value.
+
+```java
+public final short getCellFlagValue()
+```
+
+**Returns:** The cell flag value.
+
+### getCellLeftBorderColor() {#getcellleftbordercolor}
+
+Returns the color of the cell left border.
+
+```java
+public final short getCellLeftBorderColor()
+```
+
+**Returns:** The color of the cell left border.
+
+### getCellLeftBorderLineweight() {#getcellleftborderlineweight}
+
+Returns the сell left border lineweight.
+
+```java
+public final short getCellLeftBorderLineweight()
+```
+
+**Returns:** The сell left border lineweight.
+
+### getCellMergedValue() {#getcellmergedvalue}
+
+Returns the cell merged value.
+
+```java
+public final short getCellMergedValue()
+```
+
+**Returns:** The cell merged value.
+
+### getCellOverrideFlag() {#getcelloverrideflag}
+
+Returns the cell override flag.
+
+```java
+public final int getCellOverrideFlag()
+```
+
+**Returns:** The cell override flag.
+
+### getCellRightBorderColor() {#getcellrightbordercolor}
+
+Returns the color of the cell right border.
+
+```java
+public final short getCellRightBorderColor()
+```
+
+**Returns:** The color of the cell right border.
+
+### getCellRightBorderLineweight() {#getcellrightborderlineweight}
+
+Returns the cell right border lineweight.
+
+```java
+public final short getCellRightBorderLineweight()
+```
+
+**Returns:** The cell right border lineweight.
+
+### getCellTopBorderColor() {#getcelltopbordercolor}
+
+Returns the color of the cell top border.
+
+```java
+public final short getCellTopBorderColor()
+```
+
+**Returns:** The color of the cell top border.
+
+### getCellTopBorderLineweight() {#getcelltopborderlineweight}
+
+Returns the cell top border lineweight.
+
+```java
+public final short getCellTopBorderLineweight()
+```
+
+**Returns:** The cell top border lineweight.
+
+### getCellType() {#getcelltype}
+
+Returns the type of the cell.
+
+```java
+public final short getCellType()
+```
+
+**Returns:** The type of the cell.
+
+### getCellValueBlockBegin() {#getcellvalueblockbegin}
+
+Returns the cell value block begin.
+
+```java
+public final String getCellValueBlockBegin()
+```
+
+**Returns:** The cell value block begin.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getExtendedCellFlag() {#getextendedcellflag}
+
+Returns the extended cell flag.
+
+```java
+public final short getExtendedCellFlag()
+```
+
+**Returns:** The extended cell flag.
+
+### getFillColorFlag() {#getfillcolorflag}
+
+Returns the fill color flag.
+
+```java
+public final short getFillColorFlag()
+```
+
+**Returns:** The fill color flag.
+
+### getHardPointerId() {#gethardpointerid}
+
+Returns the hard pointer identifier.
+
+```java
+public final String getHardPointerId()
+```
+
+**Returns:** The hard pointer identifier.
+
+### getHardPointerToField() {#gethardpointertofield}
+
+Returns the hard pointer to field.
+
+```java
+public final String getHardPointerToField()
+```
+
+**Returns:** The hard pointer to field.
+
+### getLeftBorderVisibilityFlag() {#getleftbordervisibilityflag}
+
+Returns the left border visibility flag.
+
+```java
+public final short getLeftBorderVisibilityFlag()
+```
+
+**Returns:** The left border visibility flag.
+
+### getRightBorderVisibilityFlag() {#getrightbordervisibilityflag}
+
+Returns the right border visibility flag.
+
+```java
+public final short getRightBorderVisibilityFlag()
+```
+
+**Returns:** The right border visibility flag.
+
+### getRotationValue() {#getrotationvalue}
+
+Returns the rotation value.
+
+```java
+public final short getRotationValue()
+```
+
+**Returns:** The rotation value.
+
+### getTextHeightValue() {#gettextheightvalue}
+
+Returns the text height value.
+
+```java
+public final double getTextHeightValue()
+```
+
+**Returns:** The text height value.
+
+### getTextString() {#gettextstring}
+
+Returns the text string.
+
+```java
+public final String getTextString()
+```
+
+**Returns:** The text string.
+
+### getTextStringInCell() {#gettextstringincell}
+
+Returns the text string in cell.
+
+```java
+public final String getTextStringInCell()
+```
+
+**Returns:** The text string in cell.
+
+### getTextStyleName() {#gettextstylename}
+
+Returns the name of the text style.
+
+```java
+public final String getTextStyleName()
+```
+
+**Returns:** The name of the text style.
+
+### getTopBorderVisibilityFlag() {#gettopbordervisibilityflag}
+
+Returns the top border visibility flag.
+
+```java
+public final short getTopBorderVisibilityFlag()
+```
+
+**Returns:** The top border visibility flag.
+
+### getVirtualEdgeFlagValue() {#getvirtualedgeflagvalue}
+
+Returns the virtual edge flag value.
+
+```java
+public final short getVirtualEdgeFlagValue()
+```
+
+**Returns:** The virtual edge flag value.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAdditionalString(String) {#setadditionalstring}
+
+Sets the additional string.
+
 ```java
 public final void setAdditionalString(String value)
 ```
-
-Gets or sets the additional string.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The additional string. |
 
-### getAttribute94() {#getAttribute94}
+### setAttribDefSoftPointer(String) {#setattribdefsoftpointer}
+
+Sets the attribute definition soft pointer.
+
 ```java
-public final short getAttribute94()
+public final void setAttribDefSoftPointer(String value)
 ```
 
-Gets or sets the attribute94.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The attribute definition soft pointer. |
 
-**Returns:** short - The attribute94.
+### setAttribute304(String) {#setattribute304}
 
-### setAttribute94(short value) {#setAttribute94-short}
+Sets the attribute304.
+
+```java
+public final void setAttribute304(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The attribute304. |
+
+### setAttribute90(short) {#setattribute90}
+
+Sets the attribute90.
+
+```java
+public final void setAttribute90(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The attribute90. |
+
+### setAttribute93(short) {#setattribute93}
+
+Sets the attribute93.
+
+```java
+public final void setAttribute93(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The attribute93. |
+
+### setAttribute94(short) {#setattribute94}
+
+Sets the attribute94.
+
 ```java
 public final void setAttribute94(short value)
 ```
-
-Gets or sets the attribute94.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The attribute94. |
 
-### getAttributeDefinitionTextString() {#getAttributeDefinitionTextString}
-```java
-public final String getAttributeDefinitionTextString()
-```
+### setAttributeDefinitionTextString(String) {#setattributedefinitiontextstring}
 
-Gets or sets the attribute definition text string.
+Sets the attribute definition text string.
 
-**Returns:** String - The attribute definition text string.
-
-### setAttributeDefinitionTextString(String value) {#setAttributeDefinitionTextString-java.lang.String}
 ```java
 public final void setAttributeDefinitionTextString(String value)
 ```
-
-Gets or sets the attribute definition text string.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The attribute definition text string. |
 
-### getTextStringInCell() {#getTextStringInCell}
+### setAttributeDefinitionsCount(short) {#setattributedefinitionscount}
+
+Sets the attribute definitions count.
+
 ```java
-public final String getTextStringInCell()
+public final void setAttributeDefinitionsCount(short value)
 ```
 
-Gets or sets the text string in cell.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The attribute definitions count. |
 
-**Returns:** String - The text string in cell.
+### setAttributeDefinitionsIndex(short) {#setattributedefinitionsindex}
 
-### setTextStringInCell(String value) {#setTextStringInCell-java.lang.String}
+Sets the attribute definitions index.
+
+```java
+public final void setAttributeDefinitionsIndex(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The attribute definitions index. |
+
+### setBlockScale(String) {#setblockscale}
+
+Sets the block scale.
+
+```java
+public final void setBlockScale(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The block scale. |
+
+### setBooleanFlag(short) {#setbooleanflag}
+
+Sets the boolean flag.
+
+```java
+public final void setBooleanFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The boolean flag. |
+
+### setBottomBorderVisibilityFlag(short) {#setbottombordervisibilityflag}
+
+Sets the bottom border visibility flag.
+
+```java
+public final void setBottomBorderVisibilityFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The bottom border visibility flag. |
+
+### setCellAlignment(short) {#setcellalignment}
+
+Sets the cell alignment.
+
+```java
+public final void setCellAlignment(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The cell alignment. |
+
+### setCellBorderHeight(short) {#setcellborderheight}
+
+Sets the height of the cell border.
+
+```java
+public final void setCellBorderHeight(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The height of the cell border. |
+
+### setCellBorderWidth(short) {#setcellborderwidth}
+
+Sets the width of the cell border.
+
+```java
+public final void setCellBorderWidth(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The width of the cell border. |
+
+### setCellBottomBorderColor(short) {#setcellbottombordercolor}
+
+Sets the color of the cell bottom border.
+
+```java
+public final void setCellBottomBorderColor(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The color of the cell bottom border. |
+
+### setCellBottomBorderLineweight(short) {#setcellbottomborderlineweight}
+
+Sets the cell bottom border lineweight.
+
+```java
+public final void setCellBottomBorderLineweight(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The cell bottom border lineweight. |
+
+### setCellContentBackgroundColor(short) {#setcellcontentbackgroundcolor}
+
+Sets the color of the сell content background.
+
+```java
+public final void setCellContentBackgroundColor(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The color of the сell content background. |
+
+### setCellContentColor(short) {#setcellcontentcolor}
+
+Sets the color of the cell content.
+
+```java
+public final void setCellContentColor(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The color of the cell content. |
+
+### setCellFlagValue(short) {#setcellflagvalue}
+
+Sets the cell flag value.
+
+```java
+public final void setCellFlagValue(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The cell flag value. |
+
+### setCellLeftBorderColor(short) {#setcellleftbordercolor}
+
+Sets the color of the cell left border.
+
+```java
+public final void setCellLeftBorderColor(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The color of the cell left border. |
+
+### setCellLeftBorderLineweight(short) {#setcellleftborderlineweight}
+
+Sets the сell left border lineweight.
+
+```java
+public final void setCellLeftBorderLineweight(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The сell left border lineweight. |
+
+### setCellMergedValue(short) {#setcellmergedvalue}
+
+Sets the cell merged value.
+
+```java
+public final void setCellMergedValue(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The cell merged value. |
+
+### setCellOverrideFlag(int) {#setcelloverrideflag}
+
+Sets the cell override flag.
+
+```java
+public final void setCellOverrideFlag(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The cell override flag. |
+
+### setCellRightBorderColor(short) {#setcellrightbordercolor}
+
+Sets the color of the cell right border.
+
+```java
+public final void setCellRightBorderColor(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The color of the cell right border. |
+
+### setCellRightBorderLineweight(short) {#setcellrightborderlineweight}
+
+Sets the cell right border lineweight.
+
+```java
+public final void setCellRightBorderLineweight(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The cell right border lineweight. |
+
+### setCellTopBorderColor(short) {#setcelltopbordercolor}
+
+Sets the color of the cell top border.
+
+```java
+public final void setCellTopBorderColor(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The color of the cell top border. |
+
+### setCellTopBorderLineweight(short) {#setcelltopborderlineweight}
+
+Sets the cell top border lineweight.
+
+```java
+public final void setCellTopBorderLineweight(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The cell top border lineweight. |
+
+### setCellType(short) {#setcelltype}
+
+Sets the type of the cell.
+
+```java
+public final void setCellType(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The type of the cell. |
+
+### setCellValueBlockBegin(String) {#setcellvalueblockbegin}
+
+Sets the cell value block begin.
+
+```java
+public final void setCellValueBlockBegin(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The cell value block begin. |
+
+### setExtendedCellFlag(short) {#setextendedcellflag}
+
+Sets the extended cell flag.
+
+```java
+public final void setExtendedCellFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The extended cell flag. |
+
+### setFillColorFlag(short) {#setfillcolorflag}
+
+Sets the fill color flag.
+
+```java
+public final void setFillColorFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The fill color flag. |
+
+### setHardPointerId(String) {#sethardpointerid}
+
+Sets the hard pointer identifier.
+
+```java
+public final void setHardPointerId(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The hard pointer identifier. |
+
+### setHardPointerToField(String) {#sethardpointertofield}
+
+Sets the hard pointer to field.
+
+```java
+public final void setHardPointerToField(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The hard pointer to field. |
+
+### setLeftBorderVisibilityFlag(short) {#setleftbordervisibilityflag}
+
+Sets the left border visibility flag.
+
+```java
+public final void setLeftBorderVisibilityFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The left border visibility flag. |
+
+### setRightBorderVisibilityFlag(short) {#setrightbordervisibilityflag}
+
+Sets the right border visibility flag.
+
+```java
+public final void setRightBorderVisibilityFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The right border visibility flag. |
+
+### setRotationValue(short) {#setrotationvalue}
+
+Sets the rotation value.
+
+```java
+public final void setRotationValue(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The rotation value. |
+
+### setTextHeightValue(double) {#settextheightvalue}
+
+Sets the text height value.
+
+```java
+public final void setTextHeightValue(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The text height value. |
+
+### setTextString(String) {#settextstring}
+
+Sets the text string.
+
+```java
+public final void setTextString(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The text string. |
+
+### setTextStringInCell(String) {#settextstringincell}
+
+Sets the text string in cell.
+
 ```java
 public final void setTextStringInCell(String value)
 ```
-
-Gets or sets the text string in cell.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The text string in cell. |
 
-### getAttribute304() {#getAttribute304}
+### setTextStyleName(String) {#settextstylename}
+
+Sets the name of the text style.
+
 ```java
-public final String getAttribute304()
+public final void setTextStyleName(String value)
 ```
-
-Gets or sets the attribute304.
-
-**Returns:** String - The attribute304.
-
-### setAttribute304(String value) {#setAttribute304-java.lang.String}
-```java
-public final void setAttribute304(String value)
-```
-
-Gets or sets the attribute304.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The attribute304. |
+| value | String | The name of the text style. |
+
+### setTopBorderVisibilityFlag(short) {#settopbordervisibilityflag}
+
+Sets the top border visibility flag.
+
+```java
+public final void setTopBorderVisibilityFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The top border visibility flag. |
+
+### setVirtualEdgeFlagValue(short) {#setvirtualedgeflagvalue}
+
+Sets the virtual edge flag value.
+
+```java
+public final void setVirtualEdgeFlagValue(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The virtual edge flag value. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.acadtable](../../com.aspose.cad.fileformats.cad.cadobjects.acadtable/)
+* assembly [Aspose.CAD](../../)
 

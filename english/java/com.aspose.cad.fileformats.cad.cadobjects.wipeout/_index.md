@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.wipeout"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.wipeout"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes for handling CAD wipeout objects, including vector and raster image wipeouts."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.wipeout"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.wipeout namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.wipeout/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.wipeout/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.wipeout, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.wipeout package
+The **com.aspose.cad.fileformats.cad.cadobjects.wipeout** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.wipeout namespace defines the CadWipeout hierarchy used to represent and manipulate wipeout entities in CAD drawings. Use CadWipeout, CadWipeoutBase, and CadWipeoutRasterImage to access properties, geometry, and embedded raster data.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadWipeout](./cadwipeout/) | The Cad wipeout. |
 | [CadWipeoutBase](./cadwipeoutbase/) | The Cad wipeout. |

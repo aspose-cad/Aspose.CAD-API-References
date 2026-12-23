@@ -1,99 +1,162 @@
-﻿---
-title: "RenderErrorCode"
-linktitle: "RenderErrorCode"
-second_title: "Aspose.CAD for Java"
-description: "Represents possible missing sections in CAD file"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/rendererrorcode/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "RenderErrorCode Enum"
+linktitle: "RenderErrorCode"
+articleTitle: "RenderErrorCode"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.RenderErrorCode enum. Represents possible missing sections in CAD file"
+type: docs
+weight: 460
+url: "/java/com.aspose.cad.imageoptions/rendererrorcode/"
+product_version: "26.10"
+---
+## RenderErrorCode enumeration
 
 Represents possible missing sections in CAD file
 
-## Enum Values
+```java
+public enum RenderErrorCode extends Enum<RenderErrorCode>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| MissingHeader |  | Header is missing |
+| MissingLayouts |  | Layouts information is missing |
+| MissingBlocks |  | Block information is missing |
+| MissingDimensionStyles |  | Dimension styles information is missing |
+| MissingStyles |  | Styles information is missing |
+| PdfRendererFailed |  | Unable to render drawing parts with PDF |
+| EmbeddedImageFailed |  | Unable to export embedded image |
+| MissingClass |  | Class is not registered |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [MissingHeader](#MissingHeader) | Header is missing |
-| [MissingLayouts](#MissingLayouts) | Layouts information is missing |
-| [MissingBlocks](#MissingBlocks) | Block information is missing |
-| [MissingDimensionStyles](#MissingDimensionStyles) | Dimension styles information is missing |
-| [MissingStyles](#MissingStyles) | Styles information is missing |
-| [PdfRendererFailed](#PdfRendererFailed) | Unable to render drawing parts with PDF |
-| [EmbeddedImageFailed](#EmbeddedImageFailed) | Unable to export embedded image |
-| [MissingClass](#MissingClass) | Class is not registered |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### MissingHeader {#MissingHeader}
+### equals(Object) {#equals}
+
 ```java
-public static final int MissingHeader
+public boolean equals(Object arg0)
 ```
 
-Header is missing
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### MissingLayouts {#MissingLayouts}
+### notify() {#notify}
+
 ```java
-public static final int MissingLayouts
+public final void notify()
 ```
 
-Layouts information is missing
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### MissingBlocks {#MissingBlocks}
 ```java
-public static final int MissingBlocks
+public final void notifyAll()
 ```
 
-Block information is missing
+### toString() {#tostring}
 
-**Returns:** int
-
-### MissingDimensionStyles {#MissingDimensionStyles}
 ```java
-public static final int MissingDimensionStyles
+public String toString()
 ```
 
-Dimension styles information is missing
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### MissingStyles {#MissingStyles}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int MissingStyles
+public static RenderErrorCode valueOf(String name)
 ```
 
-Styles information is missing
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### PdfRendererFailed {#PdfRendererFailed}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int PdfRendererFailed
+public static RenderErrorCode[] values()
 ```
 
-Unable to render drawing parts with PDF
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### EmbeddedImageFailed {#EmbeddedImageFailed}
 ```java
-public static final int EmbeddedImageFailed
+public final void wait()
 ```
 
-Unable to export embedded image
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### MissingClass {#MissingClass}
 ```java
-public static final int MissingClass
+public final void wait(long arg0)
 ```
 
-Class is not registered
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,40 +1,126 @@
-﻿---
-title: "DwfWhipLineWeight"
-linktitle: "DwfWhipLineWeight"
-second_title: "Aspose.CAD for Java"
-description: "Represents weight of line"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects.service/dwfwhiplineweight/
 ---
-
-**Inheritance:** java.lang.Object, DwfWhipAttribute
+title: "DwfWhipLineWeight Class"
+linktitle: "DwfWhipLineWeight"
+articleTitle: "DwfWhipLineWeight"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.objects.service.DwfWhipLineWeight class. Represents weight of line"
+type: docs
+weight: 80
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects.service/dwfwhiplineweight/"
+keywords: "DwfWhipLineWeight, com.aspose.cad.fileformats.dwf.whip.objects.service, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipLineWeight class
 
 Represents weight of line
 
+```java
+public class DwfWhipLineWeight extends DwfWhipAttribute
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DwfWhipLineWeight()](#DwfWhipLineWeight) |  |
+| [DwfWhipLineWeight](#constructor)() | Initializes a new instance of the DwfWhipLineWeight class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getWeight()](#getWeight) | Gets weight value |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [isMaterialized](../../com.aspose.cad.fileformats.dwf.whip.objects/dwfwhipobject/#ismaterialized)() | Returns value, that object is materialized |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DwfWhipLineWeight() {#DwfWhipLineWeight}
+### DwfWhipLineWeight() {#constructor}
+
+Initializes a new instance of the DwfWhipLineWeight class.
+
+### equals(Object) {#equals}
+
 ```java
-public DwfWhipLineWeight()
+public boolean equals(Object arg0)
 ```
 
-### getWeight() {#getWeight}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public double getWeight()
+public final Class getClass()
 ```
 
-Gets weight value
+**Returns:** Class
 
-**Returns:** double
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DwfWhipAttribute](../../com.aspose.cad.fileformats.dwf.whip.objects/dwfwhipattribute/)
+* namespace [com.aspose.cad.fileformats.dwf.whip.objects.service](../../com.aspose.cad.fileformats.dwf.whip.objects.service/)
+* assembly [Aspose.CAD](../../)
 

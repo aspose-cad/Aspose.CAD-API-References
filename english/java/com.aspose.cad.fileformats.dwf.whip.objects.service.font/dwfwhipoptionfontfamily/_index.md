@@ -1,40 +1,137 @@
-﻿---
-title: "DwfWhipOptionFontFamily"
-linktitle: "DwfWhipOptionFontFamily"
-second_title: "Aspose.CAD for Java"
-description: "Represents Font option font family"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects.service.font/dwfwhipoptionfontfamily/
 ---
-
-**Inheritance:** java.lang.Object, DwfWhipObject
+title: "DwfWhipOptionFontFamily Class"
+linktitle: "DwfWhipOptionFontFamily"
+articleTitle: "DwfWhipOptionFontFamily"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.objects.service.font.DwfWhipOptionFontFamily class. Represents Font option font family"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects.service.font/dwfwhipoptionfontfamily/"
+keywords: "DwfWhipOptionFontFamily, com.aspose.cad.fileformats.dwf.whip.objects.service.font, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipOptionFontFamily class
 
 Represents Font option font family
 
+```java
+public class DwfWhipOptionFontFamily extends DwfWhipObject
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DwfWhipOptionFontFamily()](#DwfWhipOptionFontFamily) |  |
+| [DwfWhipOptionFontFamily](#constructor)() | Initializes a new instance of the DwfWhipOptionFontFamily class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getValue()](#getValue) | Gets value of option |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getValue](#getvalue)() | Returns value of option |
+| [hashCode](#hashcode)() |  |
+| [isMaterialized](../../com.aspose.cad.fileformats.dwf.whip.objects/dwfwhipobject/#ismaterialized)() | Returns value, that object is materialized |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DwfWhipOptionFontFamily() {#DwfWhipOptionFontFamily}
+### DwfWhipOptionFontFamily() {#constructor}
+
+Initializes a new instance of the DwfWhipOptionFontFamily class.
+
+### equals(Object) {#equals}
+
 ```java
-public DwfWhipOptionFontFamily()
+public boolean equals(Object arg0)
 ```
 
-### getValue() {#getValue}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getValue() {#getvalue}
+
+Returns value of option
+
 ```java
 public byte getValue()
 ```
 
-Gets value of option
+**Returns:** value of option.
 
-**Returns:** byte
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DwfWhipObject](../../com.aspose.cad.fileformats.dwf.whip.objects/dwfwhipobject/)
+* namespace [com.aspose.cad.fileformats.dwf.whip.objects.service.font](../../com.aspose.cad.fileformats.dwf.whip.objects.service.font/)
+* assembly [Aspose.CAD](../../)
 

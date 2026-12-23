@@ -1,156 +1,292 @@
-﻿---
-title: "CadMultiLineVectorBlock"
-linktitle: "CadMultiLineVectorBlock"
-second_title: "Aspose.CAD for Java"
-description: "Cad mline vector block"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadmultilinevectorblock/
 ---
+title: "CadMultiLineVectorBlock Class"
+linktitle: "CadMultiLineVectorBlock"
+articleTitle: "CadMultiLineVectorBlock"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadMultiLineVectorBlock class. Cad mline vector block"
+type: docs
+weight: 960
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadmultilinevectorblock/"
+keywords: "CadMultiLineVectorBlock, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadMultiLineVectorBlock class
 
 Cad mline vector block
 
+```java
+public class CadMultiLineVectorBlock
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadMultiLineVectorBlock()](#CadMultiLineVectorBlock) | Initializes a new instance of the CadMultiLineVectorBlock class. |
+| [CadMultiLineVectorBlock](#constructor)() | Initializes a new instance of the `CadMultiLineVectorBlock` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAreaParameters()](#getAreaParameters) | Gets or sets the area parameters. |
-| [setAreaParameters(List<Double> value)](#setAreaParameters-java.util.List) | Gets or sets the area parameters. |
-| [getAreaParametersCount()](#getAreaParametersCount) | Gets or sets the area parameters count. |
-| [setAreaParametersCount(List<Short> value)](#setAreaParametersCount-java.util.List) | Gets or sets the area parameters count. |
-| [getElementParameters()](#getElementParameters) | Gets or sets the element parameters. |
-| [setElementParameters(List<Double> value)](#setElementParameters-java.util.List) | Gets or sets the element parameters. |
-| [getElementParametersCount()](#getElementParametersCount) | Gets or sets the element parameters count. |
-| [setElementParametersCount(List<Short> value)](#setElementParametersCount-java.util.List) | Gets or sets the element parameters count. |
-| [getMilterVector()](#getMilterVector) | Gets or sets the milter vector. |
-| [setMilterVector(Cad3DPoint value)](#setMilterVector-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the milter vector. |
-| [getSegmentDirection()](#getSegmentDirection) | Gets or sets the segment direction. |
-| [setSegmentDirection(Cad3DPoint value)](#setSegmentDirection-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the segment direction. |
-| [getVertex()](#getVertex) | Gets or sets the vertex. |
-| [setVertex(Cad3DPoint value)](#setVertex-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the vertex. |
+| [equals](#equals)(Object) |  |
+| [getAreaParameters](#getareaparameters)() | Returns the area parameters. |
+| [getAreaParametersCount](#getareaparameterscount)() | Returns the area parameters count. |
+| [getClass](#getclass)() |  |
+| [getElementParameters](#getelementparameters)() | Returns the element parameters. |
+| [getElementParametersCount](#getelementparameterscount)() | Returns the element parameters count. |
+| [getMilterVector](#getmiltervector)() | Returns the milter vector. |
+| [getSegmentDirection](#getsegmentdirection)() | Returns the segment direction. |
+| [getVertex](#getvertex)() | Returns the vertex. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAreaParameters](#setareaparameters)(List&lt;Double&gt;) | Sets the area parameters. |
+| [setAreaParametersCount](#setareaparameterscount)(List&lt;Short&gt;) | Sets the area parameters count. |
+| [setElementParameters](#setelementparameters)(List&lt;Double&gt;) | Sets the element parameters. |
+| [setElementParametersCount](#setelementparameterscount)(List&lt;Short&gt;) | Sets the element parameters count. |
+| [setMilterVector](#setmiltervector)(Cad3DPoint) | Sets the milter vector. |
+| [setSegmentDirection](#setsegmentdirection)(Cad3DPoint) | Sets the segment direction. |
+| [setVertex](#setvertex)(Cad3DPoint) | Sets the vertex. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadMultiLineVectorBlock() {#CadMultiLineVectorBlock}
+### CadMultiLineVectorBlock() {#constructor}
+
+Initializes a new instance of the [`CadMultiLineVectorBlock`](../cadmultilinevectorblock/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadMultiLineVectorBlock()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadMultiLineVectorBlock class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getAreaParameters() {#getAreaParameters}
+**Returns:** boolean
+
+### getAreaParameters() {#getareaparameters}
+
+Returns the area parameters.
+
 ```java
 public final List<Double> getAreaParameters()
 ```
 
-Gets or sets the area parameters.
+**Returns:** the area parameters.
 
-**Returns:** List<Double>
+### getAreaParametersCount() {#getareaparameterscount}
 
-### setAreaParameters(List<Double> value) {#setAreaParameters-java.util.List}
-```java
-public final void setAreaParameters(List<Double> value)
-```
+Returns the area parameters count.
 
-Gets or sets the area parameters.
-
-### getAreaParametersCount() {#getAreaParametersCount}
 ```java
 public final List<Short> getAreaParametersCount()
 ```
 
-Gets or sets the area parameters count.
+**Returns:** the area parameters count.
 
-**Returns:** List<Short>
+### getClass() {#getclass}
 
-### setAreaParametersCount(List<Short> value) {#setAreaParametersCount-java.util.List}
 ```java
-public final void setAreaParametersCount(List<Short> value)
+public final Class getClass()
 ```
 
-Gets or sets the area parameters count.
+**Returns:** Class
 
-### getElementParameters() {#getElementParameters}
+### getElementParameters() {#getelementparameters}
+
+Returns the element parameters.
+
 ```java
 public final List<Double> getElementParameters()
 ```
 
-Gets or sets the element parameters.
+**Returns:** the element parameters.
 
-**Returns:** List<Double>
+### getElementParametersCount() {#getelementparameterscount}
 
-### setElementParameters(List<Double> value) {#setElementParameters-java.util.List}
-```java
-public final void setElementParameters(List<Double> value)
-```
+Returns the element parameters count.
 
-Gets or sets the element parameters.
-
-### getElementParametersCount() {#getElementParametersCount}
 ```java
 public final List<Short> getElementParametersCount()
 ```
 
-Gets or sets the element parameters count.
+**Returns:** the element parameters count.
 
-**Returns:** List<Short>
+### getMilterVector() {#getmiltervector}
 
-### setElementParametersCount(List<Short> value) {#setElementParametersCount-java.util.List}
-```java
-public final void setElementParametersCount(List<Short> value)
-```
+Returns the milter vector.
 
-Gets or sets the element parameters count.
-
-### getMilterVector() {#getMilterVector}
 ```java
 public final Cad3DPoint getMilterVector()
 ```
 
-Gets or sets the milter vector.
+**Returns:** the milter vector.
 
-**Returns:** Cad3DPoint
+### getSegmentDirection() {#getsegmentdirection}
 
-### setMilterVector(Cad3DPoint value) {#setMilterVector-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setMilterVector(Cad3DPoint value)
-```
+Returns the segment direction.
 
-Gets or sets the milter vector.
-
-### getSegmentDirection() {#getSegmentDirection}
 ```java
 public final Cad3DPoint getSegmentDirection()
 ```
 
-Gets or sets the segment direction.
+**Returns:** the segment direction.
 
-**Returns:** Cad3DPoint
+### getVertex() {#getvertex}
 
-### setSegmentDirection(Cad3DPoint value) {#setSegmentDirection-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setSegmentDirection(Cad3DPoint value)
-```
+Returns the vertex.
 
-Gets or sets the segment direction.
-
-### getVertex() {#getVertex}
 ```java
 public final Cad3DPoint getVertex()
 ```
 
-Gets or sets the vertex.
+**Returns:** the vertex.
 
-**Returns:** Cad3DPoint
+### hashCode() {#hashcode}
 
-### setVertex(Cad3DPoint value) {#setVertex-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAreaParameters(List&lt;Double&gt;) {#setareaparameters}
+
+Sets the area parameters.
+
+```java
+public final void setAreaParameters(List<Double> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Double> | The value to set. |
+
+### setAreaParametersCount(List&lt;Short&gt;) {#setareaparameterscount}
+
+Sets the area parameters count.
+
+```java
+public final void setAreaParametersCount(List<Short> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Short> | The value to set. |
+
+### setElementParameters(List&lt;Double&gt;) {#setelementparameters}
+
+Sets the element parameters.
+
+```java
+public final void setElementParameters(List<Double> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Double> | The value to set. |
+
+### setElementParametersCount(List&lt;Short&gt;) {#setelementparameterscount}
+
+Sets the element parameters count.
+
+```java
+public final void setElementParametersCount(List<Short> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Short> | The value to set. |
+
+### setMilterVector(Cad3DPoint) {#setmiltervector}
+
+Sets the milter vector.
+
+```java
+public final void setMilterVector(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setSegmentDirection(Cad3DPoint) {#setsegmentdirection}
+
+Sets the segment direction.
+
+```java
+public final void setSegmentDirection(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setVertex(Cad3DPoint) {#setvertex}
+
+Sets the vertex.
+
 ```java
 public final void setVertex(Cad3DPoint value)
 ```
 
-Gets or sets the vertex.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

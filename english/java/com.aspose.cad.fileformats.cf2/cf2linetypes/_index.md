@@ -1,149 +1,132 @@
-﻿---
-title: "CF2LineTypes"
-linktitle: "CF2LineTypes"
-second_title: "Aspose.CAD for Java"
-description: "CFF2 line types"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cf2/cf2linetypes/
 ---
+title: "CF2LineTypes Class"
+linktitle: "CF2LineTypes"
+articleTitle: "CF2LineTypes"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cf2.CF2LineTypes class. CF2 line types"
+type: docs
+weight: 100
+url: "/java/com.aspose.cad.fileformats.cf2/cf2linetypes/"
+keywords: "CF2LineTypes, com.aspose.cad.fileformats.cf2, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CF2LineTypes class
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+CF2 line types
 
-CFF2 line types
+```java
+public final class CF2LineTypes extends com.aspose.ms.System.Enum
+```
 
-## Enum Values
+## Methods
 
-| Field | Description |
+| Name | Description |
 | --- | --- |
-| [AlignmentMark](#AlignmentMark) | Line alignment marks |
-| [Cutting](#Cutting) | Cutting line |
-| [Scoring](#Scoring) | Scoring line |
-| [PunchingRuler](#PunchingRuler) | Punching ruler |
-| [CombinedCuttingStrip](#CombinedCuttingStrip) | Combined cutting strip |
-| [InstructionsUseCSElements](#InstructionsUseCSElements) | Instructions on the use of counter-stamp elements |
-| [CornerPunchingKnife](#CornerPunchingKnife) | Corner punching knife |
-| [PunchingKnife](#PunchingKnife) | Punching knife |
-| [AppliedButNotBurned](#AppliedButNotBurned) | The line is applied but not burned on the form. |
-| [BurnedButNotCarryRulers](#BurnedButNotCarryRulers) | The line is burned, but does not carry rulers and knives. |
-| [WavyKnifeWithSymmetricWave](#WavyKnifeWithSymmetricWave) | Wavy knife with symmetric wave |
-| [Dimensions](#Dimensions) | Dimension lines |
-| [Perforator](#Perforator) | Perforator application line |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### AlignmentMark {#AlignmentMark}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static AlignmentMark | Line alignment marks |
+| static AppliedButNotBurned | The line is applied but not burned on the form. |
+| static BurnedButNotCarryRulers | The line is burned, but does not carry rulers and knives. |
+| static CombinedCuttingStrip | Combined cutting strip |
+| static CornerPunchingKnife | Corner punching knife |
+| static Cutting | Cutting line |
+| static Dimensions | Dimension lines |
+| static InstructionsUseCSElements | Instructions on the use of counter-stamp elements |
+| static Perforator | Perforator application line |
+| static PunchingKnife | Punching knife |
+| static PunchingRuler | Punching ruler |
+| static Scoring | Scoring line |
+| static WavyKnifeWithSymmetricWave | Wavy knife with symmetric wave |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int AlignmentMark
+public boolean equals(Object arg0)
 ```
 
-Line alignment marks
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Cutting {#Cutting}
+### notify() {#notify}
+
 ```java
-public static final int Cutting
+public final void notify()
 ```
 
-Cutting line
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Scoring {#Scoring}
 ```java
-public static final int Scoring
+public final void notifyAll()
 ```
 
-Scoring line
+### toString() {#tostring}
 
-**Returns:** int
-
-### PunchingRuler {#PunchingRuler}
 ```java
-public static final int PunchingRuler
+public String toString()
 ```
 
-Punching ruler
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### CombinedCuttingStrip {#CombinedCuttingStrip}
 ```java
-public static final int CombinedCuttingStrip
+public final void wait()
 ```
 
-Combined cutting strip
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### InstructionsUseCSElements {#InstructionsUseCSElements}
 ```java
-public static final int InstructionsUseCSElements
+public final void wait(long arg0)
 ```
 
-Instructions on the use of counter-stamp elements
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### CornerPunchingKnife {#CornerPunchingKnife}
 ```java
-public static final int CornerPunchingKnife
+public final void wait(long arg0, int arg1)
 ```
 
-Corner punching knife
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### PunchingKnife {#PunchingKnife}
-```java
-public static final int PunchingKnife
-```
-
-Punching knife
-
-**Returns:** int
-
-### AppliedButNotBurned {#AppliedButNotBurned}
-```java
-public static final int AppliedButNotBurned
-```
-
-The line is applied but not burned on the form.
-
-**Returns:** int
-
-### BurnedButNotCarryRulers {#BurnedButNotCarryRulers}
-```java
-public static final int BurnedButNotCarryRulers
-```
-
-The line is burned, but does not carry rulers and knives.
-
-**Returns:** int
-
-### WavyKnifeWithSymmetricWave {#WavyKnifeWithSymmetricWave}
-```java
-public static final int WavyKnifeWithSymmetricWave
-```
-
-Wavy knife with symmetric wave
-
-**Returns:** int
-
-### Dimensions {#Dimensions}
-```java
-public static final int Dimensions
-```
-
-Dimension lines
-
-**Returns:** int
-
-### Perforator {#Perforator}
-```java
-public static final int Perforator
-```
-
-Perforator application line
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cf2](../../com.aspose.cad.fileformats.cf2/)
+* assembly [Aspose.CAD](../../)
 

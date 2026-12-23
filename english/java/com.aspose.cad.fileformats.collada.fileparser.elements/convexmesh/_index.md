@@ -1,120 +1,248 @@
-﻿---
-title: "ConvexMesh"
-linktitle: "ConvexMesh"
-second_title: "Aspose.CAD for Java"
-description: "The convex mesh."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/convexmesh/
 ---
+title: "ConvexMesh Class"
+linktitle: "ConvexMesh"
+articleTitle: "ConvexMesh"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.ConvexMesh class. The convex mesh. The definition of the convex_mesh element is identical to the mesh ..."
+type: docs
+weight: 220
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/convexmesh/"
+keywords: "ConvexMesh, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ConvexMesh class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The convex mesh.
+The definition of the convex_mesh element is identical to the mesh element with the exception
+that instead of a complete description(source, vertices, polygons etc.), it may simply point to another geometry to derive its shape.
+The latter case means that the convex hull of that geometry should be computed and is indicated by the optional "convex_hull_of" attribute.
 
-The convex mesh. The definition of the convex_mesh element is identical to the mesh element with the exception that instead of a complete description(source, vertices, polygons etc.), it may simply point to another geometry to derive its shape. The latter case means that the convex hull of that geometry should be computed and is indicated by the optional "convex_hull_of" attribute.
+```java
+public class ConvexMesh extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ConvexMesh()](#ConvexMesh) |  |
+| [ConvexMesh](#constructor)() | Initializes a new instance of the ConvexMesh class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSource()](#getSource) | Gets or sets the source. |
-| [setSource(Source[] value)](#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A) | Gets or sets the source. |
-| [getVertices()](#getVertices) | Gets or sets the vertices. |
-| [setVertices(Vertices value)](#setVertices-com.aspose.cad.fileformats.collada.fileparser.elements.Vertices) | Gets or sets the vertices. |
-| [getItems()](#getItems) | Gets or sets the items. |
-| [setItems(Object[] value)](#setItems-java.lang.Object:A) | Gets or sets the items. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
-| [getConvexHullOf()](#getConvexHullOf) | Gets or sets the convex hull of. |
-| [setConvexHullOf(String value)](#setConvexHullOf-java.lang.String) | Gets or sets the convex hull of. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getConvexHullOf](#getconvexhullof)() | Returns the convex hull of. |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getItems](#getitems)() | Returns the items. |
+| [getSource](#getsource)() | Returns the source. |
+| [getVertices](#getvertices)() | Returns the vertices. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setConvexHullOf](#setconvexhullof)(String) | Sets the convex hull of. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setItems](#setitems)(Object[]) | Sets the items. |
+| [setSource](#setsource)(Source[]) | Sets the source. |
+| [setVertices](#setvertices)(Vertices) | Sets the vertices. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ConvexMesh() {#ConvexMesh}
+### ConvexMesh() {#constructor}
+
+Initializes a new instance of the ConvexMesh class.
+
+### equals(Object) {#equals}
+
 ```java
-public ConvexMesh()
+public boolean equals(Object arg0)
 ```
 
-### getSource() {#getSource}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final Source[] getSource()
+public final Class getClass()
 ```
 
-Gets or sets the source.
+**Returns:** Class
 
-**Returns:** Source[]
+### getConvexHullOf() {#getconvexhullof}
 
-### setSource(Source[] value) {#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A}
-```java
-public final void setSource(Source[] value)
-```
+Returns the convex hull of.
 
-Gets or sets the source.
-
-### getVertices() {#getVertices}
-```java
-public final Vertices getVertices()
-```
-
-Gets or sets the vertices.
-
-**Returns:** Vertices
-
-### setVertices(Vertices value) {#setVertices-com.aspose.cad.fileformats.collada.fileparser.elements.Vertices}
-```java
-public final void setVertices(Vertices value)
-```
-
-Gets or sets the vertices.
-
-### getItems() {#getItems}
-```java
-public final Object[] getItems()
-```
-
-Gets or sets the items.
-
-**Returns:** Object[]
-
-### setItems(Object[] value) {#setItems-java.lang.Object:A}
-```java
-public final void setItems(Object[] value)
-```
-
-Gets or sets the items.
-
-### getExtra() {#getExtra}
-```java
-public final Extra[] getExtra()
-```
-
-Gets or sets the extra.
-
-**Returns:** Extra[]
-
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
-
-Gets or sets the extra.
-
-### getConvexHullOf() {#getConvexHullOf}
 ```java
 public final String getConvexHullOf()
 ```
 
-Gets or sets the convex hull of.
+**Returns:** the convex hull of.
 
-**Returns:** String
+### getExtra() {#getextra}
 
-### setConvexHullOf(String value) {#setConvexHullOf-java.lang.String}
+Returns the extra.
+
+```java
+public final Extra[] getExtra()
+```
+
+**Returns:** the extra.
+
+### getItems() {#getitems}
+
+Returns the items.
+
+```java
+public final Object[] getItems()
+```
+
+**Returns:** the items.
+
+### getSource() {#getsource}
+
+Returns the source.
+
+```java
+public final Source[] getSource()
+```
+
+**Returns:** the source.
+
+### getVertices() {#getvertices}
+
+Returns the vertices.
+
+```java
+public final Vertices getVertices()
+```
+
+**Returns:** the vertices.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setConvexHullOf(String) {#setconvexhullof}
+
+Sets the convex hull of.
+
 ```java
 public final void setConvexHullOf(String value)
 ```
 
-Gets or sets the convex hull of.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setItems(Object[]) {#setitems}
+
+Sets the items.
+
+```java
+public final void setItems(Object[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Object[] | The value to set. |
+
+### setSource(Source[]) {#setsource}
+
+Sets the source.
+
+```java
+public final void setSource(Source[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Source[] | The value to set. |
+
+### setVertices(Vertices) {#setvertices}
+
+Sets the vertices.
+
+```java
+public final void setVertices(Vertices value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Vertices | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

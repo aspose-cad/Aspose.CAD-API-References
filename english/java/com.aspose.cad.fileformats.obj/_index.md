@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.obj"
 linktitle: "com.aspose.cad.fileformats.obj"
-second_title: "Aspose.CAD for Java"
-description: "Provides Java classes for loading, rendering, and exporting Wavefront OBJ files, including the ObjImage type."
+articleTitle: "com.aspose.cad.fileformats.obj"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.obj namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.obj/
+url: "/java/com.aspose.cad.fileformats.obj/"
+keywords: "com.aspose.cad.fileformats.obj, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.obj package
+The **com.aspose.cad.fileformats.obj** namespace provides classes.
 
-The com.aspose.cad.fileformats.obj namespace groups types that enable handling of Wavefront OBJ files within Aspose.CAD for Java. Use these classes to load, render, and export OBJ geometry and associated data.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
-| [ObjImage](./objimage/) |  |
+| [ObjImage](./objimage/) | Represents an image in OBJ format. Contains information about bounds of the drawing, materials, vertices, and shapes. Each shape contains information about set of faces with corresponding material, vertex, texture, and normal indices. |
 

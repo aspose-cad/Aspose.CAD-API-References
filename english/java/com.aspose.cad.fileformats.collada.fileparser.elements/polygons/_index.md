@@ -1,138 +1,273 @@
-﻿---
-title: "Polygons"
-linktitle: "Polygons"
-second_title: "Aspose.CAD for Java"
-description: "The polygons."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/polygons/
 ---
+title: "Polygons Class"
+linktitle: "Polygons"
+articleTitle: "Polygons"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Polygons class. The polygons. The polygons element provides the information needed to bind vertex attr..."
+type: docs
+weight: 930
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/polygons/"
+keywords: "Polygons, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Polygons class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The polygons.
+The polygons element provides the information needed to bind vertex attributes
+together and then organize those vertices into individual polygons.
+The polygons described can contain arbitrary numbers of vertices.
+These polygons may be self intersecting and may also contain holes.
 
-The polygons. The polygons element provides the information needed to bind vertex attributes together and then organize those vertices into individual polygons. The polygons described can contain arbitrary numbers of vertices. These polygons may be self intersecting and may also contain holes.
+```java
+public class Polygons extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Polygons()](#Polygons) |  |
+| [Polygons](#constructor)() | Initializes a new instance of the Polygons class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getInput()](#getInput) | Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
-| [setInput(InputLocalOffset[] value)](#setInput-com.aspose.cad.fileformats.collada.fileparser.elements.InputLocalOffset:A) | Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
-| [getItems()](#getItems) | Gets or sets the items. |
-| [setItems(Object[] value)](#setItems-java.lang.Object:A) | Gets or sets the items. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
-| [getName()](#getName) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
-| [getCount()](#getCount) | Gets or sets the count. The count attribute indicates the number of polygon primitives. Required attribute. |
-| [setCount(long value)](#setCount-long) | Gets or sets the count. The count attribute indicates the number of polygon primitives. Required attribute. |
-| [getMaterial()](#getMaterial) | Gets or sets the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute. |
-| [setMaterial(String value)](#setMaterial-java.lang.String) | Gets or sets the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getCount](#getcount)() | Returns the count. The count attribute indicates the number of polygon primitives. Required attribute. |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getInput](#getinput)() | Returns the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
+| [getItems](#getitems)() | Returns the items. |
+| [getMaterial](#getmaterial)() | Returns the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute. |
+| [getName](#getname)() | Returns the name. The name attribute is the text string name of this element. Optional attribute. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCount](#setcount)(long) | Sets the count. The count attribute indicates the number of polygon primitives. Required attribute. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setInput](#setinput)(InputLocalOffset[]) | Sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
+| [setItems](#setitems)(Object[]) | Sets the items. |
+| [setMaterial](#setmaterial)(String) | Sets the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute. |
+| [setName](#setname)(String) | Sets the name. The name attribute is the text string name of this element. Optional attribute. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Polygons() {#Polygons}
+### Polygons() {#constructor}
+
+Initializes a new instance of the Polygons class.
+
+### equals(Object) {#equals}
+
 ```java
-public Polygons()
+public boolean equals(Object arg0)
 ```
 
-### getInput() {#getInput}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final InputLocalOffset[] getInput()
+public final Class getClass()
 ```
 
-Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+**Returns:** Class
 
-**Returns:** InputLocalOffset[]
+### getCount() {#getcount}
 
-### setInput(InputLocalOffset[] value) {#setInput-com.aspose.cad.fileformats.collada.fileparser.elements.InputLocalOffset:A}
-```java
-public final void setInput(InputLocalOffset[] value)
-```
+Returns the count. The count attribute indicates the number of polygon primitives. Required attribute.
 
-Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
-
-### getItems() {#getItems}
-```java
-public final Object[] getItems()
-```
-
-Gets or sets the items.
-
-**Returns:** Object[]
-
-### setItems(Object[] value) {#setItems-java.lang.Object:A}
-```java
-public final void setItems(Object[] value)
-```
-
-Gets or sets the items.
-
-### getExtra() {#getExtra}
-```java
-public final Extra[] getExtra()
-```
-
-Gets or sets the extra.
-
-**Returns:** Extra[]
-
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
-
-Gets or sets the extra.
-
-### getName() {#getName}
-```java
-public final String getName()
-```
-
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
-
-**Returns:** String
-
-### setName(String value) {#setName-java.lang.String}
-```java
-public final void setName(String value)
-```
-
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
-
-### getCount() {#getCount}
 ```java
 public final long getCount()
 ```
 
-Gets or sets the count. The count attribute indicates the number of polygon primitives. Required attribute.
+**Returns:** the count. The count attribute indicates the number of polygon primitives. Required attribute.
 
-**Returns:** long
+### getExtra() {#getextra}
 
-### setCount(long value) {#setCount-long}
+Returns the extra.
+
 ```java
-public final void setCount(long value)
+public final Extra[] getExtra()
 ```
 
-Gets or sets the count. The count attribute indicates the number of polygon primitives. Required attribute.
+**Returns:** the extra.
 
-### getMaterial() {#getMaterial}
+### getInput() {#getinput}
+
+Returns the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+
+```java
+public final InputLocalOffset[] getInput()
+```
+
+**Returns:** the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+
+### getItems() {#getitems}
+
+Returns the items.
+
+```java
+public final Object[] getItems()
+```
+
+**Returns:** the items.
+
+### getMaterial() {#getmaterial}
+
+Returns the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute.
+
 ```java
 public final String getMaterial()
 ```
 
-Gets or sets the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute.
+**Returns:** the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute.
 
-**Returns:** String
+### getName() {#getname}
 
-### setMaterial(String value) {#setMaterial-java.lang.String}
+Returns the name. The name attribute is the text string name of this element. Optional attribute.
+
+```java
+public final String getName()
+```
+
+**Returns:** the name. The name attribute is the text string name of this element. Optional attribute.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCount(long) {#setcount}
+
+Sets the count. The count attribute indicates the number of polygon primitives. Required attribute.
+
+```java
+public final void setCount(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The value to set. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setInput(InputLocalOffset[]) {#setinput}
+
+Sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+
+```java
+public final void setInput(InputLocalOffset[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | InputLocalOffset[] | The value to set. |
+
+### setItems(Object[]) {#setitems}
+
+Sets the items.
+
+```java
+public final void setItems(Object[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Object[] | The value to set. |
+
+### setMaterial(String) {#setmaterial}
+
+Sets the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute.
+
 ```java
 public final void setMaterial(String value)
 ```
 
-Gets or sets the material. The material attribute declares a symbol for a material. This symbol is bound to a material at the time of instantiation. If the material attribute is not specified then the lighting and shading results are application defined. Optional attribute.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setName(String) {#setname}
+
+Sets the name. The name attribute is the text string name of this element. Optional attribute.
+
+```java
+public final void setName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

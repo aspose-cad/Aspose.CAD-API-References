@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.plt"
 linktitle: "com.aspose.cad.fileformats.plt"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.plt namespace provides classes for loading, rendering, and manipulating HPGL/PLT vector plot files."
+articleTitle: "com.aspose.cad.fileformats.plt"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.plt namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.plt/
+url: "/java/com.aspose.cad.fileformats.plt/"
+keywords: "com.aspose.cad.fileformats.plt, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.plt package
+The **com.aspose.cad.fileformats.plt** namespace provides classes.
 
-The com.aspose.cad.fileformats.plt namespace contains the PltImage class, enabling developers to load HPGL/PLT files, render them to raster formats, and work with their vector data. Use it to add PLT support to Java applications for CAD visualization and conversion.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [PltImage](./pltimage/) | PLT image class. |
 

@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.obj.vertexdata.index"
 linktitle: "com.aspose.cad.fileformats.obj.vertexdata.index"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes representing vertex, texture, and texture‑normal index structures used in OBJ file parsing."
+articleTitle: "com.aspose.cad.fileformats.obj.vertexdata.index"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.obj.vertexdata.index namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.obj.vertexdata.index/
+url: "/java/com.aspose.cad.fileformats.obj.vertexdata.index/"
+keywords: "com.aspose.cad.fileformats.obj.vertexdata.index, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.obj.vertexdata.index package
+The **com.aspose.cad.fileformats.obj.vertexdata.index** namespace provides classes.
 
-The com.aspose.cad.fileformats.obj.vertexdata.index namespace defines the index types that map vertices to their associated texture coordinates and normals within an OBJ model. These types are used by the OBJ parser to accurately reconstruct geometric data.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [ObjVertexIndex](./objvertexindex/) | The OBJ vertex index. |
 | [ObjVertexTextureIndex](./objvertextextureindex/) | The OBJ vertex texture index. |

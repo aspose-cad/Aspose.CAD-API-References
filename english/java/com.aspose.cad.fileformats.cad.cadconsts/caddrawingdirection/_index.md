@@ -1,49 +1,122 @@
-﻿---
-title: "CadDrawingDirection"
-linktitle: "CadDrawingDirection"
-second_title: "Aspose.CAD for Java"
-description: "The Cad drawing direction."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/caddrawingdirection/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadDrawingDirection Class"
+linktitle: "CadDrawingDirection"
+articleTitle: "CadDrawingDirection"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadDrawingDirection class. The Cad drawing direction."
+type: docs
+weight: 100
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/caddrawingdirection/"
+keywords: "CadDrawingDirection, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadDrawingDirection class
 
 The Cad drawing direction.
 
-## Enum Values
+```java
+public final class CadDrawingDirection extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [LeftToRight](#LeftToRight) | The left to right. |
-| [TopToBottom](#TopToBottom) | The top to bottom. |
-| [ByStyle](#ByStyle) | The by style. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### LeftToRight {#LeftToRight}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static ByStyle | The by style. |
+| static LeftToRight | The left to right. |
+| static TopToBottom | The top to bottom. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int LeftToRight
+public boolean equals(Object arg0)
 ```
 
-The left to right.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### TopToBottom {#TopToBottom}
+### notify() {#notify}
+
 ```java
-public static final int TopToBottom
+public final void notify()
 ```
 
-The top to bottom.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### ByStyle {#ByStyle}
 ```java
-public static final int ByStyle
+public final void notifyAll()
 ```
 
-The by style.
+### toString() {#tostring}
 
-**Returns:** int
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

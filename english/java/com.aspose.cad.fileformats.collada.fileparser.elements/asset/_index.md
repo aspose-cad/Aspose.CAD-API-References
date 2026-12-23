@@ -1,230 +1,541 @@
-﻿---
-title: "Asset"
-linktitle: "Asset"
-second_title: "Aspose.CAD for Java"
-description: "The COLLADA asset."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/asset/
 ---
+title: "Asset Class"
+linktitle: "Asset"
+articleTitle: "Asset"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Asset class. The COLLADA asset. The asset element defines asset management information regarding its p..."
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/asset/"
+keywords: "Asset, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Asset class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The COLLADA asset.
+The asset element defines asset management information regarding its parent element.
 
-The COLLADA asset. The asset element defines asset management information regarding its parent element.
+```java
+public class Asset extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Asset()](#Asset) | Initializes a new instance of the Asset class. |
+| [Asset](#constructor)() | Initializes a new instance of the `Asset` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getUpAxis()](#getUpAxis) | Gets or sets the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time. |
-| [setUpAxis(String value)](#setUpAxis-java.lang.String) | Gets or sets the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time. |
-| [getKeywords()](#getKeywords) | Gets or sets the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element. |
-| [setKeywords(String value)](#setKeywords-java.lang.String) | Gets or sets the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element. |
-| [getCoverage()](#getCoverage) | Gets or sets the coverage. Specifies the location of the asset using the WGS84 coordinate system. |
-| [setCoverage(Coverage value)](#setCoverage-com.aspose.cad.fileformats.collada.fileparser.elements.Coverage) | Gets or sets the coverage. Specifies the location of the asset using the WGS84 coordinate system. |
-| [getContributor()](#getContributor) | Gets or sets the contributor. The contributor element defines authoring information for asset management. |
-| [setContributor(Contributor[] value)](#setContributor-com.aspose.cad.fileformats.collada.fileparser.elements.Contributor:A) | Gets or sets the contributor. The contributor element defines authoring information for asset management. |
-| [getCreated()](#getCreated) | Gets or sets the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
-| [setCreated(Date value)](#setCreated-java.util.Date) | Gets or sets the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
-| [getModified()](#getModified) | Gets or sets the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
-| [setModified(Date value)](#setModified-java.util.Date) | Gets or sets the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
-| [getRevision()](#getRevision) | Gets or sets the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time. |
-| [setRevision(String value)](#setRevision-java.lang.String) | Gets or sets the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time. |
-| [getSubject()](#getSubject) | Gets or sets the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time |
-| [setSubject(String value)](#setSubject-java.lang.String) | Gets or sets the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time |
-| [getTitle()](#getTitle) | Gets or sets the title. The title element contains the title information for the parent element. The title element may appear zero or one time. |
-| [setTitle(String value)](#setTitle-java.lang.String) | Gets or sets the title. The title element contains the title information for the parent element. The title element may appear zero or one time. |
-| [getUnit()](#getUnit) | Gets or sets the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time. |
-| [setUnit(AssetUnit value)](#setUnit-com.aspose.cad.fileformats.collada.fileparser.elements.AssetUnit) | Gets or sets the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time. |
-| [getExtras()](#getExtras) | Gets or sets the extras. |
-| [setExtras(Extra[] value)](#setExtras-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extras. |
+| [equals](#equals)(Object) |  |
+| [equals](#equals_1)(Object) |  |
+| static [getAssemblyInformationalVersion](#getassemblyinformationalversion)() |  |
+| [getClass](#getclass)() |  |
+| [getClass](#getclass_1)() |  |
+| [getContributor](#getcontributor)() | Returns the contributor. The contributor element defines authoring information for asset management. |
+| [getCopyright](#getcopyright)() |  |
+| [getCoverage](#getcoverage)() | Returns the coverage. Specifies the location of the asset using the WGS84 coordinate system. |
+| [getCreated](#getcreated)() | Returns the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
+| [getExtras](#getextras)() | Returns the extras. |
+| [getGenerator](#getgenerator)() |  |
+| [getKeywords](#getkeywords)() | Returns the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element. |
+| [getMinVersion](#getminversion)() |  |
+| [getModified](#getmodified)() | Returns the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
+| [getRevision](#getrevision)() | Returns the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time. |
+| [getSubject](#getsubject)() | Returns the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time |
+| [getTitle](#gettitle)() | Returns the title. The title element contains the title information for the parent element. The title element may appear zero or one time. |
+| [getUnit](#getunit)() | Returns the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time. |
+| [getUpAxis](#getupaxis)() | Returns the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time. |
+| [getVersion](#getversion)() |  |
+| [hashCode](#hashcode)() |  |
+| [hashCode](#hashcode_1)() |  |
+| [notify](#notify)() |  |
+| [notify](#notify_1)() |  |
+| [notifyAll](#notifyall)() |  |
+| [notifyAll](#notifyall_1)() |  |
+| [setContributor](#setcontributor)(Contributor[]) | Sets the contributor. The contributor element defines authoring information for asset management. |
+| [setCopyright](#setcopyright)(String) |  |
+| [setCoverage](#setcoverage)(Coverage) | Sets the coverage. Specifies the location of the asset using the WGS84 coordinate system. |
+| [setCreated](#setcreated)(Date) | Sets the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
+| [setExtras](#setextras)(Extra[]) | Sets the extras. |
+| [setGenerator](#setgenerator)(String) |  |
+| [setKeywords](#setkeywords)(String) | Sets the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element. |
+| [setModified](#setmodified)(Date) | Sets the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
+| [setRevision](#setrevision)(String) | Sets the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time. |
+| [setSubject](#setsubject)(String) | Sets the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time |
+| [setTitle](#settitle)(String) | Sets the title. The title element contains the title information for the parent element. The title element may appear zero or one time. |
+| [setUnit](#setunit)(AssetUnit) | Sets the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time. |
+| [setUpAxis](#setupaxis)(String) | Sets the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time. |
+| [toString](#tostring)() |  |
+| [toString](#tostring_1)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+| [wait](#wait_3)() |  |
+| [wait](#wait_4)(long) |  |
+| [wait](#wait_5)(long, int) |  |
 
-### Asset() {#Asset}
+### Asset() {#constructor}
+
+Initializes a new instance of the [`Asset`](../asset/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public Asset()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the Asset class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getUpAxis() {#getUpAxis}
+**Returns:** boolean
+
+### equals(Object) {#equals_1}
+
 ```java
-public final String getUpAxis()
+public boolean equals(Object arg0)
 ```
 
-Gets or sets the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** String
+**Returns:** boolean
 
-### setUpAxis(String value) {#setUpAxis-java.lang.String}
+### getAssemblyInformationalVersion() {#getassemblyinformationalversion}
+
 ```java
-public final void setUpAxis(String value)
+public static String getAssemblyInformationalVersion()
 ```
 
-Gets or sets the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-### getKeywords() {#getKeywords}
+### getClass() {#getclass}
+
 ```java
-public final String getKeywords()
+public final Class getClass()
 ```
 
-Gets or sets the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element.
+**Returns:** Class
 
-**Returns:** String
+### getClass() {#getclass_1}
 
-### setKeywords(String value) {#setKeywords-java.lang.String}
 ```java
-public final void setKeywords(String value)
+public final Class getClass()
 ```
 
-Gets or sets the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element.
+**Returns:** Class
 
-### getCoverage() {#getCoverage}
-```java
-public final Coverage getCoverage()
-```
+### getContributor() {#getcontributor}
 
-Gets or sets the coverage. Specifies the location of the asset using the WGS84 coordinate system.
+Returns the contributor. The contributor element defines authoring information for asset management.
 
-**Returns:** Coverage
-
-### setCoverage(Coverage value) {#setCoverage-com.aspose.cad.fileformats.collada.fileparser.elements.Coverage}
-```java
-public final void setCoverage(Coverage value)
-```
-
-Gets or sets the coverage. Specifies the location of the asset using the WGS84 coordinate system.
-
-### getContributor() {#getContributor}
 ```java
 public final Contributor[] getContributor()
 ```
 
-Gets or sets the contributor. The contributor element defines authoring information for asset management.
+**Returns:** the contributor. The contributor element defines authoring information for asset management.
 
-**Returns:** Contributor[]
+### getCopyright() {#getcopyright}
 
-### setContributor(Contributor[] value) {#setContributor-com.aspose.cad.fileformats.collada.fileparser.elements.Contributor:A}
 ```java
-public final void setContributor(Contributor[] value)
+public String getCopyright()
 ```
 
-Gets or sets the contributor. The contributor element defines authoring information for asset management.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-### getCreated() {#getCreated}
+### getCoverage() {#getcoverage}
+
+Returns the coverage. Specifies the location of the asset using the WGS84 coordinate system.
+
+```java
+public final Coverage getCoverage()
+```
+
+**Returns:** the coverage. Specifies the location of the asset using the WGS84 coordinate system.
+
+### getCreated() {#getcreated}
+
+Returns the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
+
 ```java
 public final Date getCreated()
 ```
 
-Gets or sets the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
+**Returns:** the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
 
-**Returns:** Date
+### getExtras() {#getextras}
 
-### setCreated(Date value) {#setCreated-java.util.Date}
-```java
-public final void setCreated(Date value)
-```
+Returns the extras.
 
-Gets or sets the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
-
-### getModified() {#getModified}
-```java
-public final Date getModified()
-```
-
-Gets or sets the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
-
-**Returns:** Date
-
-### setModified(Date value) {#setModified-java.util.Date}
-```java
-public final void setModified(Date value)
-```
-
-Gets or sets the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
-
-### getRevision() {#getRevision}
-```java
-public final String getRevision()
-```
-
-Gets or sets the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time.
-
-**Returns:** String
-
-### setRevision(String value) {#setRevision-java.lang.String}
-```java
-public final void setRevision(String value)
-```
-
-Gets or sets the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time.
-
-### getSubject() {#getSubject}
-```java
-public final String getSubject()
-```
-
-Gets or sets the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time
-
-**Returns:** String
-
-### setSubject(String value) {#setSubject-java.lang.String}
-```java
-public final void setSubject(String value)
-```
-
-Gets or sets the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time
-
-### getTitle() {#getTitle}
-```java
-public final String getTitle()
-```
-
-Gets or sets the title. The title element contains the title information for the parent element. The title element may appear zero or one time.
-
-**Returns:** String
-
-### setTitle(String value) {#setTitle-java.lang.String}
-```java
-public final void setTitle(String value)
-```
-
-Gets or sets the title. The title element contains the title information for the parent element. The title element may appear zero or one time.
-
-### getUnit() {#getUnit}
-```java
-public final AssetUnit getUnit()
-```
-
-Gets or sets the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time.
-
-**Returns:** AssetUnit
-
-### setUnit(AssetUnit value) {#setUnit-com.aspose.cad.fileformats.collada.fileparser.elements.AssetUnit}
-```java
-public final void setUnit(AssetUnit value)
-```
-
-Gets or sets the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time.
-
-### getExtras() {#getExtras}
 ```java
 public final Extra[] getExtras()
 ```
 
-Gets or sets the extras.
+**Returns:** the extras.
 
-**Returns:** Extra[]
+### getGenerator() {#getgenerator}
 
-### setExtras(Extra[] value) {#setExtras-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+```java
+public String getGenerator()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### getKeywords() {#getkeywords}
+
+Returns the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element.
+
+```java
+public final String getKeywords()
+```
+
+**Returns:** the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element.
+
+### getMinVersion() {#getminversion}
+
+```java
+public com.aspose.ms.System.Version getMinVersion()
+```
+
+**Returns:** Version
+
+### getModified() {#getmodified}
+
+Returns the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
+
+```java
+public final Date getModified()
+```
+
+**Returns:** the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
+
+### getRevision() {#getrevision}
+
+Returns the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time.
+
+```java
+public final String getRevision()
+```
+
+**Returns:** the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time.
+
+### getSubject() {#getsubject}
+
+Returns the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time
+
+```java
+public final String getSubject()
+```
+
+**Returns:** the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time.
+
+### getTitle() {#gettitle}
+
+Returns the title. The title element contains the title information for the parent element. The title element may appear zero or one time.
+
+```java
+public final String getTitle()
+```
+
+**Returns:** the title. The title element contains the title information for the parent element. The title element may appear zero or one time.
+
+### getUnit() {#getunit}
+
+Returns the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time.
+
+```java
+public final AssetUnit getUnit()
+```
+
+**Returns:** the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time.
+
+### getUpAxis() {#getupaxis}
+
+Returns the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time.
+
+```java
+public final String getUpAxis()
+```
+
+**Returns:** the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time.
+
+### getVersion() {#getversion}
+
+```java
+public com.aspose.ms.System.Version getVersion()
+```
+
+**Returns:** Version
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### hashCode() {#hashcode_1}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notify() {#notify_1}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### notifyAll() {#notifyall_1}
+
+```java
+public final void notifyAll()
+```
+
+### setContributor(Contributor[]) {#setcontributor}
+
+Sets the contributor. The contributor element defines authoring information for asset management.
+
+```java
+public final void setContributor(Contributor[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Contributor[] | the contributor. The contributor element defines authoring information for asset management. |
+
+### setCopyright(String) {#setcopyright}
+
+```java
+public void setCopyright(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String |  |
+
+### setCoverage(Coverage) {#setcoverage}
+
+Sets the coverage. Specifies the location of the asset using the WGS84 coordinate system.
+
+```java
+public final void setCoverage(Coverage value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Coverage | the coverage. Specifies the location of the asset using the WGS84 coordinate system. |
+
+### setCreated(Date) {#setcreated}
+
+Sets the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
+
+```java
+public final void setCreated(Date value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Date | the time of asset creation. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
+
+### setExtras(Extra[]) {#setextras}
+
+Sets the extras.
+
 ```java
 public final void setExtras(Extra[] value)
 ```
 
-Gets or sets the extras.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extras. |
+
+### setGenerator(String) {#setgenerator}
+
+```java
+public void setGenerator(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String |  |
+
+### setKeywords(String) {#setkeywords}
+
+Sets the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element.
+
+```java
+public final void setKeywords(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the keywords. The keywords element contains a list of words used as search criteria for the parent element. There may be only one keywords element. |
+
+### setModified(Date) {#setmodified}
+
+Sets the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time.
+
+```java
+public final void setModified(Date value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Date | the time of asset was last modified. The created element contains the date and time that the parent element was created and is represented in an ISO 8601 format. The created element may appear zero or one time. |
+
+### setRevision(String) {#setrevision}
+
+Sets the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time.
+
+```java
+public final void setRevision(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the revision information. The revision element contains the revision information for the parent element. The revision element may appear zero or one time. |
+
+### setSubject(String) {#setsubject}
+
+Sets the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time
+
+```java
+public final void setSubject(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the subject. The subject element contains a description of the topical subject of the parent element. The subject element may appear zero or one time. |
+
+### setTitle(String) {#settitle}
+
+Sets the title. The title element contains the title information for the parent element. The title element may appear zero or one time.
+
+```java
+public final void setTitle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the title. The title element contains the title information for the parent element. The title element may appear zero or one time. |
+
+### setUnit(AssetUnit) {#setunit}
+
+Sets the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time.
+
+```java
+public final void setUnit(AssetUnit value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | AssetUnit | the unit. The unit element contains descriptive information about unit of measure. It has attributes for the name of the unit and the measurement with respect to the meter. The unit element may appear zero or one time. |
+
+### setUpAxis(String) {#setupaxis}
+
+Sets the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time.
+
+```java
+public final void setUpAxis(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the up axis. The up_axis element contains descriptive information about coordinate system of the geometric data. All coordinates are right-handed by definition. This element specifies which axis is considered up. The default is the Y-axis.The up_axis element may appear zero or one time. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### toString() {#tostring_1}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### wait() {#wait_3}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_4}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_5}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

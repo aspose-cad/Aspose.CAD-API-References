@@ -1,192 +1,366 @@
-﻿---
-title: "CadStyleTableObject"
-linktitle: "CadStyleTableObject"
-second_title: "Aspose.CAD for Java"
-description: "The Cad style table object."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadtables/cadstyletableobject/
 ---
-
-**Inheritance:** java.lang.Object, CadBaseOwned
+title: "CadStyleTableObject Class"
+linktitle: "CadStyleTableObject"
+articleTitle: "CadStyleTableObject"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadtables.CadStyleTableObject class. The Cad style table object."
+type: docs
+weight: 80
+url: "/java/com.aspose.cad.fileformats.cad.cadtables/cadstyletableobject/"
+keywords: "CadStyleTableObject, com.aspose.cad.fileformats.cad.cadtables, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadStyleTableObject class
 
 The Cad style table object.
 
+```java
+public class CadStyleTableObject extends CadOwnedObjectBase
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadStyleTableObject()](#CadStyleTableObject) |  |
+| [CadStyleTableObject](#constructor)() | Initializes a new instance of the CadStyleTableObject class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getBigFontName()](#getBigFontName) | Gets or sets the big font nameCadStyleTableObject |
-| [setBigFontName(String value)](#setBigFontName-java.lang.String) | Gets or sets the big font nameCadStyleTableObject |
-| [getFixedHeight()](#getFixedHeight) | Gets or sets the fixed height. |
-| [setFixedHeight(double value)](#setFixedHeight-double) | Gets or sets the fixed height. |
-| [getLastHeight()](#getLastHeight) | Gets or sets the last height. |
-| [setLastHeight(double value)](#setLastHeight-double) | Gets or sets the last height. |
-| [getObliqueAngle()](#getObliqueAngle) | Gets or sets the oblique angle. |
-| [setObliqueAngle(double value)](#setObliqueAngle-double) | Gets or sets the oblique angle. |
-| [getPrimaryFontName()](#getPrimaryFontName) | Gets or sets the primary font name. |
-| [setPrimaryFontName(String value)](#setPrimaryFontName-java.lang.String) | Gets or sets the primary font name. |
-| [getStyleFlag()](#getStyleFlag) | Gets or sets the style flag. |
-| [setStyleFlag(short value)](#setStyleFlag-short) | Gets or sets the style flag. |
-| [getStyleName()](#getStyleName) | Gets or sets the style name. |
-| [setStyleName(String value)](#setStyleName-java.lang.String) | Gets or sets the style name. |
-| [getTextGenerationFlag()](#getTextGenerationFlag) | Gets or sets the text generation flag. |
-| [setTextGenerationFlag(short value)](#setTextGenerationFlag-short) | Gets or sets the text generation flag. |
-| [getWidthFactor()](#getWidthFactor) | Gets or sets the width factor. |
-| [setWidthFactor(double value)](#setWidthFactor-double) | Gets or sets the width factor. |
+| [equals](#equals)(Object) |  |
+| [getApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getapplicationcodescontainer)() | Returns the application defined codes container. |
+| [getAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattribute102values)() | Returns the attribute102 values. |
+| [getAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattributes)() | Returns the attributes. |
+| [getBigFontName](#getbigfontname)() | Returns the big font nameCadStyleTableObject. |
+| [getClass](#getclass)() |  |
+| [getEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getembeddedobjectscontainer)() | Returns the embedded objects container. |
+| [getFixedHeight](#getfixedheight)() | Returns the fixed height. |
+| [getHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#gethardowner)() | Returns the hard owner. |
+| [getLastHeight](#getlastheight)() | Returns the last height. |
+| [getNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getnumreactors)() | The Numreactors. |
+| [getObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getobjecthandle)() | Returns the object handle. |
+| [getObliqueAngle](#getobliqueangle)() | Returns the oblique angle. |
+| [getPrimaryFontName](#getprimaryfontname)() | Returns the primary font name. |
+| [getReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getreactors)() | Get or sets the reactors handle. |
+| [getSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getsoftowner)() | Returns the soft owner. |
+| [getStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getstorageflag)() | Returns a value indicating that this entity has associated binary data in the data store. |
+| [getStyleFlag](#getstyleflag)() | Returns the style flag. |
+| [getStyleName](#getstylename)() | Returns the style name. |
+| [getTextGenerationFlag](#gettextgenerationflag)() | Returns the text generation flag. |
+| [getUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getuid)() | Identifier to use if object handle doesn't work. Done as method not to disturb FileComparer's property comparer |
+| [getWidthFactor](#getwidthfactor)() | Returns the width factor. |
+| [getXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getxdatacontainer)() | Returns the xdata container. |
+| [hashCode](#hashcode)() |  |
+| [isSoftOwnerSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#issoftownerset)() | Returns a value indicating whether soft owner is set. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application defined codes container. |
+| [setAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattribute102values)(List&lt;CadCodeValue&gt;) | Sets the attribute102 values. |
+| [setAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattributes)(List&lt;CadObjectAttribute&gt;) | Sets the attributes. |
+| [setBigFontName](#setbigfontname)(String) | Sets the big font nameCadStyleTableObject |
+| [setEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setembeddedobjectscontainer)(CadEmbeddedObjectContainer) | Sets the embedded objects container. |
+| [setFixedHeight](#setfixedheight)(double) | Sets the fixed height. |
+| [setHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#sethardowner)(String) | Sets the hard owner. |
+| [setLastHeight](#setlastheight)(double) | Sets the last height. |
+| [setNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setnumreactors)(int) | The Numreactors |
+| [setObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setobjecthandle)(String) | Sets the object handle. |
+| [setObliqueAngle](#setobliqueangle)(double) | Sets the oblique angle. |
+| [setPrimaryFontName](#setprimaryfontname)(String) | Sets the primary font name. |
+| [setReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setreactors)(List&lt;String&gt;) | Get or sets the reactors handle |
+| [setSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setsoftowner)(String) | Sets the soft owner. |
+| [setStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setstorageflag)(boolean) | Sets a value indicating that this entity has associated binary data in the data store. |
+| [setStyleFlag](#setstyleflag)(short) | Sets the style flag. |
+| [setStyleName](#setstylename)(String) | Sets the style name. |
+| [setTextGenerationFlag](#settextgenerationflag)(short) | Sets the text generation flag. |
+| [setUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setuid)(String) | Sets |
+| [setWidthFactor](#setwidthfactor)(double) | Sets the width factor. |
+| [setXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setxdatacontainer)(CadXdataContainer) | Sets the xdata container. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadStyleTableObject() {#CadStyleTableObject}
+### CadStyleTableObject() {#constructor}
+
+Initializes a new instance of the CadStyleTableObject class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadStyleTableObject()
+public boolean equals(Object arg0)
 ```
 
-### getBigFontName() {#getBigFontName}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getBigFontName() {#getbigfontname}
+
+Returns the big font nameCadStyleTableObject.
+
 ```java
 public final String getBigFontName()
 ```
 
-Gets or sets the big font nameCadStyleTableObject
+**Returns:** the big font nameCadStyleTableObject.
 
-**Returns:** String
+### getClass() {#getclass}
 
-### setBigFontName(String value) {#setBigFontName-java.lang.String}
 ```java
-public final void setBigFontName(String value)
+public final Class getClass()
 ```
 
-Gets or sets the big font nameCadStyleTableObject
+**Returns:** Class
 
-### getFixedHeight() {#getFixedHeight}
+### getFixedHeight() {#getfixedheight}
+
+Returns the fixed height.
+
 ```java
 public final double getFixedHeight()
 ```
 
-Gets or sets the fixed height.
+**Returns:** the fixed height.
 
-**Returns:** double
+### getLastHeight() {#getlastheight}
 
-### setFixedHeight(double value) {#setFixedHeight-double}
-```java
-public final void setFixedHeight(double value)
-```
+Returns the last height.
 
-Gets or sets the fixed height.
-
-### getLastHeight() {#getLastHeight}
 ```java
 public final double getLastHeight()
 ```
 
-Gets or sets the last height.
+**Returns:** the last height.
 
-**Returns:** double
+### getObliqueAngle() {#getobliqueangle}
 
-### setLastHeight(double value) {#setLastHeight-double}
-```java
-public final void setLastHeight(double value)
-```
+Returns the oblique angle.
 
-Gets or sets the last height.
-
-### getObliqueAngle() {#getObliqueAngle}
 ```java
 public final double getObliqueAngle()
 ```
 
-Gets or sets the oblique angle.
+**Returns:** the oblique angle.
 
-**Returns:** double
+### getPrimaryFontName() {#getprimaryfontname}
 
-### setObliqueAngle(double value) {#setObliqueAngle-double}
-```java
-public final void setObliqueAngle(double value)
-```
+Returns the primary font name.
 
-Gets or sets the oblique angle.
-
-### getPrimaryFontName() {#getPrimaryFontName}
 ```java
 public final String getPrimaryFontName()
 ```
 
-Gets or sets the primary font name.
+**Returns:** the primary font name.
 
-**Returns:** String
+### getStyleFlag() {#getstyleflag}
 
-### setPrimaryFontName(String value) {#setPrimaryFontName-java.lang.String}
-```java
-public final void setPrimaryFontName(String value)
-```
+Returns the style flag.
 
-Gets or sets the primary font name.
-
-### getStyleFlag() {#getStyleFlag}
 ```java
 public final short getStyleFlag()
 ```
 
-Gets or sets the style flag.
+**Returns:** the style flag.
 
-**Returns:** short
+### getStyleName() {#getstylename}
 
-### setStyleFlag(short value) {#setStyleFlag-short}
-```java
-public final void setStyleFlag(short value)
-```
+Returns the style name.
 
-Gets or sets the style flag.
-
-### getStyleName() {#getStyleName}
 ```java
 public final String getStyleName()
 ```
 
-Gets or sets the style name.
+**Returns:** the style name.
 
-**Returns:** String
+### getTextGenerationFlag() {#gettextgenerationflag}
 
-### setStyleName(String value) {#setStyleName-java.lang.String}
-```java
-public final void setStyleName(String value)
-```
+Returns the text generation flag.
 
-Gets or sets the style name.
-
-### getTextGenerationFlag() {#getTextGenerationFlag}
 ```java
 public final short getTextGenerationFlag()
 ```
 
-Gets or sets the text generation flag.
+**Returns:** the text generation flag.
 
-**Returns:** short
+### getWidthFactor() {#getwidthfactor}
 
-### setTextGenerationFlag(short value) {#setTextGenerationFlag-short}
-```java
-public final void setTextGenerationFlag(short value)
-```
+Returns the width factor.
 
-Gets or sets the text generation flag.
-
-### getWidthFactor() {#getWidthFactor}
 ```java
 public final double getWidthFactor()
 ```
 
-Gets or sets the width factor.
+**Returns:** the width factor.
 
-**Returns:** double
+### hashCode() {#hashcode}
 
-### setWidthFactor(double value) {#setWidthFactor-double}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBigFontName(String) {#setbigfontname}
+
+Sets the big font nameCadStyleTableObject
+
+```java
+public final void setBigFontName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setFixedHeight(double) {#setfixedheight}
+
+Sets the fixed height.
+
+```java
+public final void setFixedHeight(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setLastHeight(double) {#setlastheight}
+
+Sets the last height.
+
+```java
+public final void setLastHeight(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setObliqueAngle(double) {#setobliqueangle}
+
+Sets the oblique angle.
+
+```java
+public final void setObliqueAngle(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setPrimaryFontName(String) {#setprimaryfontname}
+
+Sets the primary font name.
+
+```java
+public final void setPrimaryFontName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setStyleFlag(short) {#setstyleflag}
+
+Sets the style flag.
+
+```java
+public final void setStyleFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setStyleName(String) {#setstylename}
+
+Sets the style name.
+
+```java
+public final void setStyleName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setTextGenerationFlag(short) {#settextgenerationflag}
+
+Sets the text generation flag.
+
+```java
+public final void setTextGenerationFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setWidthFactor(double) {#setwidthfactor}
+
+Sets the width factor.
+
 ```java
 public final void setWidthFactor(double value)
 ```
 
-Gets or sets the width factor.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadOwnedObjectBase](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/)
+* namespace [com.aspose.cad.fileformats.cad.cadtables](../../com.aspose.cad.fileformats.cad.cadtables/)
+* assembly [Aspose.CAD](../../)
 

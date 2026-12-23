@@ -1,79 +1,125 @@
-﻿---
-title: "DwfWhipJoinstyleID"
-linktitle: "DwfWhipJoinstyleID"
-second_title: "Aspose.CAD for Java"
-description: "Represents join style IDs"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects.service/dwfwhipjoinstyleid/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "DwfWhipJoinstyleID Class"
+linktitle: "DwfWhipJoinstyleID"
+articleTitle: "DwfWhipJoinstyleID"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.objects.service.DwfWhipJoinstyleID class. Represents join style IDs"
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects.service/dwfwhipjoinstyleid/"
+keywords: "DwfWhipJoinstyleID, com.aspose.cad.fileformats.dwf.whip.objects.service, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipJoinstyleID class
 
 Represents join style IDs
 
-## Enum Values
+```java
+public final class DwfWhipJoinstyleID extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Miter](#Miter) | Miter join style |
-| [Bevel](#Bevel) | Bevel join style |
-| [Round](#Round) | Round join style |
-| [Diamond](#Diamond) | Diamond join style |
-| [Joinstyle](#Joinstyle) | Joinstyle join style |
-| [Undefined](#Undefined) | Undefined join style |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Miter {#Miter}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Bevel | Bevel join style |
+| static Diamond | Diamond join style |
+| static Joinstyle | Joinstyle join style |
+| static Miter | Miter join style |
+| static Round | Round join style |
+| static Undefined | Undefined join style |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int Miter
+public boolean equals(Object arg0)
 ```
 
-Miter join style
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Bevel {#Bevel}
+### notify() {#notify}
+
 ```java
-public static final int Bevel
+public final void notify()
 ```
 
-Bevel join style
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Round {#Round}
 ```java
-public static final int Round
+public final void notifyAll()
 ```
 
-Round join style
+### toString() {#tostring}
 
-**Returns:** int
-
-### Diamond {#Diamond}
 ```java
-public static final int Diamond
+public String toString()
 ```
 
-Diamond join style
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### Joinstyle {#Joinstyle}
 ```java
-public static final int Joinstyle
+public final void wait()
 ```
 
-Joinstyle join style
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Undefined {#Undefined}
 ```java
-public static final int Undefined
+public final void wait(long arg0)
 ```
 
-Undefined join style
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dwf.whip.objects.service](../../com.aspose.cad.fileformats.dwf.whip.objects.service/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,25 +1,31 @@
-﻿---
-title: "IRasterImageArgb32PixelLoader"
-linktitle: "IRasterImageArgb32PixelLoader"
-second_title: "Aspose.CAD for Java"
-description: "The raster image 32-bit ARGB pixel loader."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/irasterimageargb32pixelloader/
 ---
-
-**Inheritance:** java.lang.Object, IRasterImageRawDataLoader
+title: "IRasterImageArgb32PixelLoader Interface"
+linktitle: "IRasterImageArgb32PixelLoader"
+articleTitle: "IRasterImageArgb32PixelLoader"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IRasterImageArgb32PixelLoader interface. The raster image 32-bit ARGB pixel loader."
+type: docs
+weight: 490
+url: "/java/com.aspose.cad/irasterimageargb32pixelloader/"
+product_version: "26.10"
+---
+## IRasterImageArgb32PixelLoader interface
 
 The raster image 32-bit ARGB pixel loader.
 
+```java
+public interface IRasterImageArgb32PixelLoader extends IRasterImageRawDataLoader
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [loadPartialArgb32Pixels(com.aspose.cad.Rectangle rectangle, IPartialArgb32PixelLoader partialPixelLoader)](#loadPartialArgb32Pixels-com.aspose.cad.Rectangle-com.aspose.cad.IPartialArgb32PixelLoader) |  |
+| loadPartialArgb32Pixels(Rectangle, IPartialArgb32PixelLoader) |  |
 
-### loadPartialArgb32Pixels(com.aspose.cad.Rectangle rectangle, IPartialArgb32PixelLoader partialPixelLoader) {#loadPartialArgb32Pixels-com.aspose.cad.Rectangle-com.aspose.cad.IPartialArgb32PixelLoader}
-```java
-void loadPartialArgb32Pixels(com.aspose.cad.Rectangle rectangle, IPartialArgb32PixelLoader partialPixelLoader)
-```
+### See Also
+
+* interface [IRasterImageRawDataLoader](../irasterimagerawdataloader/)
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

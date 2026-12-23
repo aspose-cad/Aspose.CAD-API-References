@@ -1,109 +1,128 @@
-﻿---
-title: "CadAttachmentType"
-linktitle: "CadAttachmentType"
-second_title: "Aspose.CAD for Java"
-description: "Cad attachment point type"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadattachmenttype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadAttachmentType Class"
+linktitle: "CadAttachmentType"
+articleTitle: "CadAttachmentType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadAttachmentType class. Cad attachment point type"
+type: docs
+weight: 60
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadattachmenttype/"
+keywords: "CadAttachmentType, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadAttachmentType class
 
 Cad attachment point type
 
-## Enum Values
+```java
+public final class CadAttachmentType extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [TopLeft](#TopLeft) | The top left |
-| [TopCenter](#TopCenter) | The top center |
-| [TopRight](#TopRight) | The top right |
-| [MiddleLeft](#MiddleLeft) | The middle left |
-| [MiddleCenter](#MiddleCenter) | The middle center |
-| [MiddleRight](#MiddleRight) | The middle right |
-| [BottomLeft](#BottomLeft) | The bottom left |
-| [BottomCenter](#BottomCenter) | The bottom center |
-| [BottomRight](#BottomRight) | The bottom right |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### TopLeft {#TopLeft}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static BottomCenter | The bottom center |
+| static BottomLeft | The bottom left |
+| static BottomRight | The bottom right |
+| static MiddleCenter | The middle center |
+| static MiddleLeft | The middle left |
+| static MiddleRight | The middle right |
+| static TopCenter | The top center |
+| static TopLeft | The top left |
+| static TopRight | The top right |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int TopLeft
+public boolean equals(Object arg0)
 ```
 
-The top left
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### TopCenter {#TopCenter}
+### notify() {#notify}
+
 ```java
-public static final int TopCenter
+public final void notify()
 ```
 
-The top center
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### TopRight {#TopRight}
 ```java
-public static final int TopRight
+public final void notifyAll()
 ```
 
-The top right
+### toString() {#tostring}
 
-**Returns:** int
-
-### MiddleLeft {#MiddleLeft}
 ```java
-public static final int MiddleLeft
+public String toString()
 ```
 
-The middle left
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### MiddleCenter {#MiddleCenter}
 ```java
-public static final int MiddleCenter
+public final void wait()
 ```
 
-The middle center
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### MiddleRight {#MiddleRight}
 ```java
-public static final int MiddleRight
+public final void wait(long arg0)
 ```
 
-The middle right
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### BottomLeft {#BottomLeft}
 ```java
-public static final int BottomLeft
+public final void wait(long arg0, int arg1)
 ```
 
-The bottom left
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### BottomCenter {#BottomCenter}
-```java
-public static final int BottomCenter
-```
-
-The bottom center
-
-**Returns:** int
-
-### BottomRight {#BottomRight}
-```java
-public static final int BottomRight
-```
-
-The bottom right
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

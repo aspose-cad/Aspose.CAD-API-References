@@ -1,84 +1,198 @@
-﻿---
-title: "Cone"
-linktitle: "Cone"
-second_title: "Aspose.CAD for Java"
-description: "The cone."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/cone/
 ---
+title: "Cone Class"
+linktitle: "Cone"
+articleTitle: "Cone"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Cone class. The cone. Describes a conical surface."
+type: docs
+weight: 190
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/cone/"
+keywords: "Cone, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Cone class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The cone.
+Describes a conical surface.
 
-The cone. Describes a conical surface.
+```java
+public class Cone extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Cone()](#Cone) |  |
+| [Cone](#constructor)() | Initializes a new instance of the Cone class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getRadius()](#getRadius) | Gets or sets the radius. Contains a floating-point number that specifies the radius of the cone. |
-| [setRadius(double value)](#setRadius-double) | Gets or sets the radius. Contains a floating-point number that specifies the radius of the cone. |
-| [getAngle()](#getAngle) | Gets or sets the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[. |
-| [setAngle(float value)](#setAngle-float) | Gets or sets the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
+| [equals](#equals)(Object) |  |
+| [getAngle](#getangle)() | Returns the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[. |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getRadius](#getradius)() | Returns the radius. Contains a floating-point number that specifies the radius of the cone. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAngle](#setangle)(float) | Sets the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setRadius](#setradius)(double) | Sets the radius. Contains a floating-point number that specifies the radius of the cone. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Cone() {#Cone}
+### Cone() {#constructor}
+
+Initializes a new instance of the Cone class.
+
+### equals(Object) {#equals}
+
 ```java
-public Cone()
+public boolean equals(Object arg0)
 ```
 
-### getRadius() {#getRadius}
-```java
-public final double getRadius()
-```
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-Gets or sets the radius. Contains a floating-point number that specifies the radius of the cone.
+**Returns:** boolean
 
-**Returns:** double
+### getAngle() {#getangle}
 
-### setRadius(double value) {#setRadius-double}
-```java
-public final void setRadius(double value)
-```
+Returns the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[.
 
-Gets or sets the radius. Contains a floating-point number that specifies the radius of the cone.
-
-### getAngle() {#getAngle}
 ```java
 public final float getAngle()
 ```
 
-Gets or sets the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[.
+**Returns:** the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[.
 
-**Returns:** float
+### getClass() {#getclass}
 
-### setAngle(float value) {#setAngle-float}
 ```java
-public final void setAngle(float value)
+public final Class getClass()
 ```
 
-Gets or sets the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[.
+**Returns:** Class
 
-### getExtra() {#getExtra}
+### getExtra() {#getextra}
+
+Returns the extra.
+
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getRadius() {#getradius}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the radius. Contains a floating-point number that specifies the radius of the cone.
+
+```java
+public final double getRadius()
+```
+
+**Returns:** the radius. Contains a floating-point number that specifies the radius of the cone.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAngle(float) {#setangle}
+
+Sets the angle. Contains a floating-point number that specifies the conical surface semi angle ]0,PI/2[.
+
+```java
+public final void setAngle(float value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float | The value to set. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setRadius(double) {#setradius}
+
+Sets the radius. Contains a floating-point number that specifies the radius of the cone.
+
+```java
+public final void setRadius(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

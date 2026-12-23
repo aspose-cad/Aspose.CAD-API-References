@@ -1,79 +1,161 @@
-﻿---
-title: "CadShadePlotResolutionLevel"
-linktitle: "CadShadePlotResolutionLevel"
-second_title: "Aspose.CAD for Java"
-description: "ShadePlot resolution level."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadshadeplotresolutionlevel/
 ---
+title: "CadShadePlotResolutionLevel Enum"
+linktitle: "CadShadePlotResolutionLevel"
+articleTitle: "CadShadePlotResolutionLevel"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadShadePlotResolutionLevel enum. ShadePlot resolution level. CadPlotSettings"
+type: docs
+weight: 500
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadshadeplotresolutionlevel/"
+product_version: "26.10"
+---
+## CadShadePlotResolutionLevel enumeration
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+ShadePlot resolution level.
+[`CadPlotSettings`](../../com.aspose.cad.fileformats.cad.cadobjects/cadplotsettings/)
 
-ShadePlot resolution level. CadPlotSettings
+```java
+public enum CadShadePlotResolutionLevel extends Enum<CadShadePlotResolutionLevel>
+```
 
-## Enum Values
+### Values
 
-| Field | Description |
+| Name | Value | Description |
+| --- | --- | --- |
+| Draft |  | Resolution is draft |
+| Preview |  | Resolution is preview |
+| Normal |  | Resolution is normal |
+| Presentation |  | Resolution is presentation |
+| Maximum |  | Resolution is maximum |
+| Custom |  | Resolution is custom |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Draft](#Draft) | Resolution is draft |
-| [Preview](#Preview) | Resolution is preview |
-| [Normal](#Normal) | Resolution is normal |
-| [Presentation](#Presentation) | Resolution is presentation |
-| [Maximum](#Maximum) | Resolution is maximum |
-| [Custom](#Custom) | Resolution is custom |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Draft {#Draft}
+### equals(Object) {#equals}
+
 ```java
-public static final short Draft
+public boolean equals(Object arg0)
 ```
 
-Resolution is draft
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### Preview {#Preview}
+### getClass() {#getclass}
+
 ```java
-public static final short Preview
+public final Class getClass()
 ```
 
-Resolution is preview
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### Normal {#Normal}
 ```java
-public static final short Normal
+public int hashCode()
 ```
 
-Resolution is normal
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### Presentation {#Presentation}
 ```java
-public static final short Presentation
+public final void notify()
 ```
 
-Resolution is presentation
+### notifyAll() {#notifyall}
 
-**Returns:** short
-
-### Maximum {#Maximum}
 ```java
-public static final short Maximum
+public final void notifyAll()
 ```
 
-Resolution is maximum
+### toString() {#tostring}
 
-**Returns:** short
-
-### Custom {#Custom}
 ```java
-public static final short Custom
+public String toString()
 ```
 
-Resolution is custom
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** short
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static CadShadePlotResolutionLevel valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static CadShadePlotResolutionLevel[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

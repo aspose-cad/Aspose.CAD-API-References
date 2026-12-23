@@ -1,48 +1,57 @@
-﻿---
-title: "ObserverPoint"
-linktitle: "ObserverPoint"
-second_title: "Aspose.CAD for Java"
-description: "ObserverPoint class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats/observerpoint/
 ---
+title: "ObserverPoint Class"
+linktitle: "ObserverPoint"
+articleTitle: "ObserverPoint"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.ObserverPoint class. ObserverPoint class"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats/observerpoint/"
+keywords: "ObserverPoint, com.aspose.cad.fileformats, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ObserverPoint class
 
 ObserverPoint class
 
+```java
+public class ObserverPoint
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ObserverPoint()](#ObserverPoint) | Initializes a new instance of the ObserverPoint class with default rotation angles. |
-| [ObserverPoint(float angleRotateX, float angleRotateY, float angleRotateZ)](#ObserverPoint-float-float-float) | Initializes a new instance of the ObserverPoint class. |
+| [ObserverPoint](#constructor)() | Initializes a new instance of the `ObserverPoint` class with default rotation angles. |
+| [ObserverPoint](#constructor_1)(float, float, float) | Initializes a new instance of the `ObserverPoint` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAngleRotateX()](#getAngleRotateX) | Gets or sets the angle rotate x. |
-| [setAngleRotateX(float value)](#setAngleRotateX-float) | Gets or sets the angle rotate x. |
-| [getAngleRotateY()](#getAngleRotateY) | Gets or sets the angle rotate y. |
-| [setAngleRotateY(float value)](#setAngleRotateY-float) | Gets or sets the angle rotate y. |
-| [getAngleRotateZ()](#getAngleRotateZ) | Gets or sets the angle rotate z. |
-| [setAngleRotateZ(float value)](#setAngleRotateZ-float) | Gets or sets the angle rotate z. |
+| [equals](#equals)(Object) |  |
+| [getAngleRotateX](#getanglerotatex)() | Returns the angle rotate x. |
+| [getAngleRotateY](#getanglerotatey)() | Returns the angle rotate y. |
+| [getAngleRotateZ](#getanglerotatez)() | Returns the angle rotate z. |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAngleRotateX](#setanglerotatex)(float) | Sets the angle rotate x. |
+| [setAngleRotateY](#setanglerotatey)(float) | Sets the angle rotate y. |
+| [setAngleRotateZ](#setanglerotatez)(float) | Sets the angle rotate z. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ObserverPoint() {#ObserverPoint}
-```java
-public ObserverPoint()
-```
+### ObserverPoint() {#constructor}
 
-Initializes a new instance of the ObserverPoint class with default rotation angles.
+Initializes a new instance of the [`ObserverPoint`](../observerpoint/) class with default rotation angles.
 
-### ObserverPoint(float angleRotateX, float angleRotateY, float angleRotateZ) {#ObserverPoint-float-float-float}
-```java
-public ObserverPoint(float angleRotateX, float angleRotateY, float angleRotateZ)
-```
+### ObserverPoint(float, float, float) {#constructor_1}
 
-Initializes a new instance of the ObserverPoint class.
-
-**Parameters:**
+Initializes a new instance of the [`ObserverPoint`](../observerpoint/) class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -50,69 +59,149 @@ Initializes a new instance of the ObserverPoint class.
 | angleRotateY | float | The angle rotate y. |
 | angleRotateZ | float | The angle rotate z. |
 
-### getAngleRotateX() {#getAngleRotateX}
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getAngleRotateX() {#getanglerotatex}
+
+Returns the angle rotate x.
+
 ```java
 public final float getAngleRotateX()
 ```
 
-Gets or sets the angle rotate x.
+**Returns:** The angle rotate x.
 
-**Returns:** float - The angle rotate x.
+### getAngleRotateY() {#getanglerotatey}
 
-### setAngleRotateX(float value) {#setAngleRotateX-float}
+Returns the angle rotate y.
+
+```java
+public final float getAngleRotateY()
+```
+
+**Returns:** The angle rotate y.
+
+### getAngleRotateZ() {#getanglerotatez}
+
+Returns the angle rotate z.
+
+```java
+public final float getAngleRotateZ()
+```
+
+**Returns:** The angle rotate z.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAngleRotateX(float) {#setanglerotatex}
+
+Sets the angle rotate x.
+
 ```java
 public final void setAngleRotateX(float value)
 ```
-
-Gets or sets the angle rotate x.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | float | The angle rotate x. |
 
-### getAngleRotateY() {#getAngleRotateY}
-```java
-public final float getAngleRotateY()
-```
+### setAngleRotateY(float) {#setanglerotatey}
 
-Gets or sets the angle rotate y.
+Sets the angle rotate y.
 
-**Returns:** float - The angle rotate y.
-
-### setAngleRotateY(float value) {#setAngleRotateY-float}
 ```java
 public final void setAngleRotateY(float value)
 ```
-
-Gets or sets the angle rotate y.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | float | The angle rotate y. |
 
-### getAngleRotateZ() {#getAngleRotateZ}
-```java
-public final float getAngleRotateZ()
-```
+### setAngleRotateZ(float) {#setanglerotatez}
 
-Gets or sets the angle rotate z.
+Sets the angle rotate z.
 
-**Returns:** float - The angle rotate z.
-
-### setAngleRotateZ(float value) {#setAngleRotateZ-float}
 ```java
 public final void setAngleRotateZ(float value)
 ```
 
-Gets or sets the angle rotate z.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | float | The angle rotate z. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats](../../com.aspose.cad.fileformats/)
+* assembly [Aspose.CAD](../../)
 

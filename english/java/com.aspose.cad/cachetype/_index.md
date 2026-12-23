@@ -1,49 +1,157 @@
-﻿---
-title: "CacheType"
-linktitle: "CacheType"
-second_title: "Aspose.CAD for Java"
-description: "Specifies the cache type to use."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/cachetype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CacheType Enum"
+linktitle: "CacheType"
+articleTitle: "CacheType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.CacheType enum. Specifies the cache type to use."
+type: docs
+weight: 50
+url: "/java/com.aspose.cad/cachetype/"
+product_version: "26.10"
+---
+## CacheType enumeration
 
 Specifies the cache type to use.
 
-## Enum Values
+```java
+public enum CacheType extends Enum<CacheType>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Auto |  | Specifies auto cache type. The auto cache scheme will try to cache in-memory first then on disk. |
+| CacheOnDiskOnly |  | The disk cache only. |
+| CacheInMemoryOnly |  | The in-memory cache only. |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Auto](#Auto) | Specifies auto cache type. The auto cache scheme will try to cache in-memory first then on disk. |
-| [CacheOnDiskOnly](#CacheOnDiskOnly) | The disk cache only. |
-| [CacheInMemoryOnly](#CacheInMemoryOnly) | The in-memory cache only. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Auto {#Auto}
+### equals(Object) {#equals}
+
 ```java
-public static final int Auto
+public boolean equals(Object arg0)
 ```
 
-Specifies auto cache type. The auto cache scheme will try to cache in-memory first then on disk.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### CacheOnDiskOnly {#CacheOnDiskOnly}
+### notify() {#notify}
+
 ```java
-public static final int CacheOnDiskOnly
+public final void notify()
 ```
 
-The disk cache only.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### CacheInMemoryOnly {#CacheInMemoryOnly}
 ```java
-public static final int CacheInMemoryOnly
+public final void notifyAll()
 ```
 
-The in-memory cache only.
+### toString() {#tostring}
 
-**Returns:** int
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static CacheType valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static CacheType[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

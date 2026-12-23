@@ -1,21 +1,25 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.dwg.revhistory"
 linktitle: "com.aspose.cad.fileformats.cad.dwg.revhistory"
-second_title: "Aspose.CAD for Java"
-description: "Contains classes for reading and handling DWG file revision history data."
+articleTitle: "com.aspose.cad.fileformats.cad.dwg.revhistory"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.dwg.revhistory namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.dwg.revhistory/
+url: "/java/com.aspose.cad.fileformats.cad.dwg.revhistory/"
+keywords: "com.aspose.cad.fileformats.cad.dwg.revhistory, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.dwg.revhistory package
+The **com.aspose.cad.fileformats.cad.dwg.revhistory** namespace provides classes.
 
-Use the types in this namespace, such as RevHistoryData, to access, modify, and serialize revision entries embedded in DWG drawings. These APIs enable integration of revision tracking features into CAD processing workflows.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [RevHistoryData](./revhistorydata/) | Revisions history data |
+| [RevHistoryReader](./revhistoryreader/) |  |
 

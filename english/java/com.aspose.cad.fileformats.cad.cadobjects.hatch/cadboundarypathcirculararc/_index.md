@@ -1,160 +1,256 @@
-﻿---
-title: "CadBoundaryPathCircularArc"
-linktitle: "CadBoundaryPathCircularArc"
-second_title: "Aspose.CAD for Java"
-description: "The Cad boundary path circular arc."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadboundarypathcirculararc/
 ---
-
-**All Implemented Interfaces:** ICadBoundaryPathEntity
+title: "CadBoundaryPathCircularArc Class"
+linktitle: "CadBoundaryPathCircularArc"
+articleTitle: "CadBoundaryPathCircularArc"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.hatch.CadBoundaryPathCircularArc class. The Cad boundary path circular arc."
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadboundarypathcirculararc/"
+keywords: "CadBoundaryPathCircularArc, com.aspose.cad.fileformats.cad.cadobjects.hatch, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadBoundaryPathCircularArc class
 
 The Cad boundary path circular arc.
 
+```java
+public class CadBoundaryPathCircularArc implements ICadBoundaryPathEntity
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadBoundaryPathCircularArc()](#CadBoundaryPathCircularArc) |  |
+| [CadBoundaryPathCircularArc](#constructor)() | Initializes a new instance of the CadBoundaryPathCircularArc class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCenterPoint()](#getCenterPoint) | Gets or sets the centerPoint. |
-| [setCenterPoint(Point2D value)](#setCenterPoint-com.aspose.cad.fileformats.cad.cadobjects.hatch.Point2D) | Gets or sets the centerPoint. |
-| [getRadius()](#getRadius) | Gets or sets the radius. |
-| [setRadius(double value)](#setRadius-double) | Gets or sets the radius. |
-| [getStartAngle()](#getStartAngle) | Gets or sets Start angle. |
-| [setStartAngle(double value)](#setStartAngle-double) | Gets or sets Start angle. |
-| [getEndAngle()](#getEndAngle) | Gets or sets the End angle. |
-| [setEndAngle(double value)](#setEndAngle-double) | Gets or sets the End angle. |
-| [getCounterClockwize()](#getCounterClockwize) | Gets or sets the counter clockwize. |
-| [setCounterClockwize(short value)](#setCounterClockwize-short) | Gets or sets the counter clockwize. |
-| [toCadBaseEntity()](#toCadBaseEntity) | Converet a boundary path entity to cad base entity. |
+| [equals](#equals)(Object) |  |
+| [getCenterPoint](#getcenterpoint)() | Returns the centerPoint. |
+| [getClass](#getclass)() |  |
+| [getCounterClockwize](#getcounterclockwize)() | Returns the counter clockwize. |
+| [getEndAngle](#getendangle)() | Returns the End angle. |
+| [getRadius](#getradius)() | Returns the radius. |
+| [getStartAngle](#getstartangle)() | Returns Start angle. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCenterPoint](#setcenterpoint)(Point2D) | Sets the centerPoint. |
+| [setCounterClockwize](#setcounterclockwize)(short) | Sets the counter clockwize. |
+| [setEndAngle](#setendangle)(double) | Sets the End angle. |
+| [setRadius](#setradius)(double) | Sets the radius. |
+| [setStartAngle](#setstartangle)(double) | Sets Start angle. |
+| [toCadBaseEntity](#tocadbaseentity)() | Converet a boundary path entity to cad base entity. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadBoundaryPathCircularArc() {#CadBoundaryPathCircularArc}
+### CadBoundaryPathCircularArc() {#constructor}
+
+Initializes a new instance of the CadBoundaryPathCircularArc class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadBoundaryPathCircularArc()
+public boolean equals(Object arg0)
 ```
 
-### getCenterPoint() {#getCenterPoint}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getCenterPoint() {#getcenterpoint}
+
+Returns the centerPoint.
+
 ```java
 public final Point2D getCenterPoint()
 ```
 
-Gets or sets the centerPoint.
+**Returns:** The centerPoint.
 
-**Returns:** Point2D - The centerPoint.
+### getClass() {#getclass}
 
-### setCenterPoint(Point2D value) {#setCenterPoint-com.aspose.cad.fileformats.cad.cadobjects.hatch.Point2D}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getCounterClockwize() {#getcounterclockwize}
+
+Returns the counter clockwize.
+
+```java
+public final short getCounterClockwize()
+```
+
+**Returns:** The counter clockwize.
+
+### getEndAngle() {#getendangle}
+
+Returns the End angle.
+
+```java
+public final double getEndAngle()
+```
+
+**Returns:** End angle.
+
+### getRadius() {#getradius}
+
+Returns the radius.
+
+```java
+public final double getRadius()
+```
+
+**Returns:** The radius.
+
+### getStartAngle() {#getstartangle}
+
+Returns Start angle.
+
+```java
+public final double getStartAngle()
+```
+
+**Returns:** The Start angle
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCenterPoint(Point2D) {#setcenterpoint}
+
+Sets the centerPoint.
+
 ```java
 public final void setCenterPoint(Point2D value)
 ```
-
-Gets or sets the centerPoint.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Point2D | The centerPoint. |
 
-### getRadius() {#getRadius}
-```java
-public final double getRadius()
-```
+### setCounterClockwize(short) {#setcounterclockwize}
 
-Gets or sets the radius.
+Sets the counter clockwize.
 
-**Returns:** double - The radius.
-
-### setRadius(double value) {#setRadius-double}
-```java
-public final void setRadius(double value)
-```
-
-Gets or sets the radius.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | double | The radius. |
-
-### getStartAngle() {#getStartAngle}
-```java
-public final double getStartAngle()
-```
-
-Gets or sets Start angle.
-
-**Returns:** double - The Start angle
-
-### setStartAngle(double value) {#setStartAngle-double}
-```java
-public final void setStartAngle(double value)
-```
-
-Gets or sets Start angle.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | double | The Start angle |
-
-### getEndAngle() {#getEndAngle}
-```java
-public final double getEndAngle()
-```
-
-Gets or sets the End angle.
-
-**Returns:** double - End angle.
-
-### setEndAngle(double value) {#setEndAngle-double}
-```java
-public final void setEndAngle(double value)
-```
-
-Gets or sets the End angle.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | double | End angle. |
-
-### getCounterClockwize() {#getCounterClockwize}
-```java
-public final short getCounterClockwize()
-```
-
-Gets or sets the counter clockwize.
-
-**Returns:** short - The counter clockwize.
-
-### setCounterClockwize(short value) {#setCounterClockwize-short}
 ```java
 public final void setCounterClockwize(short value)
 ```
-
-Gets or sets the counter clockwize.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The counter clockwize. |
 
-### toCadBaseEntity() {#toCadBaseEntity}
+### setEndAngle(double) {#setendangle}
+
+Sets the End angle.
+
 ```java
-public final CadBaseEntity toCadBaseEntity()
+public final void setEndAngle(double value)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | End angle. |
+
+### setRadius(double) {#setradius}
+
+Sets the radius.
+
+```java
+public final void setRadius(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The radius. |
+
+### setStartAngle(double) {#setstartangle}
+
+Sets Start angle.
+
+```java
+public final void setStartAngle(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The Start angle |
+
+### toCadBaseEntity() {#tocadbaseentity}
 
 Converet a boundary path entity to cad base entity.
 
-**Returns:** CadBaseEntity - Cad base entity
+```java
+public final CadEntityBase toCadBaseEntity()
+```
+
+**Returns:** Cad base entity
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* interface [ICadBoundaryPathEntity](../icadboundarypathentity/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.hatch](../../com.aspose.cad.fileformats.cad.cadobjects.hatch/)
+* assembly [Aspose.CAD](../../)
 

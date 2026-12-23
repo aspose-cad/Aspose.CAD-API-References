@@ -1,109 +1,128 @@
-﻿---
-title: "CadAttachmentPoint"
-linktitle: "CadAttachmentPoint"
-second_title: "Aspose.CAD for Java"
-description: "The Cad attachment point."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadattachmentpoint/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadAttachmentPoint Class"
+linktitle: "CadAttachmentPoint"
+articleTitle: "CadAttachmentPoint"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadAttachmentPoint class. The Cad attachment point."
+type: docs
+weight: 50
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadattachmentpoint/"
+keywords: "CadAttachmentPoint, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadAttachmentPoint class
 
 The Cad attachment point.
 
-## Enum Values
+```java
+public final class CadAttachmentPoint extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [TopLeft](#TopLeft) | Top left attachment point. |
-| [TopCenter](#TopCenter) | Top center attachment point. |
-| [TopRight](#TopRight) | Top right attachment point. |
-| [MiddleLeft](#MiddleLeft) | Middle left attachment point. |
-| [MiddleCenter](#MiddleCenter) | Middle center attachment point. |
-| [MiddleRight](#MiddleRight) | Middle right attachment point. |
-| [BottomLeft](#BottomLeft) | Bottom left attachment point. |
-| [BottomCenter](#BottomCenter) | Bottom center attachment point. |
-| [BottomRight](#BottomRight) | Bottom right attachment point. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### TopLeft {#TopLeft}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static BottomCenter | Bottom center attachment point. |
+| static BottomLeft | Bottom left attachment point. |
+| static BottomRight | Bottom right attachment point. |
+| static MiddleCenter | Middle center attachment point. |
+| static MiddleLeft | Middle left attachment point. |
+| static MiddleRight | Middle right attachment point. |
+| static TopCenter | Top center attachment point. |
+| static TopLeft | Top left attachment point. |
+| static TopRight | Top right attachment point. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int TopLeft
+public boolean equals(Object arg0)
 ```
 
-Top left attachment point.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### TopCenter {#TopCenter}
+### notify() {#notify}
+
 ```java
-public static final int TopCenter
+public final void notify()
 ```
 
-Top center attachment point.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### TopRight {#TopRight}
 ```java
-public static final int TopRight
+public final void notifyAll()
 ```
 
-Top right attachment point.
+### toString() {#tostring}
 
-**Returns:** int
-
-### MiddleLeft {#MiddleLeft}
 ```java
-public static final int MiddleLeft
+public String toString()
 ```
 
-Middle left attachment point.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### MiddleCenter {#MiddleCenter}
 ```java
-public static final int MiddleCenter
+public final void wait()
 ```
 
-Middle center attachment point.
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### MiddleRight {#MiddleRight}
 ```java
-public static final int MiddleRight
+public final void wait(long arg0)
 ```
 
-Middle right attachment point.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### BottomLeft {#BottomLeft}
 ```java
-public static final int BottomLeft
+public final void wait(long arg0, int arg1)
 ```
 
-Bottom left attachment point.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### BottomCenter {#BottomCenter}
-```java
-public static final int BottomCenter
-```
-
-Bottom center attachment point.
-
-**Returns:** int
-
-### BottomRight {#BottomRight}
-```java
-public static final int BottomRight
-```
-
-Bottom right attachment point.
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

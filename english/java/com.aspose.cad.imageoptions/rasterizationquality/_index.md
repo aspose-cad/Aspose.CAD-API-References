@@ -1,166 +1,268 @@
-﻿---
-title: "RasterizationQuality"
-linktitle: "RasterizationQuality"
-second_title: "Aspose.CAD for Java"
-description: "RasterizationQuality class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/rasterizationquality/
 ---
+title: "RasterizationQuality Class"
+linktitle: "RasterizationQuality"
+articleTitle: "RasterizationQuality"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.RasterizationQuality class. RasterizationQuality class"
+type: docs
+weight: 430
+url: "/java/com.aspose.cad.imageoptions/rasterizationquality/"
+keywords: "RasterizationQuality, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## RasterizationQuality class
 
 RasterizationQuality class
 
+```java
+public class RasterizationQuality
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [RasterizationQuality()](#RasterizationQuality) |  |
+| [RasterizationQuality](#constructor)() | Initializes a new instance of the RasterizationQuality class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getText()](#getText) | Gets or sets the text quality. |
-| [setText(int value)](#setText-int) | Gets or sets the text quality. |
-| [getHatch()](#getHatch) | Gets or sets the hatch quality. |
-| [setHatch(int value)](#setHatch-int) | Gets or sets the hatch quality. |
-| [getArc()](#getArc) | Gets or sets the arc and spline quality. |
-| [setArc(int value)](#setArc-int) | Gets or sets the arc and spline quality. |
-| [getOle()](#getOle) | Gets or sets the OLE. Value: The OLE. |
-| [setOle(int value)](#setOle-int) | Gets or sets the OLE. Value: The OLE. |
-| [getTextThicknessNormalization()](#getTextThicknessNormalization) | Gets or sets a value indicating whether [text thickness normalization]. |
-| [setTextThicknessNormalization(boolean value)](#setTextThicknessNormalization-boolean) | Gets or sets a value indicating whether [text thickness normalization]. |
-| [getObjectsPrecision()](#getObjectsPrecision) | Gets or sets the objects precision. |
-| [setObjectsPrecision(int value)](#setObjectsPrecision-int) | Gets or sets the objects precision. |
+| [equals](#equals)(Object) |  |
+| [getArc](#getarc)() | Returns the arc and spline quality. |
+| [getClass](#getclass)() |  |
+| [getHatch](#gethatch)() | Returns the hatch quality. |
+| [getObjectsPrecision](#getobjectsprecision)() | Returns the objects precision. |
+| [getOle](#getole)() | Returns the OLE. |
+| [getText](#gettext)() | Returns the text quality. |
+| [getTextThicknessNormalization](#gettextthicknessnormalization)() | Returns a value indicating whether [text thickness normalization]. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setArc](#setarc)(RasterizationQualityValue) | Sets the arc and spline quality. |
+| [setHatch](#sethatch)(RasterizationQualityValue) | Sets the hatch quality. |
+| [setObjectsPrecision](#setobjectsprecision)(RasterizationQualityValue) | Sets the objects precision. |
+| [setOle](#setole)(RasterizationQualityValue) | Sets the OLE. |
+| [setText](#settext)(RasterizationQualityValue) | Sets the text quality. |
+| [setTextThicknessNormalization](#settextthicknessnormalization)(boolean) | Sets a value indicating whether [text thickness normalization]. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### RasterizationQuality() {#RasterizationQuality}
+### RasterizationQuality() {#constructor}
+
+Initializes a new instance of the RasterizationQuality class.
+
+### equals(Object) {#equals}
+
 ```java
-public RasterizationQuality()
+public boolean equals(Object arg0)
 ```
-
-### getText() {#getText}
-```java
-public final int getText()
-```
-
-Gets or sets the text quality.
-
-**Returns:** int - The text quality.
-
-### setText(int value) {#setText-int}
-```java
-public final void setText(int value)
-```
-
-Gets or sets the text quality.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The text quality. |
+| arg0 | Object |  |
 
-### getHatch() {#getHatch}
+**Returns:** boolean
+
+### getArc() {#getarc}
+
+Returns the arc and spline quality.
+
 ```java
-public final int getHatch()
+public final RasterizationQualityValue getArc()
 ```
 
-Gets or sets the hatch quality.
+**Returns:** The arc and spline quality.
 
-**Returns:** int - The hatch quality.
+### getClass() {#getclass}
 
-### setHatch(int value) {#setHatch-int}
 ```java
-public final void setHatch(int value)
+public final Class getClass()
 ```
 
-Gets or sets the hatch quality.
+**Returns:** Class
 
-**Parameters:**
+### getHatch() {#gethatch}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The hatch quality. |
+Returns the hatch quality.
 
-### getArc() {#getArc}
 ```java
-public final int getArc()
+public final RasterizationQualityValue getHatch()
 ```
 
-Gets or sets the arc and spline quality.
+**Returns:** The hatch quality.
 
-**Returns:** int - The arc and spline quality.
+### getObjectsPrecision() {#getobjectsprecision}
 
-### setArc(int value) {#setArc-int}
+Returns the objects precision.
+
 ```java
-public final void setArc(int value)
+public final RasterizationQualityValue getObjectsPrecision()
 ```
 
-Gets or sets the arc and spline quality.
+**Returns:** The objects precision.
 
-**Parameters:**
+### getOle() {#getole}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The arc and spline quality. |
+Returns the OLE.
 
-### getOle() {#getOle}
 ```java
-public final int getOle()
+public final RasterizationQualityValue getOle()
 ```
 
-Gets or sets the OLE. Value: The OLE.
+**Returns:** The OLE.
 
-**Returns:** int
+### getText() {#gettext}
 
-### setOle(int value) {#setOle-int}
+Returns the text quality.
+
 ```java
-public final void setOle(int value)
+public final RasterizationQualityValue getText()
 ```
 
-Gets or sets the OLE. Value: The OLE.
+**Returns:** The text quality.
 
-### getTextThicknessNormalization() {#getTextThicknessNormalization}
+### getTextThicknessNormalization() {#gettextthicknessnormalization}
+
+Returns a value indicating whether [text thickness normalization].
+
 ```java
 public final boolean getTextThicknessNormalization()
 ```
 
-Gets or sets a value indicating whether [text thickness normalization].
+**Returns:** `true` if [text thickness normalization]; otherwise, `false`.
 
-**Returns:** boolean - true if [text thickness normalization]; otherwise, false .
+### hashCode() {#hashcode}
 
-### setTextThicknessNormalization(boolean value) {#setTextThicknessNormalization-boolean}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setArc(RasterizationQualityValue) {#setarc}
+
+Sets the arc and spline quality.
+
+```java
+public final void setArc(RasterizationQualityValue value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RasterizationQualityValue | The arc and spline quality. |
+
+### setHatch(RasterizationQualityValue) {#sethatch}
+
+Sets the hatch quality.
+
+```java
+public final void setHatch(RasterizationQualityValue value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RasterizationQualityValue | The hatch quality. |
+
+### setObjectsPrecision(RasterizationQualityValue) {#setobjectsprecision}
+
+Sets the objects precision.
+
+```java
+public final void setObjectsPrecision(RasterizationQualityValue value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RasterizationQualityValue | The objects precision. |
+
+### setOle(RasterizationQualityValue) {#setole}
+
+Sets the OLE.
+
+```java
+public final void setOle(RasterizationQualityValue value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RasterizationQualityValue | The OLE. |
+
+### setText(RasterizationQualityValue) {#settext}
+
+Sets the text quality.
+
+```java
+public final void setText(RasterizationQualityValue value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RasterizationQualityValue | The text quality. |
+
+### setTextThicknessNormalization(boolean) {#settextthicknessnormalization}
+
+Sets a value indicating whether [text thickness normalization].
+
 ```java
 public final void setTextThicknessNormalization(boolean value)
 ```
 
-Gets or sets a value indicating whether [text thickness normalization].
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | `true` if [text thickness normalization]; otherwise, `false`. |
 
-**Parameters:**
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | boolean | true if [text thickness normalization]; otherwise, false . |
+| arg0 | long |  |
 
-### getObjectsPrecision() {#getObjectsPrecision}
+### wait(long, int) {#wait_2}
+
 ```java
-public final int getObjectsPrecision()
+public final void wait(long arg0, int arg1)
 ```
-
-Gets or sets the objects precision.
-
-**Returns:** int - The objects precision.
-
-### setObjectsPrecision(int value) {#setObjectsPrecision-int}
-```java
-public final void setObjectsPrecision(int value)
-```
-
-Gets or sets the objects precision.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The objects precision. |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

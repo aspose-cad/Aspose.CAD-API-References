@@ -1,218 +1,401 @@
-﻿---
-title: "LoadOptions"
-linktitle: "LoadOptions"
-second_title: "Aspose.CAD for Java"
-description: "Represents the loading options."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/loadoptions/
 ---
+title: "LoadOptions Class"
+linktitle: "LoadOptions"
+articleTitle: "LoadOptions"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.LoadOptions class. Controls how the `Image` `load(...)` factory methods read a drawing. The options cover character encoding, recovery of malf..."
+type: docs
+weight: 620
+url: "/java/com.aspose.cad/loadoptions/"
+keywords: "LoadOptions, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## LoadOptions class
 
-Represents the loading options.
+Controls how the [`Image`](../image/) `load(...)` factory methods read a drawing.
+
+The options cover character encoding, recovery of malformed CIF/MIF text,
+custom font folders, raster-to-vector conversion and error handling. A single instance
+may also be inspected after loading to obtain non-fatal errors reported by the reader.
+
+Defaults are chosen for tolerant loading: malformed CIF/MIF sequences are recovered,
+load errors are ignored and collected, and resources are released when the image is closed.
+
+```java
+public class LoadOptions
+```
+
+## Examples
+
+```java
+LoadOptions options = new LoadOptions();
+options.setSpecifiedEncoding(CodePages.Cyrillic);
+options.setIgnoreErrors(true);
+
+try (Image drawing = Image.load("drawing.dxf", options)) {
+    // Inspect or export the drawing.
+}
+for (RenderResult error : options.getErrors()) {
+    System.err.println(error.getMessage());
+}
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [LoadOptions()](#LoadOptions) |  |
+| [LoadOptions](#constructor)() | Initializes a new instance of the LoadOptions class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCustomFontFolderOptions()](#getCustomFontFolderOptions) | Options to control behaviour of custom font folder. |
-| [setCustomFontFolderOptions(int value)](#setCustomFontFolderOptions-int) | Options to control behaviour of custom font folder. |
-| [getCustomFontFolders()](#getCustomFontFolders) | Sets the custom font folders. Pass null to reset to default folders. |
-| [setCustomFontFolders(String[] value)](#setCustomFontFolders-java.lang.String:A) | Sets the custom font folders. Pass null to reset to default folders. |
-| [getSpecifiedEncoding()](#getSpecifiedEncoding) | Gets or sets the specified encoding. |
-| [setSpecifiedEncoding(int value)](#setSpecifiedEncoding-int) | Gets or sets the specified encoding. |
-| [getSpecifiedMifEncoding()](#getSpecifiedMifEncoding) | Gets or sets encoding for MIF characters |
-| [setSpecifiedMifEncoding(int value)](#setSpecifiedMifEncoding-int) | Gets or sets encoding for MIF characters |
-| [getDataBackgroundColor()](#getDataBackgroundColor) | Gets or sets the Image background Color . |
-| [setDataBackgroundColor(com.aspose.cad.Color value)](#setDataBackgroundColor-com.aspose.cad.Color) | Gets or sets the Image background Color . |
-| [getUnloadOnDispose()](#getUnloadOnDispose) | Whether to unload all data and free memory when Dispose is called |
-| [setUnloadOnDispose(boolean value)](#setUnloadOnDispose-boolean) | Whether to unload all data and free memory when Dispose is called |
-| [getRecoverMalformedCifMif()](#getRecoverMalformedCifMif) | Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations |
-| [setRecoverMalformedCifMif(boolean value)](#setRecoverMalformedCifMif-boolean) | Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations |
-| [getIgnoreErrors()](#getIgnoreErrors) | Whether to ignore load errors. |
-| [setIgnoreErrors(boolean value)](#setIgnoreErrors-boolean) | Whether to ignore load errors. |
-| [getErrors()](#getErrors) | Gets the list of loading errors. |
-| [getInterruptionToken()](#getInterruptionToken) | Token that can be used to interrupt export operation |
-| [setInterruptionToken(InterruptionToken value)](#setInterruptionToken-com.aspose.cad.InterruptionToken) | Token that can be used to interrupt export operation |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getCustomFontFolderOptions](#getcustomfontfolderoptions)() | Options to control behaviour of custom font folder. |
+| [getCustomFontFolders](#getcustomfontfolders)() | Sets the custom font folders. Pass null to reset to default folders. |
+| [getDataBackgroundColor](#getdatabackgroundcolor)() | Returns the `Image` background `Color`. |
+| [getErrors](#geterrors)() | Returns non-fatal errors collected while loading with this options instance. |
+| [getIgnoreErrors](#getignoreerrors)() | Whether to ignore load errors. |
+| [getInterruptionToken](#getinterruptiontoken)() | Token that can be used to interrupt export operation |
+| [getRecoverMalformedCifMif](#getrecovermalformedcifmif)() | Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations |
+| [getSpecifiedEncoding](#getspecifiedencoding)() | Returns the specified encoding. |
+| [getSpecifiedMifEncoding](#getspecifiedmifencoding)() | Returns encoding for MIF characters. |
+| [getUnloadOnDispose](#getunloadondispose)() | Whether to unload all data and free memory when Dispose is called |
+| [getVectorizationOptions](#getvectorizationoptions)() | Returns the Vectorization options. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCustomFontFolderOptions](#setcustomfontfolderoptions)(CustomFontFolderOptions) | Options to control behaviour of custom font folder. |
+| [setCustomFontFolders](#setcustomfontfolders)(String[]) | Sets the custom font folders. Pass null to reset to default folders. |
+| [setDataBackgroundColor](#setdatabackgroundcolor)(Color) | Sets the `Image` background `Color`. |
+| [setIgnoreErrors](#setignoreerrors)(boolean) | Whether to ignore load errors. |
+| [setInterruptionToken](#setinterruptiontoken)(InterruptionToken) | Token that can be used to interrupt export operation |
+| [setRecoverMalformedCifMif](#setrecovermalformedcifmif)(boolean) | Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations |
+| [setSpecifiedEncoding](#setspecifiedencoding)(CodePages) | Sets the specified encoding. |
+| [setSpecifiedMifEncoding](#setspecifiedmifencoding)(int) | Sets encoding for MIF characters |
+| [setUnloadOnDispose](#setunloadondispose)(boolean) | Whether to unload all data and free memory when Dispose is called |
+| [setVectorizationOptions](#setvectorizationoptions)(VectorizationOptions) | Sets the Vectorization options. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### LoadOptions() {#LoadOptions}
+### LoadOptions() {#constructor}
+
+Initializes a new instance of the LoadOptions class.
+
+### equals(Object) {#equals}
+
 ```java
-public LoadOptions()
+public boolean equals(Object arg0)
 ```
 
-### getCustomFontFolderOptions() {#getCustomFontFolderOptions}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final int getCustomFontFolderOptions()
+public final Class getClass()
 ```
+
+**Returns:** Class
+
+### getCustomFontFolderOptions() {#getcustomfontfolderoptions}
 
 Options to control behaviour of custom font folder.
 
-**Returns:** int
-
-### setCustomFontFolderOptions(int value) {#setCustomFontFolderOptions-int}
 ```java
-public final void setCustomFontFolderOptions(int value)
+public final CustomFontFolderOptions getCustomFontFolderOptions()
 ```
 
-Options to control behaviour of custom font folder.
+**Returns:** options to control behaviour of custom font folder.
 
-### getCustomFontFolders() {#getCustomFontFolders}
+### getCustomFontFolders() {#getcustomfontfolders}
+
+Sets the custom font folders. Pass null to reset to default folders.
+
 ```java
 public final String[] getCustomFontFolders()
 ```
 
-Sets the custom font folders. Pass null to reset to default folders.
+**Returns:** the custom font folders. Pass null to reset to default folders.
 
-**Returns:** String[]
+### getDataBackgroundColor() {#getdatabackgroundcolor}
 
-### setCustomFontFolders(String[] value) {#setCustomFontFolders-java.lang.String:A}
+Returns the `Image` background `Color`.
+
+Typically the background color is set whenever pixel value cannot be recovered due to data corruption.
+
 ```java
-public final void setCustomFontFolders(String[] value)
+public Color getDataBackgroundColor()
 ```
 
-Sets the custom font folders. Pass null to reset to default folders.
+**Returns:** The background color.
 
-### getSpecifiedEncoding() {#getSpecifiedEncoding}
+### getErrors() {#geterrors}
+
+Returns non-fatal errors collected while loading with this options instance.
+
 ```java
-public int getSpecifiedEncoding()
+public final List<RenderResult> getErrors()
 ```
 
-Gets or sets the specified encoding.
+**Returns:** the loading errors; an empty list means that no recoverable errors were reported
 
-**Returns:** int - The specified encoding.
+### getIgnoreErrors() {#getignoreerrors}
 
-### setSpecifiedEncoding(int value) {#setSpecifiedEncoding-int}
+Whether to ignore load errors.
+
 ```java
-public void setSpecifiedEncoding(int value)
+public final boolean getIgnoreErrors()
 ```
 
-Gets or sets the specified encoding.
+**Returns:** whether to ignore load errors.
 
-**Parameters:**
+### getInterruptionToken() {#getinterruptiontoken}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The specified encoding. |
+Token that can be used to interrupt export operation
 
-### getSpecifiedMifEncoding() {#getSpecifiedMifEncoding}
+```java
+public final InterruptionToken getInterruptionToken()
+```
+
+**Returns:** token that can be used to interrupt export operation.
+
+### getRecoverMalformedCifMif() {#getrecovermalformedcifmif}
+
+Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations
+
+```java
+public final boolean getRecoverMalformedCifMif()
+```
+
+**Returns:** whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations.
+
+### getSpecifiedEncoding() {#getspecifiedencoding}
+
+Returns the specified encoding.
+
+```java
+public CodePages getSpecifiedEncoding()
+```
+
+**Returns:** The specified encoding.
+
+### getSpecifiedMifEncoding() {#getspecifiedmifencoding}
+
+Returns encoding for MIF characters.
+
 ```java
 public final int getSpecifiedMifEncoding()
 ```
 
-Gets or sets encoding for MIF characters
+**Returns:** Specified MIF character encoding.
 
-**Returns:** int - Specified MIF character encoding
+### getUnloadOnDispose() {#getunloadondispose}
 
-### setSpecifiedMifEncoding(int value) {#setSpecifiedMifEncoding-int}
+Whether to unload all data and free memory when Dispose is called
+
+```java
+public final boolean getUnloadOnDispose()
+```
+
+**Returns:** whether to unload all data and free memory when Dispose is called.
+
+### getVectorizationOptions() {#getvectorizationoptions}
+
+Returns the Vectorization options.
+
+```java
+public final VectorizationOptions getVectorizationOptions()
+```
+
+**Returns:** The Vectorization options.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCustomFontFolderOptions(CustomFontFolderOptions) {#setcustomfontfolderoptions}
+
+Options to control behaviour of custom font folder.
+
+```java
+public final void setCustomFontFolderOptions(CustomFontFolderOptions value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CustomFontFolderOptions | The value to set. |
+
+### setCustomFontFolders(String[]) {#setcustomfontfolders}
+
+Sets the custom font folders. Pass null to reset to default folders.
+
+```java
+public final void setCustomFontFolders(String[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String[] | The value to set. |
+
+### setDataBackgroundColor(Color) {#setdatabackgroundcolor}
+
+Sets the `Image` background `Color`.
+
+Typically the background color is set whenever pixel value cannot be recovered due to data corruption.
+
+```java
+public void setDataBackgroundColor(Color value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color | The background color. |
+
+### setIgnoreErrors(boolean) {#setignoreerrors}
+
+Whether to ignore load errors.
+
+```java
+public final void setIgnoreErrors(boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | whether to ignore load errors. |
+
+### setInterruptionToken(InterruptionToken) {#setinterruptiontoken}
+
+Token that can be used to interrupt export operation
+
+```java
+public final void setInterruptionToken(InterruptionToken value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | InterruptionToken | token that can be used to interrupt export operation. |
+
+### setRecoverMalformedCifMif(boolean) {#setrecovermalformedcifmif}
+
+Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations
+
+```java
+public final void setRecoverMalformedCifMif(boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+### setSpecifiedEncoding(CodePages) {#setspecifiedencoding}
+
+Sets the specified encoding.
+
+```java
+public void setSpecifiedEncoding(CodePages value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CodePages | The specified encoding. |
+
+### setSpecifiedMifEncoding(int) {#setspecifiedmifencoding}
+
+Sets encoding for MIF characters
+
 ```java
 public final void setSpecifiedMifEncoding(int value)
 ```
-
-Gets or sets encoding for MIF characters
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | Specified MIF character encoding |
 
-### getDataBackgroundColor() {#getDataBackgroundColor}
-```java
-public com.aspose.cad.Color getDataBackgroundColor()
-```
-
-Gets or sets the Image background Color .
-
-**Returns:** com.aspose.cad.Color - The background color. Typically the background color is set whenever pixel value cannot be recovered due to data corruption.
-
-### setDataBackgroundColor(com.aspose.cad.Color value) {#setDataBackgroundColor-com.aspose.cad.Color}
-```java
-public void setDataBackgroundColor(com.aspose.cad.Color value)
-```
-
-Gets or sets the Image background Color .
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.Color | The background color. Typically the background color is set whenever pixel value cannot be recovered due to data corruption. |
-
-### getUnloadOnDispose() {#getUnloadOnDispose}
-```java
-public final boolean getUnloadOnDispose()
-```
+### setUnloadOnDispose(boolean) {#setunloadondispose}
 
 Whether to unload all data and free memory when Dispose is called
 
-**Returns:** boolean
-
-### setUnloadOnDispose(boolean value) {#setUnloadOnDispose-boolean}
 ```java
 public final void setUnloadOnDispose(boolean value)
 ```
 
-Whether to unload all data and free memory when Dispose is called
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
 
-### getRecoverMalformedCifMif() {#getRecoverMalformedCifMif}
+### setVectorizationOptions(VectorizationOptions) {#setvectorizationoptions}
+
+Sets the Vectorization options.
+
 ```java
-public final boolean getRecoverMalformedCifMif()
+public final void setVectorizationOptions(VectorizationOptions value)
 ```
 
-Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | VectorizationOptions | The Vectorization options. |
 
-**Returns:** boolean
+### toString() {#tostring}
 
-### setRecoverMalformedCifMif(boolean value) {#setRecoverMalformedCifMif-boolean}
 ```java
-public final void setRecoverMalformedCifMif(boolean value)
+public String toString()
 ```
 
-Whether to recover non-escaped CIF (U+XXXX) and MIF (M+nXXXX) character notations
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-### getIgnoreErrors() {#getIgnoreErrors}
+### wait() {#wait}
+
 ```java
-public final boolean getIgnoreErrors()
+public final void wait()
 ```
 
-Whether to ignore load errors.
+### wait(long) {#wait_1}
 
-**Returns:** boolean
-
-### setIgnoreErrors(boolean value) {#setIgnoreErrors-boolean}
 ```java
-public final void setIgnoreErrors(boolean value)
+public final void wait(long arg0)
 ```
 
-Whether to ignore load errors.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-### getErrors() {#getErrors}
+### wait(long, int) {#wait_2}
+
 ```java
-public final List<RenderResult> getErrors()
+public final void wait(long arg0, int arg1)
 ```
 
-Gets the list of loading errors.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** List<RenderResult>
+### See Also
 
-### getInterruptionToken() {#getInterruptionToken}
-```java
-public final InterruptionToken getInterruptionToken()
-```
-
-Token that can be used to interrupt export operation
-
-**Returns:** InterruptionToken
-
-### setInterruptionToken(InterruptionToken value) {#setInterruptionToken-com.aspose.cad.InterruptionToken}
-```java
-public final void setInterruptionToken(InterruptionToken value)
-```
-
-Token that can be used to interrupt export operation
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

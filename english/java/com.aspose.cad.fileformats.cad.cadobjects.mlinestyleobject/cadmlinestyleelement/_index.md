@@ -1,100 +1,196 @@
-﻿---
-title: "CadMLineStyleElement"
-linktitle: "CadMLineStyleElement"
-second_title: "Aspose.CAD for Java"
-description: "The CadMLineStyleElement data"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject/cadmlinestyleelement/
 ---
+title: "CadMLineStyleElement Class"
+linktitle: "CadMLineStyleElement"
+articleTitle: "CadMLineStyleElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject.CadMLineStyleElement class. The CadMLineStyleElement data"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject/cadmlinestyleelement/"
+keywords: "CadMLineStyleElement, com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadMLineStyleElement class
 
 The CadMLineStyleElement data
 
+```java
+public class CadMLineStyleElement
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadMLineStyleElement()](#CadMLineStyleElement) |  |
+| [CadMLineStyleElement](#constructor)() | Initializes a new instance of the CadMLineStyleElement class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getElementLinetype()](#getElementLinetype) | Gets or sets the element linetype. |
-| [setElementLinetype(String value)](#setElementLinetype-java.lang.String) | Gets or sets the element linetype. |
-| [getElementColor()](#getElementColor) | Gets or sets the color of the element. |
-| [setElementColor(short value)](#setElementColor-short) | Gets or sets the color of the element. |
-| [getElementOffset()](#getElementOffset) | Gets or sets the element offset. |
-| [setElementOffset(double value)](#setElementOffset-double) | Gets or sets the element offset. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getElementColor](#getelementcolor)() | Returns the color of the element. |
+| [getElementLinetype](#getelementlinetype)() | Returns the element linetype. |
+| [getElementOffset](#getelementoffset)() | Returns the element offset. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setElementColor](#setelementcolor)(short) | Sets the color of the element. |
+| [setElementLinetype](#setelementlinetype)(String) | Sets the element linetype. |
+| [setElementOffset](#setelementoffset)(double) | Sets the element offset. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadMLineStyleElement() {#CadMLineStyleElement}
+### CadMLineStyleElement() {#constructor}
+
+Initializes a new instance of the CadMLineStyleElement class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadMLineStyleElement()
+public boolean equals(Object arg0)
 ```
-
-### getElementLinetype() {#getElementLinetype}
-```java
-public final String getElementLinetype()
-```
-
-Gets or sets the element linetype.
-
-**Returns:** String - The element linetype.
-
-### setElementLinetype(String value) {#setElementLinetype-java.lang.String}
-```java
-public final void setElementLinetype(String value)
-```
-
-Gets or sets the element linetype.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The element linetype. |
+| arg0 | Object |  |
 
-### getElementColor() {#getElementColor}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getElementColor() {#getelementcolor}
+
+Returns the color of the element.
+
 ```java
 public final short getElementColor()
 ```
 
-Gets or sets the color of the element.
+**Returns:** The color of the element.
 
-**Returns:** short - The color of the element.
+### getElementLinetype() {#getelementlinetype}
 
-### setElementColor(short value) {#setElementColor-short}
+Returns the element linetype.
+
+```java
+public final String getElementLinetype()
+```
+
+**Returns:** The element linetype.
+
+### getElementOffset() {#getelementoffset}
+
+Returns the element offset.
+
+```java
+public final double getElementOffset()
+```
+
+**Returns:** The element offset.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setElementColor(short) {#setelementcolor}
+
+Sets the color of the element.
+
 ```java
 public final void setElementColor(short value)
 ```
-
-Gets or sets the color of the element.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The color of the element. |
 
-### getElementOffset() {#getElementOffset}
+### setElementLinetype(String) {#setelementlinetype}
+
+Sets the element linetype.
+
 ```java
-public final double getElementOffset()
+public final void setElementLinetype(String value)
 ```
 
-Gets or sets the element offset.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The element linetype. |
 
-**Returns:** double - The element offset.
+### setElementOffset(double) {#setelementoffset}
 
-### setElementOffset(double value) {#setElementOffset-double}
+Sets the element offset.
+
 ```java
 public final void setElementOffset(double value)
 ```
 
-Gets or sets the element offset.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double | The element offset. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject](../../com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject/)
+* assembly [Aspose.CAD](../../)
 

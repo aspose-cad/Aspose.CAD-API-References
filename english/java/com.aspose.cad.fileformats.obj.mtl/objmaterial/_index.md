@@ -1,78 +1,172 @@
-﻿---
-title: "ObjMaterial"
-linktitle: "ObjMaterial"
-second_title: "Aspose.CAD for Java"
-description: "ObjMaterial class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.obj.mtl/objmaterial/
 ---
+title: "ObjMaterial Class"
+linktitle: "ObjMaterial"
+articleTitle: "ObjMaterial"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.obj.mtl.ObjMaterial class. ObjMaterial class"
+type: docs
+weight: 50
+url: "/java/com.aspose.cad.fileformats.obj.mtl/objmaterial/"
+keywords: "ObjMaterial, com.aspose.cad.fileformats.obj.mtl, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ObjMaterial class
 
 ObjMaterial class
 
+```java
+public class ObjMaterial
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ObjMaterial()](#ObjMaterial) | Initializes a new instance of the ObjMaterial class. |
+| [ObjMaterial](#constructor)() | Initializes a new instance of the `ObjMaterial` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getName()](#getName) | Gets or sets the name. |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the name. |
-| [getDiffuse()](#getDiffuse) | Gets or sets the diffuse. |
-| [setDiffuse(Obj3Values value)](#setDiffuse-com.aspose.cad.fileformats.obj.mtl.Obj3Values) | Gets or sets the diffuse. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getDiffuse](#getdiffuse)() | Returns the diffuse. |
+| [getName](#getname)() | Returns the name. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setDiffuse](#setdiffuse)(Obj3Values) | Sets the diffuse. |
+| [setName](#setname)(String) | Sets the name. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ObjMaterial() {#ObjMaterial}
+### ObjMaterial() {#constructor}
+
+Initializes a new instance of the [`ObjMaterial`](../objmaterial/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public ObjMaterial()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the ObjMaterial class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getName() {#getName}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDiffuse() {#getdiffuse}
+
+Returns the diffuse.
+
+```java
+public final Obj3Values getDiffuse()
+```
+
+**Returns:** The diffuse.
+
+### getName() {#getname}
+
+Returns the name.
+
 ```java
 public final String getName()
 ```
 
-Gets or sets the name.
+**Returns:** The name.
 
-**Returns:** String - The name.
+### hashCode() {#hashcode}
 
-### setName(String value) {#setName-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDiffuse(Obj3Values) {#setdiffuse}
+
+Sets the diffuse.
+
+```java
+public final void setDiffuse(Obj3Values value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Obj3Values | The diffuse. |
+
+### setName(String) {#setname}
+
+Sets the name.
+
 ```java
 public final void setName(String value)
 ```
-
-Gets or sets the name.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The name. |
 
-### getDiffuse() {#getDiffuse}
+### toString() {#tostring}
+
 ```java
-public final Obj3Values getDiffuse()
+public String toString()
 ```
 
-Gets or sets the diffuse.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** Obj3Values - The diffuse.
+### wait() {#wait}
 
-### setDiffuse(Obj3Values value) {#setDiffuse-com.aspose.cad.fileformats.obj.mtl.Obj3Values}
 ```java
-public final void setDiffuse(Obj3Values value)
+public final void wait()
 ```
 
-Gets or sets the diffuse.
+### wait(long) {#wait_1}
 
-**Parameters:**
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Obj3Values | The diffuse. |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.obj.mtl](../../com.aspose.cad.fileformats.obj.mtl/)
+* assembly [Aspose.CAD](../../)
 

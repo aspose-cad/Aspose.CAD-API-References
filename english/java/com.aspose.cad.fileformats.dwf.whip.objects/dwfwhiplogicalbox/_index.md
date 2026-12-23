@@ -1,65 +1,156 @@
-﻿---
-title: "DwfWhipLogicalBox"
-linktitle: "DwfWhipLogicalBox"
-second_title: "Aspose.CAD for Java"
-description: "Represents logical box"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects/dwfwhiplogicalbox/
 ---
+title: "DwfWhipLogicalBox Class"
+linktitle: "DwfWhipLogicalBox"
+articleTitle: "DwfWhipLogicalBox"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.objects.DwfWhipLogicalBox class. Represents logical box"
+type: docs
+weight: 50
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects/dwfwhiplogicalbox/"
+keywords: "DwfWhipLogicalBox, com.aspose.cad.fileformats.dwf.whip.objects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipLogicalBox class
 
 Represents logical box
 
+```java
+public class DwfWhipLogicalBox
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DwfWhipLogicalBox()](#DwfWhipLogicalBox) | Initializes a new instance of the DwfWhipLogicalBox class |
-| [DwfWhipLogicalBox(DwfWhipLogicalPoint min, DwfWhipLogicalPoint max)](#DwfWhipLogicalBox-com.aspose.cad.fileformats.dwf.whip.objects.DwfWhipLogicalPoint-com.aspose.cad.fileformats.dwf.whip.objects.DwfWhipLogicalPoint) | Initializes a new instance of the DwfWhipLogicalBox class |
+| [DwfWhipLogicalBox](#constructor)() | Initializes a new instance of the `DwfWhipLogicalBox` class |
+| [DwfWhipLogicalBox](#constructor_1)(DwfWhipLogicalPoint, DwfWhipLogicalPoint) | Initializes a new instance of the `DwfWhipLogicalBox` class |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getMin()](#getMin) | Gets minimal point of box |
-| [getMax()](#getMax) | Gets maximal point of box |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getMax](#getmax)() | Returns maximal point of box |
+| [getMin](#getmin)() | Returns minimal point of box |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DwfWhipLogicalBox() {#DwfWhipLogicalBox}
-```java
-public DwfWhipLogicalBox()
-```
+### DwfWhipLogicalBox() {#constructor}
 
-Initializes a new instance of the DwfWhipLogicalBox class
+Initializes a new instance of the `DwfWhipLogicalBox` class
 
-### DwfWhipLogicalBox(DwfWhipLogicalPoint min, DwfWhipLogicalPoint max) {#DwfWhipLogicalBox-com.aspose.cad.fileformats.dwf.whip.objects.DwfWhipLogicalPoint-com.aspose.cad.fileformats.dwf.whip.objects.DwfWhipLogicalPoint}
-```java
-public DwfWhipLogicalBox(DwfWhipLogicalPoint min, DwfWhipLogicalPoint max)
-```
+### DwfWhipLogicalBox(DwfWhipLogicalPoint, DwfWhipLogicalPoint) {#constructor_1}
 
-Initializes a new instance of the DwfWhipLogicalBox class
-
-**Parameters:**
+Initializes a new instance of the `DwfWhipLogicalBox` class
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | min | DwfWhipLogicalPoint | minimal point |
 | max | DwfWhipLogicalPoint | maximal point |
 
-### getMin() {#getMin}
+### equals(Object) {#equals}
+
 ```java
-public DwfWhipLogicalPoint getMin()
+public boolean equals(Object arg0)
 ```
 
-Gets minimal point of box
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** DwfWhipLogicalPoint
+**Returns:** boolean
 
-### getMax() {#getMax}
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getMax() {#getmax}
+
+Returns maximal point of box
+
 ```java
 public DwfWhipLogicalPoint getMax()
 ```
 
-Gets maximal point of box
+**Returns:** maximal point of box.
 
-**Returns:** DwfWhipLogicalPoint
+### getMin() {#getmin}
+
+Returns minimal point of box
+
+```java
+public DwfWhipLogicalPoint getMin()
+```
+
+**Returns:** minimal point of box.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dwf.whip.objects](../../com.aspose.cad.fileformats.dwf.whip.objects/)
+* assembly [Aspose.CAD](../../)
 

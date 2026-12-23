@@ -1,22 +1,25 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.dwg.acdbobjects"
 linktitle: "com.aspose.cad.fileformats.cad.dwg.acdbobjects"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.cad.dwg.acdbobjects namespace defines core DWG object types, including block name entities and handle code enumerations."
+articleTitle: "com.aspose.cad.fileformats.cad.dwg.acdbobjects"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.dwg.acdbobjects namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.dwg.acdbobjects/
+url: "/java/com.aspose.cad.fileformats.cad.dwg.acdbobjects/"
+keywords: "com.aspose.cad.fileformats.cad.dwg.acdbobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.dwg.acdbobjects package
+The **com.aspose.cad.fileformats.cad.dwg.acdbobjects** namespace provides classes.
 
-This namespace groups the fundamental building blocks used by the DWG parser and writer, exposing low‑level structures that map directly to AutoCAD’s ACDB objects. Developers can use classes such as CadBlockNameEntity and the HandleCodes enum to read, modify, or create DWG entities with precise control.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
-| [CadBlockNameEntity](./cadblocknameentity/) | The BlockName Entity |
+| [AcDbObjectType](./acdbobjecttype/) | Internal Dwg entity type codes. |
 | [HandleCodes](./handlecodes/) | Handles codes |
 

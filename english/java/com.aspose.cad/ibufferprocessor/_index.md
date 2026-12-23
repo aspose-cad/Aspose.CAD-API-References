@@ -1,23 +1,30 @@
-﻿---
-title: "IBufferProcessor"
-linktitle: "IBufferProcessor"
-second_title: "Aspose.CAD for Java"
-description: "The buffer processor."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/ibufferprocessor/
 ---
+title: "IBufferProcessor Interface"
+linktitle: "IBufferProcessor"
+articleTitle: "IBufferProcessor"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IBufferProcessor interface. The buffer processor."
+type: docs
+weight: 340
+url: "/java/com.aspose.cad/ibufferprocessor/"
+product_version: "26.10"
+---
+## IBufferProcessor interface
 
 The buffer processor.
 
+```java
+public interface IBufferProcessor
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [processBuffer(byte[] buffer, int bufferLength)](#processBuffer-byte:A-int) |  |
+| processBuffer(byte[], int) |  |
 
-### processBuffer(byte[] buffer, int bufferLength) {#processBuffer-byte:A-int}
-```java
-void processBuffer(byte[] buffer, int bufferLength)
-```
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

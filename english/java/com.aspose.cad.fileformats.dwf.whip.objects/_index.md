@@ -1,23 +1,25 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dwf.whip.objects"
 linktitle: "com.aspose.cad.fileformats.dwf.whip.objects"
-second_title: "Aspose.CAD for Java"
-description: "Provides Java classes and enums for handling DWF WHIP objects, layers, attributes, and transformations within Aspose.CAD."
+articleTitle: "com.aspose.cad.fileformats.dwf.whip.objects"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dwf.whip.objects namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects/
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects/"
+keywords: "com.aspose.cad.fileformats.dwf.whip.objects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dwf.whip.objects package
+The **com.aspose.cad.fileformats.dwf.whip.objects** namespace provides classes.
 
-The com.aspose.cad.fileformats.dwf.whip.objects namespace groups the core types used to represent and manipulate WHIP entities in DWF files. It includes classes for file heuristics, string handling, attributes, layers, geometric primitives, and transformation matrices.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
-| [DwfFileHeuristics](./dwffileheuristics/) | Represents file heuristics |
 | [DwfString](./dwfstring/) | Represents String |
 | [DwfWhipAttribute](./dwfwhipattribute/) | Represents object familt attributes |
 | [DwfWhipLayer](./dwfwhiplayer/) | Represents Layer |

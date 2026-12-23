@@ -1,132 +1,239 @@
-﻿---
-title: "CadLayersList"
-linktitle: "CadLayersList"
-second_title: "Aspose.CAD for Java"
-description: "Layer tables list Since the name is not unique, we use List as a container"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad/cadlayerslist/
 ---
-
-**Inheritance:** java.lang.Object, NonGenericList
-
-**All Implemented Interfaces:** com.aspose.ms.System.ICloneable, com.aspose.cad_internal.dxf.core.fileformats.cad.ICadSymbolTableGroupCodes
+title: "CadLayersList Class"
+linktitle: "CadLayersList"
+articleTitle: "CadLayersList"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.CadLayersList class. Layer tables list Since the name is not unique, we use List as a container"
+type: docs
+weight: 130
+url: "/java/com.aspose.cad.fileformats.cad/cadlayerslist/"
+keywords: "CadLayersList, com.aspose.cad.fileformats.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadLayersList class
 
 Layer tables list Since the name is not unique, we use List as a container
 
+```java
+public class CadLayersList extends NonGenericList implements com.aspose.ms.System.ICloneable, com.aspose.cad_internal.dxf.core.fileformats.cad.ICadSymbolTableGroupCodes
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadLayersList()](#CadLayersList) | Initializes a new instance of the CadLayersList class. |
+| [CadLayersList](#constructor)() | Initializes a new instance of the `CadLayersList` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [deepClone()](#deepClone) | The clone. |
-| [addRange(CadLayerTable[] objects)](#addRange-com.aspose.cad.fileformats.cad.cadtables.CadLayerTable:A) | Adds the range of the objects to container. |
-| [getLayer(String name)](#getLayer-java.lang.String) | Gets list of layers by name. |
-| [getLayersNames()](#getLayersNames) | Gets the layers names. |
-| [getApplicationCodesContainer()](#getApplicationCodesContainer) | Gets or sets the application codes container. |
-| [setApplicationCodesContainer(CadApplicationCodesContainer value)](#setApplicationCodesContainer-com.aspose.cad.fileformats.cad.cadobjects.CadApplicationCodesContainer) | Gets or sets the application codes container. |
-| [getCadSymbolTableGroupCodes()](#getCadSymbolTableGroupCodes) | Gets or sets the cad symbol table group codes. |
-| [setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes value)](#setCadSymbolTableGroupCodes-com.aspose.cad.fileformats.cad.cadtables.CadSymbolTableGroupCodes) | Gets or sets the cad symbol table group codes. |
+| [addItem](../../com.aspose.cad/nongenericlist/#additem)(Object) | Adds an item to the `java.util.List`. |
+| [addRange](#addrange)(CadLayerTable[]) | Adds the range of the objects to container. |
+| [clear](../../com.aspose.cad/nongenericlist/#clear)() | Removes all items from the `IList`. |
+| [contains](../../com.aspose.cad/nongenericlist/#contains)(Object) | Determines whether the `IList` contains a specific value. |
+| [copyTo](../../com.aspose.cad/nongenericlist/#copyto)(Array, int) | Copies the elements of this collection to an `Array`, starting at a particular array index. |
+| [deepClone](#deepclone)() | The clone. |
+| [equals](#equals)(Object) |  |
+| [getApplicationCodesContainer](#getapplicationcodescontainer)() | Returns the application codes container. |
+| [getCadSymbolTableGroupCodes](#getcadsymboltablegroupcodes)() | Returns the cad symbol table group codes. |
+| [getClass](#getclass)() |  |
+| [getLayer](#getlayer)(String) | Returns list of layers by name. |
+| [getLayersNames](#getlayersnames)() | Returns the layers names. |
+| [getSyncRoot](../../com.aspose.cad/nongenericlist/#getsyncroot)() | Returns an object that can be used to synchronize access to this collection. |
+| [get_Item](../../com.aspose.cad/nongenericlist/#get_item)(int) | Returns the element at the specified index. |
+| [hashCode](#hashcode)() |  |
+| [indexOf](../../com.aspose.cad/nongenericlist/#indexof)(Object) | Determines the index of a specific item in the `IList`. |
+| [insertItem](../../com.aspose.cad/nongenericlist/#insertitem)(int, Object) | Inserts an item to the `java.util.List` at the specified index. |
+| [isFixedSize](../../com.aspose.cad/nongenericlist/#isfixedsize)() | Returns a value indicating whether the `IList` has a fixed size. |
+| [isReadOnly](../../com.aspose.cad/nongenericlist/#isreadonly)() | Returns a value indicating whether the `IList` is read-only. |
+| [isSynchronized](../../com.aspose.cad/nongenericlist/#issynchronized)() | Returns a value indicating whether access to this collection is synchronized (thread safe). |
+| [iterator](../../com.aspose.cad/nongenericlist/#iterator)() | Returns an enumerator that iterates through a collection. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [removeAt](../../com.aspose.cad/nongenericlist/#removeat)(int) | Removes the `IList` item at the specified index. |
+| [removeItem](../../com.aspose.cad/nongenericlist/#removeitem)(Object) | Removes the first occurrence of a specific object from the `java.util.List`. |
+| [setApplicationCodesContainer](#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application codes container. |
+| [setCadSymbolTableGroupCodes](#setcadsymboltablegroupcodes)(CadSymbolTableGroupCodes) | Sets the cad symbol table group codes. |
+| [set_Item](../../com.aspose.cad/nongenericlist/#set_item)(int, Object) | Sets the element at the specified index. |
+| [size](../../com.aspose.cad/nongenericlist/#size)() | Gets the number of elements contained in the `T:System.Collections.ICollection`. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadLayersList() {#CadLayersList}
-```java
-public CadLayersList()
-```
+### CadLayersList() {#constructor}
 
-Initializes a new instance of the CadLayersList class.
+Initializes a new instance of the [`CadLayersList`](../cadlayerslist/) class.
 
-### deepClone() {#deepClone}
-```java
-public Object deepClone()
-```
-
-The clone.
-
-**Returns:** Object - The object .
-
-### addRange(CadLayerTable[] objects) {#addRange-com.aspose.cad.fileformats.cad.cadtables.CadLayerTable:A}
-```java
-public void addRange(CadLayerTable[] objects)
-```
+### addRange(CadLayerTable[]) {#addrange}
 
 Adds the range of the objects to container.
 
-**Parameters:**
+```java
+public void addRange(CadLayerTable[] objects)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | objects | CadLayerTable[] | The objects array. |
 
-### getLayer(String name) {#getLayer-java.lang.String}
+### deepClone() {#deepclone}
+
+The clone.
+
+```java
+public Object deepClone()
+```
+
+**Returns:** The `object`.
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getApplicationCodesContainer() {#getapplicationcodescontainer}
+
+Returns the application codes container.
+
+```java
+public CadApplicationCodesContainer getApplicationCodesContainer()
+```
+
+**Returns:** The application codes container.
+
+### getCadSymbolTableGroupCodes() {#getcadsymboltablegroupcodes}
+
+Returns the cad symbol table group codes.
+
+```java
+public final CadSymbolTableGroupCodes getCadSymbolTableGroupCodes()
+```
+
+**Returns:** The cad symbol table group codes.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getLayer(String) {#getlayer}
+
+Returns list of layers by name.
+
 ```java
 public CadLayerTable getLayer(String name)
 ```
-
-Gets list of layers by name.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | String | The name parameter. |
 
-**Returns:** CadLayerTable - The list of CadLayerTable
+**Returns:** The list of [`CadLayerTable`](../../com.aspose.cad.fileformats.cad.cadtables/cadlayertable/)
 
-### getLayersNames() {#getLayersNames}
+### getLayersNames() {#getlayersnames}
+
+Returns the layers names.
+
 ```java
 public List<String> getLayersNames()
 ```
 
-Gets the layers names.
+**Returns:** The list of [String](http://docs.oracle.com/javase/7/docs/api/java/lang/String.html?is-external=true)layers names
 
-**Returns:** List<String> - The list of string layers names
+### hashCode() {#hashcode}
 
-### getApplicationCodesContainer() {#getApplicationCodesContainer}
 ```java
-public CadApplicationCodesContainer getApplicationCodesContainer()
+public int hashCode()
 ```
 
-Gets or sets the application codes container.
+**Returns:** int
 
-**Returns:** CadApplicationCodesContainer - The application codes container.
+### notify() {#notify}
 
-### setApplicationCodesContainer(CadApplicationCodesContainer value) {#setApplicationCodesContainer-com.aspose.cad.fileformats.cad.cadobjects.CadApplicationCodesContainer}
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setApplicationCodesContainer(CadApplicationCodesContainer) {#setapplicationcodescontainer}
+
+Sets the application codes container.
+
 ```java
 public void setApplicationCodesContainer(CadApplicationCodesContainer value)
 ```
-
-Gets or sets the application codes container.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | CadApplicationCodesContainer | The application codes container. |
 
-### getCadSymbolTableGroupCodes() {#getCadSymbolTableGroupCodes}
-```java
-public final CadSymbolTableGroupCodes getCadSymbolTableGroupCodes()
-```
+### setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes) {#setcadsymboltablegroupcodes}
 
-Gets or sets the cad symbol table group codes.
+Sets the cad symbol table group codes.
 
-**Returns:** CadSymbolTableGroupCodes - The cad symbol table group codes.
-
-### setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes value) {#setCadSymbolTableGroupCodes-com.aspose.cad.fileformats.cad.cadtables.CadSymbolTableGroupCodes}
 ```java
 public final void setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes value)
 ```
 
-Gets or sets the cad symbol table group codes.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | CadSymbolTableGroupCodes | The cad symbol table group codes. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [NonGenericList](../../com.aspose.cad/nongenericlist/)
+* namespace [com.aspose.cad.fileformats.cad](../../com.aspose.cad.fileformats.cad/)
+* assembly [Aspose.CAD](../../)
 

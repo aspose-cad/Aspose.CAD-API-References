@@ -1,23 +1,31 @@
-﻿---
-title: "IIfcEntity"
-linktitle: "IIfcEntity"
-second_title: "Aspose.CAD for Java"
-description: ""
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.ifc/iifcentity/
 ---
+title: "IIfcEntity Interface"
+linktitle: "IIfcEntity"
+articleTitle: "IIfcEntity"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.ifc.IIfcEntity interface. IIfcEntity is a base interface for all IFC entities"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.ifc/iifcentity/"
+product_version: "26.10"
+---
+## IIfcEntity interface
+
+IIfcEntity is a base interface for all IFC entities
+
+```java
+public interface IIfcEntity extends IDrawingEntity
+```
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getEntityLabel()](#getEntityLabel) |  |
+| getEntityLabel() | Returns the entity label. Each entity has its label, which is unique and represents it in the file The entity label. |
 
-### getEntityLabel() {#getEntityLabel}
-```java
-int getEntityLabel()
-```
+### See Also
 
-**Returns:** int
+* interface [IDrawingEntity](../../com.aspose.cad/idrawingentity/)
+* namespace [com.aspose.cad.fileformats.ifc](../../com.aspose.cad.fileformats.ifc/)
+* assembly [Aspose.CAD](../../)
 

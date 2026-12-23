@@ -1,59 +1,123 @@
-﻿---
-title: "CadHatchBoundaryType"
-linktitle: "CadHatchBoundaryType"
-second_title: "Aspose.CAD for Java"
-description: "Polyline type hatch"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadhatchboundarytype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadHatchBoundaryType Class"
+linktitle: "CadHatchBoundaryType"
+articleTitle: "CadHatchBoundaryType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadHatchBoundaryType class. Polyline type hatch"
+type: docs
+weight: 180
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadhatchboundarytype/"
+keywords: "CadHatchBoundaryType, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadHatchBoundaryType class
 
 Polyline type hatch
 
-## Enum Values
+```java
+public final class CadHatchBoundaryType extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Line](#Line) | The line boundary type |
-| [Circle](#Circle) | The circle boundary type |
-| [Ellipse](#Ellipse) | The ellipse boundary type |
-| [Spline](#Spline) | The spline boundary type |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Line {#Line}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Circle | The circle boundary type |
+| static Ellipse | The ellipse boundary type |
+| static Line | The line boundary type |
+| static Spline | The spline boundary type |
+
+### equals(Object) {#equals}
+
 ```java
-public static final short Line
+public boolean equals(Object arg0)
 ```
 
-The line boundary type
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### Circle {#Circle}
+### getClass() {#getclass}
+
 ```java
-public static final short Circle
+public final Class getClass()
 ```
 
-The circle boundary type
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### Ellipse {#Ellipse}
 ```java
-public static final short Ellipse
+public int hashCode()
 ```
 
-The ellipse boundary type
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### Spline {#Spline}
 ```java
-public static final short Spline
+public final void notify()
 ```
 
-The spline boundary type
+### notifyAll() {#notifyall}
 
-**Returns:** short
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

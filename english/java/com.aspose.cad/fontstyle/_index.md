@@ -1,69 +1,124 @@
-﻿---
-title: "FontStyle"
-linktitle: "FontStyle"
-second_title: "Aspose.CAD for Java"
-description: "Specifies style information applied to text."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/fontstyle/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "FontStyle Class"
+linktitle: "FontStyle"
+articleTitle: "FontStyle"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.FontStyle class. Specifies style information applied to text."
+type: docs
+weight: 300
+url: "/java/com.aspose.cad/fontstyle/"
+keywords: "FontStyle, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## FontStyle class
 
 Specifies style information applied to text.
 
-## Enum Values
+```java
+public final class FontStyle extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Regular](#Regular) | Normal text. |
-| [Bold](#Bold) | Bold text. |
-| [Italic](#Italic) | Italic text. |
-| [Underline](#Underline) | Underlined text. |
-| [Strikeout](#Strikeout) | Text with a line through the middle. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Regular {#Regular}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Bold | Bold text. |
+| static Italic | Italic text. |
+| static Regular | Normal text. |
+| static Strikeout | Text with a line through the middle. |
+| static Underline | Underlined text. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int Regular
+public boolean equals(Object arg0)
 ```
 
-Normal text.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Bold {#Bold}
+### notify() {#notify}
+
 ```java
-public static final int Bold
+public final void notify()
 ```
 
-Bold text.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Italic {#Italic}
 ```java
-public static final int Italic
+public final void notifyAll()
 ```
 
-Italic text.
+### toString() {#tostring}
 
-**Returns:** int
-
-### Underline {#Underline}
 ```java
-public static final int Underline
+public String toString()
 ```
 
-Underlined text.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### Strikeout {#Strikeout}
 ```java
-public static final int Strikeout
+public final void wait()
 ```
 
-Text with a line through the middle.
+### wait(long) {#wait_1}
 
-**Returns:** int
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

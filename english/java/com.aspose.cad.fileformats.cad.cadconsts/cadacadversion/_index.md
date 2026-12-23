@@ -1,129 +1,165 @@
-﻿---
-title: "CadAcadVersion"
-linktitle: "CadAcadVersion"
-second_title: "Aspose.CAD for Java"
-description: "Autocad version enum"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadacadversion/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadAcadVersion Enum"
+linktitle: "CadAcadVersion"
+articleTitle: "CadAcadVersion"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadAcadVersion enum. Autocad version enum"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadacadversion/"
+product_version: "26.10"
+---
+## CadAcadVersion enumeration
 
 Autocad version enum
 
-## Enum Values
+```java
+public enum CadAcadVersion extends Enum<CadAcadVersion>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | Value for non-versioned |
+| AC1006 |  | Value the AutoCAD drawing database R10 version number string marker |
+| AC1009 |  | Value the AutoCAD drawing database R11 and R12 version number string marker |
+| AC1012 |  | Value the AutoCAD drawing database R13 version number string marker |
+| AC1014 |  | Value the AutoCAD drawing database R14 version number string marker |
+| AC1015 |  | Value the AutoCAD drawing database AutoCAD 2000 version number string marker |
+| AC1018 |  | Value the AutoCAD drawing database AutoCAD 2004 version number string marker |
+| AC1021 |  | Value the AutoCAD drawing database AutoCAD 2007 version number string marker |
+| AC1024 |  | Value the AutoCAD drawing database AutoCAD 2010 version number string marker |
+| AC1027 |  | Value the AutoCAD drawing database AutoCAD 2013 version number string marker |
+| AC1032 |  | Value the AutoCAD drawing database AutoCAD 2018 version number string marker |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [NONE](#NONE) | Value for non-versioned |
-| [AC1006](#AC1006) | Value the AutoCAD drawing database R10 version number string marker |
-| [AC1009](#AC1009) | Value the AutoCAD drawing database R11 and R12 version number string marker |
-| [AC1012](#AC1012) | Value the AutoCAD drawing database R13 version number string marker |
-| [AC1014](#AC1014) | Value the AutoCAD drawing database R14 version number string marker |
-| [AC1015](#AC1015) | Value the AutoCAD drawing database AutoCAD 2000 version number string marker |
-| [AC1018](#AC1018) | Value the AutoCAD drawing database AutoCAD 2004 version number string marker |
-| [AC1021](#AC1021) | Value the AutoCAD drawing database AutoCAD 2007 version number string marker |
-| [AC1024](#AC1024) | Value the AutoCAD drawing database AutoCAD 2010 version number string marker |
-| [AC1027](#AC1027) | Value the AutoCAD drawing database AutoCAD 2013 version number string marker |
-| [AC1032](#AC1032) | Value the AutoCAD drawing database AutoCAD 2018 version number string marker |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### NONE {#NONE}
+### equals(Object) {#equals}
+
 ```java
-public static final int NONE
+public boolean equals(Object arg0)
 ```
 
-Value for non-versioned
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### AC1006 {#AC1006}
+### notify() {#notify}
+
 ```java
-public static final int AC1006
+public final void notify()
 ```
 
-Value the AutoCAD drawing database R10 version number string marker
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### AC1009 {#AC1009}
 ```java
-public static final int AC1009
+public final void notifyAll()
 ```
 
-Value the AutoCAD drawing database R11 and R12 version number string marker
+### toString() {#tostring}
 
-**Returns:** int
-
-### AC1012 {#AC1012}
 ```java
-public static final int AC1012
+public String toString()
 ```
 
-Value the AutoCAD drawing database R13 version number string marker
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### AC1014 {#AC1014}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int AC1014
+public static CadAcadVersion valueOf(String name)
 ```
 
-Value the AutoCAD drawing database R14 version number string marker
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### AC1015 {#AC1015}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int AC1015
+public static CadAcadVersion[] values()
 ```
 
-Value the AutoCAD drawing database AutoCAD 2000 version number string marker
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### AC1018 {#AC1018}
 ```java
-public static final int AC1018
+public final void wait()
 ```
 
-Value the AutoCAD drawing database AutoCAD 2004 version number string marker
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### AC1021 {#AC1021}
 ```java
-public static final int AC1021
+public final void wait(long arg0)
 ```
 
-Value the AutoCAD drawing database AutoCAD 2007 version number string marker
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### AC1024 {#AC1024}
 ```java
-public static final int AC1024
+public final void wait(long arg0, int arg1)
 ```
 
-Value the AutoCAD drawing database AutoCAD 2010 version number string marker
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### AC1027 {#AC1027}
-```java
-public static final int AC1027
-```
-
-Value the AutoCAD drawing database AutoCAD 2013 version number string marker
-
-**Returns:** int
-
-### AC1032 {#AC1032}
-```java
-public static final int AC1032
-```
-
-Value the AutoCAD drawing database AutoCAD 2018 version number string marker
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

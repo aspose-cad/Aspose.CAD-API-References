@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.vertices"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.vertices"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes representing CAD vertices and face records used in 2D, 3D, and polygon mesh geometry."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.vertices"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.vertices namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.vertices/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.vertices/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.vertices, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.vertices package
+The **com.aspose.cad.fileformats.cad.cadobjects.vertices** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.vertices namespace defines the core vertex types and face records that model geometric data in CAD drawings. These types are used by higher‑level CAD objects to represent points, edges, and polygon meshes in both 2‑D and 3‑D space.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [Cad2DVertex](./cad2dvertex/) | The Cad 2 d vertex. |
 | [Cad3DVertex](./cad3dvertex/) | The Cad 3 d vertex. |

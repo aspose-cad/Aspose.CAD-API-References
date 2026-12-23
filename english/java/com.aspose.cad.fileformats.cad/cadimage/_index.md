@@ -1,906 +1,955 @@
-﻿---
-title: "CadImage"
-linktitle: "CadImage"
-second_title: "Aspose.CAD for Java"
-description: "Cad image class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad/cadimage/
 ---
-
-**Inheritance:** java.lang.Object, Image
+title: "CadImage Class"
+linktitle: "CadImage"
+articleTitle: "CadImage"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.CadImage class. Cad image class"
+type: docs
+weight: 120
+url: "/java/com.aspose.cad.fileformats.cad/cadimage/"
+keywords: "CadImage, com.aspose.cad.fileformats.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadImage class
 
 Cad image class
 
+```java
+public class CadImage extends Image implements IHasEntities<CadEntityBase>, IHasLayouts<CadLayout,CadEntityBase>
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadImage()](#CadImage) | Initializes a new instance of the CadImage class. |
+| [CadImage](#constructor)() | Initializes a new instance of the `CadImage` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getPreviewByteData()](#getPreviewByteData) | Gets or sets the preview byte data. |
-| [setPreviewByteData(byte[] value)](#setPreviewByteData-byte:A) | Gets or sets the preview byte data. |
-| [getAppInfoHistoryByteData()](#getAppInfoHistoryByteData) | Gets or sets the app info history byte data. |
-| [setAppInfoHistoryByteData(byte[] value)](#setAppInfoHistoryByteData-byte:A) | Gets or sets the app info history byte data. |
-| [getAppInfoByteData()](#getAppInfoByteData) | Gets or sets the app info byte data. |
-| [setAppInfoByteData(byte[] value)](#setAppInfoByteData-byte:A) | Gets or sets the app info byte data. |
-| [getRevHistoryByteData()](#getRevHistoryByteData) | Gets or sets the revHistory byte data. |
-| [setRevHistoryByteData(byte[] value)](#setRevHistoryByteData-byte:A) | Gets or sets the revHistory byte data. |
-| [getObjFreeSpaceByteData()](#getObjFreeSpaceByteData) | Gets or sets the obj free space byte data. |
-| [setObjFreeSpaceByteData(byte[] value)](#setObjFreeSpaceByteData-byte:A) | Gets or sets the obj free space byte data. |
-| [getTemplateByteData()](#getTemplateByteData) | Gets or sets the template byte data. |
-| [setTemplateByteData(byte[] value)](#setTemplateByteData-byte:A) | Gets or sets the template byte data. |
-| [getAuxHeaderByteData()](#getAuxHeaderByteData) | Gets or sets the aux header byte data. |
-| [setAuxHeaderByteData(byte[] value)](#setAuxHeaderByteData-byte:A) | Gets or sets the aux header byte data. |
-| [getHeaderByteData()](#getHeaderByteData) | Gets or sets the header byte data. |
-| [setHeaderByteData(byte[] value)](#setHeaderByteData-byte:A) | Gets or sets the header byte data. |
-| [getFileDepByteData()](#getFileDepByteData) | Gets or sets the fileDep byte data. |
-| [setFileDepByteData(byte[] value)](#setFileDepByteData-byte:A) | Gets or sets the fileDep byte data. |
-| [getClassesByteData()](#getClassesByteData) | Gets or sets the classes byte data. |
-| [setClassesByteData(byte[] value)](#setClassesByteData-byte:A) | Gets or sets the classes byte data. |
-| [getAcDsPrototypeByteData()](#getAcDsPrototypeByteData) | Gets or sets the acDsPrototype byte data. |
-| [setAcDsPrototypeByteData(byte[] value)](#setAcDsPrototypeByteData-byte:A) | Gets or sets the acDsPrototype byte data. |
-| [getActivePage()](#getActivePage) | Gets the active page. |
-| [getDefaultLineWeight()](#getDefaultLineWeight) | Gets or sets the default line weight. |
-| [setDefaultLineWeight(float value)](#setDefaultLineWeight-float) | Gets or sets the default line weight. |
-| [getDefaultFont()](#getDefaultFont) | Gets or sets the default font. |
-| [setDefaultFont(String value)](#setDefaultFont-java.lang.String) | Gets or sets the default font. |
-| [getFileEncoding()](#getFileEncoding) | Gets file's encoding |
-| [setFileEncoding(int value)](#setFileEncoding-int) | Gets file's encoding |
-| [getApplicationVersion()](#getApplicationVersion) | Gets or sets the application version. Value: The application version. |
-| [setApplicationVersion(int value)](#setApplicationVersion-int) | Gets or sets the application version. Value: The application version. |
-| [getMaintenanceVersion()](#getMaintenanceVersion) | Gets or sets the maintenance version. Value: The maintenance version. |
-| [setMaintenanceVersion(int value)](#setMaintenanceVersion-int) | Gets or sets the maintenance version. Value: The maintenance version. |
-| [getSpecifiedEncoding()](#getSpecifiedEncoding) | Gets or sets the specified encoding. |
-| [setSpecifiedEncoding(int value)](#setSpecifiedEncoding-int) | Gets or sets the specified encoding. |
-| [getSpecifiedMifEncoding()](#getSpecifiedMifEncoding) | Gets or sets the specified MIF character encoding |
-| [setSpecifiedMifEncoding(int value)](#setSpecifiedMifEncoding-int) | Gets or sets the specified MIF character encoding |
-| [getLineTypes()](#getLineTypes) | Gets or sets the dimension styles. |
-| [setLineTypes(CadLineTypesDictionary value)](#setLineTypes-com.aspose.cad.fileformats.cad.CadLineTypesDictionary) | Gets or sets the dimension styles. |
-| [getBlockEntities()](#getBlockEntities) | Gets or sets the block entities. |
-| [setBlockEntities(CadBlockDictionary value)](#setBlockEntities-com.aspose.cad.fileformats.cad.CadBlockDictionary) | Gets or sets the block entities. |
-| [getClassEntities()](#getClassEntities) | Gets or sets the class entities. |
-| [setClassEntities(CadClassList value)](#setClassEntities-com.aspose.cad.fileformats.cad.CadClassList) | Gets or sets the class entities. |
-| [getThumbnailImage()](#getThumbnailImage) | Gets or sets the thumbnail image. |
-| [setThumbnailImage(CadThumbnailImage value)](#setThumbnailImage-com.aspose.cad.fileformats.cad.cadobjects.CadThumbnailImage) | Gets or sets the thumbnail image. |
-| [getBlocksTables()](#getBlocksTables) | Gets or sets the blocks tables. |
-| [setBlocksTables(CadBlockRecordList value)](#setBlocksTables-com.aspose.cad.fileformats.cad.CadBlockRecordList) | Gets or sets the blocks tables. |
-| [getDimensionStyles()](#getDimensionStyles) | Gets or sets the dimension styles. |
-| [setDimensionStyles(CadDimensionDictionary value)](#setDimensionStyles-com.aspose.cad.fileformats.cad.CadDimensionDictionary) | Gets or sets the dimension styles. |
-| [getEntities()](#getEntities) | Gets or sets the entities. |
-| [setEntities(CadBaseEntity[] value)](#setEntities-com.aspose.cad.fileformats.cad.cadobjects.CadBaseEntity:A) | Gets or sets the entities. |
-| [getObjects()](#getObjects) | Gets or sets the objects. |
-| [setObjects(CadBaseObject[] value)](#setObjects-com.aspose.cad.fileformats.cad.cadobjects.CadBaseObject:A) | Gets or sets the objects. |
-| [getHeight()](#getHeight) | Gets the image height. |
-| [isCached()](#isCached) | Gets a value indicating whether object's data is cached currently and no data reading is required. |
-| [getLayers()](#getLayers) | Gets or sets the layers. |
-| [setLayers(CadLayersList value)](#setLayers-com.aspose.cad.fileformats.cad.CadLayersList) | Gets or sets the layers. |
-| [getMaxPoint()](#getMaxPoint) | Gets the max point. |
-| [getMinPoint()](#getMinPoint) | Gets the min point. |
-| [getStyles()](#getStyles) | Gets or sets the styles. |
-| [setStyles(CadStylesList value)](#setStyles-com.aspose.cad.fileformats.cad.CadStylesList) | Gets or sets the styles. |
-| [getWidth()](#getWidth) | Gets the image width. |
-| [getLayouts()](#getLayouts) | Gets the layouts. |
-| [getHeader()](#getHeader) | Gets or sets the header. |
-| [setHeader(CadHeader value)](#setHeader-com.aspose.cad.fileformats.cad.cadobjects.CadHeader) | Gets or sets the header. |
-| [getViewPorts()](#getViewPorts) | Gets or sets the view ports. |
-| [setViewPorts(CadVportList value)](#setViewPorts-com.aspose.cad.fileformats.cad.CadVportList) | Gets or sets the view ports. |
-| [getViews()](#getViews) | Gets or sets the views. |
-| [setViews(CadViewList value)](#setViews-com.aspose.cad.fileformats.cad.CadViewList) | Gets or sets the views. |
-| [getUCSs()](#getUCSs) | Gets or sets the uc ss. |
-| [setUCSs(CadUcsList value)](#setUCSs-com.aspose.cad.fileformats.cad.CadUcsList) | Gets or sets the uc ss. |
-| [getCadAcds()](#getCadAcds) | Gets or sets the CadAcds list |
-| [setCadAcds(CadAcdsList value)](#setCadAcds-com.aspose.cad.fileformats.cad.CadAcdsList) | Gets or sets the CadAcds list |
-| [getAppIdTables()](#getAppIdTables) | Gets or sets the application identifier tables. |
-| [setAppIdTables(CadAppIdDictionary value)](#setAppIdTables-com.aspose.cad.fileformats.cad.CadAppIdDictionary) | Gets or sets the application identifier tables. |
-| [removeEntityAt(int position)](#removeEntityAt-int) | Removes entity by its position. |
-| [removeEntity(CadBaseEntity entity)](#removeEntity-com.aspose.cad.fileformats.cad.cadobjects.CadBaseEntity) | Removes enity. |
-| [cacheData()](#cacheData) | Caches the data and ensures no additional data loading will be performed from the underlying DataStreamSupporter.DataStreamContainer ( DataStreamSupporter.getDataStreamContainer() / DataStreamSupporter.setDataStreamContainer_internalized(StreamContainer) ). |
-| [getStrings()](#getStrings) | Gets all string values from image. |
-| [updateSize()](#updateSize) |  |
-| [updateSize(boolean includeBeyondSize)](#updateSize-boolean) | Updates size of an image after changes, that may affect initial size, e.g. removing of entities. MinPoint, MaxPoint, Width and Height properties of image are updated. |
-| [fillBounds()](#fillBounds) | Fills Bounds property (contain minimum and maximum point of entity) for all entities. |
-| [getBounds(CadBaseEntity entity)](#getBounds-com.aspose.cad.fileformats.cad.cadobjects.CadBaseEntity) | Fills Bounds property (contains minimum and maximum point) for entity. |
+| [addCustomProperty](#addcustomproperty)(String, String) | Adds a custom property to the drawing |
+| [cacheData](#cachedata)() | Caches the data and ensures no additional data loading will be performed from the underlying `DataStreamSupporter` data stream. |
+| static [canLoad](../../com.aspose.cad/image/#canload)(String) | Determines whether image can be loaded from the specified file path. |
+| static [canLoad](../../com.aspose.cad/image/#canload)(String, LoadOptions) | Determines whether an image can be loaded from the specified file path and optionally using the specified open options |
+| static [canLoad](../../com.aspose.cad/image/#canload)(InputStream) | Determines whether image can be loaded from the specified stream. |
+| static [canLoad](../../com.aspose.cad/image/#canload)(InputStream, LoadOptions) | Determines whether image can be loaded from the specified stream and optionally using the specified `loadOptions`. |
+| [canSave](../../com.aspose.cad/image/#cansave)(ImageOptionsBase) | Determines whether this drawing can be exported with the supplied save options. |
+| [changeCustomProperty](#changecustomproperty)(String, String) | Updates a custom property and related CAD field objects with a new value. |
+| [close](../../com.aspose.cad/disposableobject/#close)() | Implements the Closable interface and can be used in the try-with-resources statement since JDK 1.7. This method simply call dispose method. |
+| [dispose](../../com.aspose.cad/disposableobject/#dispose)() | Disposes the current instance. |
+| [equals](#equals)(Object) |  |
+| [explodeInsert](#explodeinsert)(String, boolean) | Explodes an insert and places the resulting entities in its container. |
+| [fillBounds](#fillbounds)() | Fills Bounds property (contain minimum and maximum point of entity) for all entities. |
+| [getActivePage](#getactivepage)() | Returns the active page. |
+| [getAnnotationService](../../com.aspose.cad/image/#getannotationservice)() | Returns the annotation service. |
+| [getAppIdTables](#getappidtables)() | Returns the application identifier tables. |
+| [getApplicationVersion](#getapplicationversion)() | Returns the application version. |
+| [getBlockEntities](#getblockentities)() | Returns the block entities. |
+| [getBlocksTables](#getblockstables)() | Returns the blocks tables. |
+| [getBounds](#getbounds)(CadEntityBase) | Fills Bounds property (contain minimum and maximum point of entity) for all entities. |
+| [getBounds](../../com.aspose.cad/image/#getbounds)() | Returns the bounds of this drawing. The returned rectangle starts at the origin and uses the current [`image size`](../../com.aspose.cad/image/#getsize); calling this method also verifies that the image has not been disposed. |
+| [getCadAcds](#getcadacds)() | Returns the CadAcds list. |
+| [getClass](#getclass)() |  |
+| [getClassEntities](#getclassentities)() | Returns the class entities. |
+| [getContainer](../../com.aspose.cad/image/#getcontainer)() | Returns the parent image that contains this image. A `null` value identifies a top-level drawing. Follow the container chain when an operation must be applied to the owning drawing: |
+| [getCustomProperties](#getcustomproperties)() | Returns the custom properties. |
+| [getDataStreamContainer](../../com.aspose.cad/datastreamsupporter/#getdatastreamcontainer)() | Returns the object's data stream. |
+| [getDefaultFont](#getdefaultfont)() | Returns the default font. |
+| [getDefaultLineWeight](#getdefaultlineweight)() | Returns the default line weight. |
+| [getDepth](#getdepth)() | Returns the image depth. |
+| [getDimensionStyles](#getdimensionstyles)() | Returns the dimension styles. |
+| [getDisposed](../../com.aspose.cad/disposableobject/#getdisposed)() | Returns a value indicating whether this instance is disposed. |
+| [getEntities](#getentities)() | Returns the entities. |
+| [getFileEncoding](#getfileencoding)() | Returns file's encoding. |
+| static [getFileFormat](../../com.aspose.cad/image/#getfileformat)(String) | Returns the file format. |
+| static [getFileFormat](../../com.aspose.cad/image/#getfileformat)(InputStream) | Returns the file format. |
+| [getHeader](#getheader)() | Returns the header. |
+| [getHeight](#getheight)() | Returns the image height. |
+| [getLayers](#getlayers)() | Returns the layers. |
+| [getLayouts](#getlayouts)() | Returns the layouts map. |
+| [getLineTypes](#getlinetypes)() | Returns the dimension styles. |
+| [getMaintenanceVersion](#getmaintenanceversion)() | Returns the maintenance version. |
+| [getMaxPoint](#getmaxpoint)() | Returns the max point. |
+| [getMinPoint](#getminpoint)() | Returns the min point. |
+| [getObjects](#getobjects)() | Returns the objects. |
+| [getPalette](../../com.aspose.cad/image/#getpalette)() | Returns the color palette associated with this image. |
+| [getSize](../../com.aspose.cad/image/#getsize)() | Returns the current drawing dimensions as a new `Size` value. |
+| [getSpecifiedEncoding](#getspecifiedencoding)() | Returns the specified encoding. |
+| [getSpecifiedMifEncoding](#getspecifiedmifencoding)() | Returns the specified MIF character encoding. |
+| [getStrings](#getstrings)() | Returns all string values from image. |
+| [getStyles](#getstyles)() | Returns the styles. |
+| [getThumbnailImage](#getthumbnailimage)() | Returns the thumbnail image. |
+| [getUCSs](#getucss)() | Returns the uc ss. |
+| [getUnitType](../../com.aspose.cad/image/#getunittype)() | Returns current unit type. |
+| [getUnitlessDefaultUnitType](../../com.aspose.cad/image/#getunitlessdefaultunittype)() | Assumed unit type when UnitType is set to Unitless |
+| [getViewPorts](#getviewports)() | Returns the view ports. |
+| [getViews](#getviews)() | Returns the views. |
+| [getWatermarkGuardService](../../com.aspose.cad/image/#getwatermarkguardservice)() | Returns the watermark service associated with this drawing. |
+| [getWidth](#getwidth)() | Returns the image width. |
+| [hashCode](#hashcode)() |  |
+| [isCached](#iscached)() | Returns a value indicating whether object's data is cached currently and no data reading is required. |
+| static [load](../../com.aspose.cad/image/#load)(String, LoadOptions) | Loads a drawing from a file using the specified options. |
+| static [load](../../com.aspose.cad/image/#load)(String) | Loads a drawing from a file using default `LoadOptions`. |
+| static [load](../../com.aspose.cad/image/#load)(InputStream, LoadOptions) | Loads a drawing from an input stream using the specified options. |
+| static [load](../../com.aspose.cad/image/#load)(InputStream, String, LoadOptions) | Loads a drawing from a stream and uses `fileName` as the format hint. This overload is useful when the stream itself has no file-system name. |
+| static [load](../../com.aspose.cad/image/#load)(InputStream) | Loads a drawing from an input stream using default `LoadOptions`. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [removeCustomProperty](#removecustomproperty)(String) | Removes a custom property from the drawing. |
+| [save](../../com.aspose.cad/image/#save)() | Saves the image data to the underlying stream. |
+| [save](../../com.aspose.cad/image/#save)(String, ImageOptionsBase) | Exports this drawing to a file using the specified format options. The concrete [`ImageOptionsBase`](../../com.aspose.cad.imageoptions/imageoptionsbase/) implementation selects the target format. |
+| [save](../../com.aspose.cad/image/#save)(OutputStream, ImageOptionsBase) | Exports this drawing to an output stream using the specified format options. The method writes synchronously and does not close the caller-owned stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(OutputStream) | Saves the object's data to the specified stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(RandomAccessFile) | Saves the object's data to the specified stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(String) | Saves the object's data to the specified file location. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(String, boolean) | Saves the object's data to the specified file location. |
+| [setAppIdTables](#setappidtables)(CadAppIdDictionary) | Sets the application identifier tables. |
+| [setApplicationVersion](#setapplicationversion)(int) | Sets the application version. |
+| [setBlockEntities](#setblockentities)(CadBlockDictionary) | Sets the block entities. |
+| [setBlocksTables](#setblockstables)(CadBlockRecordList) | Sets the blocks tables. |
+| [setCadAcds](#setcadacds)(CadAcdsList) | Sets the CadAcds list |
+| [setClassEntities](#setclassentities)(CadClassList) | Sets the class entities. |
+| [setDefaultFont](#setdefaultfont)(String) | Sets the default font. |
+| [setDefaultLineWeight](#setdefaultlineweight)(float) | Sets the default line weight. |
+| [setDimensionStyles](#setdimensionstyles)(CadDimensionDictionary) | Sets the dimension styles. |
+| [setEntities](#setentities)(List&lt;CadEntityBase&gt;) | Sets the entities. |
+| [setFileEncoding](#setfileencoding)(CodePages) | Sets file's encoding |
+| [setHeader](#setheader)(CadHeader) | Sets the header. |
+| [setLayers](#setlayers)(CadLayersList) | Sets the layers. |
+| [setLineTypes](#setlinetypes)(CadLineTypesDictionary) | Sets the dimension styles. |
+| [setMaintenanceVersion](#setmaintenanceversion)(int) | Sets the maintenance version. |
+| [setObjects](#setobjects)(CadBaseObject[]) | Sets the objects. |
+| [setPalette](../../com.aspose.cad/image/#setpalette)(IColorPalette) | Replaces the color palette associated with this image. Palette change notifications are raised before and after the value is replaced; assigning the current instance has no effect. |
+| [setSpecifiedEncoding](#setspecifiedencoding)(CodePages) | Sets the specified encoding. |
+| [setSpecifiedMifEncoding](#setspecifiedmifencoding)(int) | Sets the specified MIF character encoding |
+| [setStyles](#setstyles)(CadStylesList) | Sets the styles. |
+| [setThumbnailImage](#setthumbnailimage)(CadThumbnailImage) | Sets the thumbnail image. |
+| [setUCSs](#setucss)(CadUcsList) | Sets the uc ss. |
+| [setViewPorts](#setviewports)(CadVportList) | Sets the view ports. |
+| [setViews](#setviews)(CadViewList) | Sets the views. |
+| [toString](#tostring)() |  |
+| [tryRemoveEntity](#tryremoveentity)(CadEntityBase) | Removes entity from blocks for DWG format. |
+| [tryRemoveEntity](../../com.aspose.cad/ihasentities/)(T) | Removes entity from drawing if present |
+| [updateSize](#updatesize)() |  |
+| [updateSize](#updatesize_1)(boolean) | Updates size of an image after changes, that may affect initial size, e.g. removing of entities. MinPoint, MaxPoint, Width and Height properties of image are updated. |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadImage() {#CadImage}
+### CadImage() {#constructor}
+
+Initializes a new instance of the [`CadImage`](../cadimage/) class.
+
+### addCustomProperty(String, String) {#addcustomproperty}
+
+Adds a custom property to the drawing
+
 ```java
-public CadImage()
+public final void addCustomProperty(String customPropName, String customPropValue)
 ```
 
-Initializes a new instance of the CadImage class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| customPropName | String | The name of the custom property to add. |
+| customPropValue | String | The value of the custom property. |
 
-### getPreviewByteData() {#getPreviewByteData}
+### cacheData() {#cachedata}
+
+Caches the data and ensures no additional data loading will be performed from the underlying `DataStreamSupporter` data stream.
+
 ```java
-public final byte[] getPreviewByteData()
+public final void cacheData()
 ```
 
-Gets or sets the preview byte data.
+### changeCustomProperty(String, String) {#changecustomproperty}
 
-**Returns:** byte[]
+Updates a custom property and related CAD field objects with a new value.
 
-### setPreviewByteData(byte[] value) {#setPreviewByteData-byte:A}
 ```java
-public final void setPreviewByteData(byte[] value)
+public final void changeCustomProperty(String customPropName, String newCustomPropValue)
 ```
 
-Gets or sets the preview byte data.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| customPropName | String | The custom property name. |
+| newCustomPropValue | String | The new property value. |
 
-### getAppInfoHistoryByteData() {#getAppInfoHistoryByteData}
+### equals(Object) {#equals}
+
 ```java
-public final byte[] getAppInfoHistoryByteData()
+public boolean equals(Object arg0)
 ```
 
-Gets or sets the app info history byte data.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** byte[]
+**Returns:** boolean
 
-### setAppInfoHistoryByteData(byte[] value) {#setAppInfoHistoryByteData-byte:A}
+### explodeInsert(String, boolean) {#explodeinsert}
+
+Explodes an insert and places the resulting entities in its container.
+
 ```java
-public final void setAppInfoHistoryByteData(byte[] value)
+public final CadEntityBase[] explodeInsert(String objectID, boolean recurse)
 ```
 
-Gets or sets the app info history byte data.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| objectID | String | the insert handle, or its numeric identifier in older formats; see [`CadEntityBase.getId()`](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getid) |
+| recurse | boolean | whether to explode child inserts recursively |
 
-### getAppInfoByteData() {#getAppInfoByteData}
+**Returns:** the entities from the exploded insert, or `null` if the insert
+is not found or cannot be exploded
+
+### fillBounds() {#fillbounds}
+
+Fills Bounds property (contain minimum and maximum point of entity) for all entities.
+
 ```java
-public final byte[] getAppInfoByteData()
+public final void fillBounds()
 ```
 
-Gets or sets the app info byte data.
+### getActivePage() {#getactivepage}
 
-**Returns:** byte[]
+Returns the active page.
 
-### setAppInfoByteData(byte[] value) {#setAppInfoByteData-byte:A}
-```java
-public final void setAppInfoByteData(byte[] value)
-```
-
-Gets or sets the app info byte data.
-
-### getRevHistoryByteData() {#getRevHistoryByteData}
-```java
-public final byte[] getRevHistoryByteData()
-```
-
-Gets or sets the revHistory byte data.
-
-**Returns:** byte[]
-
-### setRevHistoryByteData(byte[] value) {#setRevHistoryByteData-byte:A}
-```java
-public final void setRevHistoryByteData(byte[] value)
-```
-
-Gets or sets the revHistory byte data.
-
-### getObjFreeSpaceByteData() {#getObjFreeSpaceByteData}
-```java
-public final byte[] getObjFreeSpaceByteData()
-```
-
-Gets or sets the obj free space byte data.
-
-**Returns:** byte[]
-
-### setObjFreeSpaceByteData(byte[] value) {#setObjFreeSpaceByteData-byte:A}
-```java
-public final void setObjFreeSpaceByteData(byte[] value)
-```
-
-Gets or sets the obj free space byte data.
-
-### getTemplateByteData() {#getTemplateByteData}
-```java
-public final byte[] getTemplateByteData()
-```
-
-Gets or sets the template byte data.
-
-**Returns:** byte[]
-
-### setTemplateByteData(byte[] value) {#setTemplateByteData-byte:A}
-```java
-public final void setTemplateByteData(byte[] value)
-```
-
-Gets or sets the template byte data.
-
-### getAuxHeaderByteData() {#getAuxHeaderByteData}
-```java
-public final byte[] getAuxHeaderByteData()
-```
-
-Gets or sets the aux header byte data.
-
-**Returns:** byte[]
-
-### setAuxHeaderByteData(byte[] value) {#setAuxHeaderByteData-byte:A}
-```java
-public final void setAuxHeaderByteData(byte[] value)
-```
-
-Gets or sets the aux header byte data.
-
-### getHeaderByteData() {#getHeaderByteData}
-```java
-public final byte[] getHeaderByteData()
-```
-
-Gets or sets the header byte data.
-
-**Returns:** byte[]
-
-### setHeaderByteData(byte[] value) {#setHeaderByteData-byte:A}
-```java
-public final void setHeaderByteData(byte[] value)
-```
-
-Gets or sets the header byte data.
-
-### getFileDepByteData() {#getFileDepByteData}
-```java
-public final byte[] getFileDepByteData()
-```
-
-Gets or sets the fileDep byte data.
-
-**Returns:** byte[]
-
-### setFileDepByteData(byte[] value) {#setFileDepByteData-byte:A}
-```java
-public final void setFileDepByteData(byte[] value)
-```
-
-Gets or sets the fileDep byte data.
-
-### getClassesByteData() {#getClassesByteData}
-```java
-public final byte[] getClassesByteData()
-```
-
-Gets or sets the classes byte data.
-
-**Returns:** byte[]
-
-### setClassesByteData(byte[] value) {#setClassesByteData-byte:A}
-```java
-public final void setClassesByteData(byte[] value)
-```
-
-Gets or sets the classes byte data.
-
-### getAcDsPrototypeByteData() {#getAcDsPrototypeByteData}
-```java
-public final byte[] getAcDsPrototypeByteData()
-```
-
-Gets or sets the acDsPrototype byte data.
-
-**Returns:** byte[]
-
-### setAcDsPrototypeByteData(byte[] value) {#setAcDsPrototypeByteData-byte:A}
-```java
-public final void setAcDsPrototypeByteData(byte[] value)
-```
-
-Gets or sets the acDsPrototype byte data.
-
-### getActivePage() {#getActivePage}
 ```java
 public final CadLayout getActivePage()
 ```
 
-Gets the active page.
+**Returns:** the active page.
 
-**Returns:** CadLayout
+### getAppIdTables() {#getappidtables}
 
-### getDefaultLineWeight() {#getDefaultLineWeight}
-```java
-public final float getDefaultLineWeight()
-```
+Returns the application identifier tables.
 
-Gets or sets the default line weight.
-
-**Returns:** float - The default line weight.
-
-### setDefaultLineWeight(float value) {#setDefaultLineWeight-float}
-```java
-public final void setDefaultLineWeight(float value)
-```
-
-Gets or sets the default line weight.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | float | The default line weight. |
-
-### getDefaultFont() {#getDefaultFont}
-```java
-public final String getDefaultFont()
-```
-
-Gets or sets the default font.
-
-**Returns:** String - The default font.
-
-### setDefaultFont(String value) {#setDefaultFont-java.lang.String}
-```java
-public final void setDefaultFont(String value)
-```
-
-Gets or sets the default font.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The default font. |
-
-### getFileEncoding() {#getFileEncoding}
-```java
-public final int getFileEncoding()
-```
-
-Gets file's encoding
-
-**Returns:** int
-
-### setFileEncoding(int value) {#setFileEncoding-int}
-```java
-public final void setFileEncoding(int value)
-```
-
-Gets file's encoding
-
-### getApplicationVersion() {#getApplicationVersion}
-```java
-public final int getApplicationVersion()
-```
-
-Gets or sets the application version. Value: The application version.
-
-**Returns:** int
-
-### setApplicationVersion(int value) {#setApplicationVersion-int}
-```java
-public final void setApplicationVersion(int value)
-```
-
-Gets or sets the application version. Value: The application version.
-
-### getMaintenanceVersion() {#getMaintenanceVersion}
-```java
-public final int getMaintenanceVersion()
-```
-
-Gets or sets the maintenance version. Value: The maintenance version.
-
-**Returns:** int
-
-### setMaintenanceVersion(int value) {#setMaintenanceVersion-int}
-```java
-public final void setMaintenanceVersion(int value)
-```
-
-Gets or sets the maintenance version. Value: The maintenance version.
-
-### getSpecifiedEncoding() {#getSpecifiedEncoding}
-```java
-public final int getSpecifiedEncoding()
-```
-
-Gets or sets the specified encoding.
-
-**Returns:** int - The specified encoding.
-
-### setSpecifiedEncoding(int value) {#setSpecifiedEncoding-int}
-```java
-public final void setSpecifiedEncoding(int value)
-```
-
-Gets or sets the specified encoding.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The specified encoding. |
-
-### getSpecifiedMifEncoding() {#getSpecifiedMifEncoding}
-```java
-public final int getSpecifiedMifEncoding()
-```
-
-Gets or sets the specified MIF character encoding
-
-**Returns:** int
-
-### setSpecifiedMifEncoding(int value) {#setSpecifiedMifEncoding-int}
-```java
-public final void setSpecifiedMifEncoding(int value)
-```
-
-Gets or sets the specified MIF character encoding
-
-### getLineTypes() {#getLineTypes}
-```java
-public final CadLineTypesDictionary getLineTypes()
-```
-
-Gets or sets the dimension styles.
-
-**Returns:** CadLineTypesDictionary - The dimension styles.
-
-### setLineTypes(CadLineTypesDictionary value) {#setLineTypes-com.aspose.cad.fileformats.cad.CadLineTypesDictionary}
-```java
-public final void setLineTypes(CadLineTypesDictionary value)
-```
-
-Gets or sets the dimension styles.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadLineTypesDictionary | The dimension styles. |
-
-### getBlockEntities() {#getBlockEntities}
-```java
-public final CadBlockDictionary getBlockEntities()
-```
-
-Gets or sets the block entities.
-
-**Returns:** CadBlockDictionary - The block entities.
-
-### setBlockEntities(CadBlockDictionary value) {#setBlockEntities-com.aspose.cad.fileformats.cad.CadBlockDictionary}
-```java
-public final void setBlockEntities(CadBlockDictionary value)
-```
-
-Gets or sets the block entities.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadBlockDictionary | The block entities. |
-
-### getClassEntities() {#getClassEntities}
-```java
-public final CadClassList getClassEntities()
-```
-
-Gets or sets the class entities.
-
-**Returns:** CadClassList - The class entities.
-
-### setClassEntities(CadClassList value) {#setClassEntities-com.aspose.cad.fileformats.cad.CadClassList}
-```java
-public final void setClassEntities(CadClassList value)
-```
-
-Gets or sets the class entities.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadClassList | The class entities. |
-
-### getThumbnailImage() {#getThumbnailImage}
-```java
-public final CadThumbnailImage getThumbnailImage()
-```
-
-Gets or sets the thumbnail image.
-
-**Returns:** CadThumbnailImage - The thumbnail image.
-
-### setThumbnailImage(CadThumbnailImage value) {#setThumbnailImage-com.aspose.cad.fileformats.cad.cadobjects.CadThumbnailImage}
-```java
-public final void setThumbnailImage(CadThumbnailImage value)
-```
-
-Gets or sets the thumbnail image.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadThumbnailImage | The thumbnail image. |
-
-### getBlocksTables() {#getBlocksTables}
-```java
-public final CadBlockRecordList getBlocksTables()
-```
-
-Gets or sets the blocks tables.
-
-**Returns:** CadBlockRecordList - The blocks tables.
-
-### setBlocksTables(CadBlockRecordList value) {#setBlocksTables-com.aspose.cad.fileformats.cad.CadBlockRecordList}
-```java
-public final void setBlocksTables(CadBlockRecordList value)
-```
-
-Gets or sets the blocks tables.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadBlockRecordList | The blocks tables. |
-
-### getDimensionStyles() {#getDimensionStyles}
-```java
-public final CadDimensionDictionary getDimensionStyles()
-```
-
-Gets or sets the dimension styles.
-
-**Returns:** CadDimensionDictionary - The dimension styles.
-
-### setDimensionStyles(CadDimensionDictionary value) {#setDimensionStyles-com.aspose.cad.fileformats.cad.CadDimensionDictionary}
-```java
-public final void setDimensionStyles(CadDimensionDictionary value)
-```
-
-Gets or sets the dimension styles.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadDimensionDictionary | The dimension styles. |
-
-### getEntities() {#getEntities}
-```java
-public final CadBaseEntity[] getEntities()
-```
-
-Gets or sets the entities.
-
-**Returns:** CadBaseEntity[] - The entities.
-
-### setEntities(CadBaseEntity[] value) {#setEntities-com.aspose.cad.fileformats.cad.cadobjects.CadBaseEntity:A}
-```java
-public final void setEntities(CadBaseEntity[] value)
-```
-
-Gets or sets the entities.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadBaseEntity[] | The entities. |
-
-### getObjects() {#getObjects}
-```java
-public final CadBaseObject[] getObjects()
-```
-
-Gets or sets the objects.
-
-**Returns:** CadBaseObject[] - The objects.
-
-**Throws:**
-
-- `CadException` - Invalid value for Objects
-
-### setObjects(CadBaseObject[] value) {#setObjects-com.aspose.cad.fileformats.cad.cadobjects.CadBaseObject:A}
-```java
-public final void setObjects(CadBaseObject[] value)
-```
-
-Gets or sets the objects.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadBaseObject[] | The objects. |
-
-**Throws:**
-
-- `CadException` - Invalid value for Objects
-
-### getHeight() {#getHeight}
-```java
-public int getHeight()
-```
-
-Gets the image height.
-
-**Returns:** int - The image height.
-
-### isCached() {#isCached}
-```java
-public final boolean isCached()
-```
-
-Gets a value indicating whether object's data is cached currently and no data reading is required.
-
-**Returns:** boolean - true if object's data is cached; otherwise, false .
-
-### getLayers() {#getLayers}
-```java
-public final CadLayersList getLayers()
-```
-
-Gets or sets the layers.
-
-**Returns:** CadLayersList - The layers.
-
-### setLayers(CadLayersList value) {#setLayers-com.aspose.cad.fileformats.cad.CadLayersList}
-```java
-public final void setLayers(CadLayersList value)
-```
-
-Gets or sets the layers.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadLayersList | The layers. |
-
-### getMaxPoint() {#getMaxPoint}
-```java
-public final Cad3DPoint getMaxPoint()
-```
-
-Gets the max point.
-
-**Returns:** Cad3DPoint
-
-### getMinPoint() {#getMinPoint}
-```java
-public final Cad3DPoint getMinPoint()
-```
-
-Gets the min point.
-
-**Returns:** Cad3DPoint
-
-### getStyles() {#getStyles}
-```java
-public final CadStylesList getStyles()
-```
-
-Gets or sets the styles.
-
-**Returns:** CadStylesList
-
-### setStyles(CadStylesList value) {#setStyles-com.aspose.cad.fileformats.cad.CadStylesList}
-```java
-public final void setStyles(CadStylesList value)
-```
-
-Gets or sets the styles.
-
-### getWidth() {#getWidth}
-```java
-public int getWidth()
-```
-
-Gets the image width.
-
-**Returns:** int - The image width.
-
-### getLayouts() {#getLayouts}
-```java
-public final CadLayoutDictionary getLayouts()
-```
-
-Gets the layouts.
-
-**Returns:** CadLayoutDictionary - The layouts.
-
-### getHeader() {#getHeader}
-```java
-public final CadHeader getHeader()
-```
-
-Gets or sets the header.
-
-**Returns:** CadHeader - The header.
-
-### setHeader(CadHeader value) {#setHeader-com.aspose.cad.fileformats.cad.cadobjects.CadHeader}
-```java
-public final void setHeader(CadHeader value)
-```
-
-Gets or sets the header.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadHeader | The header. |
-
-### getViewPorts() {#getViewPorts}
-```java
-public final CadVportList getViewPorts()
-```
-
-Gets or sets the view ports.
-
-**Returns:** CadVportList - The view ports.
-
-### setViewPorts(CadVportList value) {#setViewPorts-com.aspose.cad.fileformats.cad.CadVportList}
-```java
-public final void setViewPorts(CadVportList value)
-```
-
-Gets or sets the view ports.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadVportList | The view ports. |
-
-### getViews() {#getViews}
-```java
-public final CadViewList getViews()
-```
-
-Gets or sets the views.
-
-**Returns:** CadViewList - The views.
-
-### setViews(CadViewList value) {#setViews-com.aspose.cad.fileformats.cad.CadViewList}
-```java
-public final void setViews(CadViewList value)
-```
-
-Gets or sets the views.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadViewList | The views. |
-
-### getUCSs() {#getUCSs}
-```java
-public final CadUcsList getUCSs()
-```
-
-Gets or sets the uc ss.
-
-**Returns:** CadUcsList - The uc ss.
-
-### setUCSs(CadUcsList value) {#setUCSs-com.aspose.cad.fileformats.cad.CadUcsList}
-```java
-public final void setUCSs(CadUcsList value)
-```
-
-Gets or sets the uc ss.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadUcsList | The uc ss. |
-
-### getCadAcds() {#getCadAcds}
-```java
-public final CadAcdsList getCadAcds()
-```
-
-Gets or sets the CadAcds list
-
-**Returns:** CadAcdsList
-
-### setCadAcds(CadAcdsList value) {#setCadAcds-com.aspose.cad.fileformats.cad.CadAcdsList}
-```java
-public final void setCadAcds(CadAcdsList value)
-```
-
-Gets or sets the CadAcds list
-
-### getAppIdTables() {#getAppIdTables}
 ```java
 public final CadAppIdDictionary getAppIdTables()
 ```
 
-Gets or sets the application identifier tables.
+**Returns:** The application identifier tables.
 
-**Returns:** CadAppIdDictionary - The application identifier tables.
+### getApplicationVersion() {#getapplicationversion}
 
-### setAppIdTables(CadAppIdDictionary value) {#setAppIdTables-com.aspose.cad.fileformats.cad.CadAppIdDictionary}
+Returns the application version.
+
+```java
+public final int getApplicationVersion()
+```
+
+**Returns:** The application version.
+
+### getBlockEntities() {#getblockentities}
+
+Returns the block entities.
+
+```java
+public final CadBlockDictionary getBlockEntities()
+```
+
+**Returns:** The block entities.
+
+### getBlocksTables() {#getblockstables}
+
+Returns the blocks tables.
+
+```java
+public final CadBlockRecordList getBlocksTables()
+```
+
+**Returns:** The blocks tables.
+
+### getBounds(CadEntityBase) {#getbounds}
+
+Fills Bounds property (contain minimum and maximum point of entity) for all entities.
+
+```java
+public final void getBounds(CadEntityBase entity)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| entity | CadEntityBase | the entity. |
+
+### getCadAcds() {#getcadacds}
+
+Returns the CadAcds list.
+
+```java
+public final CadAcdsList getCadAcds()
+```
+
+**Returns:** the CadAcds list.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getClassEntities() {#getclassentities}
+
+Returns the class entities.
+
+```java
+public final CadClassList getClassEntities()
+```
+
+**Returns:** The class entities.
+
+### getCustomProperties() {#getcustomproperties}
+
+Returns the custom properties.
+
+The custom data.
+
+```java
+public Map<String,String> getCustomProperties()
+```
+
+**Returns:** the custom properties. The custom data.
+
+### getDefaultFont() {#getdefaultfont}
+
+Returns the default font.
+
+```java
+public final String getDefaultFont()
+```
+
+**Returns:** The default font.
+
+### getDefaultLineWeight() {#getdefaultlineweight}
+
+Returns the default line weight.
+
+```java
+public final float getDefaultLineWeight()
+```
+
+**Returns:** The default line weight.
+
+### getDepth() {#getdepth}
+
+Returns the image depth.
+
+```java
+public int getDepth()
+```
+
+**Returns:** The image depth.
+
+### getDimensionStyles() {#getdimensionstyles}
+
+Returns the dimension styles.
+
+```java
+public final CadDimensionDictionary getDimensionStyles()
+```
+
+**Returns:** The dimension styles.
+
+### getEntities() {#getentities}
+
+Returns the entities.
+
+```java
+public final Stream<CadEntityBase> getEntities()
+```
+
+**Returns:** The entities.
+
+### getFileEncoding() {#getfileencoding}
+
+Returns file's encoding.
+
+```java
+public final CodePages getFileEncoding()
+```
+
+**Returns:** file's encoding.
+
+### getHeader() {#getheader}
+
+Returns the header.
+
+```java
+public final CadHeader getHeader()
+```
+
+**Returns:** The header.
+
+### getHeight() {#getheight}
+
+Returns the image height.
+
+```java
+public int getHeight()
+```
+
+**Returns:** The image height.
+
+### getLayers() {#getlayers}
+
+Returns the layers.
+
+```java
+public final CadLayersList getLayers()
+```
+
+**Returns:** The layers.
+
+### getLayouts() {#getlayouts}
+
+Returns the layouts map.
+
+```java
+public final LinkedHashMap<String,CadLayout> getLayouts()
+```
+
+**Returns:** The layouts.
+
+### getLineTypes() {#getlinetypes}
+
+Returns the dimension styles.
+
+```java
+public final CadLineTypesDictionary getLineTypes()
+```
+
+**Returns:** The dimension styles.
+
+### getMaintenanceVersion() {#getmaintenanceversion}
+
+Returns the maintenance version.
+
+```java
+public final int getMaintenanceVersion()
+```
+
+**Returns:** The maintenance version.
+
+### getMaxPoint() {#getmaxpoint}
+
+Returns the max point.
+
+```java
+public final Cad3DPoint getMaxPoint()
+```
+
+**Returns:** the max point.
+
+### getMinPoint() {#getminpoint}
+
+Returns the min point.
+
+```java
+public final Cad3DPoint getMinPoint()
+```
+
+**Returns:** the min point.
+
+### getObjects() {#getobjects}
+
+Returns the objects.
+
+```java
+public final CadBaseObject[] getObjects()
+```
+
+**Returns:** The objects.
+
+| Exception | Condition |
+| --- | --- |
+| [CadException](../../com.aspose.cad.cadexceptions.imageformats/cadexception/) | Invalid value for Objects |
+
+### getSpecifiedEncoding() {#getspecifiedencoding}
+
+Returns the specified encoding.
+
+```java
+public final CodePages getSpecifiedEncoding()
+```
+
+**Returns:** The specified encoding.
+
+### getSpecifiedMifEncoding() {#getspecifiedmifencoding}
+
+Returns the specified MIF character encoding.
+
+```java
+public final int getSpecifiedMifEncoding()
+```
+
+**Returns:** the specified MIF character encoding.
+
+### getStrings() {#getstrings}
+
+Returns all string values from image.
+
+```java
+public String[] getStrings()
+```
+
+**Returns:** The array with string values.
+
+### getStyles() {#getstyles}
+
+Returns the styles.
+
+```java
+public final CadStylesList getStyles()
+```
+
+**Returns:** the styles.
+
+### getThumbnailImage() {#getthumbnailimage}
+
+Returns the thumbnail image.
+
+```java
+public final CadThumbnailImage getThumbnailImage()
+```
+
+**Returns:** The thumbnail image.
+
+### getUCSs() {#getucss}
+
+Returns the uc ss.
+
+```java
+public final CadUcsList getUCSs()
+```
+
+**Returns:** The uc ss.
+
+### getViewPorts() {#getviewports}
+
+Returns the view ports.
+
+```java
+public final CadVportList getViewPorts()
+```
+
+**Returns:** The view ports.
+
+### getViews() {#getviews}
+
+Returns the views.
+
+```java
+public final CadViewList getViews()
+```
+
+**Returns:** The views.
+
+### getWidth() {#getwidth}
+
+Returns the image width.
+
+```java
+public int getWidth()
+```
+
+**Returns:** The image width.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isCached() {#iscached}
+
+Returns a value indicating whether object's data is cached currently and no data reading is required.
+
+```java
+public final boolean isCached()
+```
+
+**Returns:** `true` if object's data is cached; otherwise, `false`.
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### removeCustomProperty(String) {#removecustomproperty}
+
+Removes a custom property from the drawing.
+
+```java
+public final void removeCustomProperty(String customPropName)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| customPropName | String | The name of the custom property to remove. |
+
+### setAppIdTables(CadAppIdDictionary) {#setappidtables}
+
+Sets the application identifier tables.
+
 ```java
 public final void setAppIdTables(CadAppIdDictionary value)
 ```
-
-Gets or sets the application identifier tables.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | CadAppIdDictionary | The application identifier tables. |
 
-### removeEntityAt(int position) {#removeEntityAt-int}
+### setApplicationVersion(int) {#setapplicationversion}
+
+Sets the application version.
+
 ```java
-public final void removeEntityAt(int position)
+public final void setApplicationVersion(int value)
 ```
-
-Removes entity by its position.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| position | int | Position to remove entity from. |
+| value | int | The application version. |
 
-### removeEntity(CadBaseEntity entity) {#removeEntity-com.aspose.cad.fileformats.cad.cadobjects.CadBaseEntity}
+### setBlockEntities(CadBlockDictionary) {#setblockentities}
+
+Sets the block entities.
+
 ```java
-public void removeEntity(CadBaseEntity entity)
+public final void setBlockEntities(CadBlockDictionary value)
 ```
-
-Removes enity.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| entity | CadBaseEntity | Entity to remove. |
+| value | CadBlockDictionary | The block entities. |
 
-### cacheData() {#cacheData}
+### setBlocksTables(CadBlockRecordList) {#setblockstables}
+
+Sets the blocks tables.
+
 ```java
-public final void cacheData()
+public final void setBlocksTables(CadBlockRecordList value)
 ```
 
-Caches the data and ensures no additional data loading will be performed from the underlying DataStreamSupporter.DataStreamContainer ( DataStreamSupporter.getDataStreamContainer() / DataStreamSupporter.setDataStreamContainer_internalized(StreamContainer) ).
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadBlockRecordList | The blocks tables. |
 
-### getStrings() {#getStrings}
+### setCadAcds(CadAcdsList) {#setcadacds}
+
+Sets the CadAcds list
+
 ```java
-public String[] getStrings()
+public final void setCadAcds(CadAcdsList value)
 ```
 
-Gets all string values from image.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadAcdsList | The value to set. |
 
-**Returns:** String[] - The array with string values.
+### setClassEntities(CadClassList) {#setclassentities}
 
-### updateSize() {#updateSize}
+Sets the class entities.
+
+```java
+public final void setClassEntities(CadClassList value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadClassList | The class entities. |
+
+### setDefaultFont(String) {#setdefaultfont}
+
+Sets the default font.
+
+```java
+public final void setDefaultFont(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The default font. |
+
+### setDefaultLineWeight(float) {#setdefaultlineweight}
+
+Sets the default line weight.
+
+```java
+public final void setDefaultLineWeight(float value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float | The default line weight. |
+
+### setDimensionStyles(CadDimensionDictionary) {#setdimensionstyles}
+
+Sets the dimension styles.
+
+```java
+public final void setDimensionStyles(CadDimensionDictionary value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadDimensionDictionary | The dimension styles. |
+
+### setEntities(List&lt;CadEntityBase&gt;) {#setentities}
+
+Sets the entities.
+
+```java
+public final void setEntities(List<CadEntityBase> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<CadEntityBase> | The entities. |
+
+### setFileEncoding(CodePages) {#setfileencoding}
+
+Sets file's encoding
+
+```java
+public final void setFileEncoding(CodePages value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CodePages | The value to set. |
+
+### setHeader(CadHeader) {#setheader}
+
+Sets the header.
+
+```java
+public final void setHeader(CadHeader value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadHeader | The header. |
+
+### setLayers(CadLayersList) {#setlayers}
+
+Sets the layers.
+
+```java
+public final void setLayers(CadLayersList value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadLayersList | The layers. |
+
+### setLineTypes(CadLineTypesDictionary) {#setlinetypes}
+
+Sets the dimension styles.
+
+```java
+public final void setLineTypes(CadLineTypesDictionary value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadLineTypesDictionary | The dimension styles. |
+
+### setMaintenanceVersion(int) {#setmaintenanceversion}
+
+Sets the maintenance version.
+
+```java
+public final void setMaintenanceVersion(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The maintenance version. |
+
+### setObjects(CadBaseObject[]) {#setobjects}
+
+Sets the objects.
+
+```java
+public final void setObjects(CadBaseObject[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadBaseObject[] | The objects. |
+
+| Exception | Condition |
+| --- | --- |
+| [CadException](../../com.aspose.cad.cadexceptions.imageformats/cadexception/) | Invalid value for Objects |
+
+### setSpecifiedEncoding(CodePages) {#setspecifiedencoding}
+
+Sets the specified encoding.
+
+```java
+public final void setSpecifiedEncoding(CodePages value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CodePages | The specified encoding. |
+
+### setSpecifiedMifEncoding(int) {#setspecifiedmifencoding}
+
+Sets the specified MIF character encoding
+
+```java
+public final void setSpecifiedMifEncoding(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setStyles(CadStylesList) {#setstyles}
+
+Sets the styles.
+
+```java
+public final void setStyles(CadStylesList value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadStylesList | The value to set. |
+
+### setThumbnailImage(CadThumbnailImage) {#setthumbnailimage}
+
+Sets the thumbnail image.
+
+```java
+public final void setThumbnailImage(CadThumbnailImage value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadThumbnailImage | The thumbnail image. |
+
+### setUCSs(CadUcsList) {#setucss}
+
+Sets the uc ss.
+
+```java
+public final void setUCSs(CadUcsList value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadUcsList | The uc ss. |
+
+### setViewPorts(CadVportList) {#setviewports}
+
+Sets the view ports.
+
+```java
+public final void setViewPorts(CadVportList value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadVportList | The view ports. |
+
+### setViews(CadViewList) {#setviews}
+
+Sets the views.
+
+```java
+public final void setViews(CadViewList value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadViewList | The views. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### tryRemoveEntity(CadEntityBase) {#tryremoveentity}
+
+Removes entity from blocks for DWG format.
+
+```java
+public void tryRemoveEntity(CadEntityBase entityToRemove)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| entityToRemove | CadEntityBase | Entity to be removed. |
+
+### updateSize() {#updatesize}
+
 ```java
 public final void updateSize()
 ```
 
-### updateSize(boolean includeBeyondSize) {#updateSize-boolean}
+### updateSize(boolean) {#updatesize_1}
+
+Updates size of an image after changes, that may affect initial size, e.g. removing of entities.
+MinPoint, MaxPoint, Width and Height properties of image are updated.
+
 ```java
 public final void updateSize(boolean includeBeyondSize)
 ```
-
-Updates size of an image after changes, that may affect initial size, e.g. removing of entities. MinPoint, MaxPoint, Width and Height properties of image are updated.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | includeBeyondSize | boolean | Determines whether entities that lie outside the boundaries of the image size should affect the new image size. |
 
-### fillBounds() {#fillBounds}
+### wait() {#wait}
+
 ```java
-public final void fillBounds()
+public final void wait()
 ```
 
-Fills Bounds property (contain minimum and maximum point of entity) for all entities.
+### wait(long) {#wait_1}
 
-### getBounds(CadBaseEntity entity) {#getBounds-com.aspose.cad.fileformats.cad.cadobjects.CadBaseEntity}
 ```java
-public final void getBounds(CadBaseEntity entity)
+public final void wait(long arg0)
 ```
 
-Fills Bounds property (contains minimum and maximum point) for entity.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [Image](../../com.aspose.cad/image/)
+* interface [IHasEntities](../../com.aspose.cad/ihasentities/)
+* interface [IHasLayouts](../../com.aspose.cad/ihaslayouts/)
+* namespace [com.aspose.cad.fileformats.cad](../../com.aspose.cad.fileformats.cad/)
+* assembly [Aspose.CAD](../../)
 

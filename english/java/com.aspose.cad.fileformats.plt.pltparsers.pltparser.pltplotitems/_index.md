@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems"
 linktitle: "com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems"
-second_title: "Aspose.CAD for Java"
-description: "Provides Java classes representing individual PLT plot elements such as arcs, lines, circles, images, and text for CAD file parsing."
+articleTitle: "com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems/
+url: "/java/com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems/"
+keywords: "com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems package
+The **com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems** namespace provides classes.
 
-The com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems namespace defines the concrete plot item types used by the PLT parser. These classes enable detailed manipulation and rendering of geometric and raster elements extracted from HPGL/PLT files.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [PltPlotArc](./pltplotarc/) | The PLT plot Arc object. |
 | [PltPlotBezier](./pltplotbezier/) | The PLT plot bezier curves collection. |

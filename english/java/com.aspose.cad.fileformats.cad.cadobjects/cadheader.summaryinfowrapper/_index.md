@@ -1,319 +1,428 @@
-﻿---
-title: "CadHeader.SummaryInfoWrapper"
-linktitle: "CadHeader.SummaryInfoWrapper"
-second_title: "Aspose.CAD for Java"
-description: "The summary info wrapper for Cad (Dxf and Dwg) header."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadheader.summaryinfowrapper/
 ---
-
-**All Implemented Interfaces:** ISummaryInfo
+title: "CadHeader.SummaryInfoWrapper Class"
+linktitle: "CadHeader.SummaryInfoWrapper"
+articleTitle: "CadHeader.SummaryInfoWrapper"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadHeader.SummaryInfoWrapper class. The summary info wrapper for Cad (Dxf and Dwg) header."
+type: docs
+weight: 680
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadheader.summaryinfowrapper/"
+keywords: "CadHeader.SummaryInfoWrapper, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadHeader.SummaryInfoWrapper class
 
 The summary info wrapper for Cad (Dxf and Dwg) header.
 
+```java
+public static class CadHeader.SummaryInfoWrapper implements ISummaryInfo
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTitle()](#getTitle) | Gets or sets the title. |
-| [setTitle(String value)](#setTitle-java.lang.String) | Gets or sets the title. |
-| [getSubject()](#getSubject) | Gets or sets the subject. |
-| [setSubject(String value)](#setSubject-java.lang.String) | Gets or sets the subject. |
-| [getAuthor()](#getAuthor) | Gets or sets the author. |
-| [setAuthor(String value)](#setAuthor-java.lang.String) | Gets or sets the author. |
-| [getKeywords()](#getKeywords) | Gets or sets the keywords. |
-| [setKeywords(String value)](#setKeywords-java.lang.String) | Gets or sets the keywords. |
-| [getComments()](#getComments) | Gets or sets the comments. |
-| [setComments(String value)](#setComments-java.lang.String) | Gets or sets the comments. |
-| [getLastSavedBy()](#getLastSavedBy) | Gets or sets the last saved by. |
-| [setLastSavedBy(String value)](#setLastSavedBy-java.lang.String) | Gets or sets the last saved by. |
-| [getRevisionNumber()](#getRevisionNumber) | Gets or sets the revision number. |
-| [setRevisionNumber(String value)](#setRevisionNumber-java.lang.String) | Gets or sets the revision number. |
-| [getHyperlinkBase()](#getHyperlinkBase) | Gets or sets the hyperlink base. |
-| [setHyperlinkBase(String value)](#setHyperlinkBase-java.lang.String) | Gets or sets the hyperlink base. |
-| [getEditingTime()](#getEditingTime) | Gets or sets the cumulative editing time for this drawing. |
-| [setEditingTime(double value)](#setEditingTime-double) | Gets or sets the cumulative editing time for this drawing. |
-| [getCreateDateTime()](#getCreateDateTime) | The or sets local date/time of drawing creation |
-| [setCreateDateTime(Date value)](#setCreateDateTime-java.util.Date) | The or sets local date/time of drawing creation |
-| [getModifiedDateTime()](#getModifiedDateTime) | The or sets local date/time of last drawing update. |
-| [setModifiedDateTime(Date value)](#setModifiedDateTime-java.util.Date) | The or sets local date/time of last drawing update. |
-| [getCreateDateTimeUtc()](#getCreateDateTimeUtc) | Gets or sets the universal date/time the drawing was created. |
-| [setCreateDateTimeUtc(Date value)](#setCreateDateTimeUtc-java.util.Date) | Gets or sets the universal date/time the drawing was created. |
-| [getModifiedDateTimeUtc()](#getModifiedDateTimeUtc) | Gets or sets the universal date/time of the last update/save. |
-| [setModifiedDateTimeUtc(Date value)](#setModifiedDateTimeUtc-java.util.Date) | Gets or sets the universal date/time of the last update/save. |
+| [equals](#equals)(Object) |  |
+| [getAuthor](#getauthor)() | Returns the author. |
+| [getClass](#getclass)() |  |
+| [getComments](#getcomments)() | Returns the comments. |
+| [getCreateDateTime](#getcreatedatetime)() | The or sets local date/time of drawing creation |
+| [getCreateDateTimeUtc](#getcreatedatetimeutc)() | Returns the universal date/time the drawing was created. |
+| [getEditingTime](#geteditingtime)() | Returns the cumulative editing time for this drawing. |
+| [getHyperlinkBase](#gethyperlinkbase)() | Returns the hyperlink base. |
+| [getKeywords](#getkeywords)() | Returns the keywords. |
+| [getLastSavedBy](#getlastsavedby)() | Returns the last saved by. |
+| [getModifiedDateTime](#getmodifieddatetime)() | The or sets local date/time of last drawing update. |
+| [getModifiedDateTimeUtc](#getmodifieddatetimeutc)() | Returns the universal date/time of the last update/save. |
+| [getRevisionNumber](#getrevisionnumber)() | Returns the revision number. |
+| [getSubject](#getsubject)() | Returns the subject. |
+| [getTitle](#gettitle)() | Returns the title. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAuthor](#setauthor)(String) | Sets the author. |
+| [setComments](#setcomments)(String) | Sets the comments. |
+| [setCreateDateTime](#setcreatedatetime)(Date) | The or sets local date/time of drawing creation |
+| [setCreateDateTimeUtc](#setcreatedatetimeutc)(Date) | Sets the universal date/time the drawing was created. |
+| [setEditingTime](#seteditingtime)(double) | Sets the cumulative editing time for this drawing. |
+| [setHyperlinkBase](#sethyperlinkbase)(String) | Sets the hyperlink base. |
+| [setKeywords](#setkeywords)(String) | Sets the keywords. |
+| [setLastSavedBy](#setlastsavedby)(String) | Sets the last saved by. |
+| [setModifiedDateTime](#setmodifieddatetime)(Date) | The or sets local date/time of last drawing update. |
+| [setModifiedDateTimeUtc](#setmodifieddatetimeutc)(Date) | Sets the universal date/time of the last update/save. |
+| [setRevisionNumber](#setrevisionnumber)(String) | Sets the revision number. |
+| [setSubject](#setsubject)(String) | Sets the subject. |
+| [setTitle](#settitle)(String) | Sets the title. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### getTitle() {#getTitle}
+### equals(Object) {#equals}
+
 ```java
-public final String getTitle()
+public boolean equals(Object arg0)
 ```
-
-Gets or sets the title.
-
-**Returns:** String - The title.
-
-### setTitle(String value) {#setTitle-java.lang.String}
-```java
-public final void setTitle(String value)
-```
-
-Gets or sets the title.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The title. |
+| arg0 | Object |  |
 
-### getSubject() {#getSubject}
-```java
-public final String getSubject()
-```
+**Returns:** boolean
 
-Gets or sets the subject.
+### getAuthor() {#getauthor}
 
-**Returns:** String - The subject.
+Returns the author.
 
-### setSubject(String value) {#setSubject-java.lang.String}
-```java
-public final void setSubject(String value)
-```
-
-Gets or sets the subject.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The subject. |
-
-### getAuthor() {#getAuthor}
 ```java
 public final String getAuthor()
 ```
 
-Gets or sets the author.
+**Returns:** The author.
 
-**Returns:** String - The author.
+### getClass() {#getclass}
 
-### setAuthor(String value) {#setAuthor-java.lang.String}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getComments() {#getcomments}
+
+Returns the comments.
+
+```java
+public final String getComments()
+```
+
+**Returns:** The comments.
+
+### getCreateDateTime() {#getcreatedatetime}
+
+The or sets local date/time of drawing creation
+
+```java
+public final Date getCreateDateTime()
+```
+
+**Returns:** the or sets local date/time of drawing creation.
+
+### getCreateDateTimeUtc() {#getcreatedatetimeutc}
+
+Returns the universal date/time the drawing was created.
+
+```java
+public final Date getCreateDateTimeUtc()
+```
+
+**Returns:** The universal date/time the drawing was created
+
+### getEditingTime() {#geteditingtime}
+
+Returns the cumulative editing time for this drawing.
+
+```java
+public final double getEditingTime()
+```
+
+**Returns:** The cumulative editing time for this drawing.
+
+### getHyperlinkBase() {#gethyperlinkbase}
+
+Returns the hyperlink base.
+
+```java
+public final String getHyperlinkBase()
+```
+
+**Returns:** The hyperlink base.
+
+### getKeywords() {#getkeywords}
+
+Returns the keywords.
+
+```java
+public final String getKeywords()
+```
+
+**Returns:** The keywords.
+
+### getLastSavedBy() {#getlastsavedby}
+
+Returns the last saved by.
+
+```java
+public final String getLastSavedBy()
+```
+
+**Returns:** The last saved by.
+
+### getModifiedDateTime() {#getmodifieddatetime}
+
+The or sets local date/time of last drawing update.
+
+```java
+public final Date getModifiedDateTime()
+```
+
+**Returns:** the or sets local date/time of last drawing update.
+
+### getModifiedDateTimeUtc() {#getmodifieddatetimeutc}
+
+Returns the universal date/time of the last update/save.
+
+```java
+public final Date getModifiedDateTimeUtc()
+```
+
+**Returns:** The universal date/time of the last update/save.
+
+### getRevisionNumber() {#getrevisionnumber}
+
+Returns the revision number.
+
+```java
+public final String getRevisionNumber()
+```
+
+**Returns:** The revision number.
+
+### getSubject() {#getsubject}
+
+Returns the subject.
+
+```java
+public final String getSubject()
+```
+
+**Returns:** The subject.
+
+### getTitle() {#gettitle}
+
+Returns the title.
+
+```java
+public final String getTitle()
+```
+
+**Returns:** The title.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAuthor(String) {#setauthor}
+
+Sets the author.
+
 ```java
 public final void setAuthor(String value)
 ```
-
-Gets or sets the author.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The author. |
 
-### getKeywords() {#getKeywords}
-```java
-public final String getKeywords()
-```
+### setComments(String) {#setcomments}
 
-Gets or sets the keywords.
+Sets the comments.
 
-**Returns:** String - The keywords.
-
-### setKeywords(String value) {#setKeywords-java.lang.String}
-```java
-public final void setKeywords(String value)
-```
-
-Gets or sets the keywords.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The keywords. |
-
-### getComments() {#getComments}
-```java
-public final String getComments()
-```
-
-Gets or sets the comments.
-
-**Returns:** String - The comments.
-
-### setComments(String value) {#setComments-java.lang.String}
 ```java
 public final void setComments(String value)
 ```
-
-Gets or sets the comments.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The comments. |
 
-### getLastSavedBy() {#getLastSavedBy}
-```java
-public final String getLastSavedBy()
-```
-
-Gets or sets the last saved by.
-
-**Returns:** String - The last saved by.
-
-### setLastSavedBy(String value) {#setLastSavedBy-java.lang.String}
-```java
-public final void setLastSavedBy(String value)
-```
-
-Gets or sets the last saved by.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The last saved by. |
-
-### getRevisionNumber() {#getRevisionNumber}
-```java
-public final String getRevisionNumber()
-```
-
-Gets or sets the revision number.
-
-**Returns:** String - The revision number.
-
-### setRevisionNumber(String value) {#setRevisionNumber-java.lang.String}
-```java
-public final void setRevisionNumber(String value)
-```
-
-Gets or sets the revision number.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The revision number. |
-
-### getHyperlinkBase() {#getHyperlinkBase}
-```java
-public final String getHyperlinkBase()
-```
-
-Gets or sets the hyperlink base.
-
-**Returns:** String - The hyperlink base.
-
-### setHyperlinkBase(String value) {#setHyperlinkBase-java.lang.String}
-```java
-public final void setHyperlinkBase(String value)
-```
-
-Gets or sets the hyperlink base.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The hyperlink base. |
-
-### getEditingTime() {#getEditingTime}
-```java
-public final double getEditingTime()
-```
-
-Gets or sets the cumulative editing time for this drawing.
-
-**Returns:** double - The cumulative editing time for this drawing.
-
-### setEditingTime(double value) {#setEditingTime-double}
-```java
-public final void setEditingTime(double value)
-```
-
-Gets or sets the cumulative editing time for this drawing.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | double | The cumulative editing time for this drawing. |
-
-### getCreateDateTime() {#getCreateDateTime}
-```java
-public final Date getCreateDateTime()
-```
+### setCreateDateTime(Date) {#setcreatedatetime}
 
 The or sets local date/time of drawing creation
 
-**Returns:** Date
-
-### setCreateDateTime(Date value) {#setCreateDateTime-java.util.Date}
 ```java
 public final void setCreateDateTime(Date value)
 ```
 
-The or sets local date/time of drawing creation
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Date | the or sets local date/time of drawing creation. |
 
-### getModifiedDateTime() {#getModifiedDateTime}
-```java
-public final Date getModifiedDateTime()
-```
+### setCreateDateTimeUtc(Date) {#setcreatedatetimeutc}
 
-The or sets local date/time of last drawing update.
+Sets the universal date/time the drawing was created.
 
-**Returns:** Date
-
-### setModifiedDateTime(Date value) {#setModifiedDateTime-java.util.Date}
-```java
-public final void setModifiedDateTime(Date value)
-```
-
-The or sets local date/time of last drawing update.
-
-### getCreateDateTimeUtc() {#getCreateDateTimeUtc}
-```java
-public final Date getCreateDateTimeUtc()
-```
-
-Gets or sets the universal date/time the drawing was created.
-
-**Returns:** Date - The universal date/time the drawing was created
-
-### setCreateDateTimeUtc(Date value) {#setCreateDateTimeUtc-java.util.Date}
 ```java
 public final void setCreateDateTimeUtc(Date value)
 ```
-
-Gets or sets the universal date/time the drawing was created.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Date | The universal date/time the drawing was created |
 
-### getModifiedDateTimeUtc() {#getModifiedDateTimeUtc}
+### setEditingTime(double) {#seteditingtime}
+
+Sets the cumulative editing time for this drawing.
+
 ```java
-public final Date getModifiedDateTimeUtc()
+public final void setEditingTime(double value)
 ```
 
-Gets or sets the universal date/time of the last update/save.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The cumulative editing time for this drawing. |
 
-**Returns:** Date - The universal date/time of the last update/save.
+### setHyperlinkBase(String) {#sethyperlinkbase}
 
-### setModifiedDateTimeUtc(Date value) {#setModifiedDateTimeUtc-java.util.Date}
+Sets the hyperlink base.
+
+```java
+public final void setHyperlinkBase(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The hyperlink base. |
+
+### setKeywords(String) {#setkeywords}
+
+Sets the keywords.
+
+```java
+public final void setKeywords(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The keywords. |
+
+### setLastSavedBy(String) {#setlastsavedby}
+
+Sets the last saved by.
+
+```java
+public final void setLastSavedBy(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The last saved by. |
+
+### setModifiedDateTime(Date) {#setmodifieddatetime}
+
+The or sets local date/time of last drawing update.
+
+```java
+public final void setModifiedDateTime(Date value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Date | the or sets local date/time of last drawing update. |
+
+### setModifiedDateTimeUtc(Date) {#setmodifieddatetimeutc}
+
+Sets the universal date/time of the last update/save.
+
 ```java
 public final void setModifiedDateTimeUtc(Date value)
 ```
 
-Gets or sets the universal date/time of the last update/save.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Date | The universal date/time of the last update/save. |
+
+### setRevisionNumber(String) {#setrevisionnumber}
+
+Sets the revision number.
+
+```java
+public final void setRevisionNumber(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The revision number. |
+
+### setSubject(String) {#setsubject}
+
+Sets the subject.
+
+```java
+public final void setSubject(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The subject. |
+
+### setTitle(String) {#settitle}
+
+Sets the title.
+
+```java
+public final void setTitle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The title. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadHeader](../cadheader/)
+* interface [ISummaryInfo](../isummaryinfo/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

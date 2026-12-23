@@ -1,71 +1,270 @@
-﻿---
-title: "FbxImage"
-linktitle: "FbxImage"
-second_title: "Aspose.CAD for Java"
-description: "Fbx Image class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.fbx/fbximage/
 ---
-
-**Inheritance:** java.lang.Object, Image
+title: "FbxImage Class"
+linktitle: "FbxImage"
+articleTitle: "FbxImage"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.fbx.FbxImage class. Fbx Image class"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.fbx/fbximage/"
+keywords: "FbxImage, com.aspose.cad.fileformats.fbx, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## FbxImage class
 
 Fbx Image class
 
+```java
+public class FbxImage extends Image implements com.aspose.cad_internal.I3DImage, IHasEntities<DrawingEntity3D>, IHasLayouts<IDrawingLayout<DrawingEntity3D>,DrawingEntity3D>
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getVersion()](#getVersion) | Gets the image height. |
-| [getHeight()](#getHeight) | Gets the image height. Value: The image height. |
-| [getWidth()](#getWidth) | Gets the image width. Value: The image width. |
-| [isCached()](#isCached) | Gets a value indicating whether object's data is cached currently and no data readig is required. Value: true if object's data is cached; otherwise, false . |
-| [cacheData()](#cacheData) | Caches the data and ensures no additional data loading will be performed from the underlying DataStreamSupporter.DataStreamContainer ( DataStreamSupporter.getDataStreamContainer() / DataStreamSupporter ). |
+| [cacheData](#cachedata)() | Caches the data and ensures no additional data loading will be performed from the underlying `DataStreamSupporter` data stream. |
+| static [canLoad](../../com.aspose.cad/image/#canload)(String) | Determines whether image can be loaded from the specified file path. |
+| static [canLoad](../../com.aspose.cad/image/#canload)(String, LoadOptions) | Determines whether an image can be loaded from the specified file path and optionally using the specified open options |
+| static [canLoad](../../com.aspose.cad/image/#canload)(InputStream) | Determines whether image can be loaded from the specified stream. |
+| static [canLoad](../../com.aspose.cad/image/#canload)(InputStream, LoadOptions) | Determines whether image can be loaded from the specified stream and optionally using the specified `loadOptions`. |
+| [canSave](../../com.aspose.cad/image/#cansave)(ImageOptionsBase) | Determines whether this drawing can be exported with the supplied save options. |
+| [close](../../com.aspose.cad/disposableobject/#close)() | Implements the Closable interface and can be used in the try-with-resources statement since JDK 1.7. This method simply call dispose method. |
+| [dispose](../../com.aspose.cad/disposableobject/#dispose)() | Disposes the current instance. |
+| [equals](#equals)(Object) |  |
+| [getAnnotationService](../../com.aspose.cad/image/#getannotationservice)() | Returns the annotation service. |
+| [getBounds](../../com.aspose.cad/image/#getbounds)() | Returns the bounds of this drawing. The returned rectangle starts at the origin and uses the current [`image size`](../../com.aspose.cad/image/#getsize); calling this method also verifies that the image has not been disposed. |
+| [getClass](#getclass)() |  |
+| [getContainer](../../com.aspose.cad/image/#getcontainer)() | Returns the parent image that contains this image. A `null` value identifies a top-level drawing. Follow the container chain when an operation must be applied to the owning drawing: |
+| [getCustomProperties](../../com.aspose.cad/image/#getcustomproperties)() | Returns format-specific custom properties exposed by an overriding image implementation. The base class does not provide custom properties. |
+| [getDataStreamContainer](../../com.aspose.cad/datastreamsupporter/#getdatastreamcontainer)() | Returns the object's data stream. |
+| [getDepth](#getdepth)() | Returns the image depth. |
+| [getDisposed](../../com.aspose.cad/disposableobject/#getdisposed)() | Returns a value indicating whether this instance is disposed. |
+| [getEntities](#getentities)() | `` |
+| static [getFileFormat](../../com.aspose.cad/image/#getfileformat)(String) | Returns the file format. |
+| static [getFileFormat](../../com.aspose.cad/image/#getfileformat)(InputStream) | Returns the file format. |
+| [getHeight](#getheight)() | Returns the image height. The image height. |
+| [getLayouts](#getlayouts)() | Collection of related pages (layouts) map |
+| [getPalette](../../com.aspose.cad/image/#getpalette)() | Returns the color palette associated with this image. |
+| [getScene](#getscene)() |  |
+| [getSize](../../com.aspose.cad/image/#getsize)() | Returns the current drawing dimensions as a new `Size` value. |
+| [getStrings](../../com.aspose.cad/image/#getstrings)() | Returns all string values from image. |
+| [getUnitType](../../com.aspose.cad/image/#getunittype)() | Returns current unit type. |
+| [getUnitlessDefaultUnitType](../../com.aspose.cad/image/#getunitlessdefaultunittype)() | Assumed unit type when UnitType is set to Unitless |
+| [getVersion](#getversion)() | Returns the image height. |
+| [getWatermarkGuardService](../../com.aspose.cad/image/#getwatermarkguardservice)() | Returns the watermark service associated with this drawing. |
+| [getWidth](#getwidth)() | Returns the image width. The image width. |
+| [hashCode](#hashcode)() |  |
+| [isCached](#iscached)() | Returns a value indicating whether object's data is cached currently and no data readig is required. |
+| static [load](../../com.aspose.cad/image/#load)(String, LoadOptions) | Loads a drawing from a file using the specified options. |
+| static [load](../../com.aspose.cad/image/#load)(String) | Loads a drawing from a file using default `LoadOptions`. |
+| static [load](../../com.aspose.cad/image/#load)(InputStream, LoadOptions) | Loads a drawing from an input stream using the specified options. |
+| static [load](../../com.aspose.cad/image/#load)(InputStream, String, LoadOptions) | Loads a drawing from a stream and uses `fileName` as the format hint. This overload is useful when the stream itself has no file-system name. |
+| static [load](../../com.aspose.cad/image/#load)(InputStream) | Loads a drawing from an input stream using default `LoadOptions`. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [save](../../com.aspose.cad/image/#save)() | Saves the image data to the underlying stream. |
+| [save](../../com.aspose.cad/image/#save)(String, ImageOptionsBase) | Exports this drawing to a file using the specified format options. The concrete [`ImageOptionsBase`](../../com.aspose.cad.imageoptions/imageoptionsbase/) implementation selects the target format. |
+| [save](../../com.aspose.cad/image/#save)(OutputStream, ImageOptionsBase) | Exports this drawing to an output stream using the specified format options. The method writes synchronously and does not close the caller-owned stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(OutputStream) | Saves the object's data to the specified stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(RandomAccessFile) | Saves the object's data to the specified stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(String) | Saves the object's data to the specified file location. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(String, boolean) | Saves the object's data to the specified file location. |
+| [setPalette](../../com.aspose.cad/image/#setpalette)(IColorPalette) | Replaces the color palette associated with this image. Palette change notifications are raised before and after the value is replaced; assigning the current instance has no effect. |
+| [toString](#tostring)() |  |
+| [tryRemoveEntity](#tryremoveentity)(DrawingEntity3D) | `` |
+| [tryRemoveEntity](../../com.aspose.cad/ihasentities/)(T) | Removes entity from drawing if present |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### getVersion() {#getVersion}
-```java
-public final int getVersion()
-```
+### cacheData() {#cachedata}
 
-Gets the image height.
+Caches the data and ensures no additional data loading will be performed from the underlying `DataStreamSupporter` data stream.
 
-**Returns:** int
-
-### getHeight() {#getHeight}
-```java
-public int getHeight()
-```
-
-Gets the image height. Value: The image height.
-
-**Returns:** int - The image height.
-
-### getWidth() {#getWidth}
-```java
-public int getWidth()
-```
-
-Gets the image width. Value: The image width.
-
-**Returns:** int - The image width.
-
-### isCached() {#isCached}
-```java
-public boolean isCached()
-```
-
-Gets a value indicating whether object's data is cached currently and no data readig is required. Value: true if object's data is cached; otherwise, false .
-
-**Returns:** boolean
-
-### cacheData() {#cacheData}
 ```java
 public void cacheData()
 ```
 
-Caches the data and ensures no additional data loading will be performed from the underlying DataStreamSupporter.DataStreamContainer ( DataStreamSupporter.getDataStreamContainer() / DataStreamSupporter ).
+| Exception | Condition |
+| --- | --- |
+| NotImplementedException |  |
 
-**Throws:**
+### equals(Object) {#equals}
 
-- `com.aspose.ms.System.NotImplementedException` - com.aspose.ms.System.NotImplementedException
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDepth() {#getdepth}
+
+Returns the image depth.
+
+The image depth.
+
+```java
+public int getDepth()
+```
+
+**Returns:** the image depth.
+
+### getEntities() {#getentities}
+
+``
+
+```java
+public final Stream<DrawingEntity3D> getEntities()
+```
+
+**Returns:** .
+
+### getHeight() {#getheight}
+
+Returns the image height.
+The image height.
+
+```java
+public int getHeight()
+```
+
+**Returns:** the image height.
+
+### getLayouts() {#getlayouts}
+
+Collection of related pages (layouts) map
+
+```java
+public final LinkedHashMap<String,IDrawingLayout<DrawingEntity3D>> getLayouts()
+```
+
+**Returns:** collection of related pages (layouts) map.
+
+### getScene() {#getscene}
+
+```java
+public final com.aspose.foundation.rendering.threed.ApsScene3D getScene()
+```
+
+**Returns:** ApsScene3D
+
+### getVersion() {#getversion}
+
+Returns the image height.
+
+```java
+public final int getVersion()
+```
+
+**Returns:** the image height.
+
+### getWidth() {#getwidth}
+
+Returns the image width.
+The image width.
+
+```java
+public int getWidth()
+```
+
+**Returns:** the image width.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isCached() {#iscached}
+
+Returns a value indicating whether object's data is cached currently and no data readig is required.
+
+`true` if object's data is cached; otherwise, `false`.
+
+```java
+public boolean isCached()
+```
+
+**Returns:** a value indicating whether object's data is cached currently and no data readig is required. `true` if object's data is cached; otherwise, `false`.
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### tryRemoveEntity(DrawingEntity3D) {#tryremoveentity}
+
+``
+
+```java
+public final void tryRemoveEntity(DrawingEntity3D entityToRemove)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| entityToRemove | DrawingEntity3D | Entity to remove |
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [Image](../../com.aspose.cad/image/)
+* interface [IHasEntities](../../com.aspose.cad/ihasentities/)
+* interface [IHasLayouts](../../com.aspose.cad/ihaslayouts/)
+* namespace [com.aspose.cad.fileformats.fbx](../../com.aspose.cad.fileformats.fbx/)
+* assembly [Aspose.CAD](../../)
 

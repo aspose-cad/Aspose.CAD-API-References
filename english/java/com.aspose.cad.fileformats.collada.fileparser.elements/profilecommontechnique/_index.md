@@ -1,120 +1,246 @@
-﻿---
-title: "ProfileCommonTechnique"
-linktitle: "ProfileCommonTechnique"
-second_title: "Aspose.CAD for Java"
-description: "The profile common technique."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/profilecommontechnique/
 ---
+title: "ProfileCommonTechnique Class"
+linktitle: "ProfileCommonTechnique"
+articleTitle: "ProfileCommonTechnique"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.ProfileCommonTechnique class. The profile common technique. Holds a description of the textures, sampl..."
+type: docs
+weight: 990
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/profilecommontechnique/"
+keywords: "ProfileCommonTechnique, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ProfileCommonTechnique class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The profile common technique.
+Holds a description of the textures, samplers, SHADERS, parameters, and passes necessary for rendering this effect using one method.
 
-The profile common technique. Holds a description of the textures, samplers, SHADERS, parameters, and passes necessary for rendering this effect using one method.
+```java
+public class ProfileCommonTechnique extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ProfileCommonTechnique()](#ProfileCommonTechnique) |  |
+| [ProfileCommonTechnique](#constructor)() | Initializes a new instance of the ProfileCommonTechnique class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAsset()](#getAsset) | Gets or sets the asset. The technique element may contain an asset element. |
-| [setAsset(Asset value)](#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset) | Gets or sets the asset. The technique element may contain an asset element. |
-| [getItem()](#getItem) | Gets or sets the item. |
-| [setItem(Object value)](#setItem-java.lang.Object) | Gets or sets the item. |
-| [getExtra()](#getExtra) | Gets or sets the extra. The extra element may appear any number of times. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. The extra element may appear any number of times. |
-| [getId()](#getId) | Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
-| [setId(String value)](#setId-java.lang.String) | Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
-| [getSid()](#getSid) | Gets or sets the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute. |
-| [setSid(String value)](#setSid-java.lang.String) | Gets or sets the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute. |
+| [equals](#equals)(Object) |  |
+| [getAsset](#getasset)() | Returns the asset. The technique element may contain an asset element. |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. The extra element may appear any number of times. |
+| [getId](#getid)() | Returns the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+| [getItem](#getitem)() | Returns the item. |
+| [getSid](#getsid)() | Returns the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAsset](#setasset)(Asset) | Sets the asset. The technique element may contain an asset element. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. The extra element may appear any number of times. |
+| [setId](#setid)(String) | Sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+| [setItem](#setitem)(Object) | Sets the item. |
+| [setSid](#setsid)(String) | Sets the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ProfileCommonTechnique() {#ProfileCommonTechnique}
+### ProfileCommonTechnique() {#constructor}
+
+Initializes a new instance of the ProfileCommonTechnique class.
+
+### equals(Object) {#equals}
+
 ```java
-public ProfileCommonTechnique()
+public boolean equals(Object arg0)
 ```
 
-### getAsset() {#getAsset}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getAsset() {#getasset}
+
+Returns the asset. The technique element may contain an asset element.
+
 ```java
 public final Asset getAsset()
 ```
 
-Gets or sets the asset. The technique element may contain an asset element.
+**Returns:** the asset. The technique element may contain an asset element.
 
-**Returns:** Asset
+### getClass() {#getclass}
 
-### setAsset(Asset value) {#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset}
 ```java
-public final void setAsset(Asset value)
+public final Class getClass()
 ```
 
-Gets or sets the asset. The technique element may contain an asset element.
+**Returns:** Class
 
-### getItem() {#getItem}
-```java
-public final Object getItem()
-```
+### getExtra() {#getextra}
 
-Gets or sets the item.
+Returns the extra. The extra element may appear any number of times.
 
-**Returns:** Object
-
-### setItem(Object value) {#setItem-java.lang.Object}
-```java
-public final void setItem(Object value)
-```
-
-Gets or sets the item.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra. The extra element may appear any number of times.
+**Returns:** the extra. The extra element may appear any number of times.
 
-**Returns:** Extra[]
+### getId() {#getid}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
+Returns the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
 
-Gets or sets the extra. The extra element may appear any number of times.
-
-### getId() {#getId}
 ```java
 public final String getId()
 ```
 
-Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
+**Returns:** the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
 
-**Returns:** String
+### getItem() {#getitem}
 
-### setId(String value) {#setId-java.lang.String}
+Returns the item.
+
 ```java
-public final void setId(String value)
+public final Object getItem()
 ```
 
-Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
+**Returns:** the item.
 
-### getSid() {#getSid}
+### getSid() {#getsid}
+
+Returns the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute.
+
 ```java
 public final String getSid()
 ```
 
-Gets or sets the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute.
+**Returns:** the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setSid(String value) {#setSid-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAsset(Asset) {#setasset}
+
+Sets the asset. The technique element may contain an asset element.
+
+```java
+public final void setAsset(Asset value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Asset | the asset. The technique element may contain an asset element. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra. The extra element may appear any number of times.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. The extra element may appear any number of times. |
+
+### setId(String) {#setid}
+
+Sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
+
+```java
+public final void setId(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+
+### setItem(Object) {#setitem}
+
+Sets the item.
+
+```java
+public final void setItem(Object value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Object | The value to set. |
+
+### setSid(String) {#setsid}
+
+Sets the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute.
+
 ```java
 public final void setSid(String value)
 ```
 
-Gets or sets the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the sid. The sid attribute is a text string value containing the sub-identifier of this element. This value must be unique within the scope of the parent element. Optional attribute. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

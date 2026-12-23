@@ -1,23 +1,32 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.obj.mtl"
 linktitle: "com.aspose.cad.fileformats.obj.mtl"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.obj.mtl namespace supplies classes for parsing and representing Wavefront OBJ material (MTL) files."
+articleTitle: "com.aspose.cad.fileformats.obj.mtl"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.obj.mtl namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.obj.mtl/
+url: "/java/com.aspose.cad.fileformats.obj.mtl/"
+keywords: "com.aspose.cad.fileformats.obj.mtl, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.obj.mtl package
+The **com.aspose.cad.fileformats.obj.mtl** namespace provides classes.
 
-Use this namespace to work with ObjMaterial, which encapsulates material attributes such as ambient, diffuse, and specular colors, and the Obj2Values and Obj3Values helpers for two‑ and three‑component numeric values. These types enable detailed manipulation of MTL data when importing or exporting OBJ models.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [Obj2Values](./obj2values/) | Obj2Values class |
 | [Obj3Values](./obj3values/) | Obj3Values class |
 | [ObjMaterial](./objmaterial/) | ObjMaterial class |
+
+## Enumeration
+
+| Enumeration | Description |
+| --- | --- |
+| [MaterialMarkers](./materialmarkers/) |  |
 

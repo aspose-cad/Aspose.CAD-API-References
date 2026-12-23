@@ -1,98 +1,174 @@
-﻿---
-title: "DwfWhipLayer"
-linktitle: "DwfWhipLayer"
-second_title: "Aspose.CAD for Java"
-description: "Represents Layer"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects/dwfwhiplayer/
 ---
-
-**Inheritance:** java.lang.Object, DwfWhipAttribute
+title: "DwfWhipLayer Class"
+linktitle: "DwfWhipLayer"
+articleTitle: "DwfWhipLayer"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.objects.DwfWhipLayer class. Represents Layer"
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects/dwfwhiplayer/"
+keywords: "DwfWhipLayer, com.aspose.cad.fileformats.dwf.whip.objects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipLayer class
 
 Represents Layer
 
+```java
+public class DwfWhipLayer extends DwfWhipAttribute
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DwfWhipLayer()](#DwfWhipLayer) | Initializes a new instance of the DwfWhipLayer class |
+| [DwfWhipLayer](#constructor)() | Initializes a new instance of the `DwfWhipLayer` class |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getName()](#getName) | Gets name of DwfWhipLayer |
-| [getNumber()](#getNumber) | Gets number |
-| [isVisible()](#isVisible) | Gets visibility |
-| [getIncarnation()](#getIncarnation) | Gets incarnation |
-| [equals(Object obj)](#equals-java.lang.Object) | Determines whether the specified System.Object is equal to the current DwfWhipLayer. |
-| [hashCode()](#hashCode) | Hash code for the current DwfWhipLayer. |
+| [equals](#equals)(Object) | Determines whether the specified java.lang.Object is equal to the current DwfWhipLayer. |
+| [getClass](#getclass)() |  |
+| [getIncarnation](#getincarnation)() | Returns incarnation |
+| [getName](#getname)() | Returns name of DwfWhipLayer |
+| [getNumber](#getnumber)() | Returns number |
+| [hashCode](#hashcode)() | Hash code for the current DwfWhipLayer. |
+| [isMaterialized](../../com.aspose.cad.fileformats.dwf.whip.objects/dwfwhipobject/#ismaterialized)() | Returns value, that object is materialized |
+| [isVisible](#isvisible)() | Returns visibility |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DwfWhipLayer() {#DwfWhipLayer}
-```java
-public DwfWhipLayer()
-```
+### DwfWhipLayer() {#constructor}
 
-Initializes a new instance of the DwfWhipLayer class
+Initializes a new instance of the `DwfWhipLayer` class
 
-### getName() {#getName}
-```java
-public DwfString getName()
-```
+### equals(Object) {#equals}
 
-Gets name of DwfWhipLayer
+Determines whether the specified java.lang.Object is equal to the current DwfWhipLayer.
 
-**Returns:** DwfString
-
-### getNumber() {#getNumber}
-```java
-public int getNumber()
-```
-
-Gets number
-
-**Returns:** int
-
-### isVisible() {#isVisible}
-```java
-public boolean isVisible()
-```
-
-Gets visibility
-
-**Returns:** boolean
-
-### getIncarnation() {#getIncarnation}
-```java
-public int getIncarnation()
-```
-
-Gets incarnation
-
-**Returns:** int
-
-### equals(Object obj) {#equals-java.lang.Object}
 ```java
 public boolean equals(Object obj)
 ```
-
-Determines whether the specified System.Object is equal to the current DwfWhipLayer.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | obj | Object | object for equals |
 
-**Returns:** boolean - Result of equals two DwfWhipLayer
+**Returns:** Result of equals two DwfWhipLayer
 
-### hashCode() {#hashCode}
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getIncarnation() {#getincarnation}
+
+Returns incarnation
+
+```java
+public int getIncarnation()
+```
+
+**Returns:** incarnation.
+
+### getName() {#getname}
+
+Returns name of DwfWhipLayer
+
+```java
+public DwfString getName()
+```
+
+**Returns:** name of DwfWhipLayer.
+
+### getNumber() {#getnumber}
+
+Returns number
+
+```java
+public int getNumber()
+```
+
+**Returns:** number.
+
+### hashCode() {#hashcode}
+
+Hash code for the current DwfWhipLayer.
+
 ```java
 public int hashCode()
 ```
 
-Hash code for the current DwfWhipLayer.
+**Returns:** HashCode of DwfWhipLayer
 
-**Returns:** int - HashCode of DwfWhipLayer
+### isVisible() {#isvisible}
+
+Returns visibility
+
+```java
+public boolean isVisible()
+```
+
+**Returns:** visibility.
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DwfWhipAttribute](../dwfwhipattribute/)
+* namespace [com.aspose.cad.fileformats.dwf.whip.objects](../../com.aspose.cad.fileformats.dwf.whip.objects/)
+* assembly [Aspose.CAD](../../)
 

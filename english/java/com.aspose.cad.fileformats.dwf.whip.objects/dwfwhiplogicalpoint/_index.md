@@ -1,81 +1,182 @@
-﻿---
-title: "DwfWhipLogicalPoint"
-linktitle: "DwfWhipLogicalPoint"
-second_title: "Aspose.CAD for Java"
-description: "Represents Logical point"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects/dwfwhiplogicalpoint/
 ---
+title: "DwfWhipLogicalPoint Class"
+linktitle: "DwfWhipLogicalPoint"
+articleTitle: "DwfWhipLogicalPoint"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.objects.DwfWhipLogicalPoint class. Represents Logical point"
+type: docs
+weight: 60
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects/dwfwhiplogicalpoint/"
+keywords: "DwfWhipLogicalPoint, com.aspose.cad.fileformats.dwf.whip.objects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipLogicalPoint class
 
 Represents Logical point
 
+```java
+public class DwfWhipLogicalPoint
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DwfWhipLogicalPoint()](#DwfWhipLogicalPoint) | Initializes a new instance of the DwfWhipLogicalPoint class |
-| [DwfWhipLogicalPoint(double x, double y)](#DwfWhipLogicalPoint-double-double) | Initializes a new instance of the DwfWhipLogicalPoint class |
+| [DwfWhipLogicalPoint](#constructor)() | Initializes a new instance of the `DwfWhipLogicalPoint` class |
+| [DwfWhipLogicalPoint](#constructor_1)(double, double) | Initializes a new instance of the `DwfWhipLogicalPoint` class |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getX()](#getX) | Gets or sets X coordinate |
-| [setX(double value)](#setX-double) | Gets or sets X coordinate |
-| [getY()](#getY) | Gets or sets Y coordinate |
-| [setY(double value)](#setY-double) | Gets or sets Y coordinate |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getX](#getx)() | Returns X coordinate |
+| [getY](#gety)() | Returns Y coordinate |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setX](#setx)(double) | Sets X coordinate |
+| [setY](#sety)(double) | Sets Y coordinate |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DwfWhipLogicalPoint() {#DwfWhipLogicalPoint}
-```java
-public DwfWhipLogicalPoint()
-```
+### DwfWhipLogicalPoint() {#constructor}
 
-Initializes a new instance of the DwfWhipLogicalPoint class
+Initializes a new instance of the `DwfWhipLogicalPoint` class
 
-### DwfWhipLogicalPoint(double x, double y) {#DwfWhipLogicalPoint-double-double}
-```java
-public DwfWhipLogicalPoint(double x, double y)
-```
+### DwfWhipLogicalPoint(double, double) {#constructor_1}
 
-Initializes a new instance of the DwfWhipLogicalPoint class
-
-**Parameters:**
+Initializes a new instance of the `DwfWhipLogicalPoint` class
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | x | double | X coordinate |
 | y | double | Y coordinate |
 
-### getX() {#getX}
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getX() {#getx}
+
+Returns X coordinate
+
 ```java
 public double getX()
 ```
 
-Gets or sets X coordinate
+**Returns:** x coordinate.
 
-**Returns:** double
+### getY() {#gety}
 
-### setX(double value) {#setX-double}
-```java
-public void setX(double value)
-```
+Returns Y coordinate
 
-Gets or sets X coordinate
-
-### getY() {#getY}
 ```java
 public double getY()
 ```
 
-Gets or sets Y coordinate
+**Returns:** y coordinate.
 
-**Returns:** double
+### hashCode() {#hashcode}
 
-### setY(double value) {#setY-double}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setX(double) {#setx}
+
+Sets X coordinate
+
+```java
+public void setX(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | x coordinate. |
+
+### setY(double) {#sety}
+
+Sets Y coordinate
+
 ```java
 public void setY(double value)
 ```
 
-Gets or sets Y coordinate
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | y coordinate. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dwf.whip.objects](../../com.aspose.cad.fileformats.dwf.whip.objects/)
+* assembly [Aspose.CAD](../../)
 

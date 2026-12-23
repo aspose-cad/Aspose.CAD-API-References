@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dgn.dgnelements"
 linktitle: "com.aspose.cad.fileformats.dgn.dgnelements"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.dgn.dgnelements namespace defines DGN element classes for representing geometric and structural components of DGN files."
+articleTitle: "com.aspose.cad.fileformats.dgn.dgnelements"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dgn.dgnelements namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/"
+keywords: "com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dgn.dgnelements package
+The **com.aspose.cad.fileformats.dgn.dgnelements** namespace provides classes.
 
-This namespace groups the core element types used when reading, creating, or modifying DGN (MicroStation) files via Aspose.CAD for Java. It includes surface, arc, spline, cell, cone, and compound element classes that model the geometric primitives and hierarchical structures of DGN drawings.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [Dgn3DSurfaceElement](./dgn3dsurfaceelement/) | Represents 3d surface or 3d solid element |
 | [DgnArcBasedElement](./dgnarcbasedelement/) | Represents base class for arc-based elements |
@@ -27,9 +30,10 @@ This namespace groups the core element types used when reading, creating, or mod
 | [DgnCoreElement](./dgncoreelement/) | Represents 'core' element |
 | [DgnCurveLineElement](./dgncurvelineelement/) | Represents curve line element element |
 | [DgnDigitizerElement](./dgndigitizerelement/) | Represents digitizer element |
-| [DgnDrawingElementBase](./dgndrawingelementbase/) | Represents base class for drawing Dgn elements |
+| [DgnDimensionElement](./dgndimensionelement/) | Represents dimension |
+| [DgnDrawableEntityBase](./dgndrawableentitybase/) | Represents base class for drawing Dgn elements |
 | [DgnDrawingElementBaseQuaternion](./dgndrawingelementbasequaternion/) | DgnDrawingElementBase class |
-| [DgnElement](./dgnelement/) | Represents base class for all elements |
+| [DgnElementBase](./dgnelementbase/) | Represents base class for all elements |
 | [DgnEllipseElement](./dgnellipseelement/) | Represents ellipse element |
 | [DgnKnotWeightElement](./dgnknotweightelement/) | Knot weight element |
 | [DgnLineElement](./dgnlineelement/) | Represents line |
@@ -50,7 +54,7 @@ This namespace groups the core element types used when reading, creating, or mod
 
 ## Interfaces
 
-| Name | Description |
+| Interface | Description |
 | --- | --- |
 | [ICompositeDgnElement](./icompositedgnelement/) | Represents composite elements (like cell header) |
 

@@ -1,49 +1,158 @@
-﻿---
-title: "CadPlotPaperUnits"
-linktitle: "CadPlotPaperUnits"
-second_title: "Aspose.CAD for Java"
-description: "Plot paper units."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadplotpaperunits/
 ---
+title: "CadPlotPaperUnits Enum"
+linktitle: "CadPlotPaperUnits"
+articleTitle: "CadPlotPaperUnits"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadPlotPaperUnits enum. Plot paper units. CadPlotSettings"
+type: docs
+weight: 430
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadplotpaperunits/"
+product_version: "26.10"
+---
+## CadPlotPaperUnits enumeration
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+Plot paper units.
+[`CadPlotSettings`](../../com.aspose.cad.fileformats.cad.cadobjects/cadplotsettings/)
 
-Plot paper units. CadPlotSettings
+```java
+public enum CadPlotPaperUnits extends Enum<CadPlotPaperUnits>
+```
 
-## Enum Values
+### Values
 
-| Field | Description |
+| Name | Value | Description |
+| --- | --- | --- |
+| PlotInInches |  | The plot in inches |
+| PlotInMillimeters |  | The plot in millimeters |
+| PlotInPixels |  | The plot in pixels |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [PlotInInches](#PlotInInches) | The plot in inches |
-| [PlotInMillimeters](#PlotInMillimeters) | The plot in millimeters |
-| [PlotInPixels](#PlotInPixels) | The plot in pixels |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### PlotInInches {#PlotInInches}
+### equals(Object) {#equals}
+
 ```java
-public static final short PlotInInches
+public boolean equals(Object arg0)
 ```
 
-The plot in inches
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### PlotInMillimeters {#PlotInMillimeters}
+### getClass() {#getclass}
+
 ```java
-public static final short PlotInMillimeters
+public final Class getClass()
 ```
 
-The plot in millimeters
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### PlotInPixels {#PlotInPixels}
 ```java
-public static final short PlotInPixels
+public int hashCode()
 ```
 
-The plot in pixels
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static CadPlotPaperUnits valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static CadPlotPaperUnits[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

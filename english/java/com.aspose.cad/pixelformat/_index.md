@@ -1,79 +1,161 @@
-﻿---
-title: "PixelFormat"
-linktitle: "PixelFormat"
-second_title: "Aspose.CAD for Java"
-description: "The pixel data format actual meaning."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/pixelformat/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "PixelFormat Enum"
+linktitle: "PixelFormat"
+articleTitle: "PixelFormat"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.PixelFormat enum. The pixel data format actual meaning."
+type: docs
+weight: 730
+url: "/java/com.aspose.cad/pixelformat/"
+product_version: "26.10"
+---
+## PixelFormat enumeration
 
 The pixel data format actual meaning.
 
-## Enum Values
+```java
+public enum PixelFormat extends Enum<PixelFormat>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Grayscale |  | The grayscale color space |
+| Bgr |  | The BGR color space. |
+| Rgb |  | The RGB color space. |
+| YCbCr |  | The YCbCr color space. |
+| Cmyk |  | The CMYK color space. |
+| Ycck |  | The YCCK color space. |
+| CieLab |  | The CIE lab color space. |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Grayscale](#Grayscale) | The grayscale color space |
-| [Bgr](#Bgr) | The BGR color space. |
-| [Rgb](#Rgb) | The RGB color space. |
-| [YCbCr](#YCbCr) | The YCbCr color space. |
-| [Cmyk](#Cmyk) | The CMYK color space. |
-| [Ycck](#Ycck) | The YCCK color space. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Grayscale {#Grayscale}
+### equals(Object) {#equals}
+
 ```java
-public static final long Grayscale
+public boolean equals(Object arg0)
 ```
 
-The grayscale color space
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** long
+**Returns:** boolean
 
-### Bgr {#Bgr}
+### getClass() {#getclass}
+
 ```java
-public static final long Bgr
+public final Class getClass()
 ```
 
-The BGR color space.
+**Returns:** Class
 
-**Returns:** long
+### hashCode() {#hashcode}
 
-### Rgb {#Rgb}
 ```java
-public static final long Rgb
+public int hashCode()
 ```
 
-The RGB color space.
+**Returns:** int
 
-**Returns:** long
+### notify() {#notify}
 
-### YCbCr {#YCbCr}
 ```java
-public static final long YCbCr
+public final void notify()
 ```
 
-The YCbCr color space.
+### notifyAll() {#notifyall}
 
-**Returns:** long
-
-### Cmyk {#Cmyk}
 ```java
-public static final long Cmyk
+public final void notifyAll()
 ```
 
-The CMYK color space.
+### toString() {#tostring}
 
-**Returns:** long
-
-### Ycck {#Ycck}
 ```java
-public static final long Ycck
+public String toString()
 ```
 
-The YCCK color space.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** long
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static PixelFormat valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static PixelFormat[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

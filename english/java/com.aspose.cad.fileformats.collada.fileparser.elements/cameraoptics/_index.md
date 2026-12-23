@@ -1,82 +1,197 @@
-﻿---
-title: "CameraOptics"
-linktitle: "CameraOptics"
-second_title: "Aspose.CAD for Java"
-description: "The camera optics."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/cameraoptics/
 ---
+title: "CameraOptics Class"
+linktitle: "CameraOptics"
+articleTitle: "CameraOptics"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.CameraOptics class. The camera optics. Represents the apparatus on a camera that projects the image on..."
+type: docs
+weight: 120
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/cameraoptics/"
+keywords: "CameraOptics, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CameraOptics class
 
-The camera optics. Represents the apparatus on a camera that projects the image onto the image sensor.
+The camera optics.
+Represents the apparatus on a camera that projects the image onto the image sensor.
+
+```java
+public class CameraOptics
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CameraOptics()](#CameraOptics) |  |
+| [CameraOptics](#constructor)() | Initializes a new instance of the CameraOptics class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTechniqueCommon()](#getTechniqueCommon) | Gets or sets the technique common. Specifies optics information for the common profile that all COLLADA implementations must support. |
-| [setTechniqueCommon(CameraOpticsTechniqueCommon value)](#setTechniqueCommon-com.aspose.cad.fileformats.collada.fileparser.elements.CameraOpticsTechniqueCommon) | Gets or sets the technique common. Specifies optics information for the common profile that all COLLADA implementations must support. |
-| [getTechnique()](#getTechnique) | Gets or sets the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute. |
-| [setTechnique(Technique[] value)](#setTechnique-com.aspose.cad.fileformats.collada.fileparser.elements.Technique:A) | Gets or sets the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getTechnique](#gettechnique)() | Returns the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute. |
+| [getTechniqueCommon](#gettechniquecommon)() | Returns the technique common. Specifies optics information for the common profile that all COLLADA implementations must support. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setTechnique](#settechnique)(Technique[]) | Sets the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute. |
+| [setTechniqueCommon](#settechniquecommon)(CameraOpticsTechniqueCommon) | Sets the technique common. Specifies optics information for the common profile that all COLLADA implementations must support. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CameraOptics() {#CameraOptics}
+### CameraOptics() {#constructor}
+
+Initializes a new instance of the CameraOptics class.
+
+### equals(Object) {#equals}
+
 ```java
-public CameraOptics()
+public boolean equals(Object arg0)
 ```
 
-### getTechniqueCommon() {#getTechniqueCommon}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final CameraOpticsTechniqueCommon getTechniqueCommon()
+public final Class getClass()
 ```
 
-Gets or sets the technique common. Specifies optics information for the common profile that all COLLADA implementations must support.
+**Returns:** Class
 
-**Returns:** CameraOpticsTechniqueCommon
+### getExtra() {#getextra}
 
-### setTechniqueCommon(CameraOpticsTechniqueCommon value) {#setTechniqueCommon-com.aspose.cad.fileformats.collada.fileparser.elements.CameraOpticsTechniqueCommon}
-```java
-public final void setTechniqueCommon(CameraOpticsTechniqueCommon value)
-```
+Returns the extra.
 
-Gets or sets the technique common. Specifies optics information for the common profile that all COLLADA implementations must support.
-
-### getTechnique() {#getTechnique}
-```java
-public final Technique[] getTechnique()
-```
-
-Gets or sets the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute.
-
-**Returns:** Technique[]
-
-### setTechnique(Technique[] value) {#setTechnique-com.aspose.cad.fileformats.collada.fileparser.elements.Technique:A}
-```java
-public final void setTechnique(Technique[] value)
-```
-
-Gets or sets the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getTechnique() {#gettechnique}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute.
+
+```java
+public final Technique[] getTechnique()
+```
+
+**Returns:** the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute.
+
+### getTechniqueCommon() {#gettechniquecommon}
+
+Returns the technique common. Specifies optics information for the common profile that all COLLADA implementations must support.
+
+```java
+public final CameraOpticsTechniqueCommon getTechniqueCommon()
+```
+
+**Returns:** the technique common. Specifies optics information for the common profile that all COLLADA implementations must support.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. |
+
+### setTechnique(Technique[]) {#settechnique}
+
+Sets the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute.
+
+```java
+public final void setTechnique(Technique[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Technique[] | the technique. Each technique specifies optics information for a specific profile as designated by the technique’s profile attribute. |
+
+### setTechniqueCommon(CameraOpticsTechniqueCommon) {#settechniquecommon}
+
+Sets the technique common. Specifies optics information for the common profile that all COLLADA implementations must support.
+
+```java
+public final void setTechniqueCommon(CameraOpticsTechniqueCommon value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CameraOpticsTechniqueCommon | the technique common. Specifies optics information for the common profile that all COLLADA implementations must support. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

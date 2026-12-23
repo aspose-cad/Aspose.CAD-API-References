@@ -1,102 +1,222 @@
-﻿---
-title: "InstanceMaterialRendering"
-linktitle: "InstanceMaterialRendering"
-second_title: "Aspose.CAD for Java"
-description: "The instance material rendering."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/instancematerialrendering/
 ---
+title: "InstanceMaterialRendering Class"
+linktitle: "InstanceMaterialRendering"
+articleTitle: "InstanceMaterialRendering"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.InstanceMaterialRendering class. The instance material rendering. Instantiates a COLLADA material reso..."
+type: docs
+weight: 640
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/instancematerialrendering/"
+keywords: "InstanceMaterialRendering, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## InstanceMaterialRendering class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The instance material rendering.
+Instantiates a COLLADA material resource for a screen effect.
 
-The instance material rendering. Instantiates a COLLADA material resource for a screen effect.
+```java
+public class InstanceMaterialRendering extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [InstanceMaterialRendering()](#InstanceMaterialRendering) |  |
+| [InstanceMaterialRendering](#constructor)() | Initializes a new instance of the InstanceMaterialRendering class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTechniqueOverride()](#getTechniqueOverride) | Gets or sets the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects. |
-| [setTechniqueOverride(TechniqueOverride value)](#setTechniqueOverride-com.aspose.cad.fileformats.collada.fileparser.elements.TechniqueOverride) | Gets or sets the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects. |
-| [getBind()](#getBind) | Gets or sets the bind. Binds values to effect parameters upon instantiation. |
-| [setBind(Bind[] value)](#setBind-com.aspose.cad.fileformats.collada.fileparser.elements.Bind:A) | Gets or sets the bind. Binds values to effect parameters upon instantiation. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
-| [getUrl()](#getUrl) | Gets or sets the url. |
-| [setUrl(String value)](#setUrl-java.lang.String) | Gets or sets the url. |
+| [equals](#equals)(Object) |  |
+| [getBind](#getbind)() | Returns the bind. Binds values to effect parameters upon instantiation. |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getTechniqueOverride](#gettechniqueoverride)() | Returns the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects. |
+| [getUrl](#geturl)() | Returns the url. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setBind](#setbind)(Bind[]) | Sets the bind. Binds values to effect parameters upon instantiation. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setTechniqueOverride](#settechniqueoverride)(TechniqueOverride) | Sets the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects. |
+| [setUrl](#seturl)(String) | Sets the url. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### InstanceMaterialRendering() {#InstanceMaterialRendering}
+### InstanceMaterialRendering() {#constructor}
+
+Initializes a new instance of the InstanceMaterialRendering class.
+
+### equals(Object) {#equals}
+
 ```java
-public InstanceMaterialRendering()
+public boolean equals(Object arg0)
 ```
 
-### getTechniqueOverride() {#getTechniqueOverride}
-```java
-public final TechniqueOverride getTechniqueOverride()
-```
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-Gets or sets the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects.
+**Returns:** boolean
 
-**Returns:** TechniqueOverride
+### getBind() {#getbind}
 
-### setTechniqueOverride(TechniqueOverride value) {#setTechniqueOverride-com.aspose.cad.fileformats.collada.fileparser.elements.TechniqueOverride}
-```java
-public final void setTechniqueOverride(TechniqueOverride value)
-```
+Returns the bind. Binds values to effect parameters upon instantiation.
 
-Gets or sets the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects.
-
-### getBind() {#getBind}
 ```java
 public final Bind[] getBind()
 ```
 
-Gets or sets the bind. Binds values to effect parameters upon instantiation.
+**Returns:** the bind. Binds values to effect parameters upon instantiation.
 
-**Returns:** Bind[]
+### getClass() {#getclass}
 
-### setBind(Bind[] value) {#setBind-com.aspose.cad.fileformats.collada.fileparser.elements.Bind:A}
 ```java
-public final void setBind(Bind[] value)
+public final Class getClass()
 ```
 
-Gets or sets the bind. Binds values to effect parameters upon instantiation.
+**Returns:** Class
 
-### getExtra() {#getExtra}
+### getExtra() {#getextra}
+
+Returns the extra.
+
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getTechniqueOverride() {#gettechniqueoverride}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects.
+
 ```java
-public final void setExtra(Extra[] value)
+public final TechniqueOverride getTechniqueOverride()
 ```
 
-Gets or sets the extra.
+**Returns:** the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects.
 
-### getUrl() {#getUrl}
+### getUrl() {#geturl}
+
+Returns the url.
+
 ```java
 public final String getUrl()
 ```
 
-Gets or sets the url.
+**Returns:** the url.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setUrl(String value) {#setUrl-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBind(Bind[]) {#setbind}
+
+Sets the bind. Binds values to effect parameters upon instantiation.
+
+```java
+public final void setBind(Bind[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Bind[] | the bind. Binds values to effect parameters upon instantiation. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. |
+
+### setTechniqueOverride(TechniqueOverride) {#settechniqueoverride}
+
+Sets the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects.
+
+```java
+public final void setTechniqueOverride(TechniqueOverride value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TechniqueOverride | the technique override. Target specific techniques and passes inside a material rather than having to split the effects techniques and passes into multiple effects. |
+
+### setUrl(String) {#seturl}
+
+Sets the url.
+
 ```java
 public final void setUrl(String value)
 ```
 
-Gets or sets the url.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the url. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

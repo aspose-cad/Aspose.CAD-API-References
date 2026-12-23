@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dgn.dgntransform"
 linktitle: "com.aspose.cad.fileformats.dgn.dgntransform"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes and enums for handling DGN coordinate transformations, including quaternion operations, within Aspose.CAD for Java."
+articleTitle: "com.aspose.cad.fileformats.dgn.dgntransform"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dgn.dgntransform namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgntransform/
+url: "/java/com.aspose.cad.fileformats.dgn.dgntransform/"
+keywords: "com.aspose.cad.fileformats.dgn.dgntransform, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dgn.dgntransform package
+The **com.aspose.cad.fileformats.dgn.dgntransform** namespace provides classes.
 
-The com.aspose.cad.fileformats.dgn.dgntransform namespace groups the transformation utilities used when processing DGN files. It includes classes such as DgnQuaternion that enable rotation, scaling, and translation of geometric data.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [DgnQuaternion](./dgnquaternion/) | DgnQuaternion class |
 

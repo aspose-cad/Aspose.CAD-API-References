@@ -1,328 +1,447 @@
-﻿---
-title: "CadOsnapPointRef"
-linktitle: "CadOsnapPointRef"
-second_title: "Aspose.CAD for Java"
-description: "Cad hatch pattern class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.dimassoc/cadosnappointref/
 ---
+title: "CadOsnapPointRef Class"
+linktitle: "CadOsnapPointRef"
+articleTitle: "CadOsnapPointRef"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.dimassoc.CadOsnapPointRef class. Cad hatch pattern class"
+type: docs
+weight: 50
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.dimassoc/cadosnappointref/"
+keywords: "CadOsnapPointRef, com.aspose.cad.fileformats.cad.cadobjects.dimassoc, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadOsnapPointRef class
 
 Cad hatch pattern class
 
+```java
+public class CadOsnapPointRef
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadOsnapPointRef()](#CadOsnapPointRef) | Initializes a new instance of the CadOsnapPointRef class. |
+| [CadOsnapPointRef](#constructor)() | Initializes a new instance of the `CadOsnapPointRef` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getClassName()](#getClassName) | Gets the name of the class. |
-| [getObjectOsnapType()](#getObjectOsnapType) | Gets or sets the type of the object osnap. |
-| [setObjectOsnapType(short value)](#setObjectOsnapType-short) | Gets or sets the type of the object osnap. |
-| [getMainObjectIds()](#getMainObjectIds) | Gets or sets the main object ids. |
-| [setMainObjectIds(List<String> value)](#setMainObjectIds-java.util.List) | Gets or sets the main object ids. |
-| [getMainObjectSubentType()](#getMainObjectSubentType) | Gets or sets the type of the main object subent. |
-| [setMainObjectSubentType(short value)](#setMainObjectSubentType-short) | Gets or sets the type of the main object subent. |
-| [getMainObjectGsMarker()](#getMainObjectGsMarker) | Gets or sets the main object gs marker. |
-| [setMainObjectGsMarker(int value)](#setMainObjectGsMarker-int) | Gets or sets the main object gs marker. |
-| [getHandleXrefObject()](#getHandleXrefObject) | Gets or sets the handle xref object. |
-| [setHandleXrefObject(String value)](#setHandleXrefObject-java.lang.String) | Gets or sets the handle xref object. |
-| [getGeometryParameter()](#getGeometryParameter) | Gets or sets the geometry parameter. |
-| [setGeometryParameter(double value)](#setGeometryParameter-double) | Gets or sets the geometry parameter. |
-| [getOsnapPoint()](#getOsnapPoint) | Gets or sets the osnap point. |
-| [setOsnapPoint(Cad3DPoint value)](#setOsnapPoint-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the osnap point. |
-| [getIntersectionObjectIds()](#getIntersectionObjectIds) | Gets or sets the intersection object ids. |
-| [setIntersectionObjectIds(List<String> value)](#setIntersectionObjectIds-java.util.List) | Gets or sets the intersection object ids. |
-| [getIntersctionObjectSubentType()](#getIntersctionObjectSubentType) | Gets or sets the type of the intersction object subent. |
-| [setIntersctionObjectSubentType(short value)](#setIntersctionObjectSubentType-short) | Gets or sets the type of the intersction object subent. |
-| [getIntersctionObjectGsMarker()](#getIntersctionObjectGsMarker) | Gets or sets the intersction object gs marker. |
-| [setIntersctionObjectGsMarker(int value)](#setIntersctionObjectGsMarker-int) | Gets or sets the intersction object gs marker. |
-| [getHandleIntersectionXrefObject()](#getHandleIntersectionXrefObject) | Gets or sets the handle intersection xref object. |
-| [setHandleIntersectionXrefObject(String value)](#setHandleIntersectionXrefObject-java.lang.String) | Gets or sets the handle intersection xref object. |
-| [hasLastPointRef()](#hasLastPointRef) | Gets or sets the has last point reference. |
-| [setLastPointRef(short value)](#setLastPointRef-short) | Gets or sets the has last point reference. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getClassName](#getclassname)() | Returns the name of the class. |
+| [getGeometryParameter](#getgeometryparameter)() | Returns the geometry parameter. |
+| [getHandleIntersectionXrefObject](#gethandleintersectionxrefobject)() | Returns the handle intersection xref object. |
+| [getHandleXrefObject](#gethandlexrefobject)() | Returns the handle xref object. |
+| [getIntersctionObjectGsMarker](#getintersctionobjectgsmarker)() | Returns the intersction object gs marker. |
+| [getIntersctionObjectSubentType](#getintersctionobjectsubenttype)() | Returns the type of the intersction object subent. |
+| [getIntersectionObjectIds](#getintersectionobjectids)() | Returns the intersection object ids. |
+| [getIntersectionObjectIdsCount](#getintersectionobjectidscount)() | Returns the intersection object ids count. |
+| [getMainObjectGsMarker](#getmainobjectgsmarker)() | Returns the main object gs marker. |
+| [getMainObjectIds](#getmainobjectids)() | Returns the main object ids. |
+| [getMainObjectIdsCount](#getmainobjectidscount)() | Returns the main object ids count. |
+| [getMainObjectSubentType](#getmainobjectsubenttype)() | Returns the type of the main object subent. |
+| [getOsnapPoint](#getosnappoint)() | Returns the osnap point. |
+| [hasLastPointRef](#haslastpointref)() | Specifies the has last point reference. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setGeometryParameter](#setgeometryparameter)(double) | Sets the geometry parameter. |
+| [setHandleIntersectionXrefObject](#sethandleintersectionxrefobject)(String) | Sets the handle intersection xref object. |
+| [setHandleXrefObject](#sethandlexrefobject)(String) | Sets the handle xref object. |
+| [setIntersctionObjectGsMarker](#setintersctionobjectgsmarker)(int) | Sets the intersction object gs marker. |
+| [setIntersctionObjectSubentType](#setintersctionobjectsubenttype)(short) | Sets the type of the intersction object subent. |
+| [setIntersectionObjectIds](#setintersectionobjectids)(List&lt;String&gt;) | Sets the intersection object ids. |
+| [setIntersectionObjectIdsCount](#setintersectionobjectidscount)(short) | Sets the intersection object ids count. |
+| [setLastPointRef](#setlastpointref)(short) | Sets the has last point reference. |
+| [setMainObjectGsMarker](#setmainobjectgsmarker)(int) | Sets the main object gs marker. |
+| [setMainObjectIds](#setmainobjectids)(List&lt;String&gt;) | Sets the main object ids. |
+| [setMainObjectIdsCount](#setmainobjectidscount)(short) | Sets the main object ids count. |
+| [setMainObjectSubentType](#setmainobjectsubenttype)(short) | Sets the type of the main object subent. |
+| [setOsnapPoint](#setosnappoint)(Cad3DPoint) | Sets the osnap point. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadOsnapPointRef() {#CadOsnapPointRef}
+### CadOsnapPointRef() {#constructor}
+
+Initializes a new instance of the [`CadOsnapPointRef`](../cadosnappointref/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadOsnapPointRef()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadOsnapPointRef class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getClassName() {#getClassName}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getClassName() {#getclassname}
+
+Returns the name of the class.
+
 ```java
 public final String getClassName()
 ```
 
-Gets the name of the class.
+**Returns:** The name of the class.
 
-**Returns:** String - The name of the class.
+### getGeometryParameter() {#getgeometryparameter}
 
-### getObjectOsnapType() {#getObjectOsnapType}
-```java
-public final short getObjectOsnapType()
-```
+Returns the geometry parameter.
 
-Gets or sets the type of the object osnap.
-
-**Returns:** short - The type of the object osnap.
-
-### setObjectOsnapType(short value) {#setObjectOsnapType-short}
-```java
-public final void setObjectOsnapType(short value)
-```
-
-Gets or sets the type of the object osnap.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The type of the object osnap. |
-
-### getMainObjectIds() {#getMainObjectIds}
-```java
-public final List<String> getMainObjectIds()
-```
-
-Gets or sets the main object ids.
-
-**Returns:** List<String> - The main object ids.
-
-### setMainObjectIds(List<String> value) {#setMainObjectIds-java.util.List}
-```java
-public final void setMainObjectIds(List<String> value)
-```
-
-Gets or sets the main object ids.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<String> | The main object ids. |
-
-### getMainObjectSubentType() {#getMainObjectSubentType}
-```java
-public final short getMainObjectSubentType()
-```
-
-Gets or sets the type of the main object subent.
-
-**Returns:** short - The type of the main object subent.
-
-### setMainObjectSubentType(short value) {#setMainObjectSubentType-short}
-```java
-public final void setMainObjectSubentType(short value)
-```
-
-Gets or sets the type of the main object subent.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The type of the main object subent. |
-
-### getMainObjectGsMarker() {#getMainObjectGsMarker}
-```java
-public final int getMainObjectGsMarker()
-```
-
-Gets or sets the main object gs marker.
-
-**Returns:** int - The main object gs marker.
-
-### setMainObjectGsMarker(int value) {#setMainObjectGsMarker-int}
-```java
-public final void setMainObjectGsMarker(int value)
-```
-
-Gets or sets the main object gs marker.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The main object gs marker. |
-
-### getHandleXrefObject() {#getHandleXrefObject}
-```java
-public final String getHandleXrefObject()
-```
-
-Gets or sets the handle xref object.
-
-**Returns:** String - The handle xref object.
-
-### setHandleXrefObject(String value) {#setHandleXrefObject-java.lang.String}
-```java
-public final void setHandleXrefObject(String value)
-```
-
-Gets or sets the handle xref object.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The handle xref object. |
-
-### getGeometryParameter() {#getGeometryParameter}
 ```java
 public final double getGeometryParameter()
 ```
 
-Gets or sets the geometry parameter.
+**Returns:** The geometry parameter.
 
-**Returns:** double - The geometry parameter.
+### getHandleIntersectionXrefObject() {#gethandleintersectionxrefobject}
 
-### setGeometryParameter(double value) {#setGeometryParameter-double}
+Returns the handle intersection xref object.
+
+```java
+public final String getHandleIntersectionXrefObject()
+```
+
+**Returns:** The handle intersection xref object.
+
+### getHandleXrefObject() {#gethandlexrefobject}
+
+Returns the handle xref object.
+
+```java
+public final String getHandleXrefObject()
+```
+
+**Returns:** The handle xref object.
+
+### getIntersctionObjectGsMarker() {#getintersctionobjectgsmarker}
+
+Returns the intersction object gs marker.
+
+```java
+public final int getIntersctionObjectGsMarker()
+```
+
+**Returns:** The intersction object gs marker.
+
+### getIntersctionObjectSubentType() {#getintersctionobjectsubenttype}
+
+Returns the type of the intersction object subent.
+
+```java
+public final short getIntersctionObjectSubentType()
+```
+
+**Returns:** The type of the intersction object subent.
+
+### getIntersectionObjectIds() {#getintersectionobjectids}
+
+Returns the intersection object ids.
+
+```java
+public final List<String> getIntersectionObjectIds()
+```
+
+**Returns:** The intersection object ids.
+
+### getIntersectionObjectIdsCount() {#getintersectionobjectidscount}
+
+Returns the intersection object ids count.
+
+```java
+public final short getIntersectionObjectIdsCount()
+```
+
+**Returns:** The intersection object ids count.
+
+### getMainObjectGsMarker() {#getmainobjectgsmarker}
+
+Returns the main object gs marker.
+
+```java
+public final int getMainObjectGsMarker()
+```
+
+**Returns:** The main object gs marker.
+
+### getMainObjectIds() {#getmainobjectids}
+
+Returns the main object ids.
+
+```java
+public final List<String> getMainObjectIds()
+```
+
+**Returns:** The main object ids.
+
+### getMainObjectIdsCount() {#getmainobjectidscount}
+
+Returns the main object ids count.
+
+```java
+public final short getMainObjectIdsCount()
+```
+
+**Returns:** The main object ids count.
+
+### getMainObjectSubentType() {#getmainobjectsubenttype}
+
+Returns the type of the main object subent.
+
+```java
+public final short getMainObjectSubentType()
+```
+
+**Returns:** The type of the main object subent.
+
+### getOsnapPoint() {#getosnappoint}
+
+Returns the osnap point.
+
+```java
+public final Cad3DPoint getOsnapPoint()
+```
+
+**Returns:** The osnap point.
+
+### hasLastPointRef() {#haslastpointref}
+
+Specifies the has last point reference.
+
+```java
+public final short hasLastPointRef()
+```
+
+**Returns:** The has last point reference.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setGeometryParameter(double) {#setgeometryparameter}
+
+Sets the geometry parameter.
+
 ```java
 public final void setGeometryParameter(double value)
 ```
-
-Gets or sets the geometry parameter.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double | The geometry parameter. |
 
-### getOsnapPoint() {#getOsnapPoint}
-```java
-public final Cad3DPoint getOsnapPoint()
-```
+### setHandleIntersectionXrefObject(String) {#sethandleintersectionxrefobject}
 
-Gets or sets the osnap point.
+Sets the handle intersection xref object.
 
-**Returns:** Cad3DPoint - The osnap point.
-
-### setOsnapPoint(Cad3DPoint value) {#setOsnapPoint-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setOsnapPoint(Cad3DPoint value)
-```
-
-Gets or sets the osnap point.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Cad3DPoint | The osnap point. |
-
-### getIntersectionObjectIds() {#getIntersectionObjectIds}
-```java
-public final List<String> getIntersectionObjectIds()
-```
-
-Gets or sets the intersection object ids.
-
-**Returns:** List<String> - The intersection object ids.
-
-### setIntersectionObjectIds(List<String> value) {#setIntersectionObjectIds-java.util.List}
-```java
-public final void setIntersectionObjectIds(List<String> value)
-```
-
-Gets or sets the intersection object ids.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<String> | The intersection object ids. |
-
-### getIntersctionObjectSubentType() {#getIntersctionObjectSubentType}
-```java
-public final short getIntersctionObjectSubentType()
-```
-
-Gets or sets the type of the intersction object subent.
-
-**Returns:** short - The type of the intersction object subent.
-
-### setIntersctionObjectSubentType(short value) {#setIntersctionObjectSubentType-short}
-```java
-public final void setIntersctionObjectSubentType(short value)
-```
-
-Gets or sets the type of the intersction object subent.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The type of the intersction object subent. |
-
-### getIntersctionObjectGsMarker() {#getIntersctionObjectGsMarker}
-```java
-public final int getIntersctionObjectGsMarker()
-```
-
-Gets or sets the intersction object gs marker.
-
-**Returns:** int - The intersction object gs marker.
-
-### setIntersctionObjectGsMarker(int value) {#setIntersctionObjectGsMarker-int}
-```java
-public final void setIntersctionObjectGsMarker(int value)
-```
-
-Gets or sets the intersction object gs marker.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The intersction object gs marker. |
-
-### getHandleIntersectionXrefObject() {#getHandleIntersectionXrefObject}
-```java
-public final String getHandleIntersectionXrefObject()
-```
-
-Gets or sets the handle intersection xref object.
-
-**Returns:** String - The handle intersection xref object.
-
-### setHandleIntersectionXrefObject(String value) {#setHandleIntersectionXrefObject-java.lang.String}
 ```java
 public final void setHandleIntersectionXrefObject(String value)
 ```
-
-Gets or sets the handle intersection xref object.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The handle intersection xref object. |
 
-### hasLastPointRef() {#hasLastPointRef}
+### setHandleXrefObject(String) {#sethandlexrefobject}
+
+Sets the handle xref object.
+
 ```java
-public final short hasLastPointRef()
+public final void setHandleXrefObject(String value)
 ```
 
-Gets or sets the has last point reference.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The handle xref object. |
 
-**Returns:** short - The has last point reference.
+### setIntersctionObjectGsMarker(int) {#setintersctionobjectgsmarker}
 
-### setLastPointRef(short value) {#setLastPointRef-short}
+Sets the intersction object gs marker.
+
+```java
+public final void setIntersctionObjectGsMarker(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The intersction object gs marker. |
+
+### setIntersctionObjectSubentType(short) {#setintersctionobjectsubenttype}
+
+Sets the type of the intersction object subent.
+
+```java
+public final void setIntersctionObjectSubentType(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The type of the intersction object subent. |
+
+### setIntersectionObjectIds(List&lt;String&gt;) {#setintersectionobjectids}
+
+Sets the intersection object ids.
+
+```java
+public final void setIntersectionObjectIds(List<String> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<String> | The intersection object ids. |
+
+### setIntersectionObjectIdsCount(short) {#setintersectionobjectidscount}
+
+Sets the intersection object ids count.
+
+```java
+public final void setIntersectionObjectIdsCount(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The intersection object ids count. |
+
+### setLastPointRef(short) {#setlastpointref}
+
+Sets the has last point reference.
+
 ```java
 public final void setLastPointRef(short value)
 ```
 
-Gets or sets the has last point reference.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The has last point reference. |
+
+### setMainObjectGsMarker(int) {#setmainobjectgsmarker}
+
+Sets the main object gs marker.
+
+```java
+public final void setMainObjectGsMarker(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The main object gs marker. |
+
+### setMainObjectIds(List&lt;String&gt;) {#setmainobjectids}
+
+Sets the main object ids.
+
+```java
+public final void setMainObjectIds(List<String> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<String> | The main object ids. |
+
+### setMainObjectIdsCount(short) {#setmainobjectidscount}
+
+Sets the main object ids count.
+
+```java
+public final void setMainObjectIdsCount(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The main object ids count. |
+
+### setMainObjectSubentType(short) {#setmainobjectsubenttype}
+
+Sets the type of the main object subent.
+
+```java
+public final void setMainObjectSubentType(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The type of the main object subent. |
+
+### setOsnapPoint(Cad3DPoint) {#setosnappoint}
+
+Sets the osnap point.
+
+```java
+public final void setOsnapPoint(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The osnap point. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.dimassoc](../../com.aspose.cad.fileformats.cad.cadobjects.dimassoc/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,109 +1,128 @@
-﻿---
-title: "CadPolylineFlag"
-linktitle: "CadPolylineFlag"
-second_title: "Aspose.CAD for Java"
-description: "The Cad POLYLINE flags."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadpolylineflag/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadPolylineFlag Class"
+linktitle: "CadPolylineFlag"
+articleTitle: "CadPolylineFlag"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadPolylineFlag class. The Cad POLYLINE flags."
+type: docs
+weight: 470
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadpolylineflag/"
+keywords: "CadPolylineFlag, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadPolylineFlag class
 
 The Cad POLYLINE flags.
 
-## Enum Values
+```java
+public final class CadPolylineFlag extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [NONE](#NONE) | The none flags. |
-| [CLOSED_POLY](#CLOSED_POLY) | The close d_ poly. |
-| [CURVE_FIT](#CURVE_FIT) | The curv e_ fit. |
-| [SPLINE_FIT](#SPLINE_FIT) | The splin e_ fit. |
-| [POLY_3D](#POLY_3D) | The pol y_3 d. |
-| [POLYMESH_3D](#POLYMESH_3D) | The polymes h_3 d. |
-| [CLOSED_POLY_MESH](#CLOSED_POLY_MESH) | The close d_ pol y_ mesh. |
-| [POLYFACE_MESH](#POLYFACE_MESH) | The polyfac e_ mesh. |
-| [GENERATED_PATTERN](#GENERATED_PATTERN) | The generate d_ pattern. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### NONE {#NONE}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static CLOSED_POLY | The close d_ poly. |
+| static CLOSED_POLY_MESH | The close d_ pol y_ mesh. |
+| static CURVE_FIT | The curv e_ fit. |
+| static GENERATED_PATTERN | The generate d_ pattern. |
+| static NONE | The none flags. |
+| static POLYFACE_MESH | The polyfac e_ mesh. |
+| static POLYMESH_3D | The polymes h_3 d. |
+| static POLY_3D | The pol y_3 d. |
+| static SPLINE_FIT | The splin e_ fit. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final short NONE
+public boolean equals(Object arg0)
 ```
 
-The none flags.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### CLOSED_POLY {#CLOSED_POLY}
+### getClass() {#getclass}
+
 ```java
-public static final short CLOSED_POLY
+public final Class getClass()
 ```
 
-The close d_ poly.
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### CURVE_FIT {#CURVE_FIT}
 ```java
-public static final short CURVE_FIT
+public int hashCode()
 ```
 
-The curv e_ fit.
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### SPLINE_FIT {#SPLINE_FIT}
 ```java
-public static final short SPLINE_FIT
+public final void notify()
 ```
 
-The splin e_ fit.
+### notifyAll() {#notifyall}
 
-**Returns:** short
-
-### POLY_3D {#POLY_3D}
 ```java
-public static final short POLY_3D
+public final void notifyAll()
 ```
 
-The pol y_3 d.
+### toString() {#tostring}
 
-**Returns:** short
-
-### POLYMESH_3D {#POLYMESH_3D}
 ```java
-public static final short POLYMESH_3D
+public String toString()
 ```
 
-The polymes h_3 d.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** short
+### wait() {#wait}
 
-### CLOSED_POLY_MESH {#CLOSED_POLY_MESH}
 ```java
-public static final short CLOSED_POLY_MESH
+public final void wait()
 ```
 
-The close d_ pol y_ mesh.
+### wait(long) {#wait_1}
 
-**Returns:** short
-
-### POLYFACE_MESH {#POLYFACE_MESH}
 ```java
-public static final short POLYFACE_MESH
+public final void wait(long arg0)
 ```
 
-The polyfac e_ mesh.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** short
+### wait(long, int) {#wait_2}
 
-### GENERATED_PATTERN {#GENERATED_PATTERN}
 ```java
-public static final short GENERATED_PATTERN
+public final void wait(long arg0, int arg1)
 ```
 
-The generate d_ pattern.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** short
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

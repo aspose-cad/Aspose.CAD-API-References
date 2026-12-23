@@ -1,32 +1,30 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dwf.whip.objects.service"
 linktitle: "com.aspose.cad.fileformats.dwf.whip.objects.service"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes and enums for handling DWF WHIP line and font styling within Aspose.CAD for Java."
+articleTitle: "com.aspose.cad.fileformats.dwf.whip.objects.service"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dwf.whip.objects.service namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects.service/
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects.service/"
+keywords: "com.aspose.cad.fileformats.dwf.whip.objects.service, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dwf.whip.objects.service package
+The **com.aspose.cad.fileformats.dwf.whip.objects.service** namespace provides classes.
 
-The com.aspose.cad.fileformats.dwf.whip.objects.service namespace defines the core types used to represent WHIP-specific drawing attributes in DWF files. It includes font descriptors, line cap and join styles, line weights, and corresponding identifier enums for precise control over rendering.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
+| [DwfWhipCapStyleID](./dwfwhipcapstyleid/) | Represents An enumeration of cap styles used by WT_Line_End_Cap, WT_Line_Start_Cap, WT_Dash_End_Cap, and WT_Dash_Start_Cap. |
 | [DwfWhipFont](./dwfwhipfont/) | Represents Font |
+| [DwfWhipJoinstyleID](./dwfwhipjoinstyleid/) | Represents join style IDs |
 | [DwfWhipLineCapStyle](./dwfwhiplinecapstyle/) | Represents line cap style |
 | [DwfWhipLineJoinStyle](./dwfwhiplinejoinstyle/) | Represents Line join style |
 | [DwfWhipLineStyle](./dwfwhiplinestyle/) | Represents line style |
 | [DwfWhipLineWeight](./dwfwhiplineweight/) | Represents weight of line |
-
-## Enums
-
-| Name | Description |
-| --- | --- |
-| [DwfWhipCapStyleID](./dwfwhipcapstyleid/) | Represents An enumeration of cap styles used by WT_Line_End_Cap, WT_Line_Start_Cap, WT_Dash_End_C... |
-| [DwfWhipJoinstyleID](./dwfwhipjoinstyleid/) | Represents join style IDs |
 

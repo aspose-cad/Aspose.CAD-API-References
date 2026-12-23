@@ -1,40 +1,139 @@
-﻿---
-title: "DgnKnotWeightElement"
-linktitle: "DgnKnotWeightElement"
-second_title: "Aspose.CAD for Java"
-description: "Knot weight element"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgnknotweightelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnElement
+title: "DgnKnotWeightElement Class"
+linktitle: "DgnKnotWeightElement"
+articleTitle: "DgnKnotWeightElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnKnotWeightElement class. Knot weight element"
+type: docs
+weight: 170
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgnknotweightelement/"
+keywords: "DgnKnotWeightElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnKnotWeightElement class
 
 Knot weight element
 
+```java
+public abstract class DgnKnotWeightElement extends DgnElementBase
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DgnKnotWeightElement()](#DgnKnotWeightElement) |  |
+| [DgnKnotWeightElement](#constructor)() | Initializes a new instance of the DgnKnotWeightElement class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getWeights()](#getWeights) | Gets or sets weights of knot |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getId](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getWeights](#getweights)() | Returns weights of knot |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DgnKnotWeightElement() {#DgnKnotWeightElement}
+### DgnKnotWeightElement() {#constructor}
+
+Initializes a new instance of the DgnKnotWeightElement class.
+
+### equals(Object) {#equals}
+
 ```java
-public DgnKnotWeightElement()
+public boolean equals(Object arg0)
 ```
 
-### getWeights() {#getWeights}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getWeights() {#getweights}
+
+Returns weights of knot
+
 ```java
 public float[] getWeights()
 ```
 
-Gets or sets weights of knot
+**Returns:** weights of knot.
 
-**Returns:** float[]
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnElementBase](../dgnelementbase/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

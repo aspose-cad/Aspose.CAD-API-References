@@ -1,174 +1,318 @@
-﻿---
-title: "Effect"
-linktitle: "Effect"
-second_title: "Aspose.CAD for Java"
-description: "The effect."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/effect/
 ---
+title: "Effect Class"
+linktitle: "Effect"
+articleTitle: "Effect"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Effect class. The effect. A self contained description of a SHADER effect."
+type: docs
+weight: 280
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/effect/"
+keywords: "Effect, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Effect class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The effect.
+A self contained description of a SHADER effect.
 
-The effect. A self contained description of a SHADER effect.
+```java
+public class Effect extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Effect()](#Effect) |  |
+| [Effect](#constructor)() | Initializes a new instance of the Effect class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAsset()](#getAsset) | Gets or sets the asset. The effect element may contain an asset element. |
-| [setAsset(Asset value)](#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset) | Gets or sets the asset. The effect element may contain an asset element. |
-| [getAnnotate()](#getAnnotate) | Gets or sets the annotate. The annotate element allows you to specify an annotation on this effect. |
-| [setAnnotate(String[] value)](#setAnnotate-java.lang.String:A) | Gets or sets the annotate. The annotate element allows you to specify an annotation on this effect. |
-| [getNewParameter()](#getNewParameter) | Gets or sets the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles. |
-| [setNewParameter(String[] value)](#setNewParameter-java.lang.String:A) | Gets or sets the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles. |
-| [getProfileCommon()](#getProfileCommon) | Gets or sets the profile common. |
-| [setProfileCommon(ProfileCommon[] value)](#setProfileCommon-com.aspose.cad.fileformats.collada.fileparser.elements.ProfileCommon:A) | Gets or sets the profile common. |
-| [getProfileBridge()](#getProfileBridge) | Gets or sets the profile bridge. |
-| [setProfileBridge(ProfileBridge[] value)](#setProfileBridge-com.aspose.cad.fileformats.collada.fileparser.elements.ProfileBridge:A) | Gets or sets the profile bridge. |
-| [getExtra()](#getExtra) | Gets or sets the extra. The extra element may appear any number of times. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. The extra element may appear any number of times. |
-| [getId()](#getId) | Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
-| [setId(String value)](#setId-java.lang.String) | Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
-| [getName()](#getName) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
+| [equals](#equals)(Object) |  |
+| [getAnnotate](#getannotate)() | Returns the annotate. The annotate element allows you to specify an annotation on this effect. |
+| [getAsset](#getasset)() | Returns the asset. The effect element may contain an asset element. |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. The extra element may appear any number of times. |
+| [getId](#getid)() | Returns the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+| [getName](#getname)() | Returns the name. The name attribute is the text string name of this element. Optional attribute. |
+| [getNewParameter](#getnewparameter)() | Returns the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles. |
+| [getProfileBridge](#getprofilebridge)() | Returns the profile bridge. |
+| [getProfileCommon](#getprofilecommon)() | Returns the profile common. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAnnotate](#setannotate)(String[]) | Sets the annotate. The annotate element allows you to specify an annotation on this effect. |
+| [setAsset](#setasset)(Asset) | Sets the asset. The effect element may contain an asset element. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. The extra element may appear any number of times. |
+| [setId](#setid)(String) | Sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+| [setName](#setname)(String) | Sets the name. The name attribute is the text string name of this element. Optional attribute. |
+| [setNewParameter](#setnewparameter)(String[]) | Sets the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles. |
+| [setProfileBridge](#setprofilebridge)(ProfileBridge[]) | Sets the profile bridge. |
+| [setProfileCommon](#setprofilecommon)(ProfileCommon[]) | Sets the profile common. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Effect() {#Effect}
+### Effect() {#constructor}
+
+Initializes a new instance of the Effect class.
+
+### equals(Object) {#equals}
+
 ```java
-public Effect()
+public boolean equals(Object arg0)
 ```
 
-### getAsset() {#getAsset}
-```java
-public final Asset getAsset()
-```
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-Gets or sets the asset. The effect element may contain an asset element.
+**Returns:** boolean
 
-**Returns:** Asset
+### getAnnotate() {#getannotate}
 
-### setAsset(Asset value) {#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset}
-```java
-public final void setAsset(Asset value)
-```
+Returns the annotate. The annotate element allows you to specify an annotation on this effect.
 
-Gets or sets the asset. The effect element may contain an asset element.
-
-### getAnnotate() {#getAnnotate}
 ```java
 public final String[] getAnnotate()
 ```
 
-Gets or sets the annotate. The annotate element allows you to specify an annotation on this effect.
+**Returns:** the annotate. The annotate element allows you to specify an annotation on this effect.
 
-**Returns:** String[]
+### getAsset() {#getasset}
 
-### setAnnotate(String[] value) {#setAnnotate-java.lang.String:A}
+Returns the asset. The effect element may contain an asset element.
+
 ```java
-public final void setAnnotate(String[] value)
+public final Asset getAsset()
 ```
 
-Gets or sets the annotate. The annotate element allows you to specify an annotation on this effect.
+**Returns:** the asset. The effect element may contain an asset element.
 
-### getNewParameter() {#getNewParameter}
+### getClass() {#getclass}
+
 ```java
-public final String[] getNewParameter()
+public final Class getClass()
 ```
 
-Gets or sets the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles.
+**Returns:** Class
 
-**Returns:** String[]
+### getExtra() {#getextra}
 
-### setNewParameter(String[] value) {#setNewParameter-java.lang.String:A}
-```java
-public final void setNewParameter(String[] value)
-```
+Returns the extra. The extra element may appear any number of times.
 
-Gets or sets the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles.
-
-### getProfileCommon() {#getProfileCommon}
-```java
-public final ProfileCommon[] getProfileCommon()
-```
-
-Gets or sets the profile common.
-
-**Returns:** ProfileCommon[]
-
-### setProfileCommon(ProfileCommon[] value) {#setProfileCommon-com.aspose.cad.fileformats.collada.fileparser.elements.ProfileCommon:A}
-```java
-public final void setProfileCommon(ProfileCommon[] value)
-```
-
-Gets or sets the profile common.
-
-### getProfileBridge() {#getProfileBridge}
-```java
-public final ProfileBridge[] getProfileBridge()
-```
-
-Gets or sets the profile bridge.
-
-**Returns:** ProfileBridge[]
-
-### setProfileBridge(ProfileBridge[] value) {#setProfileBridge-com.aspose.cad.fileformats.collada.fileparser.elements.ProfileBridge:A}
-```java
-public final void setProfileBridge(ProfileBridge[] value)
-```
-
-Gets or sets the profile bridge.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra. The extra element may appear any number of times.
+**Returns:** the extra. The extra element may appear any number of times.
 
-**Returns:** Extra[]
+### getId() {#getid}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
+Returns the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
 
-Gets or sets the extra. The extra element may appear any number of times.
-
-### getId() {#getId}
 ```java
 public final String getId()
 ```
 
-Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
+**Returns:** the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
 
-**Returns:** String
+### getName() {#getname}
 
-### setId(String value) {#setId-java.lang.String}
-```java
-public final void setId(String value)
-```
+Returns the name. The name attribute is the text string name of this element. Optional attribute.
 
-Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
-
-### getName() {#getName}
 ```java
 public final String getName()
 ```
 
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
+**Returns:** the name. The name attribute is the text string name of this element. Optional attribute.
 
-**Returns:** String
+### getNewParameter() {#getnewparameter}
 
-### setName(String value) {#setName-java.lang.String}
+Returns the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles.
+
+```java
+public final String[] getNewParameter()
+```
+
+**Returns:** the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles.
+
+### getProfileBridge() {#getprofilebridge}
+
+Returns the profile bridge.
+
+```java
+public final ProfileBridge[] getProfileBridge()
+```
+
+**Returns:** the profile bridge.
+
+### getProfileCommon() {#getprofilecommon}
+
+Returns the profile common.
+
+```java
+public final ProfileCommon[] getProfileCommon()
+```
+
+**Returns:** the profile common.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAnnotate(String[]) {#setannotate}
+
+Sets the annotate. The annotate element allows you to specify an annotation on this effect.
+
+```java
+public final void setAnnotate(String[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String[] | the annotate. The annotate element allows you to specify an annotation on this effect. |
+
+### setAsset(Asset) {#setasset}
+
+Sets the asset. The effect element may contain an asset element.
+
+```java
+public final void setAsset(Asset value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Asset | the asset. The effect element may contain an asset element. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra. The extra element may appear any number of times.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. The extra element may appear any number of times. |
+
+### setId(String) {#setid}
+
+Sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
+
+```java
+public final void setId(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+
+### setName(String) {#setname}
+
+Sets the name. The name attribute is the text string name of this element. Optional attribute.
+
 ```java
 public final void setName(String value)
 ```
 
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the name. The name attribute is the text string name of this element. Optional attribute. |
+
+### setNewParameter(String[]) {#setnewparameter}
+
+Sets the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles.
+
+```java
+public final void setNewParameter(String[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String[] | the new parameter. The new parameter element allows you to create new effect parameters which can be shared by multiple profiles. |
+
+### setProfileBridge(ProfileBridge[]) {#setprofilebridge}
+
+Sets the profile bridge.
+
+```java
+public final void setProfileBridge(ProfileBridge[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ProfileBridge[] | the profile bridge. |
+
+### setProfileCommon(ProfileCommon[]) {#setprofilecommon}
+
+Sets the profile common.
+
+```java
+public final void setProfileCommon(ProfileCommon[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ProfileCommon[] | the profile common. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

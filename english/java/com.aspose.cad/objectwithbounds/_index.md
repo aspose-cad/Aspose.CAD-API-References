@@ -1,68 +1,163 @@
-﻿---
-title: "ObjectWithBounds"
-linktitle: "ObjectWithBounds"
-second_title: "Aspose.CAD for Java"
-description: "The object having bounds."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/objectwithbounds/
 ---
+title: "ObjectWithBounds Class"
+linktitle: "ObjectWithBounds"
+articleTitle: "ObjectWithBounds"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.ObjectWithBounds class. The object having bounds."
+type: docs
+weight: 700
+url: "/java/com.aspose.cad/objectwithbounds/"
+keywords: "ObjectWithBounds, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ObjectWithBounds class
 
 The object having bounds.
 
+```java
+public abstract class ObjectWithBounds
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ObjectWithBounds()](#ObjectWithBounds) |  |
+| [ObjectWithBounds](#constructor)() | Initializes a new instance of the ObjectWithBounds class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getBounds()](#getBounds) | Gets the object's bounds. |
-| [getBounds(Matrix matrix)](#getBounds-com.aspose.cad.Matrix) | Gets the object's bounds. |
-| [transform(Matrix transform)](#transform-com.aspose.cad.Matrix) | Applies the specified transformation to the shape. |
+| [equals](#equals)(Object) |  |
+| abstract [getBounds](#getbounds)() | Returns the object's bounds. |
+| abstract [getBounds](#getbounds_1)(Matrix) | Returns the object's bounds. |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| abstract [transform](#transform)(Matrix) | Applies the specified transformation to the shape. |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ObjectWithBounds() {#ObjectWithBounds}
+### ObjectWithBounds() {#constructor}
+
+Initializes a new instance of the ObjectWithBounds class.
+
+### equals(Object) {#equals}
+
 ```java
-public ObjectWithBounds()
+public boolean equals(Object arg0)
 ```
 
-### getBounds() {#getBounds}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getBounds() {#getbounds}
+
+Returns the object's bounds.
+
 ```java
-public abstract com.aspose.cad.RectangleF getBounds()
+public abstract RectangleF getBounds()
 ```
 
-Gets the object's bounds.
+**Returns:** The object's bounds.
 
-**Returns:** com.aspose.cad.RectangleF - The object's bounds.
+### getBounds(Matrix) {#getbounds_1}
 
-### getBounds(Matrix matrix) {#getBounds-com.aspose.cad.Matrix}
+Returns the object's bounds.
+
 ```java
-public abstract com.aspose.cad.RectangleF getBounds(Matrix matrix)
+public abstract RectangleF getBounds(Matrix matrix)
 ```
-
-Gets the object's bounds.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | matrix | Matrix | The matrix to apply before bounds will be calculated. |
 
-**Returns:** com.aspose.cad.RectangleF - The estimated object's bounds.
+**Returns:** The estimated object's bounds.
 
-### transform(Matrix transform) {#transform-com.aspose.cad.Matrix}
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### transform(Matrix) {#transform}
+
+Applies the specified transformation to the shape.
+
 ```java
 public abstract void transform(Matrix transform)
 ```
 
-Applies the specified transformation to the shape.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | transform | Matrix | The transformation to apply. |
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

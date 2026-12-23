@@ -1,78 +1,172 @@
-﻿---
-title: "PenOptions"
-linktitle: "PenOptions"
-second_title: "Aspose.CAD for Java"
-description: "Drawing pen options"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/penoptions/
 ---
+title: "PenOptions Class"
+linktitle: "PenOptions"
+articleTitle: "PenOptions"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.PenOptions class. Drawing pen options"
+type: docs
+weight: 400
+url: "/java/com.aspose.cad.imageoptions/penoptions/"
+keywords: "PenOptions, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## PenOptions class
 
 Drawing pen options
 
+```java
+public class PenOptions
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [PenOptions()](#PenOptions) | Initializes a new instance of the PenOptions class. |
+| [PenOptions](#constructor)() | Initializes a new instance of the `PenOptions` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getStartCap()](#getStartCap) | Gets or sets the start cap. |
-| [setStartCap(int value)](#setStartCap-int) | Gets or sets the start cap. |
-| [getEndCap()](#getEndCap) | Gets or sets the end cap. |
-| [setEndCap(int value)](#setEndCap-int) | Gets or sets the end cap. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getEndCap](#getendcap)() | Returns the end cap. |
+| [getStartCap](#getstartcap)() | Returns the start cap. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setEndCap](#setendcap)(int) | Sets the end cap. |
+| [setStartCap](#setstartcap)(int) | Sets the start cap. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### PenOptions() {#PenOptions}
+### PenOptions() {#constructor}
+
+Initializes a new instance of the `PenOptions` class.
+
+### equals(Object) {#equals}
+
 ```java
-public PenOptions()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the PenOptions class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getStartCap() {#getStartCap}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getEndCap() {#getendcap}
+
+Returns the end cap.
+
+```java
+public int getEndCap()
+```
+
+**Returns:** The end cap.
+
+### getStartCap() {#getstartcap}
+
+Returns the start cap.
+
 ```java
 public int getStartCap()
 ```
 
-Gets or sets the start cap.
+**Returns:** The start cap.
 
-**Returns:** int - The start cap.
+### hashCode() {#hashcode}
 
-### setStartCap(int value) {#setStartCap-int}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setEndCap(int) {#setendcap}
+
+Sets the end cap.
+
+```java
+public void setEndCap(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The end cap. |
+
+### setStartCap(int) {#setstartcap}
+
+Sets the start cap.
+
 ```java
 public void setStartCap(int value)
 ```
-
-Gets or sets the start cap.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The start cap. |
 
-### getEndCap() {#getEndCap}
+### toString() {#tostring}
+
 ```java
-public int getEndCap()
+public String toString()
 ```
 
-Gets or sets the end cap.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int - The end cap.
+### wait() {#wait}
 
-### setEndCap(int value) {#setEndCap-int}
 ```java
-public void setEndCap(int value)
+public final void wait()
 ```
 
-Gets or sets the end cap.
+### wait(long) {#wait_1}
 
-**Parameters:**
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The end cap. |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,89 +1,162 @@
-﻿---
-title: "CadLayoutUcsOrthographicType"
-linktitle: "CadLayoutUcsOrthographicType"
-second_title: "Aspose.CAD for Java"
-description: "Orthographic type of UCS."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadlayoutucsorthographictype/
 ---
+title: "CadLayoutUcsOrthographicType Enum"
+linktitle: "CadLayoutUcsOrthographicType"
+articleTitle: "CadLayoutUcsOrthographicType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadLayoutUcsOrthographicType enum. Orthographic type of UCS. CadLayout"
+type: docs
+weight: 240
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadlayoutucsorthographictype/"
+product_version: "26.10"
+---
+## CadLayoutUcsOrthographicType enumeration
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+Orthographic type of UCS.
+[`CadLayout`](../../com.aspose.cad.fileformats.cad.cadobjects/cadlayout/)
 
-Orthographic type of UCS. CadLayout
+```java
+public enum CadLayoutUcsOrthographicType extends Enum<CadLayoutUcsOrthographicType>
+```
 
-## Enum Values
+### Values
 
-| Field | Description |
+| Name | Value | Description |
+| --- | --- | --- |
+| IsNotOrthographic |  | Is not orthographic |
+| Top |  | Orthographic is top |
+| Bottom |  | Orthographic is bottom |
+| Front |  | Orthographic is front |
+| Back |  | Orthographic is back |
+| Left |  | Orthographic is left |
+| Right |  | Orthographic is right |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [IsNotOrthographic](#IsNotOrthographic) | Is not orthographic |
-| [Top](#Top) | Orthographic is top |
-| [Bottom](#Bottom) | Orthographic is bottom |
-| [Front](#Front) | Orthographic is front |
-| [Back](#Back) | Orthographic is back |
-| [Left](#Left) | Orthographic is left |
-| [Right](#Right) | Orthographic is right |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### IsNotOrthographic {#IsNotOrthographic}
+### equals(Object) {#equals}
+
 ```java
-public static final short IsNotOrthographic
+public boolean equals(Object arg0)
 ```
 
-Is not orthographic
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### Top {#Top}
+### getClass() {#getclass}
+
 ```java
-public static final short Top
+public final Class getClass()
 ```
 
-Orthographic is top
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### Bottom {#Bottom}
 ```java
-public static final short Bottom
+public int hashCode()
 ```
 
-Orthographic is bottom
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### Front {#Front}
 ```java
-public static final short Front
+public final void notify()
 ```
 
-Orthographic is front
+### notifyAll() {#notifyall}
 
-**Returns:** short
-
-### Back {#Back}
 ```java
-public static final short Back
+public final void notifyAll()
 ```
 
-Orthographic is back
+### toString() {#tostring}
 
-**Returns:** short
-
-### Left {#Left}
 ```java
-public static final short Left
+public String toString()
 ```
 
-Orthographic is left
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** short
+### valueOf(String) {#valueof}
 
-### Right {#Right}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final short Right
+public static CadLayoutUcsOrthographicType valueOf(String name)
 ```
 
-Orthographic is right
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** short
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static CadLayoutUcsOrthographicType[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

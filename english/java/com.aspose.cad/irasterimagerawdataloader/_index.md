@@ -1,39 +1,32 @@
-﻿---
-title: "IRasterImageRawDataLoader"
-linktitle: "IRasterImageRawDataLoader"
-second_title: "Aspose.CAD for Java"
-description: "The raster image raw data loader."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/irasterimagerawdataloader/
 ---
+title: "IRasterImageRawDataLoader Interface"
+linktitle: "IRasterImageRawDataLoader"
+articleTitle: "IRasterImageRawDataLoader"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IRasterImageRawDataLoader interface. The raster image raw data loader."
+type: docs
+weight: 510
+url: "/java/com.aspose.cad/irasterimagerawdataloader/"
+product_version: "26.10"
+---
+## IRasterImageRawDataLoader interface
 
 The raster image raw data loader.
 
+```java
+public interface IRasterImageRawDataLoader
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [isRawDataAvailable()](#isRawDataAvailable) |  |
-| [getRawDataSettings()](#getRawDataSettings) |  |
-| [loadRawData(com.aspose.cad.Rectangle rectangle, RawDataSettings rawDataSettings, IPartialRawDataLoader rawDataLoader)](#loadRawData-com.aspose.cad.Rectangle-com.aspose.cad.RawDataSettings-com.aspose.cad.IPartialRawDataLoader) |  |
+| getRawDataSettings() |  |
+| isRawDataAvailable() |  |
+| loadRawData(Rectangle, RawDataSettings, IPartialRawDataLoader) |  |
 
-### isRawDataAvailable() {#isRawDataAvailable}
-```java
-boolean isRawDataAvailable()
-```
+### See Also
 
-**Returns:** boolean
-
-### getRawDataSettings() {#getRawDataSettings}
-```java
-RawDataSettings getRawDataSettings()
-```
-
-**Returns:** RawDataSettings
-
-### loadRawData(com.aspose.cad.Rectangle rectangle, RawDataSettings rawDataSettings, IPartialRawDataLoader rawDataLoader) {#loadRawData-com.aspose.cad.Rectangle-com.aspose.cad.RawDataSettings-com.aspose.cad.IPartialRawDataLoader}
-```java
-void loadRawData(com.aspose.cad.Rectangle rectangle, RawDataSettings rawDataSettings, IPartialRawDataLoader rawDataLoader)
-```
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,26 +1,30 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadtables"
 linktitle: "com.aspose.cad.fileformats.cad.cadtables"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes and enums for accessing and manipulating CAD table objects such as layers, blocks, line types, and styles."
+articleTitle: "com.aspose.cad.fileformats.cad.cadtables"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadtables namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadtables/
+url: "/java/com.aspose.cad.fileformats.cad.cadtables/"
+keywords: "com.aspose.cad.fileformats.cad.cadtables, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadtables package
+The **com.aspose.cad.fileformats.cad.cadtables** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadtables namespace groups the core table representations used in DWG/DXF files. Use these types to read, modify, or create layer, block, dimension style, line type, style, UCS, and application ID tables.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadAppIdTableObject](./cadappidtableobject/) | The Cad app id table. |
 | [CadBlockTableObject](./cadblocktableobject/) | The Cad block table object. |
 | [CadDimensionStyleTable](./caddimensionstyletable/) | The Cad dimension style table. |
 | [CadLayerTable](./cadlayertable/) | The Cad layer table. |
+| [CadLineTypeTableElement](./cadlinetypetableelement/) | Represents a single element of a linetype pattern defined in [`CadLineTypeTableObject`](../com.aspose.cad.fileformats.cad.cadtables/cadlinetypetableobject/). |
 | [CadLineTypeTableObject](./cadlinetypetableobject/) | The Cad line type table object. |
 | [CadStyleTableObject](./cadstyletableobject/) | The Cad style table object. |
 | [CadSymbolTableGroupCodes](./cadsymboltablegroupcodes/) | Group codes that apply to all symbol tables. |

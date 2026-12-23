@@ -1,69 +1,124 @@
-﻿---
-title: "UnderlayFlags"
-linktitle: "UnderlayFlags"
-second_title: "Aspose.CAD for Java"
-description: "Underlay Flags"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/underlayflags/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "UnderlayFlags Class"
+linktitle: "UnderlayFlags"
+articleTitle: "UnderlayFlags"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.UnderlayFlags class. Underlay Flags"
+type: docs
+weight: 1520
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/underlayflags/"
+keywords: "UnderlayFlags, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## UnderlayFlags class
 
 Underlay Flags
 
-## Enum Values
+```java
+public final class UnderlayFlags extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [ClippingIsOn](#ClippingIsOn) | Clipping is on. |
-| [UnderlayIsOn](#UnderlayIsOn) | Underlay is on. |
-| [Monochrome](#Monochrome) | Underlay is monochrome. |
-| [AdjustForBackground](#AdjustForBackground) | Adjust background. |
-| [ClipIsInsideMode](#ClipIsInsideMode) | Clip is inside. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ClippingIsOn {#ClippingIsOn}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static AdjustForBackground | Adjust background. |
+| static ClipIsInsideMode | Clip is inside. |
+| static ClippingIsOn | Clipping is on. |
+| static Monochrome | Underlay is monochrome. |
+| static UnderlayIsOn | Underlay is on. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int ClippingIsOn
+public boolean equals(Object arg0)
 ```
 
-Clipping is on.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### UnderlayIsOn {#UnderlayIsOn}
+### notify() {#notify}
+
 ```java
-public static final int UnderlayIsOn
+public final void notify()
 ```
 
-Underlay is on.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Monochrome {#Monochrome}
 ```java
-public static final int Monochrome
+public final void notifyAll()
 ```
 
-Underlay is monochrome.
+### toString() {#tostring}
 
-**Returns:** int
-
-### AdjustForBackground {#AdjustForBackground}
 ```java
-public static final int AdjustForBackground
+public String toString()
 ```
 
-Adjust background.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### ClipIsInsideMode {#ClipIsInsideMode}
 ```java
-public static final int ClipIsInsideMode
+public final void wait()
 ```
 
-Clip is inside.
+### wait(long) {#wait_1}
 
-**Returns:** int
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

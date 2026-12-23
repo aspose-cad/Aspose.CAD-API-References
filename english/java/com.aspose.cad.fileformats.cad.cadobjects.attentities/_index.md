@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.attentities"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.attentities"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes for handling attribute definitions, attribute entities, and extended record objects in CAD files."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.attentities"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.attentities namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.attentities/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.attentities/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.attentities, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.attentities package
+The **com.aspose.cad.fileformats.cad.cadobjects.attentities** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.attentities namespace contains types that represent attribute definitions (CadAttDef), attribute instances (CadAttrib), and XRecord objects (CadXrecordObject) used in DWG/DXF files. These classes enable reading, creating, and manipulating attribute data and custom extended data within CAD drawings.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadAttDef](./cadattdef/) | Class describing Cad AttributeDefinitions |
 | [CadAttrib](./cadattrib/) | The Cad attrib. |

@@ -1,60 +1,159 @@
-﻿---
-title: "DwfWhipLineStyle"
-linktitle: "DwfWhipLineStyle"
-second_title: "Aspose.CAD for Java"
-description: "Represents line style"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects.service/dwfwhiplinestyle/
 ---
-
-**Inheritance:** java.lang.Object, DwfWhipAttribute
+title: "DwfWhipLineStyle Class"
+linktitle: "DwfWhipLineStyle"
+articleTitle: "DwfWhipLineStyle"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.objects.service.DwfWhipLineStyle class. Represents line style"
+type: docs
+weight: 70
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects.service/dwfwhiplinestyle/"
+keywords: "DwfWhipLineStyle, com.aspose.cad.fileformats.dwf.whip.objects.service, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipLineStyle class
 
 Represents line style
 
+```java
+public class DwfWhipLineStyle extends DwfWhipAttribute
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DwfWhipLineStyle()](#DwfWhipLineStyle) |  |
+| [DwfWhipLineStyle](#constructor)() | Initializes a new instance of the DwfWhipLineStyle class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getJoinStyle()](#getJoinStyle) | Gets join style |
-| [getStartCap()](#getStartCap) | Gets start cap |
-| [getEndCap()](#getEndCap) | Gets end cap |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getEndCap](#getendcap)() | Returns end cap |
+| [getJoinStyle](#getjoinstyle)() | Returns join style |
+| [getStartCap](#getstartcap)() | Returns start cap |
+| [hashCode](#hashcode)() |  |
+| [isMaterialized](../../com.aspose.cad.fileformats.dwf.whip.objects/dwfwhipobject/#ismaterialized)() | Returns value, that object is materialized |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DwfWhipLineStyle() {#DwfWhipLineStyle}
+### DwfWhipLineStyle() {#constructor}
+
+Initializes a new instance of the DwfWhipLineStyle class.
+
+### equals(Object) {#equals}
+
 ```java
-public DwfWhipLineStyle()
+public boolean equals(Object arg0)
 ```
 
-### getJoinStyle() {#getJoinStyle}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public DwfWhipLineJoinStyle getJoinStyle()
+public final Class getClass()
 ```
 
-Gets join style
+**Returns:** Class
 
-**Returns:** DwfWhipLineJoinStyle
+### getEndCap() {#getendcap}
 
-### getStartCap() {#getStartCap}
-```java
-public DwfWhipLineCapStyle getStartCap()
-```
+Returns end cap
 
-Gets start cap
-
-**Returns:** DwfWhipLineCapStyle
-
-### getEndCap() {#getEndCap}
 ```java
 public DwfWhipLineCapStyle getEndCap()
 ```
 
-Gets end cap
+**Returns:** end cap.
 
-**Returns:** DwfWhipLineCapStyle
+### getJoinStyle() {#getjoinstyle}
+
+Returns join style
+
+```java
+public DwfWhipLineJoinStyle getJoinStyle()
+```
+
+**Returns:** join style.
+
+### getStartCap() {#getstartcap}
+
+Returns start cap
+
+```java
+public DwfWhipLineCapStyle getStartCap()
+```
+
+**Returns:** start cap.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DwfWhipAttribute](../../com.aspose.cad.fileformats.dwf.whip.objects/dwfwhipattribute/)
+* namespace [com.aspose.cad.fileformats.dwf.whip.objects.service](../../com.aspose.cad.fileformats.dwf.whip.objects.service/)
+* assembly [Aspose.CAD](../../)
 

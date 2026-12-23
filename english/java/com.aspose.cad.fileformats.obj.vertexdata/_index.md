@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.obj.vertexdata"
 linktitle: "com.aspose.cad.fileformats.obj.vertexdata"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes for representing OBJ file vertex data, such as positions and optional per‑vertex colors."
+articleTitle: "com.aspose.cad.fileformats.obj.vertexdata"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.obj.vertexdata namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.obj.vertexdata/
+url: "/java/com.aspose.cad.fileformats.obj.vertexdata/"
+keywords: "com.aspose.cad.fileformats.obj.vertexdata, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.obj.vertexdata package
+The **com.aspose.cad.fileformats.obj.vertexdata** namespace provides classes.
 
-The com.aspose.cad.fileformats.obj.vertexdata namespace contains the ObjVertex and ObjVertexColor types used to store geometric coordinates and color information for vertices in OBJ models. These types enable developers to read, modify, and write vertex attributes when working with CAD data.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [ObjVertex](./objvertex/) | The OBJ vertex. |
 | [ObjVertexColor](./objvertexcolor/) | The OBJ vertex (position and color). |

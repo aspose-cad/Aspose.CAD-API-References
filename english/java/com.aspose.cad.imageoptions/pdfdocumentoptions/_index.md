@@ -1,64 +1,172 @@
-﻿---
-title: "PdfDocumentOptions"
-linktitle: "PdfDocumentOptions"
-second_title: "Aspose.CAD for Java"
-description: "The PDF options."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/pdfdocumentoptions/
 ---
+title: "PdfDocumentOptions Class"
+linktitle: "PdfDocumentOptions"
+articleTitle: "PdfDocumentOptions"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.PdfDocumentOptions class. The PDF options."
+type: docs
+weight: 380
+url: "/java/com.aspose.cad.imageoptions/pdfdocumentoptions/"
+keywords: "PdfDocumentOptions, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## PdfDocumentOptions class
 
 The PDF options.
 
+```java
+public class PdfDocumentOptions
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [PdfDocumentOptions()](#PdfDocumentOptions) |  |
+| [PdfDocumentOptions](#constructor)() | Initializes a new instance of the PdfDocumentOptions class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCompliance()](#getCompliance) | Desired conformance level for generated PDF document. Important note: This option should not be changed after PdfDocument object is constructed. Default is PdfCompliance.Pdf15 . |
-| [setCompliance(int value)](#setCompliance-int) | Desired conformance level for generated PDF document. Important note: This option should not be changed after PdfDocument object is constructed. Default is PdfCompliance.Pdf15 . |
-| [getDigitalSignatureDetails()](#getDigitalSignatureDetails) | Gets or sets a digital signature details. If not set, then no signing will be performed. |
-| [setDigitalSignatureDetails(PdfDigitalSignatureDetailsCore value)](#setDigitalSignatureDetails-com.aspose.cad.imageoptions.PdfDigitalSignatureDetailsCore) | Gets or sets a digital signature details. If not set, then no signing will be performed. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getCompliance](#getcompliance)() | Desired conformance level for the generated PDF document. This option should not be changed after the PDF document is constructed. The default is `PdfCompliance.Pdf15`. |
+| [getDigitalSignatureDetails](#getdigitalsignaturedetails)() | Returns a digital signature details. If not set, then no signing will be performed. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCompliance](#setcompliance)(PdfCompliance) | Sets the desired conformance level for the generated PDF document. This option should not be changed after the PDF document is constructed. The default is `PdfCompliance.Pdf15`. |
+| [setDigitalSignatureDetails](#setdigitalsignaturedetails)(PdfDigitalSignatureDetailsCore) | Sets a digital signature details. If not set, then no signing will be performed. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### PdfDocumentOptions() {#PdfDocumentOptions}
+### PdfDocumentOptions() {#constructor}
+
+Initializes a new instance of the PdfDocumentOptions class.
+
+### equals(Object) {#equals}
+
 ```java
-public PdfDocumentOptions()
+public boolean equals(Object arg0)
 ```
 
-### getCompliance() {#getCompliance}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public int getCompliance()
+public final Class getClass()
 ```
 
-Desired conformance level for generated PDF document. Important note: This option should not be changed after PdfDocument object is constructed. Default is PdfCompliance.Pdf15 .
+**Returns:** Class
 
-**Returns:** int
+### getCompliance() {#getcompliance}
 
-### setCompliance(int value) {#setCompliance-int}
+Desired conformance level for the generated PDF document. This option should not be changed after the PDF document is constructed. The default is `PdfCompliance.Pdf15`.
+
 ```java
-public void setCompliance(int value)
+public PdfCompliance getCompliance()
 ```
 
-Desired conformance level for generated PDF document. Important note: This option should not be changed after PdfDocument object is constructed. Default is PdfCompliance.Pdf15 .
+**Returns:** the desired PDF conformance level; the default is `PdfCompliance.Pdf15`
 
-### getDigitalSignatureDetails() {#getDigitalSignatureDetails}
+### getDigitalSignatureDetails() {#getdigitalsignaturedetails}
+
+Returns a digital signature details. If not set, then no signing will be performed.
+
 ```java
 public final PdfDigitalSignatureDetailsCore getDigitalSignatureDetails()
 ```
 
-Gets or sets a digital signature details. If not set, then no signing will be performed.
+**Returns:** a digital signature details. If not set, then no signing will be performed.
 
-**Returns:** PdfDigitalSignatureDetailsCore
+### hashCode() {#hashcode}
 
-### setDigitalSignatureDetails(PdfDigitalSignatureDetailsCore value) {#setDigitalSignatureDetails-com.aspose.cad.imageoptions.PdfDigitalSignatureDetailsCore}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCompliance(PdfCompliance) {#setcompliance}
+
+Sets the desired conformance level for the generated PDF document. This option should not be changed after the PDF document is constructed. The default is `PdfCompliance.Pdf15`.
+
+```java
+public void setCompliance(PdfCompliance value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PdfCompliance | The value to set. |
+
+### setDigitalSignatureDetails(PdfDigitalSignatureDetailsCore) {#setdigitalsignaturedetails}
+
+Sets a digital signature details. If not set, then no signing will be performed.
+
 ```java
 public final void setDigitalSignatureDetails(PdfDigitalSignatureDetailsCore value)
 ```
 
-Gets or sets a digital signature details. If not set, then no signing will be performed.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PdfDigitalSignatureDetailsCore | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

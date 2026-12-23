@@ -1,138 +1,273 @@
-﻿---
-title: "Lines"
-linktitle: "Lines"
-second_title: "Aspose.CAD for Java"
-description: "The lines."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/lines/
 ---
+title: "Lines Class"
+linktitle: "Lines"
+articleTitle: "Lines"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Lines class. The lines. The lines element provides the information needed to bind vertex attributes to..."
+type: docs
+weight: 770
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/lines/"
+keywords: "Lines, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Lines class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The lines.
+The lines element provides the information needed to bind vertex attributes together and then organize those vertices into individual lines.
+Each line described by the mesh has two vertices.
+The first line is formed from first and second vertices.
+The second line is formed from the third and fourth vertices and so on.
 
-The lines. The lines element provides the information needed to bind vertex attributes together and then organize those vertices into individual lines. Each line described by the mesh has two vertices. The first line is formed from first and second vertices. The second line is formed from the third and fourth vertices and so on.
+```java
+public class Lines extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Lines()](#Lines) |  |
+| [Lines](#constructor)() | Initializes a new instance of the Lines class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getInput()](#getInput) | Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
-| [setInput(InputLocalOffset[] value)](#setInput-com.aspose.cad.fileformats.collada.fileparser.elements.InputLocalOffset:A) | Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
-| [getPrimitives()](#getPrimitives) | Gets or sets the primitives. The lines element may have zero or one primitives element. |
-| [setPrimitives(Primitives value)](#setPrimitives-com.aspose.cad.fileformats.collada.fileparser.elements.Primitives) | Gets or sets the primitives. The lines element may have zero or one primitives element. |
-| [getExtra()](#getExtra) | Gets or sets the extra. The extra element may appear any number of times. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. The extra element may appear any number of times. |
-| [getName()](#getName) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
-| [getCount()](#getCount) | Gets or sets the count. The count attribute indicates the number of line primitives. Required attribute. |
-| [setCount(long value)](#setCount-long) | Gets or sets the count. The count attribute indicates the number of line primitives. Required attribute. |
-| [getMaterial()](#getMaterial) | Gets or sets the material. |
-| [setMaterial(String value)](#setMaterial-java.lang.String) | Gets or sets the material. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getCount](#getcount)() | Returns the count. The count attribute indicates the number of line primitives. Required attribute. |
+| [getExtra](#getextra)() | Returns the extra. The extra element may appear any number of times. |
+| [getInput](#getinput)() | Returns the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
+| [getMaterial](#getmaterial)() | Returns the material. |
+| [getName](#getname)() | Returns the name. The name attribute is the text string name of this element. Optional attribute. |
+| [getPrimitives](#getprimitives)() | Returns the primitives. The lines element may have zero or one primitives element. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCount](#setcount)(long) | Sets the count. The count attribute indicates the number of line primitives. Required attribute. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. The extra element may appear any number of times. |
+| [setInput](#setinput)(InputLocalOffset[]) | Sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes. |
+| [setMaterial](#setmaterial)(String) | Sets the material. |
+| [setName](#setname)(String) | Sets the name. The name attribute is the text string name of this element. Optional attribute. |
+| [setPrimitives](#setprimitives)(Primitives) | Sets the primitives. The lines element may have zero or one primitives element. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Lines() {#Lines}
+### Lines() {#constructor}
+
+Initializes a new instance of the Lines class.
+
+### equals(Object) {#equals}
+
 ```java
-public Lines()
+public boolean equals(Object arg0)
 ```
 
-### getInput() {#getInput}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final InputLocalOffset[] getInput()
+public final Class getClass()
 ```
 
-Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+**Returns:** Class
 
-**Returns:** InputLocalOffset[]
+### getCount() {#getcount}
 
-### setInput(InputLocalOffset[] value) {#setInput-com.aspose.cad.fileformats.collada.fileparser.elements.InputLocalOffset:A}
-```java
-public final void setInput(InputLocalOffset[] value)
-```
+Returns the count. The count attribute indicates the number of line primitives. Required attribute.
 
-Gets or sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
-
-### getPrimitives() {#getPrimitives}
-```java
-public final Primitives getPrimitives()
-```
-
-Gets or sets the primitives. The lines element may have zero or one primitives element.
-
-**Returns:** Primitives
-
-### setPrimitives(Primitives value) {#setPrimitives-com.aspose.cad.fileformats.collada.fileparser.elements.Primitives}
-```java
-public final void setPrimitives(Primitives value)
-```
-
-Gets or sets the primitives. The lines element may have zero or one primitives element.
-
-### getExtra() {#getExtra}
-```java
-public final Extra[] getExtra()
-```
-
-Gets or sets the extra. The extra element may appear any number of times.
-
-**Returns:** Extra[]
-
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
-
-Gets or sets the extra. The extra element may appear any number of times.
-
-### getName() {#getName}
-```java
-public final String getName()
-```
-
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
-
-**Returns:** String
-
-### setName(String value) {#setName-java.lang.String}
-```java
-public final void setName(String value)
-```
-
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
-
-### getCount() {#getCount}
 ```java
 public final long getCount()
 ```
 
-Gets or sets the count. The count attribute indicates the number of line primitives. Required attribute.
+**Returns:** the count. The count attribute indicates the number of line primitives. Required attribute.
 
-**Returns:** long
+### getExtra() {#getextra}
 
-### setCount(long value) {#setCount-long}
+Returns the extra. The extra element may appear any number of times.
+
 ```java
-public final void setCount(long value)
+public final Extra[] getExtra()
 ```
 
-Gets or sets the count. The count attribute indicates the number of line primitives. Required attribute.
+**Returns:** the extra. The extra element may appear any number of times.
 
-### getMaterial() {#getMaterial}
+### getInput() {#getinput}
+
+Returns the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+
+```java
+public final InputLocalOffset[] getInput()
+```
+
+**Returns:** the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+
+### getMaterial() {#getmaterial}
+
+Returns the material.
+
 ```java
 public final String getMaterial()
 ```
 
-Gets or sets the material.
+**Returns:** the material.
 
-**Returns:** String
+### getName() {#getname}
 
-### setMaterial(String value) {#setMaterial-java.lang.String}
+Returns the name. The name attribute is the text string name of this element. Optional attribute.
+
+```java
+public final String getName()
+```
+
+**Returns:** the name. The name attribute is the text string name of this element. Optional attribute.
+
+### getPrimitives() {#getprimitives}
+
+Returns the primitives. The lines element may have zero or one primitives element.
+
+```java
+public final Primitives getPrimitives()
+```
+
+**Returns:** the primitives. The lines element may have zero or one primitives element.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCount(long) {#setcount}
+
+Sets the count. The count attribute indicates the number of line primitives. Required attribute.
+
+```java
+public final void setCount(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The value to set. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra. The extra element may appear any number of times.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setInput(InputLocalOffset[]) {#setinput}
+
+Sets the input. The input element may occur any number of times. This input is a local input with the offset and set attributes.
+
+```java
+public final void setInput(InputLocalOffset[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | InputLocalOffset[] | The value to set. |
+
+### setMaterial(String) {#setmaterial}
+
+Sets the material.
+
 ```java
 public final void setMaterial(String value)
 ```
 
-Gets or sets the material.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setName(String) {#setname}
+
+Sets the name. The name attribute is the text string name of this element. Optional attribute.
+
+```java
+public final void setName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setPrimitives(Primitives) {#setprimitives}
+
+Sets the primitives. The lines element may have zero or one primitives element.
+
+```java
+public final void setPrimitives(Primitives value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Primitives | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,31 +1,32 @@
-﻿---
-title: "IIfcSelect"
-linktitle: "IIfcSelect"
-second_title: "Aspose.CAD for Java"
-description: ""
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.ifc/iifcselect/
 ---
+title: "IIfcSelect Interface"
+linktitle: "IIfcSelect"
+articleTitle: "IIfcSelect"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.ifc.IIfcSelect interface. IIfcSelect is a base interface for all IFC select entities"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.ifc/iifcselect/"
+product_version: "26.10"
+---
+## IIfcSelect interface
 
-**Inheritance:** java.lang.Object, IIfcType
+IIfcSelect is a base interface for all IFC select entities
+
+```java
+public interface IIfcSelect extends IIfcType
+```
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getValue()](#getValue) |  |
-| [setValue(Object object)](#setValue-java.lang.Object) |  |
+| getValue() | Returns the value. |
+| setValue(Object) | Sets the value. |
 
-### getValue() {#getValue}
-```java
-Object getValue()
-```
+### See Also
 
-**Returns:** Object
-
-### setValue(Object object) {#setValue-java.lang.Object}
-```java
-void setValue(Object object)
-```
+* interface [IIfcType](../iifctype/)
+* namespace [com.aspose.cad.fileformats.ifc](../../com.aspose.cad.fileformats.ifc/)
+* assembly [Aspose.CAD](../../)
 

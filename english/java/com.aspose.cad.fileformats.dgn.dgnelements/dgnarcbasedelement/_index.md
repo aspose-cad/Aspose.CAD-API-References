@@ -1,99 +1,207 @@
-﻿---
-title: "DgnArcBasedElement"
-linktitle: "DgnArcBasedElement"
-second_title: "Aspose.CAD for Java"
-description: "Represents base class for arc-based elements"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnDrawingElementBaseQuaternion
+title: "DgnArcBasedElement Class"
+linktitle: "DgnArcBasedElement"
+articleTitle: "DgnArcBasedElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnArcBasedElement class. Represents base class for arc-based elements"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/"
+keywords: "DgnArcBasedElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnArcBasedElement class
 
 Represents base class for arc-based elements
 
+```java
+public abstract class DgnArcBasedElement extends DgnDrawingElementBaseQuaternion
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getOrigin()](#getOrigin) | Gets or sets Origin of ellipse |
-| [getPrimaryAxis()](#getPrimaryAxis) | Gets or sets Primary axis length |
-| [getSecondaryAxis()](#getSecondaryAxis) | Gets or sets Secondary axis length |
-| [getRotation()](#getRotation) | Gets or sets Counterclockwise rotation in degrees |
-| [getStartAngle()](#getStartAngle) | Gets or sets Start angle (degrees counterclockwise of primary axis) |
-| [getSweepAngle()](#getSweepAngle) | Gets or sets Sweep angle (degrees) |
-| [getMinPoint()](#getMinPoint) | Gets the min point of object. |
-| [getMaxPoint()](#getMaxPoint) | Gets the max point of object. |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getId](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getMaxPoint](#getmaxpoint)() | Returns the max point of object. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getMinPoint](#getminpoint)() | Returns the min point of object. |
+| [getOrigin](#getorigin)() | Returns Origin of ellipse |
+| [getPrimaryAxis](#getprimaryaxis)() | Returns Primary axis length |
+| [getQuaternionRotations](../../com.aspose.cad.fileformats.dgn.dgnelements/dgndrawingelementbasequaternion/#getquaternionrotations)() | Returns |
+| [getRotation](#getrotation)() | Returns Counterclockwise rotation in degrees |
+| [getSecondaryAxis](#getsecondaryaxis)() | Returns Secondary axis length |
+| [getStartAngle](#getstartangle)() | Returns Start angle (degrees counterclockwise of primary axis) |
+| [getSweepAngle](#getsweepangle)() | Returns Sweep angle (degrees) |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### getOrigin() {#getOrigin}
+### equals(Object) {#equals}
+
 ```java
-public DgnPoint getOrigin()
+public boolean equals(Object arg0)
 ```
 
-Gets or sets Origin of ellipse
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** DgnPoint
+**Returns:** boolean
 
-### getPrimaryAxis() {#getPrimaryAxis}
+### getClass() {#getclass}
+
 ```java
-public double getPrimaryAxis()
+public final Class getClass()
 ```
 
-Gets or sets Primary axis length
+**Returns:** Class
 
-**Returns:** double
+### getMaxPoint() {#getmaxpoint}
 
-### getSecondaryAxis() {#getSecondaryAxis}
-```java
-public double getSecondaryAxis()
-```
+Returns the max point of object.
 
-Gets or sets Secondary axis length
-
-**Returns:** double
-
-### getRotation() {#getRotation}
-```java
-public double getRotation()
-```
-
-Gets or sets Counterclockwise rotation in degrees
-
-**Returns:** double
-
-### getStartAngle() {#getStartAngle}
-```java
-public double getStartAngle()
-```
-
-Gets or sets Start angle (degrees counterclockwise of primary axis)
-
-**Returns:** double
-
-### getSweepAngle() {#getSweepAngle}
-```java
-public double getSweepAngle()
-```
-
-Gets or sets Sweep angle (degrees)
-
-**Returns:** double
-
-### getMinPoint() {#getMinPoint}
-```java
-public Cad3DPoint getMinPoint()
-```
-
-Gets the min point of object.
-
-**Returns:** Cad3DPoint - Min point of object.
-
-### getMaxPoint() {#getMaxPoint}
 ```java
 public Cad3DPoint getMaxPoint()
 ```
 
-Gets the max point of object.
+**Returns:** Max point of object.
 
-**Returns:** Cad3DPoint - Max point of object.
+### getMinPoint() {#getminpoint}
+
+Returns the min point of object.
+
+```java
+public Cad3DPoint getMinPoint()
+```
+
+**Returns:** Min point of object.
+
+### getOrigin() {#getorigin}
+
+Returns Origin of ellipse
+
+```java
+public DgnPoint getOrigin()
+```
+
+**Returns:** origin of ellipse.
+
+### getPrimaryAxis() {#getprimaryaxis}
+
+Returns Primary axis length
+
+```java
+public double getPrimaryAxis()
+```
+
+**Returns:** primary axis length.
+
+### getRotation() {#getrotation}
+
+Returns Counterclockwise rotation in degrees
+
+```java
+public double getRotation()
+```
+
+**Returns:** counterclockwise rotation in degrees.
+
+### getSecondaryAxis() {#getsecondaryaxis}
+
+Returns Secondary axis length
+
+```java
+public double getSecondaryAxis()
+```
+
+**Returns:** secondary axis length.
+
+### getStartAngle() {#getstartangle}
+
+Returns Start angle (degrees counterclockwise of primary axis)
+
+```java
+public double getStartAngle()
+```
+
+**Returns:** start angle (degrees counterclockwise of primary axis).
+
+### getSweepAngle() {#getsweepangle}
+
+Returns Sweep angle (degrees)
+
+```java
+public double getSweepAngle()
+```
+
+**Returns:** sweep angle (degrees).
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnDrawingElementBaseQuaternion](../dgndrawingelementbasequaternion/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

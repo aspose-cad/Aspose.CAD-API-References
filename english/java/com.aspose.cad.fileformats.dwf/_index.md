@@ -1,31 +1,35 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dwf"
 linktitle: "com.aspose.cad.fileformats.dwf"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes for loading, manipulating, and merging DWF files, including images, layers, pages, and zip archives."
+articleTitle: "com.aspose.cad.fileformats.dwf"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dwf namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dwf/
+url: "/java/com.aspose.cad.fileformats.dwf/"
+keywords: "com.aspose.cad.fileformats.dwf, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dwf package
+The **com.aspose.cad.fileformats.dwf** namespace provides classes.
 
-The com.aspose.cad.fileformats.dwf namespace contains the core types used to work with DWF documents in Aspose.CAD for Java, such as DwfImage, DwfLayersList, DwfPage, and utilities for merging and packaging DWF content. These APIs enable developers to extract raster representations, manage layer visibility, combine multiple DWF sources, and handle compressed DWF packages programmatically.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
-| [DwfImage](./dwfimage/) | DWF image class |
+| [DwfImage](./dwfimage/) | DWF image class. Provides reading of DWF/DWFX format files, their processing and their export to other formats. |
 | [DwfLayersList](./dwflayerslist/) | Layer tables list |
+| [DwfLoadOptions](./dwfloadoptions/) | Represents the loading options for DWF image. |
 | [DwfMergeOptions](./dwfmergeoptions/) | The DWF merge options. |
+| [DwfMetadata](./dwfmetadata/) | A class for storing information about a single record unit from a set of metadata and page descriptors in a Dwf/Dwfx file. |
 | [DwfPage](./dwfpage/) | Represents base class for DWF page. |
-| [DwfZip](./dwfzip/) | Represents Zip-decompressor for DWF |
 
-## Enums
+## Enumeration
 
-| Name | Description |
+| Enumeration | Description |
 | --- | --- |
 | [DwfMergeType](./dwfmergetype/) | The DWF merge type. |
 

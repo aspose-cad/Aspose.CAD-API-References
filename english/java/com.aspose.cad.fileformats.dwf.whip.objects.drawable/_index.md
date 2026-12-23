@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dwf.whip.objects.drawable"
 linktitle: "com.aspose.cad.fileformats.dwf.whip.objects.drawable"
-second_title: "Aspose.CAD for Java"
-description: "Provides drawable object classes for representing DWF WHIP graphics elements such as contours, ellipses, gouraud shading and images."
+articleTitle: "com.aspose.cad.fileformats.dwf.whip.objects.drawable"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dwf.whip.objects.drawable namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects.drawable/
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects.drawable/"
+keywords: "com.aspose.cad.fileformats.dwf.whip.objects.drawable, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dwf.whip.objects.drawable package
+The **com.aspose.cad.fileformats.dwf.whip.objects.drawable** namespace provides classes.
 
-The com.aspose.cad.fileformats.dwf.whip.objects.drawable namespace contains the concrete drawable types used when parsing and rendering DWF WHIP files. These classes, including DwfWhipContourSet, DwfWhipEllipse, DwfWhipFilledEllipse, DwfWhipGouraudPointSet, DwfWhipGouraudPolyline, DwfWhipGouraudPolytriangle, and DwfWhipImage, expose geometry and styling information required for accurate CAD visualization.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [DwfWhipContourSet](./dwfwhipcontourset/) | Represents Whip contour set object |
 | [DwfWhipDrawable](./dwfwhipdrawable/) | Represents Whip drawable object |

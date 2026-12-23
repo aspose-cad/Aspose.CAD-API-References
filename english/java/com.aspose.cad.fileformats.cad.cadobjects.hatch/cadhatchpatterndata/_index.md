@@ -1,150 +1,244 @@
-﻿---
-title: "CadHatchPatternData"
-linktitle: "CadHatchPatternData"
-second_title: "Aspose.CAD for Java"
-description: "Cad hatch pattern class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadhatchpatterndata/
 ---
+title: "CadHatchPatternData Class"
+linktitle: "CadHatchPatternData"
+articleTitle: "CadHatchPatternData"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.hatch.CadHatchPatternData class. Cad hatch pattern class"
+type: docs
+weight: 90
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadhatchpatterndata/"
+keywords: "CadHatchPatternData, com.aspose.cad.fileformats.cad.cadobjects.hatch, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadHatchPatternData class
 
 Cad hatch pattern class
 
+```java
+public class CadHatchPatternData
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadHatchPatternData()](#CadHatchPatternData) | Initializes a new instance of the CadHatchPatternData class. |
+| [CadHatchPatternData](#constructor)() | Initializes a new instance of the `CadHatchPatternData` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getDashLengthCount()](#getDashLengthCount) | Gets or sets the dash length count. |
-| [setDashLengthCount(short value)](#setDashLengthCount-short) | Gets or sets the dash length count. |
-| [getDashLengths()](#getDashLengths) | Gets or sets the dash lengths. |
-| [setDashLengths(List<Double> value)](#setDashLengths-java.util.List) | Gets or sets the dash lengths. |
-| [getLineAngle()](#getLineAngle) | Gets or sets the line angle. |
-| [setLineAngle(double value)](#setLineAngle-double) | Gets or sets the line angle. |
-| [getLineBasePoint()](#getLineBasePoint) | Gets or sets the line base point. |
-| [setLineBasePoint(Cad2DPoint value)](#setLineBasePoint-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint) | Gets or sets the line base point. |
-| [getLineOffset()](#getLineOffset) | Gets or sets the line offset. |
-| [setLineOffset(Cad2DPoint value)](#setLineOffset-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint) | Gets or sets the line offset. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getDashLengthCount](#getdashlengthcount)() | Returns the dash length count. |
+| [getDashLengths](#getdashlengths)() | Returns the dash lengths. |
+| [getLineAngle](#getlineangle)() | Returns the line angle. |
+| [getLineBasePoint](#getlinebasepoint)() | Returns the line base point. |
+| [getLineOffset](#getlineoffset)() | Returns the line offset. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setDashLengthCount](#setdashlengthcount)(short) | Sets the dash length count. |
+| [setDashLengths](#setdashlengths)(List&lt;Double&gt;) | Sets the dash lengths. |
+| [setLineAngle](#setlineangle)(double) | Sets the line angle. |
+| [setLineBasePoint](#setlinebasepoint)(Cad2DPoint) | Sets the line base point. |
+| [setLineOffset](#setlineoffset)(Cad2DPoint) | Sets the line offset. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadHatchPatternData() {#CadHatchPatternData}
+### CadHatchPatternData() {#constructor}
+
+Initializes a new instance of the [`CadHatchPatternData`](../cadhatchpatterndata/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadHatchPatternData()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadHatchPatternData class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getDashLengthCount() {#getDashLengthCount}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDashLengthCount() {#getdashlengthcount}
+
+Returns the dash length count.
+
 ```java
 public final short getDashLengthCount()
 ```
 
-Gets or sets the dash length count.
+**Returns:** The dash length count.
 
-**Returns:** short - The dash length count.
+### getDashLengths() {#getdashlengths}
 
-### setDashLengthCount(short value) {#setDashLengthCount-short}
+Returns the dash lengths.
+
+```java
+public final List<Double> getDashLengths()
+```
+
+**Returns:** The dash lengths.
+
+### getLineAngle() {#getlineangle}
+
+Returns the line angle.
+
+```java
+public final double getLineAngle()
+```
+
+**Returns:** The line angle.
+
+### getLineBasePoint() {#getlinebasepoint}
+
+Returns the line base point.
+
+```java
+public final Cad2DPoint getLineBasePoint()
+```
+
+**Returns:** The line base point.
+
+### getLineOffset() {#getlineoffset}
+
+Returns the line offset.
+
+```java
+public final Cad2DPoint getLineOffset()
+```
+
+**Returns:** The line offset.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDashLengthCount(short) {#setdashlengthcount}
+
+Sets the dash length count.
+
 ```java
 public final void setDashLengthCount(short value)
 ```
-
-Gets or sets the dash length count.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The dash length count. |
 
-### getDashLengths() {#getDashLengths}
-```java
-public final List<Double> getDashLengths()
-```
+### setDashLengths(List&lt;Double&gt;) {#setdashlengths}
 
-Gets or sets the dash lengths.
+Sets the dash lengths.
 
-**Returns:** List<Double> - The dash lengths.
-
-### setDashLengths(List<Double> value) {#setDashLengths-java.util.List}
 ```java
 public final void setDashLengths(List<Double> value)
 ```
-
-Gets or sets the dash lengths.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | List<Double> | The dash lengths. |
 
-### getLineAngle() {#getLineAngle}
-```java
-public final double getLineAngle()
-```
+### setLineAngle(double) {#setlineangle}
 
-Gets or sets the line angle.
+Sets the line angle.
 
-**Returns:** double - The line angle.
-
-### setLineAngle(double value) {#setLineAngle-double}
 ```java
 public final void setLineAngle(double value)
 ```
-
-Gets or sets the line angle.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double | The line angle. |
 
-### getLineBasePoint() {#getLineBasePoint}
-```java
-public final Cad2DPoint getLineBasePoint()
-```
+### setLineBasePoint(Cad2DPoint) {#setlinebasepoint}
 
-Gets or sets the line base point.
+Sets the line base point.
 
-**Returns:** Cad2DPoint - The line base point.
-
-### setLineBasePoint(Cad2DPoint value) {#setLineBasePoint-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint}
 ```java
 public final void setLineBasePoint(Cad2DPoint value)
 ```
-
-Gets or sets the line base point.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Cad2DPoint | The line base point. |
 
-### getLineOffset() {#getLineOffset}
-```java
-public final Cad2DPoint getLineOffset()
-```
+### setLineOffset(Cad2DPoint) {#setlineoffset}
 
-Gets or sets the line offset.
+Sets the line offset.
 
-**Returns:** Cad2DPoint - The line offset.
-
-### setLineOffset(Cad2DPoint value) {#setLineOffset-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint}
 ```java
 public final void setLineOffset(Cad2DPoint value)
 ```
 
-Gets or sets the line offset.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Cad2DPoint | The line offset. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.hatch](../../com.aspose.cad.fileformats.cad.cadobjects.hatch/)
+* assembly [Aspose.CAD](../../)
 

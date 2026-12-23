@@ -1,69 +1,159 @@
-﻿---
-title: "CF2InstructionCodes"
-linktitle: "CF2InstructionCodes"
-second_title: "Aspose.CAD for Java"
-description: "CFF2 instruction codes"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cf2/cf2instructioncodes/
 ---
+title: "CF2InstructionCodes Enum"
+linktitle: "CF2InstructionCodes"
+articleTitle: "CF2InstructionCodes"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cf2.CF2InstructionCodes enum. CF2 instruction codes"
+type: docs
+weight: 70
+url: "/java/com.aspose.cad.fileformats.cf2/cf2instructioncodes/"
+product_version: "26.10"
+---
+## CF2InstructionCodes enumeration
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+CF2 instruction codes
 
-CFF2 instruction codes
+```java
+public enum CF2InstructionCodes extends Enum<CF2InstructionCodes>
+```
 
-## Enum Values
+### Values
 
-| Field | Description |
+| Name | Value | Description |
+| --- | --- | --- |
+| AlongDirPaperFibers |  | Along direction of the paper fibers |
+| CrossDirectionOfPaperFibers |  | Cross the direction of paper fibers |
+| Hole |  | Place for a hole |
+| PeripheralCutting |  | Peripheral cutting |
+| ExpandingChamfer |  | Expanding chamfer |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [AlongDirPaperFibers](#AlongDirPaperFibers) | Along direction of the paper fibers |
-| [CrossDirectionOfPaperFibers](#CrossDirectionOfPaperFibers) | Cross the direction of paper fibers |
-| [Hole](#Hole) | Place for a hole |
-| [PeripheralCutting](#PeripheralCutting) | Peripheral cutting |
-| [ExpandingChamfer](#ExpandingChamfer) | Expanding chamfer |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### AlongDirPaperFibers {#AlongDirPaperFibers}
+### equals(Object) {#equals}
+
 ```java
-public static final int AlongDirPaperFibers
+public boolean equals(Object arg0)
 ```
 
-Along direction of the paper fibers
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### CrossDirectionOfPaperFibers {#CrossDirectionOfPaperFibers}
+### notify() {#notify}
+
 ```java
-public static final int CrossDirectionOfPaperFibers
+public final void notify()
 ```
 
-Cross the direction of paper fibers
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Hole {#Hole}
 ```java
-public static final int Hole
+public final void notifyAll()
 ```
 
-Place for a hole
+### toString() {#tostring}
 
-**Returns:** int
-
-### PeripheralCutting {#PeripheralCutting}
 ```java
-public static final int PeripheralCutting
+public String toString()
 ```
 
-Peripheral cutting
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### ExpandingChamfer {#ExpandingChamfer}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int ExpandingChamfer
+public static CF2InstructionCodes valueOf(String name)
 ```
 
-Expanding chamfer
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static CF2InstructionCodes[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cf2](../../com.aspose.cad.fileformats.cf2/)
+* assembly [Aspose.CAD](../../)
 

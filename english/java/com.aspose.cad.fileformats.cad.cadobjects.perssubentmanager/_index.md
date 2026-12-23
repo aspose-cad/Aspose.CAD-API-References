@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager namespace offers classes to manage persistent sub‑entity associations in CAD objects."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager package
+The **com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager** namespace provides classes.
 
-These classes, such as CadAcDbPersSubentManager and CadAcDbAssocPersSubentManager, enable developers to create, retrieve, and modify persistent sub‑entity references, ensuring consistent behavior across CAD file operations. Use them when you need to maintain stable links to sub‑entities like vertices, edges, or faces across editing sessions.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadAcDbAssocPersSubentManager](./cadacdbassocperssubentmanager/) | Class describing CadAcDbAssocPersSubentManager object. |
 | [CadAcDbPersSubentManager](./cadacdbperssubentmanager/) | Class describing CadAcDbPersSubentManager object. |

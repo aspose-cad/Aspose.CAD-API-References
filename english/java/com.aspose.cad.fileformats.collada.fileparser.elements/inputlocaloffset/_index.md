@@ -1,120 +1,246 @@
-﻿---
-title: "InputLocalOffset"
-linktitle: "InputLocalOffset"
-second_title: "Aspose.CAD for Java"
-description: "The input local offset."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/inputlocaloffset/
 ---
+title: "InputLocalOffset Class"
+linktitle: "InputLocalOffset"
+articleTitle: "InputLocalOffset"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.InputLocalOffset class. The input local offset. The input_local_offset_type element is used to represe..."
+type: docs
+weight: 560
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/inputlocaloffset/"
+keywords: "InputLocalOffset, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## InputLocalOffset class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The input local offset.
+The input_local_offset_type element is used to represent indexed inputs that can only reference resources declared in the same document.
 
-The input local offset. The input_local_offset_type element is used to represent indexed inputs that can only reference resources declared in the same document.
+```java
+public class InputLocalOffset extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [InputLocalOffset()](#InputLocalOffset) |  |
+| [InputLocalOffset](#constructor)() | Initializes a new instance of the InputLocalOffset class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getOffset()](#getOffset) | Gets or sets the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute. |
-| [setOffset(long value)](#setOffset-long) | Gets or sets the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute. |
-| [getSemantic()](#getSemantic) | Gets or sets the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute. |
-| [setSemantic(String value)](#setSemantic-java.lang.String) | Gets or sets the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute. |
-| [getSource()](#getSource) | Gets or sets the source. The source attribute indicates the location of the data source. Required attribute. |
-| [setSource(String value)](#setSource-java.lang.String) | Gets or sets the source. The source attribute indicates the location of the data source. Required attribute. |
-| [getSingleSet()](#getSingleSet) | Gets or sets the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics. |
-| [setSingleSet(long value)](#setSingleSet-long) | Gets or sets the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics. |
-| [getSetSpecified()](#getSetSpecified) | Gets or sets a value indicating whether set specified. |
-| [setSetSpecified(boolean value)](#setSetSpecified-boolean) | Gets or sets a value indicating whether set specified. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getOffset](#getoffset)() | Returns the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute. |
+| [getSemantic](#getsemantic)() | Returns the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute. |
+| [getSetSpecified](#getsetspecified)() | Returns a value indicating whether set specified. |
+| [getSingleSet](#getsingleset)() | Returns the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics. |
+| [getSource](#getsource)() | Returns the source. The source attribute indicates the location of the data source. Required attribute. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setOffset](#setoffset)(long) | Sets the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute. |
+| [setSemantic](#setsemantic)(String) | Sets the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute. |
+| [setSetSpecified](#setsetspecified)(boolean) | Sets a value indicating whether set specified. |
+| [setSingleSet](#setsingleset)(long) | Sets the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics. |
+| [setSource](#setsource)(String) | Sets the source. The source attribute indicates the location of the data source. Required attribute. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### InputLocalOffset() {#InputLocalOffset}
+### InputLocalOffset() {#constructor}
+
+Initializes a new instance of the InputLocalOffset class.
+
+### equals(Object) {#equals}
+
 ```java
-public InputLocalOffset()
+public boolean equals(Object arg0)
 ```
 
-### getOffset() {#getOffset}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getOffset() {#getoffset}
+
+Returns the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute.
+
 ```java
 public final long getOffset()
 ```
 
-Gets or sets the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute.
+**Returns:** the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute.
 
-**Returns:** long
+### getSemantic() {#getsemantic}
 
-### setOffset(long value) {#setOffset-long}
-```java
-public final void setOffset(long value)
-```
+Returns the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute.
 
-Gets or sets the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute.
-
-### getSemantic() {#getSemantic}
 ```java
 public final String getSemantic()
 ```
 
-Gets or sets the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute.
+**Returns:** the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute.
 
-**Returns:** String
+### getSetSpecified() {#getsetspecified}
 
-### setSemantic(String value) {#setSemantic-java.lang.String}
-```java
-public final void setSemantic(String value)
-```
+Returns a value indicating whether set specified.
 
-Gets or sets the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute.
-
-### getSource() {#getSource}
-```java
-public final String getSource()
-```
-
-Gets or sets the source. The source attribute indicates the location of the data source. Required attribute.
-
-**Returns:** String
-
-### setSource(String value) {#setSource-java.lang.String}
-```java
-public final void setSource(String value)
-```
-
-Gets or sets the source. The source attribute indicates the location of the data source. Required attribute.
-
-### getSingleSet() {#getSingleSet}
-```java
-public final long getSingleSet()
-```
-
-Gets or sets the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics.
-
-**Returns:** long
-
-### setSingleSet(long value) {#setSingleSet-long}
-```java
-public final void setSingleSet(long value)
-```
-
-Gets or sets the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics.
-
-### getSetSpecified() {#getSetSpecified}
 ```java
 public final boolean getSetSpecified()
 ```
 
-Gets or sets a value indicating whether set specified.
+**Returns:** a value indicating whether set specified.
 
-**Returns:** boolean
+### getSingleSet() {#getsingleset}
 
-### setSetSpecified(boolean value) {#setSetSpecified-boolean}
+Returns the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics.
+
+```java
+public final long getSingleSet()
+```
+
+**Returns:** the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics.
+
+### getSource() {#getsource}
+
+Returns the source. The source attribute indicates the location of the data source. Required attribute.
+
+```java
+public final String getSource()
+```
+
+**Returns:** the source. The source attribute indicates the location of the data source. Required attribute.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setOffset(long) {#setoffset}
+
+Sets the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute.
+
+```java
+public final void setOffset(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | the offset. The offset attribute represents the offset into the list of indices. If two input elements share the same offset, they will be indexed the same. This works as a simple form of compression for the list of indices as well as defining the order the inputs should be used in. Required attribute. |
+
+### setSemantic(String) {#setsemantic}
+
+Sets the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute.
+
+```java
+public final void setSemantic(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the semantic. The semantic attribute is the user-defined meaning of the input connection. Required attribute. |
+
+### setSetSpecified(boolean) {#setsetspecified}
+
+Sets a value indicating whether set specified.
+
 ```java
 public final void setSetSpecified(boolean value)
 ```
 
-Gets or sets a value indicating whether set specified.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+### setSingleSet(long) {#setsingleset}
+
+Sets the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics.
+
+```java
+public final void setSingleSet(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | the single set. The set attribute indicates which inputs should be grouped together as a single set. This is helpful when multiple inputs share the same semantics. |
+
+### setSource(String) {#setsource}
+
+Sets the source. The source attribute indicates the location of the data source. Required attribute.
+
+```java
+public final void setSource(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the source. The source attribute indicates the location of the data source. Required attribute. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

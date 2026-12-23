@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.blocks"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.blocks"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes and enums for defining and manipulating block objects, parameters, actions, and alignment within CAD drawings."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.blocks"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.blocks namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.blocks/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.blocks/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.blocks, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.blocks package
+The **com.aspose.cad.fileformats.cad.cadobjects.blocks** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.blocks namespace groups types that represent block definitions, their geometric parameters, and associated actions in a CAD file. Use these types to create, modify, and query block entities, including base points, alignment grips, and custom actions.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadBlock1PtParameters](./cadblock1ptparameters/) | Class describing block parameters. |
 | [CadBlock2PtParameters](./cadblock2ptparameters/) | Class describing BLOCK2PTPARAMETERS abstract object. |

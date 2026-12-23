@@ -1,109 +1,163 @@
-﻿---
-title: "CadTableSymbols"
-linktitle: "CadTableSymbols"
-second_title: "Aspose.CAD for Java"
-description: "Contains TABLE Types"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadtablesymbols/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadTableSymbols Enum"
+linktitle: "CadTableSymbols"
+articleTitle: "CadTableSymbols"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadTableSymbols enum. Contains TABLE Types"
+type: docs
+weight: 550
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadtablesymbols/"
+product_version: "26.10"
+---
+## CadTableSymbols enumeration
 
 Contains TABLE Types
 
-## Enum Values
+```java
+public enum CadTableSymbols extends Enum<CadTableSymbols>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| APPID |  | The application id. |
+| DIMSTYLE |  | The dimension style . |
+| LAYER |  | The layer table. |
+| LTYPE |  | The line type. |
+| STYLE |  | The style table. |
+| UCS |  | The ucs table. |
+| VIEW |  | The view table. |
+| VPORT |  | The view port. |
+| BLOCK_RECORD |  | The block record. |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [APPID](#APPID) | The application id. |
-| [DIMSTYLE](#DIMSTYLE) | The dimension style . |
-| [LAYER](#LAYER) | The layer table. |
-| [LTYPE](#LTYPE) | The line type. |
-| [STYLE](#STYLE) | The style table. |
-| [UCS](#UCS) | The ucs table. |
-| [VIEW](#VIEW) | The view table. |
-| [VPORT](#VPORT) | The view port. |
-| [BLOCK_RECORD](#BLOCK_RECORD) | The block record. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### APPID {#APPID}
+### equals(Object) {#equals}
+
 ```java
-public static final int APPID
+public boolean equals(Object arg0)
 ```
 
-The application id.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### DIMSTYLE {#DIMSTYLE}
+### notify() {#notify}
+
 ```java
-public static final int DIMSTYLE
+public final void notify()
 ```
 
-The dimension style .
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### LAYER {#LAYER}
 ```java
-public static final int LAYER
+public final void notifyAll()
 ```
 
-The layer table.
+### toString() {#tostring}
 
-**Returns:** int
-
-### LTYPE {#LTYPE}
 ```java
-public static final int LTYPE
+public String toString()
 ```
 
-The line type.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### STYLE {#STYLE}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int STYLE
+public static CadTableSymbols valueOf(String name)
 ```
 
-The style table.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### UCS {#UCS}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int UCS
+public static CadTableSymbols[] values()
 ```
 
-The ucs table.
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### VIEW {#VIEW}
 ```java
-public static final int VIEW
+public final void wait()
 ```
 
-The view table.
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### VPORT {#VPORT}
 ```java
-public static final int VPORT
+public final void wait(long arg0)
 ```
 
-The view port.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### BLOCK_RECORD {#BLOCK_RECORD}
 ```java
-public static final int BLOCK_RECORD
+public final void wait(long arg0, int arg1)
 ```
 
-The block record.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

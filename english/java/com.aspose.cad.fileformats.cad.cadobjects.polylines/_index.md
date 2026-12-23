@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.polylines"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.polylines"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes representing various polyline and mesh entities in CAD drawings, such as polyface meshes, polygon meshes, and 2D/3D polylines."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.polylines"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.polylines namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.polylines/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.polylines/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.polylines, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.polylines package
+The **com.aspose.cad.fileformats.cad.cadobjects.polylines** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.polylines namespace groups the core polyline-related CAD object types. Use these classes to create, modify, or query polyline, polygon mesh, and polyface mesh entities in CAD files.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadPolyFaceMesh](./cadpolyfacemesh/) | The Cad poly face mesh. |
 | [CadPolygonMesh](./cadpolygonmesh/) | The Cad polygon mesh. |

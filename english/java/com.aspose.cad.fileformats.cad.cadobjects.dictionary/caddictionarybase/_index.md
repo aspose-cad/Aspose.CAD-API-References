@@ -1,150 +1,271 @@
-﻿---
-title: "CadDictionaryBase"
-linktitle: "CadDictionaryBase"
-second_title: "Aspose.CAD for Java"
-description: "Class describing DICTIONARY base object."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.dictionary/caddictionarybase/
 ---
-
-**Inheritance:** java.lang.Object, CadBaseObject
+title: "CadDictionaryBase Class"
+linktitle: "CadDictionaryBase"
+articleTitle: "CadDictionaryBase"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.dictionary.CadDictionaryBase class. Class describing DICTIONARY base object."
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.dictionary/caddictionarybase/"
+keywords: "CadDictionaryBase, com.aspose.cad.fileformats.cad.cadobjects.dictionary, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadDictionaryBase class
 
 Class describing DICTIONARY base object.
 
+```java
+public abstract class CadDictionaryBase extends CadBaseObject
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadDictionaryBase()](#CadDictionaryBase) | Initializes a new instance of the CadDictionaryBase class. |
+| [CadDictionaryBase](#constructor)() | Initializes a new instance of the `CadDictionaryBase` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getHardOwnerFlag()](#getHardOwnerFlag) | Gets or sets hard owner flag. |
-| [setHardOwnerFlag(short value)](#setHardOwnerFlag-short) | Gets or sets hard owner flag. |
-| [getCloningFlag()](#getCloningFlag) | Gets or sets cloning flag. |
-| [setCloningFlag(short value)](#setCloningFlag-short) | Gets or sets cloning flag. |
-| [getEntryNames()](#getEntryNames) | Gets or sets names of entries. |
-| [setEntryNames(List<String> value)](#setEntryNames-java.util.List) | Gets or sets names of entries. |
-| [getEntrySoftOwners()](#getEntrySoftOwners) | Gets or sets the entry soft owners. |
-| [setEntrySoftOwners(List<com.aspose.ms.System.Collections.Generic.KeyValuePair<Integer,String>> value)](#setEntrySoftOwners-java.util.List) | Gets or sets the entry soft owners. |
-| [get_Item(String key)](#get_Item-java.lang.String) | Gets or sets the entry soft owner by key. |
-| [tryGetValue(String key, String[] value)](#tryGetValue-java.lang.String-java.lang.String:A) | Gets the entry soft owner by key. |
-| [tryGetValue(String key, int[] attr, String[] value)](#tryGetValue-java.lang.String-int:A-java.lang.String:A) | Gets the entry soft owner by key. |
-| [removeByValue(String value)](#removeByValue-java.lang.String) | Removes the entry soft owner and entry name by value. |
+| [equals](#equals)(Object) |  |
+| [getApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getapplicationcodescontainer)() | Returns the application defined codes container. |
+| [getAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattribute102values)() | Returns the attribute102 values. |
+| [getAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattributes)() | Returns the attributes. |
+| [getChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#getchildobjects)() | Returns the child objects. |
+| [getClass](#getclass)() |  |
+| [getCloningFlag](#getcloningflag)() | Returns cloning flag. |
+| [getEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getembeddedobjectscontainer)() | Returns the embedded objects container. |
+| [getEntryNames](#getentrynames)() | Returns names of entries. |
+| [getEntrySoftOwners](#getentrysoftowners)() | Returns the entry soft owners. |
+| [getHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#gethardowner)() | Returns the hard owner. |
+| [getHardOwnerFlag](#gethardownerflag)() | Returns hard owner flag. |
+| [getNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getnumreactors)() | The Numreactors. |
+| [getObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getobjecthandle)() | Returns the object handle. |
+| [getReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getreactors)() | Get or sets the reactors handle. |
+| [getSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getsoftowner)() | Returns the soft owner. |
+| [getStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getstorageflag)() | Returns a value indicating that this entity has associated binary data in the data store. |
+| [getTypeName](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#gettypename)() | Returns the name of the type. |
+| [getUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getuid)() | Identifier to use if object handle doesn't work. Done as method not to disturb FileComparer's property comparer |
+| [getXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getxdatacontainer)() | Returns the xdata container. |
+| [get_Item](#get_item)(String) | Returns the entry soft owner by key. |
+| [hashCode](#hashcode)() |  |
+| [isSoftOwnerSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#issoftownerset)() | Returns a value indicating whether soft owner is set. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [removeByValue](#removebyvalue)(String) | Removes the entry soft owner and entry name by value. |
+| [setApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application defined codes container. |
+| [setAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattribute102values)(List&lt;CadCodeValue&gt;) | Sets the attribute102 values. |
+| [setAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattributes)(List&lt;CadObjectAttribute&gt;) | Sets the attributes. |
+| [setChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#setchildobjects)(List&lt;CadObjectBase&gt;) | Sets the child objects. |
+| [setCloningFlag](#setcloningflag)(short) | Sets cloning flag. |
+| [setEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setembeddedobjectscontainer)(CadEmbeddedObjectContainer) | Sets the embedded objects container. |
+| [setEntryNames](#setentrynames)(List&lt;String&gt;) | Sets names of entries. |
+| [setEntrySoftOwners](#setentrysoftowners)(KeyValuePair&lt;Integer,String&gt;&gt;) | Sets the entry soft owners. |
+| [setHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#sethardowner)(String) | Sets the hard owner. |
+| [setHardOwnerFlag](#sethardownerflag)(short) | Sets hard owner flag. |
+| [setNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setnumreactors)(int) | The Numreactors |
+| [setObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setobjecthandle)(String) | Sets the object handle. |
+| [setReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setreactors)(List&lt;String&gt;) | Get or sets the reactors handle |
+| [setSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setsoftowner)(String) | Sets the soft owner. |
+| [setStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setstorageflag)(boolean) | Sets a value indicating that this entity has associated binary data in the data store. |
+| [setUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setuid)(String) | Sets |
+| [setXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setxdatacontainer)(CadXdataContainer) | Sets the xdata container. |
+| [toString](#tostring)() |  |
+| [tryGetValue](#trygetvalue)(String, String[]) | Gets the entry soft owner by key. |
+| [tryGetValue](#trygetvalue_1)(String, int[], String[]) | Gets the entry soft owner by key. |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadDictionaryBase() {#CadDictionaryBase}
+### CadDictionaryBase() {#constructor}
+
+Initializes a new instance of the [`CadDictionaryBase`](../caddictionarybase/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadDictionaryBase()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadDictionaryBase class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getHardOwnerFlag() {#getHardOwnerFlag}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final short getHardOwnerFlag()
+public final Class getClass()
 ```
 
-Gets or sets hard owner flag.
+**Returns:** Class
 
-**Returns:** short
+### getCloningFlag() {#getcloningflag}
 
-### setHardOwnerFlag(short value) {#setHardOwnerFlag-short}
-```java
-public final void setHardOwnerFlag(short value)
-```
+Returns cloning flag.
 
-Gets or sets hard owner flag.
-
-### getCloningFlag() {#getCloningFlag}
 ```java
 public final short getCloningFlag()
 ```
 
-Gets or sets cloning flag.
+**Returns:** cloning flag.
 
-**Returns:** short
+### getEntryNames() {#getentrynames}
 
-### setCloningFlag(short value) {#setCloningFlag-short}
-```java
-public final void setCloningFlag(short value)
-```
+Returns names of entries.
 
-Gets or sets cloning flag.
-
-### getEntryNames() {#getEntryNames}
 ```java
 public final List<String> getEntryNames()
 ```
 
-Gets or sets names of entries.
+**Returns:** names of entries.
 
-**Returns:** List<String>
+### getEntrySoftOwners() {#getentrysoftowners}
 
-### setEntryNames(List<String> value) {#setEntryNames-java.util.List}
-```java
-public final void setEntryNames(List<String> value)
-```
+Returns the entry soft owners.
 
-Gets or sets names of entries.
-
-### getEntrySoftOwners() {#getEntrySoftOwners}
 ```java
 public final List<com.aspose.ms.System.Collections.Generic.KeyValuePair<Integer,String>> getEntrySoftOwners()
 ```
 
-Gets or sets the entry soft owners.
+**Returns:** The entry soft owners.
 
-**Returns:** List<com.aspose.ms.System.Collections.Generic.KeyValuePair<Integer,String>> - The entry soft owners.
+### getHardOwnerFlag() {#gethardownerflag}
 
-### setEntrySoftOwners(List<com.aspose.ms.System.Collections.Generic.KeyValuePair<Integer,String>> value) {#setEntrySoftOwners-java.util.List}
+Returns hard owner flag.
+
 ```java
-public final void setEntrySoftOwners(List<com.aspose.ms.System.Collections.Generic.KeyValuePair<Integer,String>> value)
+public final short getHardOwnerFlag()
 ```
 
-Gets or sets the entry soft owners.
+**Returns:** hard owner flag.
 
-**Parameters:**
+### get_Item(String) {#get_item}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<com.aspose.ms.System.Collections.Generic.KeyValuePair<Integer | The entry soft owners. |
+Returns the entry soft owner by key.
 
-### get_Item(String key) {#get_Item-java.lang.String}
 ```java
 public final String get_Item(String key)
 ```
 
-Gets or sets the entry soft owner by key.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | String |  |
 
-**Returns:** String - The entry soft owners.
+**Returns:** The entry soft owners.
 
-### tryGetValue(String key, String[] value) {#tryGetValue-java.lang.String-java.lang.String:A}
+### hashCode() {#hashcode}
+
 ```java
-public final boolean tryGetValue(String key, String[] value)
+public int hashCode()
 ```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### removeByValue(String) {#removebyvalue}
+
+Removes the entry soft owner and entry name by value.
+
+```java
+public final void removeByValue(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value. |
+
+### setCloningFlag(short) {#setcloningflag}
+
+Sets cloning flag.
+
+```java
+public final void setCloningFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setEntryNames(List&lt;String&gt;) {#setentrynames}
+
+Sets names of entries.
+
+```java
+public final void setEntryNames(List<String> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<String> | The value to set. |
+
+### setEntrySoftOwners(KeyValuePair&lt;Integer,String&gt;&gt;) {#setentrysoftowners}
+
+Sets the entry soft owners.
+
+```java
+public final void setEntrySoftOwners(List<com.aspose.ms.System.Collections.Generic.KeyValuePair<Integer,String>> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | KeyValuePair<Integer,String>> | The entry soft owners. |
+
+### setHardOwnerFlag(short) {#sethardownerflag}
+
+Sets hard owner flag.
+
+```java
+public final void setHardOwnerFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### tryGetValue(String, String[]) {#trygetvalue}
 
 Gets the entry soft owner by key.
 
-**Parameters:**
+```java
+public final boolean tryGetValue(String key, String[] value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | key | String | The key. |
 | value | String[] | The parameter. |
 
-**Returns:** boolean - true if dictionary contains the key otherwise false
+**Returns:** true if dictionary contains the key otherwise false
 
-### tryGetValue(String key, int[] attr, String[] value) {#tryGetValue-java.lang.String-int:A-java.lang.String:A}
-```java
-public final boolean tryGetValue(String key, int[] attr, String[] value)
-```
+### tryGetValue(String, int[], String[]) {#trygetvalue_1}
 
 Gets the entry soft owner by key.
 
-**Parameters:**
+```java
+public final boolean tryGetValue(String key, int[] attr, String[] value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -152,18 +273,38 @@ Gets the entry soft owner by key.
 | attr | int[] | The attribute. |
 | value | String[] | The parameter. |
 
-**Returns:** boolean - true if dictionary contains the key otherwise false
+**Returns:** true if dictionary contains the key otherwise false
 
-### removeByValue(String value) {#removeByValue-java.lang.String}
+### wait() {#wait}
+
 ```java
-public final void removeByValue(String value)
+public final void wait()
 ```
 
-Removes the entry soft owner and entry name by value.
+### wait(long) {#wait_1}
 
-**Parameters:**
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The value. |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadBaseObject](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.dictionary](../../com.aspose.cad.fileformats.cad.cadobjects.dictionary/)
+* assembly [Aspose.CAD](../../)
 

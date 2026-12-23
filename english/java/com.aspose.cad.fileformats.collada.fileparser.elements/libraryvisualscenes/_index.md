@@ -1,120 +1,246 @@
-﻿---
-title: "LibraryVisualScenes"
-linktitle: "LibraryVisualScenes"
-second_title: "Aspose.CAD for Java"
-description: "The library of visual scenes."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/libraryvisualscenes/
 ---
+title: "LibraryVisualScenes Class"
+linktitle: "LibraryVisualScenes"
+articleTitle: "LibraryVisualScenes"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.LibraryVisualScenes class. The library of visual scenes. The library_visual_scenes element declares a ..."
+type: docs
+weight: 750
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/libraryvisualscenes/"
+keywords: "LibraryVisualScenes, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## LibraryVisualScenes class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The library of visual scenes.
+The library_visual_scenes element declares a module of visual_scene elements.
 
-The library of visual scenes. The library_visual_scenes element declares a module of visual_scene elements.
+```java
+public class LibraryVisualScenes extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [LibraryVisualScenes()](#LibraryVisualScenes) |  |
+| [LibraryVisualScenes](#constructor)() | Initializes a new instance of the LibraryVisualScenes class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAsset()](#getAsset) | Gets or sets the asset. The library_visual_scenes element may contain an asset element. |
-| [setAsset(Asset value)](#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset) | Gets or sets the asset. The library_visual_scenes element may contain an asset element. |
-| [getVisualScene()](#getVisualScene) | Gets or sets the visual scene. There must be at least one visual_scene element. |
-| [setVisualScene(VisualScene[] value)](#setVisualScene-com.aspose.cad.fileformats.collada.fileparser.elements.VisualScene:A) | Gets or sets the visual scene. There must be at least one visual_scene element. |
-| [getExtra()](#getExtra) | Gets or sets the extra. The extra element may appear any number of times. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. The extra element may appear any number of times. |
-| [getId()](#getId) | Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
-| [setId(String value)](#setId-java.lang.String) | Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
-| [getName()](#getName) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the name. The name attribute is the text string name of this element. Optional attribute. |
+| [equals](#equals)(Object) |  |
+| [getAsset](#getasset)() | Returns the asset. The library_visual_scenes element may contain an asset element. |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. The extra element may appear any number of times. |
+| [getId](#getid)() | Returns the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+| [getName](#getname)() | Returns the name. The name attribute is the text string name of this element. Optional attribute. |
+| [getVisualScene](#getvisualscene)() | Returns the visual scene. There must be at least one visual_scene element. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAsset](#setasset)(Asset) | Sets the asset. The library_visual_scenes element may contain an asset element. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. The extra element may appear any number of times. |
+| [setId](#setid)(String) | Sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+| [setName](#setname)(String) | Sets the name. The name attribute is the text string name of this element. Optional attribute. |
+| [setVisualScene](#setvisualscene)(VisualScene[]) | Sets the visual scene. There must be at least one visual_scene element. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### LibraryVisualScenes() {#LibraryVisualScenes}
+### LibraryVisualScenes() {#constructor}
+
+Initializes a new instance of the LibraryVisualScenes class.
+
+### equals(Object) {#equals}
+
 ```java
-public LibraryVisualScenes()
+public boolean equals(Object arg0)
 ```
 
-### getAsset() {#getAsset}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getAsset() {#getasset}
+
+Returns the asset. The library_visual_scenes element may contain an asset element.
+
 ```java
 public final Asset getAsset()
 ```
 
-Gets or sets the asset. The library_visual_scenes element may contain an asset element.
+**Returns:** the asset. The library_visual_scenes element may contain an asset element.
 
-**Returns:** Asset
+### getClass() {#getclass}
 
-### setAsset(Asset value) {#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset}
 ```java
-public final void setAsset(Asset value)
+public final Class getClass()
 ```
 
-Gets or sets the asset. The library_visual_scenes element may contain an asset element.
+**Returns:** Class
 
-### getVisualScene() {#getVisualScene}
-```java
-public final VisualScene[] getVisualScene()
-```
+### getExtra() {#getextra}
 
-Gets or sets the visual scene. There must be at least one visual_scene element.
+Returns the extra. The extra element may appear any number of times.
 
-**Returns:** VisualScene[]
-
-### setVisualScene(VisualScene[] value) {#setVisualScene-com.aspose.cad.fileformats.collada.fileparser.elements.VisualScene:A}
-```java
-public final void setVisualScene(VisualScene[] value)
-```
-
-Gets or sets the visual scene. There must be at least one visual_scene element.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra. The extra element may appear any number of times.
+**Returns:** the extra. The extra element may appear any number of times.
 
-**Returns:** Extra[]
+### getId() {#getid}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
+Returns the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
 
-Gets or sets the extra. The extra element may appear any number of times.
-
-### getId() {#getId}
 ```java
 public final String getId()
 ```
 
-Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
+**Returns:** the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
 
-**Returns:** String
+### getName() {#getname}
 
-### setId(String value) {#setId-java.lang.String}
-```java
-public final void setId(String value)
-```
+Returns the name. The name attribute is the text string name of this element. Optional attribute.
 
-Gets or sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
-
-### getName() {#getName}
 ```java
 public final String getName()
 ```
 
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
+**Returns:** the name. The name attribute is the text string name of this element. Optional attribute.
 
-**Returns:** String
+### getVisualScene() {#getvisualscene}
 
-### setName(String value) {#setName-java.lang.String}
+Returns the visual scene. There must be at least one visual_scene element.
+
+```java
+public final VisualScene[] getVisualScene()
+```
+
+**Returns:** the visual scene. There must be at least one visual_scene element.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAsset(Asset) {#setasset}
+
+Sets the asset. The library_visual_scenes element may contain an asset element.
+
+```java
+public final void setAsset(Asset value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Asset | the asset. The library_visual_scenes element may contain an asset element. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra. The extra element may appear any number of times.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. The extra element may appear any number of times. |
+
+### setId(String) {#setid}
+
+Sets the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute.
+
+```java
+public final void setId(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the id. The id attribute is a text string containing the unique identifier of this element. This value must be unique within the instance document. Optional attribute. |
+
+### setName(String) {#setname}
+
+Sets the name. The name attribute is the text string name of this element. Optional attribute.
+
 ```java
 public final void setName(String value)
 ```
 
-Gets or sets the name. The name attribute is the text string name of this element. Optional attribute.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the name. The name attribute is the text string name of this element. Optional attribute. |
+
+### setVisualScene(VisualScene[]) {#setvisualscene}
+
+Sets the visual scene. There must be at least one visual_scene element.
+
+```java
+public final void setVisualScene(VisualScene[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | VisualScene[] | the visual scene. There must be at least one visual_scene element. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

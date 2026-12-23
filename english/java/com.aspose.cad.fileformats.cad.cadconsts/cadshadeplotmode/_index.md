@@ -1,59 +1,159 @@
-﻿---
-title: "CadShadePlotMode"
-linktitle: "CadShadePlotMode"
-second_title: "Aspose.CAD for Java"
-description: "ShadePlot mode."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadshadeplotmode/
 ---
+title: "CadShadePlotMode Enum"
+linktitle: "CadShadePlotMode"
+articleTitle: "CadShadePlotMode"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadShadePlotMode enum. ShadePlot mode. CadPlotSettings"
+type: docs
+weight: 490
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadshadeplotmode/"
+product_version: "26.10"
+---
+## CadShadePlotMode enumeration
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+ShadePlot mode.
+[`CadPlotSettings`](../../com.aspose.cad.fileformats.cad.cadobjects/cadplotsettings/)
 
-ShadePlot mode. CadPlotSettings
+```java
+public enum CadShadePlotMode extends Enum<CadShadePlotMode>
+```
 
-## Enum Values
+### Values
 
-| Field | Description |
+| Name | Value | Description |
+| --- | --- | --- |
+| AsDisplayed |  | As displayed |
+| Wireframe |  | The wireframe |
+| Hidden |  | The hidden |
+| Rendered |  | The rendered |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [AsDisplayed](#AsDisplayed) | As displayed |
-| [Wireframe](#Wireframe) | The wireframe |
-| [Hidden](#Hidden) | The hidden |
-| [Rendered](#Rendered) | The rendered |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### AsDisplayed {#AsDisplayed}
+### equals(Object) {#equals}
+
 ```java
-public static final short AsDisplayed
+public boolean equals(Object arg0)
 ```
 
-As displayed
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### Wireframe {#Wireframe}
+### getClass() {#getclass}
+
 ```java
-public static final short Wireframe
+public final Class getClass()
 ```
 
-The wireframe
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### Hidden {#Hidden}
 ```java
-public static final short Hidden
+public int hashCode()
 ```
 
-The hidden
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### Rendered {#Rendered}
 ```java
-public static final short Rendered
+public final void notify()
 ```
 
-The rendered
+### notifyAll() {#notifyall}
 
-**Returns:** short
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static CadShadePlotMode valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static CadShadePlotMode[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

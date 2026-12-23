@@ -1,28 +1,31 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.psd"
 linktitle: "com.aspose.cad.fileformats.psd"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.psd namespace provides classes and enums for handling Photoshop PSD file resources and compression."
+articleTitle: "com.aspose.cad.fileformats.psd"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.psd namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.psd/
+url: "/java/com.aspose.cad.fileformats.psd/"
+keywords: "com.aspose.cad.fileformats.psd, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.psd package
+The **com.aspose.cad.fileformats.psd** namespace provides classes.
 
-It includes the ResourceBlock class for accessing individual PSD resource blocks, the CompressionMethod enum for specifying PSD compression types, and the nested ResourceBlockState enum describing block states. Use these types to read, modify, and write PSD metadata within Aspose.CAD for Java.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
+| [ColorModes](./colormodes/) | Represents the psd file format color modes. |
 | [ResourceBlock](./resourceblock/) | The resource block. |
 
-## Enums
+## Enumeration
 
-| Name | Description |
+| Enumeration | Description |
 | --- | --- |
 | [CompressionMethod](./compressionmethod/) | Defines the compression method used for image data. |
-| [ResourceBlock.ResourceBlockState](./resourceblock.resourceblockstate/) | Represents resource block state. |
 

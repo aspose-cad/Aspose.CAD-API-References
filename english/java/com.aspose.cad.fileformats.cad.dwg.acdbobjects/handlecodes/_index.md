@@ -1,110 +1,137 @@
-﻿---
-title: "HandleCodes"
-linktitle: "HandleCodes"
-second_title: "Aspose.CAD for Java"
-description: "Handles codes"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.dwg.acdbobjects/handlecodes/
 ---
+title: "HandleCodes Class"
+linktitle: "HandleCodes"
+articleTitle: "HandleCodes"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.dwg.acdbobjects.HandleCodes class. Handles codes"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.cad.dwg.acdbobjects/handlecodes/"
+keywords: "HandleCodes, com.aspose.cad.fileformats.cad.dwg.acdbobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## HandleCodes class
 
 Handles codes
 
+```java
+public class HandleCodes
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [HandleCodes()](#HandleCodes) | Initializes a new instance of the HandleCodes class. |
+| [HandleCodes](#constructor)() | Initializes a new instance of the `HandleCodes` class. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
 ## Fields
 
-| Field | Description |
+| Name | Description |
 | --- | --- |
-| [SOFT_OWNERSHIP_REFERENCE](#SOFT_OWNERSHIP_REFERENCE) | Soft ownership reference: the owner does not need the owned object. The owned object cannot exist by itself. Code - 2 |
-| [HARD_OWNERSHIP_REFERENCE](#HARD_OWNERSHIP_REFERENCE) | Hard ownership reference: the owner needs the owned object. The owned object cannot exist by itself. Code - 3 |
-| [SOFT_POINTER_REFERENCE](#SOFT_POINTER_REFERENCE) | Soft pointer reference: the referencing object does not need the referenced object and vice versa. Code - 4 |
-| [HARD_POINTER_REFERENCE](#HARD_POINTER_REFERENCE) | Hard pointer reference: the referencing object needs the referenced object, but both are owned by another object. Code - 5 |
-| [HANDLE_PLUS_ONE_REFERENCE](#HANDLE_PLUS_ONE_REFERENCE) | The handle plus one reference. Code - 6 |
-| [HANDLE_MINUS_ONE_REFERENCE](#HANDLE_MINUS_ONE_REFERENCE) | The handle minus one reference. Code - 8 |
-| [HANDLE_PLUS_OFFSET_REFERENCE](#HANDLE_PLUS_OFFSET_REFERENCE) | The handle plus offset reference. Code - 10 (0xA) |
-| [HANDLE_MINUS_OFFSET_REFERENCE](#HANDLE_MINUS_OFFSET_REFERENCE) | The handle minus offset reference. Code - 12 (0xC) |
+| static HANDLE_MINUS_OFFSET_REFERENCE | The handle minus offset reference. Code - 12 (0xC) |
+| static HANDLE_MINUS_ONE_REFERENCE | The handle minus one reference. Code - 8 |
+| static HANDLE_PLUS_OFFSET_REFERENCE | The handle plus offset reference. Code - 10 (0xA) |
+| static HANDLE_PLUS_ONE_REFERENCE | The handle plus one reference. Code - 6 |
+| static HARD_OWNERSHIP_REFERENCE | Hard ownership reference: the owner needs the owned object. The owned object cannot exist by itself. Code - 3 |
+| static HARD_POINTER_REFERENCE | Hard pointer reference: the referencing object needs the referenced object, but both are owned by another object. Code - 5 |
+| static SOFT_OWNERSHIP_REFERENCE | Soft ownership reference: the owner does not need the owned object. The owned object cannot exist by itself. Code - 2 |
+| static SOFT_POINTER_REFERENCE | Soft pointer reference: the referencing object does not need the referenced object and vice versa. Code - 4 |
 
-### HandleCodes() {#HandleCodes}
+### HandleCodes() {#constructor}
+
+Initializes a new instance of the [`HandleCodes`](../handlecodes/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public HandleCodes()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the HandleCodes class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### SOFT_OWNERSHIP_REFERENCE {#SOFT_OWNERSHIP_REFERENCE}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public static int SOFT_OWNERSHIP_REFERENCE
+public final Class getClass()
 ```
 
-Soft ownership reference: the owner does not need the owned object. The owned object cannot exist by itself. Code - 2
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### HARD_OWNERSHIP_REFERENCE {#HARD_OWNERSHIP_REFERENCE}
+### notify() {#notify}
+
 ```java
-public static int HARD_OWNERSHIP_REFERENCE
+public final void notify()
 ```
 
-Hard ownership reference: the owner needs the owned object. The owned object cannot exist by itself. Code - 3
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### SOFT_POINTER_REFERENCE {#SOFT_POINTER_REFERENCE}
 ```java
-public static int SOFT_POINTER_REFERENCE
+public final void notifyAll()
 ```
 
-Soft pointer reference: the referencing object does not need the referenced object and vice versa. Code - 4
+### toString() {#tostring}
 
-**Returns:** int
-
-### HARD_POINTER_REFERENCE {#HARD_POINTER_REFERENCE}
 ```java
-public static int HARD_POINTER_REFERENCE
+public String toString()
 ```
 
-Hard pointer reference: the referencing object needs the referenced object, but both are owned by another object. Code - 5
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### HANDLE_PLUS_ONE_REFERENCE {#HANDLE_PLUS_ONE_REFERENCE}
 ```java
-public static int HANDLE_PLUS_ONE_REFERENCE
+public final void wait()
 ```
 
-The handle plus one reference. Code - 6
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### HANDLE_MINUS_ONE_REFERENCE {#HANDLE_MINUS_ONE_REFERENCE}
 ```java
-public static int HANDLE_MINUS_ONE_REFERENCE
+public final void wait(long arg0)
 ```
 
-The handle minus one reference. Code - 8
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### HANDLE_PLUS_OFFSET_REFERENCE {#HANDLE_PLUS_OFFSET_REFERENCE}
 ```java
-public static int HANDLE_PLUS_OFFSET_REFERENCE
+public final void wait(long arg0, int arg1)
 ```
 
-The handle plus offset reference. Code - 10 (0xA)
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### HANDLE_MINUS_OFFSET_REFERENCE {#HANDLE_MINUS_OFFSET_REFERENCE}
-```java
-public static int HANDLE_MINUS_OFFSET_REFERENCE
-```
-
-The handle minus offset reference. Code - 12 (0xC)
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.dwg.acdbobjects](../../com.aspose.cad.fileformats.cad.dwg.acdbobjects/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,36 +1,45 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.ifc"
 linktitle: "com.aspose.cad.fileformats.ifc"
-second_title: "Aspose.CAD for Java"
-description: "Provides Java types for representing and querying IFC (Industry Foundation Classes) data structures within CAD files."
+articleTitle: "com.aspose.cad.fileformats.ifc"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.ifc namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.ifc/
+url: "/java/com.aspose.cad.fileformats.ifc/"
+keywords: "com.aspose.cad.fileformats.ifc, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.ifc package
+The **com.aspose.cad.fileformats.ifc** namespace provides classes.
 
-The com.aspose.cad.fileformats.ifc namespace contains core interfaces and generic collection types that model IFC entities, selections, and predicates. Use these classes to navigate, filter, and manipulate IFC data extracted from CAD drawings.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
-| [IfcCollection2D<T>](./ifccollection2d/) |  |
-| [IfcCollection<T>](./ifccollection/) |  |
-| [IfcCollectionA](./ifccollectiona/) |  |
-| [IfcEntity](./ifcentity/) |  |
+| [IfcCollection](./ifccollection/) | IfcCollection represents a collection of IFC elements |
+| [IfcCollection2D](./ifccollection2d/) |  |
+| [IfcCollectionA](./ifccollectiona/) | IfcCollection represents a collection of IFC elements |
+| [IfcEntityBase](./ifcentitybase/) | IfcEntity is a base abstract class for all IFC entities |
 | [IfcImage](./ifcimage/) | Ifc Image class |
-| [IfcPredicate<T>](./ifcpredicate/) |  |
+| [IfcPredicate](./ifcpredicate/) |  |
 | [IfcSelect](./ifcselect/) |  |
-| [IfcSelectPredicate<TIn,TOut>](./ifcselectpredicate/) |  |
+| [IfcSelectPredicate](./ifcselectpredicate/) |  |
 
 ## Interfaces
 
-| Name | Description |
+| Interface | Description |
 | --- | --- |
-| [IIfcEntity](./iifcentity/) |  |
-| [IIfcSelect](./iifcselect/) |  |
-| [IIfcType](./iifctype/) |  |
+| [IIfcEntity](./iifcentity/) | IIfcEntity is a base interface for all IFC entities |
+| [IIfcSelect](./iifcselect/) | IIfcSelect is a base interface for all IFC select entities |
+| [IIfcType](./iifctype/) | IIfcType interface is a base interface for all IFC types |
+
+## Enumeration
+
+| Enumeration | Description |
+| --- | --- |
+| [IfcVersion](./ifcversion/) |  |
 

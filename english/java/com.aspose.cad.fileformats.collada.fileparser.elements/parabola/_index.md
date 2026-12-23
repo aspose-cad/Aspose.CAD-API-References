@@ -1,66 +1,173 @@
-﻿---
-title: "Parabola"
-linktitle: "Parabola"
-second_title: "Aspose.CAD for Java"
-description: "The parabola."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/parabola/
 ---
-
-**Inheritance:** java.lang.Object, ColladaElement
+title: "Parabola Class"
+linktitle: "Parabola"
+articleTitle: "Parabola"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Parabola class. The parabola."
+type: docs
+weight: 890
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/parabola/"
+keywords: "Parabola, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Parabola class
 
 The parabola.
 
+```java
+public class Parabola extends ColladaElement
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Parabola()](#Parabola) |  |
+| [Parabola](#constructor)() | Initializes a new instance of the Parabola class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getFocal()](#getFocal) | Gets or sets the focal. A floating-point number that describes the focal length of the parabola. |
-| [setFocal(double value)](#setFocal-double) | Gets or sets the focal. A floating-point number that describes the focal length of the parabola. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getFocal](#getfocal)() | Returns the focal. A floating-point number that describes the focal length of the parabola. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setFocal](#setfocal)(double) | Sets the focal. A floating-point number that describes the focal length of the parabola. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Parabola() {#Parabola}
+### Parabola() {#constructor}
+
+Initializes a new instance of the Parabola class.
+
+### equals(Object) {#equals}
+
 ```java
-public Parabola()
+public boolean equals(Object arg0)
 ```
 
-### getFocal() {#getFocal}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final double getFocal()
+public final Class getClass()
 ```
 
-Gets or sets the focal. A floating-point number that describes the focal length of the parabola.
+**Returns:** Class
 
-**Returns:** double
+### getExtra() {#getextra}
 
-### setFocal(double value) {#setFocal-double}
-```java
-public final void setFocal(double value)
-```
+Returns the extra.
 
-Gets or sets the focal. A floating-point number that describes the focal length of the parabola.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getFocal() {#getfocal}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the focal. A floating-point number that describes the focal length of the parabola.
+
+```java
+public final double getFocal()
+```
+
+**Returns:** the focal. A floating-point number that describes the focal length of the parabola.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setFocal(double) {#setfocal}
+
+Sets the focal. A floating-point number that describes the focal length of the parabola.
+
+```java
+public final void setFocal(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

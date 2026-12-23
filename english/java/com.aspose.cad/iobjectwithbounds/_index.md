@@ -1,49 +1,33 @@
-﻿---
-title: "IObjectWithBounds"
-linktitle: "IObjectWithBounds"
-second_title: "Aspose.CAD for Java"
-description: "Represents an object with bounds."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/iobjectwithbounds/
 ---
+title: "IObjectWithBounds Interface"
+linktitle: "IObjectWithBounds"
+articleTitle: "IObjectWithBounds"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IObjectWithBounds interface. Represents an object with bounds."
+type: docs
+weight: 440
+url: "/java/com.aspose.cad/iobjectwithbounds/"
+product_version: "26.10"
+---
+## IObjectWithBounds interface
 
 Represents an object with bounds.
 
+```java
+public interface IObjectWithBounds
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSize()](#getSize) |  |
-| [getBounds()](#getBounds) |  |
-| [getWidth()](#getWidth) |  |
-| [getHeight()](#getHeight) |  |
+| getBounds() |  |
+| getHeight() |  |
+| getSize() |  |
+| getWidth() |  |
 
-### getSize() {#getSize}
-```java
-com.aspose.cad.Size getSize()
-```
+### See Also
 
-**Returns:** com.aspose.cad.Size
-
-### getBounds() {#getBounds}
-```java
-com.aspose.cad.Rectangle getBounds()
-```
-
-**Returns:** com.aspose.cad.Rectangle
-
-### getWidth() {#getWidth}
-```java
-int getWidth()
-```
-
-**Returns:** int
-
-### getHeight() {#getHeight}
-```java
-int getHeight()
-```
-
-**Returns:** int
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 
