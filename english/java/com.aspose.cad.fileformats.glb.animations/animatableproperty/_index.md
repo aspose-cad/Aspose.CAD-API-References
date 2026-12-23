@@ -45,7 +45,7 @@ public class AnimatableProperty<T>
 | [removeTrack](#removetrack)(String) | Removes the animation `track`. |
 | [setTrack](#settrack)(String, ICurveSampler&lt;T&gt;) | Assigns an animation curve to a given track. |
 | [setValue](#setvalue)(T) | Sets the default value of this instance. When animations are disabled, or there's no animation track available, this will be the returned value. |
-| [setValue](#setvalue_1)() |  |
+| [setValue](#setvalue_1)(float...) |  |
 | [toString](#tostring)() |  |
 | [useTrackBuilder](#usetrackbuilder)(String) |  |
 | [wait](#wait)() |  |
@@ -201,7 +201,7 @@ public final void setValue(T value)
 | --- | --- | --- |
 | value | T | the default value of this instance. When animations are disabled, or there's no animation track available, this will be the returned value. |
 
-### setValue() {#setvalue_1}
+### setValue(float...) {#setvalue_1}
 
 ```java
 public final void setValue(float... elements)
@@ -209,7 +209,7 @@ public final void setValue(float... elements)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| elements |  |  |
+| elements | float... |  |
 
 ### toString() {#tostring}
 

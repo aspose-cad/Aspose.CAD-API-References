@@ -23,7 +23,7 @@ public class CadPolyline extends CadPolylineBase
 | Name | Description |
 | --- | --- |
 | [CadPolyline](#constructor)() | Initializes a new instance of the `CadPolyline` class. |
-| [CadPolyline](#constructor_1)() | Initializes a new instance of the `CadPolyline` class. |
+| [CadPolyline](#constructor_1)(Cad3DPoint...) | Initializes a new instance of the `CadPolyline` class. |
 
 ## Methods
 
@@ -155,13 +155,13 @@ public class CadPolyline extends CadPolylineBase
 
 Initializes a new instance of the [`CadPolyline`](../cadpolyline/) class.
 
-### CadPolyline() {#constructor_1}
+### CadPolyline(Cad3DPoint...) {#constructor_1}
 
 Initializes a new instance of the [`CadPolyline`](../cadpolyline/) class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| points |  | The vertex points |
+| points | Cad3DPoint... | The vertex points |
 
 ### equals(Object) {#equals}
 

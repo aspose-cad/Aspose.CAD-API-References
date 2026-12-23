@@ -23,7 +23,7 @@ public class StepBSplineCurveWithKnots extends StepBSplineCurve
 | Name | Description |
 | --- | --- |
 | [StepBSplineCurveWithKnots](#constructor)(String, List&lt;StepCartesianPoint&gt;) | Initializes a new instance of the StepBSplineCurveWithKnots class. |
-| [StepBSplineCurveWithKnots](#constructor_1)(String, ) | Initializes a new instance of the StepBSplineCurveWithKnots class. |
+| [StepBSplineCurveWithKnots](#constructor_1)(String, StepCartesianPoint...) | Initializes a new instance of the StepBSplineCurveWithKnots class. |
 
 ## Methods
 
@@ -71,14 +71,14 @@ Initializes a new instance of the StepBSplineCurveWithKnots class.
 | name | String |  |
 | controlPoints | List<StepCartesianPoint> |  |
 
-### StepBSplineCurveWithKnots(String, ) {#constructor_1}
+### StepBSplineCurveWithKnots(String, StepCartesianPoint...) {#constructor_1}
 
 Initializes a new instance of the StepBSplineCurveWithKnots class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | String |  |
-| controlPoints |  |  |
+| controlPoints | StepCartesianPoint... |  |
 
 ### equals(Object) {#equals}
 

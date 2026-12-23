@@ -23,7 +23,7 @@ public abstract class StepBSplineCurve extends StepBoundedCurve
 | Name | Description |
 | --- | --- |
 | [StepBSplineCurve](#constructor)(String, List&lt;StepCartesianPoint&gt;) | Initializes a new instance of the StepBSplineCurve class. |
-| [StepBSplineCurve](#constructor_1)(String, ) | Initializes a new instance of the StepBSplineCurve class. |
+| [StepBSplineCurve](#constructor_1)(String, StepCartesianPoint...) | Initializes a new instance of the StepBSplineCurve class. |
 
 ## Methods
 
@@ -67,14 +67,14 @@ Initializes a new instance of the StepBSplineCurve class.
 | name | String |  |
 | controlPoints | List<StepCartesianPoint> |  |
 
-### StepBSplineCurve(String, ) {#constructor_1}
+### StepBSplineCurve(String, StepCartesianPoint...) {#constructor_1}
 
 Initializes a new instance of the StepBSplineCurve class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | String |  |
-| controlPoints |  |  |
+| controlPoints | StepCartesianPoint... |  |
 
 ### equals(Object) {#equals}
 

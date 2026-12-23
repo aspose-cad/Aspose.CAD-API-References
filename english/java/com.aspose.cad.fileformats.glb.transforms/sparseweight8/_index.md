@@ -47,9 +47,9 @@ public final class SparseWeight8 extends com.aspose.ms.lang.Struct<SparseWeight8
 | static [blend](#blend)(SparseWeight8[], float[]) |  |
 | [clone](#clone)() |  |
 | [copyTo](#copyto)(IndexWeight[]) |  |
-| static [create](#create)() |  |
+| static [create](#create)(float...) |  |
 | static [create](#create_1)(IGenericEnumerable&lt;Float&gt;) |  |
-| static [create](#create_2)() |  |
+| static [create](#create_2)(IndexWeight...) |  |
 | static [create](#create_3)(Vector4, Vector4) |  |
 | static [create](#create_4)(Vector4, Vector4, Vector4, Vector4) |  |
 | static [createUnchecked](#createunchecked)(Vector4, Vector4, Vector4, Vector4) |  |
@@ -177,7 +177,7 @@ public void copyTo(com.aspose.cad_internal.fileformats.glb.transforms.IndexWeigh
 | --- | --- | --- |
 | destination | IndexWeight[] |  |
 
-### create() {#create}
+### create(float...) {#create}
 
 ```java
 public static SparseWeight8 create(float... weights)
@@ -185,7 +185,7 @@ public static SparseWeight8 create(float... weights)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| weights |  |  |
+| weights | float... |  |
 
 **Returns:** [SparseWeight8](../../com.aspose.cad.fileformats.glb.transforms/sparseweight8/)
 
@@ -201,7 +201,7 @@ public static SparseWeight8 create(com.aspose.ms.System.Collections.Generic.IGen
 
 **Returns:** [SparseWeight8](../../com.aspose.cad.fileformats.glb.transforms/sparseweight8/)
 
-### create() {#create_2}
+### create(IndexWeight...) {#create_2}
 
 ```java
 public static SparseWeight8 create(com.aspose.cad_internal.fileformats.glb.transforms.IndexWeight... indexedWeights)
@@ -209,7 +209,7 @@ public static SparseWeight8 create(com.aspose.cad_internal.fileformats.glb.trans
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| indexedWeights |  |  |
+| indexedWeights | IndexWeight... |  |
 
 **Returns:** [SparseWeight8](../../com.aspose.cad.fileformats.glb.transforms/sparseweight8/)
 

@@ -47,7 +47,7 @@ public class Material extends ColladaElement
 | [getUnlit](#getunlit)() | Returns a value indicating whether this `Material` instance has Unlit extension. |
 | [hashCode](#hashcode)() |  |
 | [hashCode](#hashcode_1)() |  |
-| [initializePBRMetallicRoughness](#initializepbrmetallicroughness)() | Initializes this `Material` instance with PBR Metallic Roughness attributes. |
+| [initializePBRMetallicRoughness](#initializepbrmetallicroughness)(String...) | Initializes this `Material` instance with PBR Metallic Roughness attributes. |
 | [initializePBRSpecularGlossiness](#initializepbrspecularglossiness)() |  |
 | [initializePBRSpecularGlossiness](#initializepbrspecularglossiness_1)(boolean) | Initializes this `Material` instance with PBR Specular Glossiness attributes. |
 | [initializeUnlit](#initializeunlit)() | Initializes this `Material` instance with Unlit attributes. |
@@ -267,7 +267,7 @@ public int hashCode()
 
 **Returns:** int
 
-### initializePBRMetallicRoughness() {#initializepbrmetallicroughness}
+### initializePBRMetallicRoughness(String...) {#initializepbrmetallicroughness}
 
 Initializes this [`Material`](../../com.aspose.cad.fileformats.glb/material/) instance with PBR Metallic Roughness attributes.
 
@@ -277,7 +277,7 @@ public void initializePBRMetallicRoughness(String... extensionNames)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| extensionNames |  | Extension names. Current valid names are: "ClearCoat", "Transmission", "Sheen" |
+| extensionNames | String... | Extension names. Current valid names are: "ClearCoat", "Transmission", "Sheen" |
 
 ### initializePBRSpecularGlossiness() {#initializepbrspecularglossiness}
 
