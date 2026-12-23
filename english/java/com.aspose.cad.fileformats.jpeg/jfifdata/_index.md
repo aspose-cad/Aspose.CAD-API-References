@@ -1,120 +1,244 @@
-﻿---
-title: "JFIFData"
-linktitle: "JFIFData"
-second_title: "Aspose.CAD for Java"
-description: "The jfif segment."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.jpeg/jfifdata/
 ---
+title: "JFIFData Class"
+linktitle: "JFIFData"
+articleTitle: "JFIFData"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.jpeg.JFIFData class. The jfif segment."
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.jpeg/jfifdata/"
+keywords: "JFIFData, com.aspose.cad.fileformats.jpeg, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## JFIFData class
 
 The jfif segment.
 
+```java
+public final class JFIFData
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [JFIFData()](#JFIFData) | Initializes a new instance of the JFIFData class. |
+| [JFIFData](#constructor)() | Initializes a new instance of the `JFIFData` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getDensityUnits()](#getDensityUnits) | Gets or sets the density units. |
-| [setDensityUnits(byte value)](#setDensityUnits-byte) | Gets or sets the density units. |
-| [getThumbnail()](#getThumbnail) | Gets or sets the thumbnail. |
-| [setThumbnail(RasterImage value)](#setThumbnail-com.aspose.cad.RasterImage) | Gets or sets the thumbnail. |
-| [getVersion()](#getVersion) | Gets or sets the version. |
-| [setVersion(short value)](#setVersion-short) | Gets or sets the version. |
-| [getXDensity()](#getXDensity) | Gets or sets the x density. |
-| [setXDensity(short value)](#setXDensity-short) | Gets or sets the x density. |
-| [getYDensity()](#getYDensity) | Gets or sets the y density. |
-| [setYDensity(short value)](#setYDensity-short) | Gets or sets the y density. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getDensityUnits](#getdensityunits)() | Returns the density units. |
+| [getThumbnail](#getthumbnail)() | Returns the thumbnail. |
+| [getVersion](#getversion)() | Returns the version. |
+| [getXDensity](#getxdensity)() | Returns the x density. |
+| [getYDensity](#getydensity)() | Returns the y density. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setDensityUnits](#setdensityunits)(byte) | Sets the density units. |
+| [setThumbnail](#setthumbnail)(RasterImage) | Sets the thumbnail. |
+| [setVersion](#setversion)(short) | Sets the version. |
+| [setXDensity](#setxdensity)(short) | Sets the x density. |
+| [setYDensity](#setydensity)(short) | Sets the y density. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### JFIFData() {#JFIFData}
+### JFIFData() {#constructor}
+
+Initializes a new instance of the `JFIFData` class.
+
+### equals(Object) {#equals}
+
 ```java
-public JFIFData()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the JFIFData class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getDensityUnits() {#getDensityUnits}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDensityUnits() {#getdensityunits}
+
+Returns the density units.
+
 ```java
 public byte getDensityUnits()
 ```
 
-Gets or sets the density units.
+**Returns:** the density units.
 
-**Returns:** byte
+### getThumbnail() {#getthumbnail}
 
-### setDensityUnits(byte value) {#setDensityUnits-byte}
-```java
-public void setDensityUnits(byte value)
-```
+Returns the thumbnail.
 
-Gets or sets the density units.
-
-### getThumbnail() {#getThumbnail}
 ```java
 public RasterImage getThumbnail()
 ```
 
-Gets or sets the thumbnail.
+**Returns:** the thumbnail.
 
-**Returns:** RasterImage
+### getVersion() {#getversion}
 
-### setThumbnail(RasterImage value) {#setThumbnail-com.aspose.cad.RasterImage}
-```java
-public void setThumbnail(RasterImage value)
-```
+Returns the version.
 
-Gets or sets the thumbnail.
-
-### getVersion() {#getVersion}
 ```java
 public short getVersion()
 ```
 
-Gets or sets the version.
+**Returns:** the version.
 
-**Returns:** short
+### getXDensity() {#getxdensity}
 
-### setVersion(short value) {#setVersion-short}
-```java
-public void setVersion(short value)
-```
+Returns the x density.
 
-Gets or sets the version.
-
-### getXDensity() {#getXDensity}
 ```java
 public short getXDensity()
 ```
 
-Gets or sets the x density.
+**Returns:** the x density.
 
-**Returns:** short
+### getYDensity() {#getydensity}
 
-### setXDensity(short value) {#setXDensity-short}
-```java
-public void setXDensity(short value)
-```
+Returns the y density.
 
-Gets or sets the x density.
-
-### getYDensity() {#getYDensity}
 ```java
 public short getYDensity()
 ```
 
-Gets or sets the y density.
+**Returns:** the y density.
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### setYDensity(short value) {#setYDensity-short}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDensityUnits(byte) {#setdensityunits}
+
+Sets the density units.
+
+```java
+public void setDensityUnits(byte value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | byte | The value to set. |
+
+### setThumbnail(RasterImage) {#setthumbnail}
+
+Sets the thumbnail.
+
+```java
+public void setThumbnail(RasterImage value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RasterImage | The value to set. |
+
+### setVersion(short) {#setversion}
+
+Sets the version.
+
+```java
+public void setVersion(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setXDensity(short) {#setxdensity}
+
+Sets the x density.
+
+```java
+public void setXDensity(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setYDensity(short) {#setydensity}
+
+Sets the y density.
+
 ```java
 public void setYDensity(short value)
 ```
 
-Gets or sets the y density.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.jpeg](../../com.aspose.cad.fileformats.jpeg/)
+* assembly [Aspose.CAD](../../)
 

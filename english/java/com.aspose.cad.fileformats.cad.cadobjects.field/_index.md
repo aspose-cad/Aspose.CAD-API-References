@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.field"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.field"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes for handling CAD field objects and their associated data within CAD drawings."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.field"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.field namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.field/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.field/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.field, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.field package
+The **com.aspose.cad.fileformats.cad.cadobjects.field** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.field namespace includes the CadField class, representing a field entity in a CAD file, and the CadFieldData class, which encapsulates the data stored in a field. These types enable reading, modifying, and managing field information when working with CAD drawings in Aspose.CAD for Java.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadField](./cadfield/) | Class describing FIELD object. |
 | [CadFieldData](./cadfielddata/) | The Field data |

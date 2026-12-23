@@ -1,103 +1,159 @@
-﻿---
-title: "Aspose.CAD for Java API Reference"
+---
+title: "Aspose.CAD for Java"
 linktitle: "Aspose.CAD for Java"
-description: "Aspose.CAD for Java enables Java developers to load, convert, and render CAD files across 30+ formats with high fidelity and performance."
+articleTitle: "Aspose.CAD for Java"
+description: "API reference for Aspose.CAD for Java."
 type: docs
 weight: 10
-url: /java/
+url: "/java/"
 keywords: "Aspose.CAD for Java, Aspose.CAD, Aspose API Reference"
 is_root: true
+product_version: "26.10"
 ---
-The Aspose.CAD for Java API lets developers import, manipulate, and export a wide range of CAD and engineering file types, including DWG, DXF, DGN, IFC, STL, OBJ, PDF, SVG, and many raster formats such as JPEG and PSD. Functionality spans rendering to raster images, converting between vector and raster formats, extracting metadata, and applying image filters. All classes are grouped into 83 logical namespaces under the com.aspose.cad root, each focusing on a specific file format, export engine, or utility such as watermarking, EXIF handling, and palette management.
+_Updated for Aspose.CAD for Java 26.10_
 
+## Namespaces
 
-## Aspose.CAD for Java API Reference
-
-## Packages
-
-| Package | Description |
+| Namespace | Description |
 | --- | --- |
-| [com.aspose.cad](./com.aspose.cad/) | The com.aspose.cad namespace offers core classes and utilities for loading, processing, and rendering CAD files in Java. |
-| [com.aspose.cad.cadexceptions.imageformats](./com.aspose.cad.cadexceptions.imageformats/) | The com.aspose.cad.cadexceptions.imageformats namespace defines exception types specific to CAD image format processing. |
-| [com.aspose.cad.dxf.core.fileformats.cad](./com.aspose.cad.dxf.core.fileformats.cad/) | Provides core CAD file format classes and interfaces for handling DXF geometry and related structures in Aspose.CAD for Java. |
-| [com.aspose.cad.dxf.core.fileformats.cad.writers](./com.aspose.cad.dxf.core.fileformats.cad.writers/) | The com.aspose.cad.dxf.core.fileformats.cad.writers namespace supplies classes for exporting CAD objects to DXF files. |
-| [com.aspose.cad.dxf.core.fileformats.dwg.pageandsection](./com.aspose.cad.dxf.core.fileformats.dwg.pageandsection/) | Provides core interfaces and enums for handling DWG file sections and pages within the Aspose.CAD for Java library. |
-| [com.aspose.cad.dxf.core.watermark](./com.aspose.cad.dxf.core.watermark/) | Provides classes for defining and applying watermarks to DXF drawings, including text parameters and related utilities. |
-| [com.aspose.cad.dxf.core.watermark.validator](./com.aspose.cad.dxf.core.watermark.validator/) | The com.aspose.cad.dxf.core.watermark.validator namespace offers interfaces and validators for checking CAD image integrity and watermark compliance. |
-| [com.aspose.cad.exif](./com.aspose.cad.exif/) | Provides Java classes for reading, editing, and writing EXIF metadata associated with CAD files, including JPEG EXIF data. |
-| [com.aspose.cad.exporters.cadapsentitiesexporter.cadaps3d](./com.aspose.cad.exporters.cadapsentitiesexporter.cadaps3d/) | Provides core 3‑D geometric primitives and transformation utilities for CAD export operations. |
-| [com.aspose.cad.exporters.igesexporter.igesdrawableexporter](./com.aspose.cad.exporters.igesexporter.igesdrawableexporter/) | Provides interfaces and utilities for exporting CAD drawings to IGES format, including visitor patterns for drawable elements. |
-| [com.aspose.cad.fileformats](./com.aspose.cad.fileformats/) | The com.aspose.cad.fileformats namespace offers classes and enums that represent CAD file format structures and support format‑specific operations. |
-| [com.aspose.cad.fileformats.cad](./com.aspose.cad.fileformats.cad/) | Provides core CAD file structure classes and dictionaries for managing blocks, dimensions, application IDs, and binary code values. |
-| [com.aspose.cad.fileformats.cad.cadconsts](./com.aspose.cad.fileformats.cad.cadconsts/) | Provides constants, enums, and utility classes for handling CAD file formats, versions, tables, and attachment properties in Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.cad.cadobjects](./com.aspose.cad.fileformats.cad.cadobjects/) | The com.aspose.cad.fileformats.cad.cadobjects namespace defines core CAD object models for geometric entities and block data in Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.cad.cadobjects.acadtable](./com.aspose.cad.fileformats.cad.cadobjects.acadtable/) | Provides classes that represent table structures and cells within CAD drawings. |
-| [com.aspose.cad.fileformats.cad.cadobjects.attentities](./com.aspose.cad.fileformats.cad.cadobjects.attentities/) | Provides classes for handling attribute definitions, attribute entities, and extended record objects in CAD files. |
-| [com.aspose.cad.fileformats.cad.cadobjects.blocks](./com.aspose.cad.fileformats.cad.cadobjects.blocks/) | Provides classes and enums for defining and manipulating block objects, parameters, actions, and alignment within CAD drawings. |
-| [com.aspose.cad.fileformats.cad.cadobjects.datatable](./com.aspose.cad.fileformats.cad.cadobjects.datatable/) | Provides classes for representing and manipulating CAD data tables and their columns within CAD files. |
-| [com.aspose.cad.fileformats.cad.cadobjects.dictionary](./com.aspose.cad.fileformats.cad.cadobjects.dictionary/) | Provides base and derived dictionary classes for handling CAD object collections with optional default values. |
-| [com.aspose.cad.fileformats.cad.cadobjects.dimassoc](./com.aspose.cad.fileformats.cad.cadobjects.dimassoc/) | Provides classes that represent dimension association objects and OSNAP point references in CAD drawings. |
-| [com.aspose.cad.fileformats.cad.cadobjects.field](./com.aspose.cad.fileformats.cad.cadobjects.field/) | Provides classes for handling CAD field objects and their associated data within CAD drawings. |
-| [com.aspose.cad.fileformats.cad.cadobjects.hatch](./com.aspose.cad.fileformats.cad.cadobjects.hatch/) | Provides classes and enums for representing hatch objects and their boundary paths in CAD files. |
-| [com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject](./com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject/) | Provides classes that represent and manipulate multi‑line style definitions in CAD files. |
-| [com.aspose.cad.fileformats.cad.cadobjects.objectcontextdataclasses](./com.aspose.cad.fileformats.cad.cadobjects.objectcontextdataclasses/) | Provides classes representing context data for specific CAD objects such as dimensions, multileaders, and MText within the Aspose.CAD for Java library. |
-| [com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager](./com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager/) | The com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager namespace offers classes to manage persistent sub‑entity associations in CAD objects. |
-| [com.aspose.cad.fileformats.cad.cadobjects.polylines](./com.aspose.cad.fileformats.cad.cadobjects.polylines/) | Provides classes representing various polyline and mesh entities in CAD drawings, such as polyface meshes, polygon meshes, and 2D/3D polylines. |
-| [com.aspose.cad.fileformats.cad.cadobjects.section](./com.aspose.cad.fileformats.cad.cadobjects.section/) | Provides classes for configuring and managing CAD section geometry, settings, and type‑specific options. |
-| [com.aspose.cad.fileformats.cad.cadobjects.sunstudy](./com.aspose.cad.fileformats.cad.cadobjects.sunstudy/) | Provides classes for handling Sun Study metadata in CAD files, including sun position and date information. |
-| [com.aspose.cad.fileformats.cad.cadobjects.tablestyle](./com.aspose.cad.fileformats.cad.cadobjects.tablestyle/) | Provides classes and enums for defining and manipulating CAD table styles, including cell formatting options. |
-| [com.aspose.cad.fileformats.cad.cadobjects.underlaydefinition](./com.aspose.cad.fileformats.cad.cadobjects.underlaydefinition/) | Provides classes representing underlay definitions for DGN, DWF, and PDF files used in CAD drawings. |
-| [com.aspose.cad.fileformats.cad.cadobjects.vertices](./com.aspose.cad.fileformats.cad.cadobjects.vertices/) | Provides classes representing CAD vertices and face records used in 2D, 3D, and polygon mesh geometry. |
-| [com.aspose.cad.fileformats.cad.cadobjects.wipeout](./com.aspose.cad.fileformats.cad.cadobjects.wipeout/) | Provides classes for handling CAD wipeout objects, including vector and raster image wipeouts. |
-| [com.aspose.cad.fileformats.cad.cadparameters](./com.aspose.cad.fileformats.cad.cadparameters/) | Provides strongly‑typed CAD parameter classes for handling binary, boolean, numeric, and generic values in Aspose.CAD. |
-| [com.aspose.cad.fileformats.cad.cadtables](./com.aspose.cad.fileformats.cad.cadtables/) | Provides classes and enums for accessing and manipulating CAD table objects such as layers, blocks, line types, and styles. |
-| [com.aspose.cad.fileformats.cad.dwg](./com.aspose.cad.fileformats.cad.dwg/) | Contains classes and enums for processing DWG CAD files, including version‑specific writing capabilities. |
-| [com.aspose.cad.fileformats.cad.dwg.acdbobjects](./com.aspose.cad.fileformats.cad.dwg.acdbobjects/) | The com.aspose.cad.fileformats.cad.dwg.acdbobjects namespace defines core DWG object types, including block name entities and handle code enumerations. |
-| [com.aspose.cad.fileformats.cad.dwg.pageandsection.writer](./com.aspose.cad.fileformats.cad.dwg.pageandsection.writer/) | Provides classes for writing CAD drawings to DWG format, including the CadWriter implementation and its ICadWriter interface. |
-| [com.aspose.cad.fileformats.cad.dwg.r2004](./com.aspose.cad.fileformats.cad.dwg.r2004/) | The com.aspose.cad.fileformats.cad.dwg.r2004 namespace offers Java classes and enums that model DWG R2004 file format components. |
-| [com.aspose.cad.fileformats.cad.dwg.revhistory](./com.aspose.cad.fileformats.cad.dwg.revhistory/) | Contains classes for reading and handling DWG file revision history data. |
-| [com.aspose.cad.fileformats.cad.dwg.summaryinfo](./com.aspose.cad.fileformats.cad.dwg.summaryinfo/) | Provides classes for accessing and modifying DWG file summary information, including standard and custom metadata fields. |
-| [com.aspose.cad.fileformats.cf2](./com.aspose.cad.fileformats.cf2/) | The com.aspose.cad.fileformats.cf2 namespace defines Java classes and enums for reading, interpreting, and manipulating CF2 CAD file components. |
-| [com.aspose.cad.fileformats.collada](./com.aspose.cad.fileformats.collada/) | The com.aspose.cad.fileformats.collada namespace offers classes and enums for working with COLLADA file format components in Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.collada.fileparser.elements](./com.aspose.cad.fileformats.collada.fileparser.elements/) | The com.aspose.cad.fileformats.collada.fileparser.elements namespace defines the core Collada element classes and enums used for parsing CAD files. |
-| [com.aspose.cad.fileformats.dgn](./com.aspose.cad.fileformats.dgn/) | Provides Java classes and enums for working with DGN file elements, geometry, metadata, and view information in Aspose.CAD. |
-| [com.aspose.cad.fileformats.dgn.dgnelements](./com.aspose.cad.fileformats.dgn.dgnelements/) | The com.aspose.cad.fileformats.dgn.dgnelements namespace defines DGN element classes for representing geometric and structural components of DGN files. |
-| [com.aspose.cad.fileformats.dgn.dgntransform](./com.aspose.cad.fileformats.dgn.dgntransform/) | Provides classes and enums for handling DGN coordinate transformations, including quaternion operations, within Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.dwf](./com.aspose.cad.fileformats.dwf/) | Provides classes for loading, manipulating, and merging DWF files, including images, layers, pages, and zip archives. |
-| [com.aspose.cad.fileformats.dwf.whip](./com.aspose.cad.fileformats.dwf.whip/) | The com.aspose.cad.fileformats.dwf.whip namespace provides classes and enums for WHIP image formatting and DWF materialization. |
-| [com.aspose.cad.fileformats.dwf.whip.objects](./com.aspose.cad.fileformats.dwf.whip.objects/) | Provides Java classes and enums for handling DWF WHIP objects, layers, attributes, and transformations within Aspose.CAD. |
-| [com.aspose.cad.fileformats.dwf.whip.objects.drawable](./com.aspose.cad.fileformats.dwf.whip.objects.drawable/) | Provides drawable object classes for representing DWF WHIP graphics elements such as contours, ellipses, gouraud shading and images. |
-| [com.aspose.cad.fileformats.dwf.whip.objects.drawable.text](./com.aspose.cad.fileformats.dwf.whip.objects.drawable.text/) | Provides classes for representing and rendering text objects in DWF WHIP files, with options for bounding boxes and scoring. |
-| [com.aspose.cad.fileformats.dwf.whip.objects.service](./com.aspose.cad.fileformats.dwf.whip.objects.service/) | Provides classes and enums for handling DWF WHIP line and font styling within Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.dwf.whip.objects.service.font](./com.aspose.cad.fileformats.dwf.whip.objects.service.font/) | Provides classes and enums for configuring font properties in DWF WHIP objects within Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.fbx](./com.aspose.cad.fileformats.fbx/) | Provides classes for handling FBX file format images, versioning, and related exceptions in Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.ifc](./com.aspose.cad.fileformats.ifc/) | Provides Java types for representing and querying IFC (Industry Foundation Classes) data structures within CAD files. |
-| [com.aspose.cad.fileformats.ifc.ifc2x3.entities](./com.aspose.cad.fileformats.ifc.ifc2x3.entities/) | Provides Java classes and enums representing IFC 2x3 building model entities for CAD data manipulation. |
-| [com.aspose.cad.fileformats.ifc.ifc2x3.types](./com.aspose.cad.fileformats.ifc.ifc2x3.types/) | Provides Java classes and enums representing IFC 2x3 measurement types and selection interfaces for CAD data handling. |
-| [com.aspose.cad.fileformats.ifc.ifc4.entities](./com.aspose.cad.fileformats.ifc.ifc4.entities/) | Provides Java classes and enums representing IFC4 entities for building information modeling within Aspose.CAD. |
-| [com.aspose.cad.fileformats.ifc.ifc4.types](./com.aspose.cad.fileformats.ifc.ifc4.types/) | Provides Java representations of IFC4 measurement types, selections, and related constructs for CAD data exchange. |
-| [com.aspose.cad.fileformats.ifc.ifcdrawing.visitors](./com.aspose.cad.fileformats.ifc.ifcdrawing.visitors/) | Provides visitor implementations for traversing and processing IFC drawing figures within the CAD model. |
-| [com.aspose.cad.fileformats.iges](./com.aspose.cad.fileformats.iges/) | Provides classes for loading, rendering, and converting IGES CAD files within Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.iges.commondefinitions](./com.aspose.cad.fileformats.iges.commondefinitions/) | Provides core geometric and color definitions used by IGES file handling in Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.iges.drawables](./com.aspose.cad.fileformats.iges.drawables/) | Provides interfaces and enums for representing IGES drawable entities such as curves, polylines, text and line patterns. |
-| [com.aspose.cad.fileformats.jpeg](./com.aspose.cad.fileformats.jpeg/) | Provides JPEG-specific classes and enums, including JFIFData, for processing JPEG images in Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.obj](./com.aspose.cad.fileformats.obj/) | Provides Java classes for loading, rendering, and exporting Wavefront OBJ files, including the ObjImage type. |
-| [com.aspose.cad.fileformats.obj.elements](./com.aspose.cad.fileformats.obj.elements/) | Provides classes that model Wavefront OBJ file elements, including faces, shapes, and the root container for CAD geometry. |
-| [com.aspose.cad.fileformats.obj.mtl](./com.aspose.cad.fileformats.obj.mtl/) | The com.aspose.cad.fileformats.obj.mtl namespace supplies classes for parsing and representing Wavefront OBJ material (MTL) files. |
-| [com.aspose.cad.fileformats.obj.vertexdata](./com.aspose.cad.fileformats.obj.vertexdata/) | Provides classes for representing OBJ file vertex data, such as positions and optional per‑vertex colors. |
-| [com.aspose.cad.fileformats.obj.vertexdata.index](./com.aspose.cad.fileformats.obj.vertexdata.index/) | Provides classes representing vertex, texture, and texture‑normal index structures used in OBJ file parsing. |
-| [com.aspose.cad.fileformats.pdf](./com.aspose.cad.fileformats.pdf/) | Provides classes for handling PDF output of CAD drawings, including metadata and document information. |
-| [com.aspose.cad.fileformats.plt](./com.aspose.cad.fileformats.plt/) | The com.aspose.cad.fileformats.plt namespace provides classes for loading, rendering, and manipulating HPGL/PLT vector plot files. |
-| [com.aspose.cad.fileformats.plt.pltparsers.pltparser](./com.aspose.cad.fileformats.plt.pltparsers.pltparser/) | The com.aspose.cad.fileformats.plt.pltparsers.pltparser namespace provides classes for parsing and handling HPGL/PLT plot files in Aspose.CAD for Java. |
-| [com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltcommands](./com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltcommands/) | Provides classes and enums that model PLT command arguments and parsing behavior for CAD file processing. |
-| [com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems](./com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems/) | Provides Java classes representing individual PLT plot elements such as arcs, lines, circles, images, and text for CAD file parsing. |
-| [com.aspose.cad.fileformats.psd](./com.aspose.cad.fileformats.psd/) | The com.aspose.cad.fileformats.psd namespace provides classes and enums for handling Photoshop PSD file resources and compression. |
-| [com.aspose.cad.fileformats.psd.resources](./com.aspose.cad.fileformats.psd.resources/) | The com.aspose.cad.fileformats.psd.resources namespace defines resource classes for handling PSD file metadata such as grids, thumbnails, transparency, and XMP data. |
-| [com.aspose.cad.fileformats.stl](./com.aspose.cad.fileformats.stl/) | Provides Java classes for loading, processing, and rendering STL (stereolithography) files, notably the StlImage class. |
-| [com.aspose.cad.fileformats.stl.stllibrary.core.models](./com.aspose.cad.fileformats.stl.stllibrary.core.models/) | Provides core model classes for representing STL geometry, including vertices, facets, normals, and color information. |
-| [com.aspose.cad.fileformats.svg](./com.aspose.cad.fileformats.svg/) | Provides SVG file format support in Aspose.CAD for Java, including the SvgImage class for loading, manipulating, and rendering SVG drawings. |
-| [com.aspose.cad.imagefilters.filteroptions](./com.aspose.cad.imagefilters.filteroptions/) | Provides filter option classes for configuring various image processing filters in Aspose.CAD for Java. |
-| [com.aspose.cad.imageoptions](./com.aspose.cad.imageoptions/) | Provides image export options and rasterization settings for various CAD formats in Aspose.CAD for Java. |
-| [com.aspose.cad.imageoptions.svgoptionsparameters](./com.aspose.cad.imageoptions.svgoptionsparameters/) | Provides classes and enums for configuring SVG export options and handling font resources in Aspose.CAD for Java. |
-| [com.aspose.cad.palettehelper](./com.aspose.cad.palettehelper/) | The com.aspose.cad.palettehelper namespace offers utilities for manipulating and adjusting color palettes in CAD drawings, including the AdjustPalette class. |
+| [com.aspose.cad](./com.aspose.cad/) | The **com.aspose.cad** namespace provides classes. |
+| [com.aspose.cad.annotations](./com.aspose.cad.annotations/) | The **com.aspose.cad.annotations** namespace provides classes. |
+| [com.aspose.cad.cadexceptions](./com.aspose.cad.cadexceptions/) | The **com.aspose.cad.cadexceptions** namespace provides classes. |
+| [com.aspose.cad.cadexceptions.compressors](./com.aspose.cad.cadexceptions.compressors/) | The **com.aspose.cad.cadexceptions.compressors** namespace provides classes. |
+| [com.aspose.cad.cadexceptions.imageformats](./com.aspose.cad.cadexceptions.imageformats/) | The **com.aspose.cad.cadexceptions.imageformats** namespace provides classes. |
+| [com.aspose.cad.exif](./com.aspose.cad.exif/) | The **com.aspose.cad.exif** namespace provides classes. |
+| [com.aspose.cad.exif.enums](./com.aspose.cad.exif.enums/) | The **com.aspose.cad.exif.enums** namespace provides classes. |
+| [com.aspose.cad.exporters.descriptors](./com.aspose.cad.exporters.descriptors/) | The **com.aspose.cad.exporters.descriptors** namespace provides classes. |
+| [com.aspose.cad.fileformats](./com.aspose.cad.fileformats/) | The **com.aspose.cad.fileformats** namespace provides classes. |
+| [com.aspose.cad.fileformats.aps](./com.aspose.cad.fileformats.aps/) | The **com.aspose.cad.fileformats.aps** namespace provides classes. |
+| [com.aspose.cad.fileformats.bitmap](./com.aspose.cad.fileformats.bitmap/) | The **com.aspose.cad.fileformats.bitmap** namespace provides classes. |
+| [com.aspose.cad.fileformats.bmp](./com.aspose.cad.fileformats.bmp/) | The **com.aspose.cad.fileformats.bmp** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad](./com.aspose.cad.fileformats.cad/) | The **com.aspose.cad.fileformats.cad** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadconsts](./com.aspose.cad.fileformats.cad.cadconsts/) | The **com.aspose.cad.fileformats.cad.cadconsts** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects](./com.aspose.cad.fileformats.cad.cadobjects/) | The **com.aspose.cad.fileformats.cad.cadobjects** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.acadtable](./com.aspose.cad.fileformats.cad.cadobjects.acadtable/) | The **com.aspose.cad.fileformats.cad.cadobjects.acadtable** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.assoc](./com.aspose.cad.fileformats.cad.cadobjects.assoc/) | The **com.aspose.cad.fileformats.cad.cadobjects.assoc** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.attentities](./com.aspose.cad.fileformats.cad.cadobjects.attentities/) | The **com.aspose.cad.fileformats.cad.cadobjects.attentities** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.background](./com.aspose.cad.fileformats.cad.cadobjects.background/) | The **com.aspose.cad.fileformats.cad.cadobjects.background** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.blocks](./com.aspose.cad.fileformats.cad.cadobjects.blocks/) | The **com.aspose.cad.fileformats.cad.cadobjects.blocks** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.datatable](./com.aspose.cad.fileformats.cad.cadobjects.datatable/) | The **com.aspose.cad.fileformats.cad.cadobjects.datatable** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.dictionary](./com.aspose.cad.fileformats.cad.cadobjects.dictionary/) | The **com.aspose.cad.fileformats.cad.cadobjects.dictionary** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.dimassoc](./com.aspose.cad.fileformats.cad.cadobjects.dimassoc/) | The **com.aspose.cad.fileformats.cad.cadobjects.dimassoc** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.field](./com.aspose.cad.fileformats.cad.cadobjects.field/) | The **com.aspose.cad.fileformats.cad.cadobjects.field** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.hatch](./com.aspose.cad.fileformats.cad.cadobjects.hatch/) | The **com.aspose.cad.fileformats.cad.cadobjects.hatch** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject](./com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject/) | The **com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.objectcontextdata](./com.aspose.cad.fileformats.cad.cadobjects.objectcontextdata/) | The **com.aspose.cad.fileformats.cad.cadobjects.objectcontextdata** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager](./com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager/) | The **com.aspose.cad.fileformats.cad.cadobjects.perssubentmanager** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.polylines](./com.aspose.cad.fileformats.cad.cadobjects.polylines/) | The **com.aspose.cad.fileformats.cad.cadobjects.polylines** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.section](./com.aspose.cad.fileformats.cad.cadobjects.section/) | The **com.aspose.cad.fileformats.cad.cadobjects.section** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.sunstudy](./com.aspose.cad.fileformats.cad.cadobjects.sunstudy/) | The **com.aspose.cad.fileformats.cad.cadobjects.sunstudy** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.tablestyle](./com.aspose.cad.fileformats.cad.cadobjects.tablestyle/) | The **com.aspose.cad.fileformats.cad.cadobjects.tablestyle** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.underlaydefinition](./com.aspose.cad.fileformats.cad.cadobjects.underlaydefinition/) | The **com.aspose.cad.fileformats.cad.cadobjects.underlaydefinition** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.vertices](./com.aspose.cad.fileformats.cad.cadobjects.vertices/) | The **com.aspose.cad.fileformats.cad.cadobjects.vertices** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadobjects.wipeout](./com.aspose.cad.fileformats.cad.cadobjects.wipeout/) | The **com.aspose.cad.fileformats.cad.cadobjects.wipeout** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadparameters](./com.aspose.cad.fileformats.cad.cadparameters/) | The **com.aspose.cad.fileformats.cad.cadparameters** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.cadtables](./com.aspose.cad.fileformats.cad.cadtables/) | The **com.aspose.cad.fileformats.cad.cadtables** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.dwg.acdbobjects](./com.aspose.cad.fileformats.cad.dwg.acdbobjects/) | The **com.aspose.cad.fileformats.cad.dwg.acdbobjects** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.dwg.appinfo](./com.aspose.cad.fileformats.cad.dwg.appinfo/) | The **com.aspose.cad.fileformats.cad.dwg.appinfo** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.dwg.r2004](./com.aspose.cad.fileformats.cad.dwg.r2004/) | The **com.aspose.cad.fileformats.cad.dwg.r2004** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.dwg.revhistory](./com.aspose.cad.fileformats.cad.dwg.revhistory/) | The **com.aspose.cad.fileformats.cad.dwg.revhistory** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.dwg.summaryinfo](./com.aspose.cad.fileformats.cad.dwg.summaryinfo/) | The **com.aspose.cad.fileformats.cad.dwg.summaryinfo** namespace provides classes. |
+| [com.aspose.cad.fileformats.cad.dwg.vbaproject](./com.aspose.cad.fileformats.cad.dwg.vbaproject/) | The **com.aspose.cad.fileformats.cad.dwg.vbaproject** namespace provides classes. |
+| [com.aspose.cad.fileformats.cf2](./com.aspose.cad.fileformats.cf2/) | The **com.aspose.cad.fileformats.cf2** namespace provides classes. |
+| [com.aspose.cad.fileformats.cgm](./com.aspose.cad.fileformats.cgm/) | The **com.aspose.cad.fileformats.cgm** namespace provides classes. |
+| [com.aspose.cad.fileformats.cgm.classes](./com.aspose.cad.fileformats.cgm.classes/) | The **com.aspose.cad.fileformats.cgm.classes** namespace provides classes. |
+| [com.aspose.cad.fileformats.cgm.commands](./com.aspose.cad.fileformats.cgm.commands/) | The **com.aspose.cad.fileformats.cgm.commands** namespace provides classes. |
+| [com.aspose.cad.fileformats.cgm.elements](./com.aspose.cad.fileformats.cgm.elements/) | The **com.aspose.cad.fileformats.cgm.elements** namespace provides classes. |
+| [com.aspose.cad.fileformats.cgm.enums](./com.aspose.cad.fileformats.cgm.enums/) | The **com.aspose.cad.fileformats.cgm.enums** namespace provides classes. |
+| [com.aspose.cad.fileformats.cgm.export](./com.aspose.cad.fileformats.cgm.export/) | The **com.aspose.cad.fileformats.cgm.export** namespace provides classes. |
+| [com.aspose.cad.fileformats.cgm.imp](./com.aspose.cad.fileformats.cgm.imp/) | The **com.aspose.cad.fileformats.cgm.imp** namespace provides classes. |
+| [com.aspose.cad.fileformats.collada](./com.aspose.cad.fileformats.collada/) | The **com.aspose.cad.fileformats.collada** namespace provides classes. |
+| [com.aspose.cad.fileformats.collada.fileparser](./com.aspose.cad.fileformats.collada.fileparser/) | The **com.aspose.cad.fileformats.collada.fileparser** namespace provides classes. |
+| [com.aspose.cad.fileformats.collada.fileparser.elements](./com.aspose.cad.fileformats.collada.fileparser.elements/) | The **com.aspose.cad.fileformats.collada.fileparser.elements** namespace provides classes. |
+| [com.aspose.cad.fileformats.dgn](./com.aspose.cad.fileformats.dgn/) | The **com.aspose.cad.fileformats.dgn** namespace provides classes. |
+| [com.aspose.cad.fileformats.dgn.dgnelements](./com.aspose.cad.fileformats.dgn.dgnelements/) | The **com.aspose.cad.fileformats.dgn.dgnelements** namespace provides classes. |
+| [com.aspose.cad.fileformats.dgn.dgntransform](./com.aspose.cad.fileformats.dgn.dgntransform/) | The **com.aspose.cad.fileformats.dgn.dgntransform** namespace provides classes. |
+| [com.aspose.cad.fileformats.dgn.v8.model.tree](./com.aspose.cad.fileformats.dgn.v8.model.tree/) | The **com.aspose.cad.fileformats.dgn.v8.model.tree** namespace provides classes. |
+| [com.aspose.cad.fileformats.dgn.v8.openmcdf](./com.aspose.cad.fileformats.dgn.v8.openmcdf/) | The **com.aspose.cad.fileformats.dgn.v8.openmcdf** namespace provides classes. |
+| [com.aspose.cad.fileformats.dicom](./com.aspose.cad.fileformats.dicom/) | The **com.aspose.cad.fileformats.dicom** namespace provides classes. |
+| [com.aspose.cad.fileformats.draco](./com.aspose.cad.fileformats.draco/) | The **com.aspose.cad.fileformats.draco** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf](./com.aspose.cad.fileformats.dwf/) | The **com.aspose.cad.fileformats.dwf** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.dwfxps](./com.aspose.cad.fileformats.dwf.dwfxps/) | The **com.aspose.cad.fileformats.dwf.dwfxps** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.dwfxps.fixedpage.dto](./com.aspose.cad.fileformats.dwf.dwfxps.fixedpage.dto/) | The **com.aspose.cad.fileformats.dwf.dwfxps.fixedpage.dto** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.emodelinterface](./com.aspose.cad.fileformats.dwf.emodelinterface/) | The **com.aspose.cad.fileformats.dwf.emodelinterface** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.eplotinterface](./com.aspose.cad.fileformats.dwf.eplotinterface/) | The **com.aspose.cad.fileformats.dwf.eplotinterface** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.whip](./com.aspose.cad.fileformats.dwf.whip/) | The **com.aspose.cad.fileformats.dwf.whip** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.whip.objects](./com.aspose.cad.fileformats.dwf.whip.objects/) | The **com.aspose.cad.fileformats.dwf.whip.objects** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.whip.objects.drawable](./com.aspose.cad.fileformats.dwf.whip.objects.drawable/) | The **com.aspose.cad.fileformats.dwf.whip.objects.drawable** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.whip.objects.drawable.text](./com.aspose.cad.fileformats.dwf.whip.objects.drawable.text/) | The **com.aspose.cad.fileformats.dwf.whip.objects.drawable.text** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.whip.objects.service](./com.aspose.cad.fileformats.dwf.whip.objects.service/) | The **com.aspose.cad.fileformats.dwf.whip.objects.service** namespace provides classes. |
+| [com.aspose.cad.fileformats.dwf.whip.objects.service.font](./com.aspose.cad.fileformats.dwf.whip.objects.service.font/) | The **com.aspose.cad.fileformats.dwf.whip.objects.service.font** namespace provides classes. |
+| [com.aspose.cad.fileformats.fbx](./com.aspose.cad.fileformats.fbx/) | The **com.aspose.cad.fileformats.fbx** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb](./com.aspose.cad.fileformats.glb/) | The **com.aspose.cad.fileformats.glb** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.animations](./com.aspose.cad.fileformats.glb.animations/) | The **com.aspose.cad.fileformats.glb.animations** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.collections](./com.aspose.cad.fileformats.glb.collections/) | The **com.aspose.cad.fileformats.glb.collections** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.geometry](./com.aspose.cad.fileformats.glb.geometry/) | The **com.aspose.cad.fileformats.glb.geometry** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.io](./com.aspose.cad.fileformats.glb.io/) | The **com.aspose.cad.fileformats.glb.io** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.materials](./com.aspose.cad.fileformats.glb.materials/) | The **com.aspose.cad.fileformats.glb.materials** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.memory](./com.aspose.cad.fileformats.glb.memory/) | The **com.aspose.cad.fileformats.glb.memory** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.runtime](./com.aspose.cad.fileformats.glb.runtime/) | The **com.aspose.cad.fileformats.glb.runtime** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.scenes](./com.aspose.cad.fileformats.glb.scenes/) | The **com.aspose.cad.fileformats.glb.scenes** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.toolkit](./com.aspose.cad.fileformats.glb.toolkit/) | The **com.aspose.cad.fileformats.glb.toolkit** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.toolkit.collections](./com.aspose.cad.fileformats.glb.toolkit.collections/) | The **com.aspose.cad.fileformats.glb.toolkit.collections** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.transforms](./com.aspose.cad.fileformats.glb.transforms/) | The **com.aspose.cad.fileformats.glb.transforms** namespace provides classes. |
+| [com.aspose.cad.fileformats.glb.validation](./com.aspose.cad.fileformats.glb.validation/) | The **com.aspose.cad.fileformats.glb.validation** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc](./com.aspose.cad.fileformats.ifc/) | The **com.aspose.cad.fileformats.ifc** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc.header](./com.aspose.cad.fileformats.ifc.header/) | The **com.aspose.cad.fileformats.ifc.header** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc.ifc2x3.entities](./com.aspose.cad.fileformats.ifc.ifc2x3.entities/) | The **com.aspose.cad.fileformats.ifc.ifc2x3.entities** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc.ifc2x3.types](./com.aspose.cad.fileformats.ifc.ifc2x3.types/) | The **com.aspose.cad.fileformats.ifc.ifc2x3.types** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc.ifc4.entities](./com.aspose.cad.fileformats.ifc.ifc4.entities/) | The **com.aspose.cad.fileformats.ifc.ifc4.entities** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc.ifc4.types](./com.aspose.cad.fileformats.ifc.ifc4.types/) | The **com.aspose.cad.fileformats.ifc.ifc4.types** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc.ifc4x3.entities](./com.aspose.cad.fileformats.ifc.ifc4x3.entities/) | The **com.aspose.cad.fileformats.ifc.ifc4x3.entities** namespace provides classes. |
+| [com.aspose.cad.fileformats.ifc.ifc4x3.types](./com.aspose.cad.fileformats.ifc.ifc4x3.types/) | The **com.aspose.cad.fileformats.ifc.ifc4x3.types** namespace provides classes. |
+| [com.aspose.cad.fileformats.iges](./com.aspose.cad.fileformats.iges/) | The **com.aspose.cad.fileformats.iges** namespace provides classes. |
+| [com.aspose.cad.fileformats.iges.commondefinitions](./com.aspose.cad.fileformats.iges.commondefinitions/) | The **com.aspose.cad.fileformats.iges.commondefinitions** namespace provides classes. |
+| [com.aspose.cad.fileformats.iges.drawables](./com.aspose.cad.fileformats.iges.drawables/) | The **com.aspose.cad.fileformats.iges.drawables** namespace provides classes. |
+| [com.aspose.cad.fileformats.jpeg](./com.aspose.cad.fileformats.jpeg/) | The **com.aspose.cad.fileformats.jpeg** namespace provides classes. |
+| [com.aspose.cad.fileformats.jpeg2000](./com.aspose.cad.fileformats.jpeg2000/) | The **com.aspose.cad.fileformats.jpeg2000** namespace provides classes. |
+| [com.aspose.cad.fileformats.obj](./com.aspose.cad.fileformats.obj/) | The **com.aspose.cad.fileformats.obj** namespace provides classes. |
+| [com.aspose.cad.fileformats.obj.elements](./com.aspose.cad.fileformats.obj.elements/) | The **com.aspose.cad.fileformats.obj.elements** namespace provides classes. |
+| [com.aspose.cad.fileformats.obj.mtl](./com.aspose.cad.fileformats.obj.mtl/) | The **com.aspose.cad.fileformats.obj.mtl** namespace provides classes. |
+| [com.aspose.cad.fileformats.obj.vertexdata](./com.aspose.cad.fileformats.obj.vertexdata/) | The **com.aspose.cad.fileformats.obj.vertexdata** namespace provides classes. |
+| [com.aspose.cad.fileformats.obj.vertexdata.index](./com.aspose.cad.fileformats.obj.vertexdata.index/) | The **com.aspose.cad.fileformats.obj.vertexdata.index** namespace provides classes. |
+| [com.aspose.cad.fileformats.pdf](./com.aspose.cad.fileformats.pdf/) | The **com.aspose.cad.fileformats.pdf** namespace provides classes. |
+| [com.aspose.cad.fileformats.plt](./com.aspose.cad.fileformats.plt/) | The **com.aspose.cad.fileformats.plt** namespace provides classes. |
+| [com.aspose.cad.fileformats.plt.pltparsers.pltparser](./com.aspose.cad.fileformats.plt.pltparsers.pltparser/) | The **com.aspose.cad.fileformats.plt.pltparsers.pltparser** namespace provides classes. |
+| [com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems](./com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems/) | The **com.aspose.cad.fileformats.plt.pltparsers.pltparser.pltplotitems** namespace provides classes. |
+| [com.aspose.cad.fileformats.png](./com.aspose.cad.fileformats.png/) | The **com.aspose.cad.fileformats.png** namespace provides classes. |
+| [com.aspose.cad.fileformats.postscript](./com.aspose.cad.fileformats.postscript/) | The **com.aspose.cad.fileformats.postscript** namespace provides classes. |
+| [com.aspose.cad.fileformats.psd](./com.aspose.cad.fileformats.psd/) | The **com.aspose.cad.fileformats.psd** namespace provides classes. |
+| [com.aspose.cad.fileformats.psd.resources](./com.aspose.cad.fileformats.psd.resources/) | The **com.aspose.cad.fileformats.psd.resources** namespace provides classes. |
+| [com.aspose.cad.fileformats.sat](./com.aspose.cad.fileformats.sat/) | The **com.aspose.cad.fileformats.sat** namespace provides classes. |
+| [com.aspose.cad.fileformats.shx](./com.aspose.cad.fileformats.shx/) | The **com.aspose.cad.fileformats.shx** namespace provides classes. |
+| [com.aspose.cad.fileformats.stl](./com.aspose.cad.fileformats.stl/) | The **com.aspose.cad.fileformats.stl** namespace provides classes. |
+| [com.aspose.cad.fileformats.stl.stlobjects](./com.aspose.cad.fileformats.stl.stlobjects/) | The **com.aspose.cad.fileformats.stl.stlobjects** namespace provides classes. |
+| [com.aspose.cad.fileformats.stp](./com.aspose.cad.fileformats.stp/) | The **com.aspose.cad.fileformats.stp** namespace provides classes. |
+| [com.aspose.cad.fileformats.stp.helpers](./com.aspose.cad.fileformats.stp.helpers/) | The **com.aspose.cad.fileformats.stp.helpers** namespace provides classes. |
+| [com.aspose.cad.fileformats.stp.items](./com.aspose.cad.fileformats.stp.items/) | The **com.aspose.cad.fileformats.stp.items** namespace provides classes. |
+| [com.aspose.cad.fileformats.stp.reader](./com.aspose.cad.fileformats.stp.reader/) | The **com.aspose.cad.fileformats.stp.reader** namespace provides classes. |
+| [com.aspose.cad.fileformats.stp.stplibrary.core.models](./com.aspose.cad.fileformats.stp.stplibrary.core.models/) | The **com.aspose.cad.fileformats.stp.stplibrary.core.models** namespace provides classes. |
+| [com.aspose.cad.fileformats.svg](./com.aspose.cad.fileformats.svg/) | The **com.aspose.cad.fileformats.svg** namespace provides classes. |
+| [com.aspose.cad.fileformats.threeds](./com.aspose.cad.fileformats.threeds/) | The **com.aspose.cad.fileformats.threeds** namespace provides classes. |
+| [com.aspose.cad.fileformats.threeds.elements](./com.aspose.cad.fileformats.threeds.elements/) | The **com.aspose.cad.fileformats.threeds.elements** namespace provides classes. |
+| [com.aspose.cad.fileformats.tiff](./com.aspose.cad.fileformats.tiff/) | The **com.aspose.cad.fileformats.tiff** namespace provides classes. |
+| [com.aspose.cad.fileformats.tiff.enums](./com.aspose.cad.fileformats.tiff.enums/) | The **com.aspose.cad.fileformats.tiff.enums** namespace provides classes. |
+| [com.aspose.cad.fileformats.tiff.filemanagement](./com.aspose.cad.fileformats.tiff.filemanagement/) | The **com.aspose.cad.fileformats.tiff.filemanagement** namespace provides classes. |
+| [com.aspose.cad.fileformats.tiff.instancefactory](./com.aspose.cad.fileformats.tiff.instancefactory/) | The **com.aspose.cad.fileformats.tiff.instancefactory** namespace provides classes. |
+| [com.aspose.cad.fileformats.tiff.tifftagtypes](./com.aspose.cad.fileformats.tiff.tifftagtypes/) | The **com.aspose.cad.fileformats.tiff.tifftagtypes** namespace provides classes. |
+| [com.aspose.cad.fileformats.u3d](./com.aspose.cad.fileformats.u3d/) | The **com.aspose.cad.fileformats.u3d** namespace provides classes. |
+| [com.aspose.cad.fileformats.u3d.elements](./com.aspose.cad.fileformats.u3d.elements/) | The **com.aspose.cad.fileformats.u3d.elements** namespace provides classes. |
+| [com.aspose.cad.imageoptions](./com.aspose.cad.imageoptions/) | The **com.aspose.cad.imageoptions** namespace provides classes. |
+| [com.aspose.cad.imageoptions.svgoptionsparameters](./com.aspose.cad.imageoptions.svgoptionsparameters/) | The **com.aspose.cad.imageoptions.svgoptionsparameters** namespace provides classes. |
+| [com.aspose.cad.math](./com.aspose.cad.math/) | The **com.aspose.cad.math** namespace provides classes. |
+| [com.aspose.cad.measurement](./com.aspose.cad.measurement/) | The **com.aspose.cad.measurement** namespace provides classes. |
+| [com.aspose.cad.palettehelper](./com.aspose.cad.palettehelper/) | The **com.aspose.cad.palettehelper** namespace provides classes. |
+| [com.aspose.cad.primitives](./com.aspose.cad.primitives/) | The **com.aspose.cad.primitives** namespace provides classes. |
+| [com.aspose.cad.sources](./com.aspose.cad.sources/) | The **com.aspose.cad.sources** namespace provides classes. |
+| [com.aspose.cad.timeprovision](./com.aspose.cad.timeprovision/) | The **com.aspose.cad.timeprovision** namespace provides classes. |
+| [com.aspose.cad.watermarkguard](./com.aspose.cad.watermarkguard/) | The **com.aspose.cad.watermarkguard** namespace provides classes. |
 

@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.dwg.r2004"
 linktitle: "com.aspose.cad.fileformats.cad.dwg.r2004"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.cad.dwg.r2004 namespace offers Java classes and enums that model DWG R2004 file format components."
+articleTitle: "com.aspose.cad.fileformats.cad.dwg.r2004"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.dwg.r2004 namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.dwg.r2004/
+url: "/java/com.aspose.cad.fileformats.cad.dwg.r2004/"
+keywords: "com.aspose.cad.fileformats.cad.dwg.r2004, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.dwg.r2004 package
+The **com.aspose.cad.fileformats.cad.dwg.r2004** namespace provides classes.
 
-This namespace groups low‑level structures used by Aspose.CAD to read, write, and validate DWG files created with the 2004 release of AutoCAD, including checksum handling and section metadata. Developers can use these types directly when implementing custom processing or extending DWG support.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [SectionPageDataChecksum](./sectionpagedatachecksum/) | Section Page Data Checksum |
 

@@ -1,92 +1,189 @@
-﻿---
-title: "DgnTagValueElement"
-linktitle: "DgnTagValueElement"
-second_title: "Aspose.CAD for Java"
-description: "Represents 'Tag Value' element"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgntagvalueelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnElement
+title: "DgnTagValueElement Class"
+linktitle: "DgnTagValueElement"
+articleTitle: "DgnTagValueElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnTagValueElement class. Represents 'Tag Value' element"
+type: docs
+weight: 310
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgntagvalueelement/"
+keywords: "DgnTagValueElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnTagValueElement class
 
 Represents 'Tag Value' element
 
+```java
+public class DgnTagValueElement extends DgnElementBase
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DgnTagValueElement(byte[] rawData)](#DgnTagValueElement-byte:A) | Initializes a new instance of the DgnTagValueElement class |
+| [DgnTagValueElement](#constructor)(byte[]) | Initializes a new instance of the `DgnTagValueElement` class |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTagSet()](#getTagSet) | Gets tag set |
-| [getTagIndex()](#getTagIndex) | Gets tag index |
-| [getTagLength()](#getTagLength) | Gets tag length |
-| [getTagValue()](#getTagValue) | Gets or sets the tag value. |
-| [setTagValue(DgnTagValue value)](#setTagValue-com.aspose.cad.fileformats.dgn.DgnTagValue) | Gets or sets the tag value. |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getId](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getTagIndex](#gettagindex)() | Returns tag index |
+| [getTagLength](#gettaglength)() | Returns tag length |
+| [getTagSet](#gettagset)() | Returns tag set |
+| [getTagValue](#gettagvalue)() | Returns the tag value. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setTagValue](#settagvalue)(DgnTagValue) | Sets the tag value. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DgnTagValueElement(byte[] rawData) {#DgnTagValueElement-byte:A}
-```java
-public DgnTagValueElement(byte[] rawData)
-```
+### DgnTagValueElement(byte[]) {#constructor}
 
-Initializes a new instance of the DgnTagValueElement class
-
-**Parameters:**
+Initializes a new instance of the [`DgnTagValueElement`](../dgntagvalueelement/) class
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | rawData | byte[] | raw data |
 
-### getTagSet() {#getTagSet}
+### equals(Object) {#equals}
+
 ```java
-public long getTagSet()
+public boolean equals(Object arg0)
 ```
 
-Gets tag set
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** long
+**Returns:** boolean
 
-### getTagIndex() {#getTagIndex}
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getTagIndex() {#gettagindex}
+
+Returns tag index
+
 ```java
 public int getTagIndex()
 ```
 
-Gets tag index
+**Returns:** tag index.
 
-**Returns:** int
+### getTagLength() {#gettaglength}
 
-### getTagLength() {#getTagLength}
+Returns tag length
+
 ```java
 public int getTagLength()
 ```
 
-Gets tag length
+**Returns:** tag length.
 
-**Returns:** int
+### getTagSet() {#gettagset}
 
-### getTagValue() {#getTagValue}
+Returns tag set
+
+```java
+public long getTagSet()
+```
+
+**Returns:** tag set.
+
+### getTagValue() {#gettagvalue}
+
+Returns the tag value.
+
 ```java
 public final DgnTagValue getTagValue()
 ```
 
-Gets or sets the tag value.
+**Returns:** The tag value.
 
-**Returns:** DgnTagValue - The tag value.
+### hashCode() {#hashcode}
 
-### setTagValue(DgnTagValue value) {#setTagValue-com.aspose.cad.fileformats.dgn.DgnTagValue}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setTagValue(DgnTagValue) {#settagvalue}
+
+Sets the tag value.
+
 ```java
 public final void setTagValue(DgnTagValue value)
 ```
 
-Gets or sets the tag value.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | DgnTagValue | The tag value. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnElementBase](../dgnelementbase/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

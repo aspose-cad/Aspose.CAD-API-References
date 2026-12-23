@@ -1,146 +1,279 @@
-﻿---
-title: "DgnElementMetadata"
-linktitle: "DgnElementMetadata"
-second_title: "Aspose.CAD for Java"
-description: "Represents summary of a file element was read"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn/dgnelementmetadata/
 ---
+title: "DgnElementMetadata Class"
+linktitle: "DgnElementMetadata"
+articleTitle: "DgnElementMetadata"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.DgnElementMetadata class. Represents summary of a file element was read"
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.dgn/dgnelementmetadata/"
+keywords: "DgnElementMetadata, com.aspose.cad.fileformats.dgn, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnElementMetadata class
 
 Represents summary of a file element was read
 
+```java
+public class DgnElementMetadata
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DgnElementMetadata()](#DgnElementMetadata) |  |
+| [DgnElementMetadata](#constructor)() | Initializes a new instance of the DgnElementMetadata class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getType()](#getType) | Gets or sets the Type of a file element |
-| [setType(int value)](#setType-int) | Gets or sets the Type of a file element |
-| [isDeleted()](#isDeleted) | Gets or sets a value indicating whether a file element was deleted |
-| [setDeleted(boolean value)](#setDeleted-boolean) | Gets or sets a value indicating whether a file element was deleted |
-| [isPartOfCompound()](#isPartOfCompound) | Gets or sets a value indicating whether a file element is a part of compound element |
-| [setPartOfCompound(boolean value)](#setPartOfCompound-boolean) | Gets or sets a value indicating whether a file element is a part of compound element |
-| [getColor()](#getColor) | Gets or sets Color corresponding to Color index |
-| [setColor(com.aspose.cad.Color value)](#setColor-com.aspose.cad.Color) | Gets or sets Color corresponding to Color index |
-| [getLineWeight()](#getLineWeight) | Gets or sets Line weight |
-| [setLineWeight(byte value)](#setLineWeight-byte) | Gets or sets Line weight |
-| [getLineStyle()](#getLineStyle) | Gets or sets Line style |
-| [setLineStyle(int value)](#setLineStyle-int) | Gets or sets Line style |
-| [getProperties()](#getProperties) | Gets or sets properties |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getColor](#getcolor)() | Returns Color corresponding to Color index |
+| [getLineStyle](#getlinestyle)() | Returns Line style |
+| [getLineWeight](#getlineweight)() | Returns Line weight |
+| [getProperties](#getproperties)() | Returns properties |
+| [getType](#gettype)() | Returns the Type of a file element |
+| [hashCode](#hashcode)() |  |
+| [isDeleted](#isdeleted)() | Returns a value indicating whether a file element was deleted |
+| [isPartOfCompound](#ispartofcompound)() | Returns a value indicating whether a file element is a part of compound element |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setColor](#setcolor)(Color) | Sets Color corresponding to Color index |
+| [setDeleted](#setdeleted)(boolean) | Sets a value indicating whether a file element was deleted |
+| [setLineStyle](#setlinestyle)(CadLineStyle) | Sets Line style |
+| [setLineWeight](#setlineweight)(byte) | Sets Line weight |
+| [setPartOfCompound](#setpartofcompound)(boolean) | Sets a value indicating whether a file element is a part of compound element |
+| [setType](#settype)(int) | Sets the Type of a file element |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DgnElementMetadata() {#DgnElementMetadata}
+### DgnElementMetadata() {#constructor}
+
+Initializes a new instance of the DgnElementMetadata class.
+
+### equals(Object) {#equals}
+
 ```java
-public DgnElementMetadata()
+public boolean equals(Object arg0)
 ```
 
-### getType() {#getType}
-```java
-public int getType()
-```
-
-Gets or sets the Type of a file element
-
-**Returns:** int
-
-### setType(int value) {#setType-int}
-```java
-public void setType(int value)
-```
-
-Gets or sets the Type of a file element
-
-### isDeleted() {#isDeleted}
-```java
-public boolean isDeleted()
-```
-
-Gets or sets a value indicating whether a file element was deleted
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
 **Returns:** boolean
 
-### setDeleted(boolean value) {#setDeleted-boolean}
+### getClass() {#getclass}
+
 ```java
-public void setDeleted(boolean value)
+public final Class getClass()
 ```
 
-Gets or sets a value indicating whether a file element was deleted
+**Returns:** Class
 
-### isPartOfCompound() {#isPartOfCompound}
+### getColor() {#getcolor}
+
+Returns Color corresponding to Color index
+
 ```java
-public boolean isPartOfCompound()
+public Color getColor()
 ```
 
-Gets or sets a value indicating whether a file element is a part of compound element
+**Returns:** color corresponding to Color index.
 
-**Returns:** boolean
+### getLineStyle() {#getlinestyle}
 
-### setPartOfCompound(boolean value) {#setPartOfCompound-boolean}
+Returns Line style
+
 ```java
-public void setPartOfCompound(boolean value)
+public CadLineStyle getLineStyle()
 ```
 
-Gets or sets a value indicating whether a file element is a part of compound element
+**Returns:** line style.
 
-### getColor() {#getColor}
-```java
-public com.aspose.cad.Color getColor()
-```
+### getLineWeight() {#getlineweight}
 
-Gets or sets Color corresponding to Color index
+Returns Line weight
 
-**Returns:** com.aspose.cad.Color
-
-### setColor(com.aspose.cad.Color value) {#setColor-com.aspose.cad.Color}
-```java
-public void setColor(com.aspose.cad.Color value)
-```
-
-Gets or sets Color corresponding to Color index
-
-### getLineWeight() {#getLineWeight}
 ```java
 public byte getLineWeight()
 ```
 
-Gets or sets Line weight
+**Returns:** line weight.
 
-**Returns:** byte
+### getProperties() {#getproperties}
 
-### setLineWeight(byte value) {#setLineWeight-byte}
-```java
-public void setLineWeight(byte value)
-```
+Returns properties
 
-Gets or sets Line weight
-
-### getLineStyle() {#getLineStyle}
-```java
-public int getLineStyle()
-```
-
-Gets or sets Line style
-
-**Returns:** int
-
-### setLineStyle(int value) {#setLineStyle-int}
-```java
-public void setLineStyle(int value)
-```
-
-Gets or sets Line style
-
-### getProperties() {#getProperties}
 ```java
 public DgnElementProperties getProperties()
 ```
 
-Gets or sets properties
+**Returns:** properties.
 
-**Returns:** DgnElementProperties
+### getType() {#gettype}
+
+Returns the Type of a file element
+
+```java
+public int getType()
+```
+
+**Returns:** the Type of a file element.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isDeleted() {#isdeleted}
+
+Returns a value indicating whether a file element was deleted
+
+```java
+public boolean isDeleted()
+```
+
+**Returns:** a value indicating whether a file element was deleted.
+
+### isPartOfCompound() {#ispartofcompound}
+
+Returns a value indicating whether a file element is a part of compound element
+
+```java
+public boolean isPartOfCompound()
+```
+
+**Returns:** a value indicating whether a file element is a part of compound element.
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setColor(Color) {#setcolor}
+
+Sets Color corresponding to Color index
+
+```java
+public void setColor(Color value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color | color corresponding to Color index. |
+
+### setDeleted(boolean) {#setdeleted}
+
+Sets a value indicating whether a file element was deleted
+
+```java
+public void setDeleted(boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | a value indicating whether a file element was deleted. |
+
+### setLineStyle(CadLineStyle) {#setlinestyle}
+
+Sets Line style
+
+```java
+public void setLineStyle(CadLineStyle value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadLineStyle | line style. |
+
+### setLineWeight(byte) {#setlineweight}
+
+Sets Line weight
+
+```java
+public void setLineWeight(byte value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | byte | line weight. |
+
+### setPartOfCompound(boolean) {#setpartofcompound}
+
+Sets a value indicating whether a file element is a part of compound element
+
+```java
+public void setPartOfCompound(boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | a value indicating whether a file element is a part of compound element. |
+
+### setType(int) {#settype}
+
+Sets the Type of a file element
+
+```java
+public void setType(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | the Type of a file element. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dgn](../../com.aspose.cad.fileformats.dgn/)
+* assembly [Aspose.CAD](../../)
 

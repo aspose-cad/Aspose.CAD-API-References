@@ -1,108 +1,213 @@
-﻿---
-title: "DwfPage"
-linktitle: "DwfPage"
-second_title: "Aspose.CAD for Java"
-description: "Represents base class for DWF page."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf/dwfpage/
 ---
+title: "DwfPage Class"
+linktitle: "DwfPage"
+articleTitle: "DwfPage"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.DwfPage class. Represents base class for DWF page."
+type: docs
+weight: 80
+url: "/java/com.aspose.cad.fileformats.dwf/dwfpage/"
+keywords: "DwfPage, com.aspose.cad.fileformats.dwf, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfPage class
 
 Represents base class for DWF page.
 
-## Constructors
-
-| Constructor | Description |
-| --- | --- |
-| [DwfPage()](#DwfPage) |  |
+```java
+public abstract class DwfPage
+```
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getName()](#getName) | Gets or sets page name |
-| [getUnitType()](#getUnitType) | Gets or sets unit type |
-| [getObjectId()](#getObjectId) | Gets or sets object ID |
-| [getMaxPoint()](#getMaxPoint) | Gets the max point. |
-| [getMinPoint()](#getMinPoint) | Gets the min point. |
-| [getEntities()](#getEntities) | Gets read only collection of draw objects |
-| [getPaperWidth()](#getPaperWidth) | Gets the paper width. |
-| [getPaperHeight()](#getPaperHeight) | Gets the paper height. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getEntities](#getentities)() | Returns read only collection of draw objects |
+| [getMaxPoint](#getmaxpoint)() | Returns the max point. |
+| [getMinPoint](#getminpoint)() | Returns the min point. |
+| [getName](#getname)() | Returns page name |
+| [getObjectId](#getobjectid)() | Returns object ID |
+| [getPageRotation](#getpagerotation)() | Returns the page rotation. |
+| [getPaperHeight](#getpaperheight)() | Returns the paper height. |
+| [getPaperWidth](#getpaperwidth)() | Returns the paper width. |
+| [getUnitType](#getunittype)() | Returns unit type |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DwfPage() {#DwfPage}
+### equals(Object) {#equals}
+
 ```java
-public DwfPage()
+public boolean equals(Object arg0)
 ```
 
-### getName() {#getName}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final String getName()
+public final Class getClass()
 ```
 
-Gets or sets page name
+**Returns:** Class
 
-**Returns:** String
+### getEntities() {#getentities}
 
-### getUnitType() {#getUnitType}
+Returns read only collection of draw objects
+
 ```java
-public final int getUnitType()
+public final DwfWhipDrawable[] getEntities()
 ```
 
-Gets or sets unit type
+**Returns:** read only collection of draw objects.
 
-**Returns:** int
+### getMaxPoint() {#getmaxpoint}
 
-### getObjectId() {#getObjectId}
-```java
-public final String getObjectId()
-```
+Returns the max point.
 
-Gets or sets object ID
-
-**Returns:** String
-
-### getMaxPoint() {#getMaxPoint}
 ```java
 public final Cad3DPoint getMaxPoint()
 ```
 
-Gets the max point.
+**Returns:** the max point.
 
-**Returns:** Cad3DPoint
+### getMinPoint() {#getminpoint}
 
-### getMinPoint() {#getMinPoint}
+Returns the min point.
+
 ```java
 public final Cad3DPoint getMinPoint()
 ```
 
-Gets the min point.
+**Returns:** the min point.
 
-**Returns:** Cad3DPoint
+### getName() {#getname}
 
-### getEntities() {#getEntities}
+Returns page name
+
 ```java
-public final com.aspose.ms.System.Collections.ObjectModel.ReadOnlyCollection<DwfWhipDrawable> getEntities()
+public final String getName()
 ```
 
-Gets read only collection of draw objects
+**Returns:** page name.
 
-**Returns:** com.aspose.ms.System.Collections.ObjectModel.ReadOnlyCollection<DwfWhipDrawable>
+### getObjectId() {#getobjectid}
 
-### getPaperWidth() {#getPaperWidth}
+Returns object ID
+
 ```java
-public final double getPaperWidth()
+public final String getObjectId()
 ```
 
-Gets the paper width.
+**Returns:** object ID.
 
-**Returns:** double
+### getPageRotation() {#getpagerotation}
 
-### getPaperHeight() {#getPaperHeight}
+Returns the page rotation.
+
+```java
+public final double getPageRotation()
+```
+
+**Returns:** the page rotation.
+
+### getPaperHeight() {#getpaperheight}
+
+Returns the paper height.
+
 ```java
 public final double getPaperHeight()
 ```
 
-Gets the paper height.
+**Returns:** the paper height.
 
-**Returns:** double
+### getPaperWidth() {#getpaperwidth}
+
+Returns the paper width.
+
+```java
+public final double getPaperWidth()
+```
+
+**Returns:** the paper width.
+
+### getUnitType() {#getunittype}
+
+Returns unit type
+
+```java
+public final UnitType getUnitType()
+```
+
+**Returns:** unit type.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dwf](../../com.aspose.cad.fileformats.dwf/)
+* assembly [Aspose.CAD](../../)
 

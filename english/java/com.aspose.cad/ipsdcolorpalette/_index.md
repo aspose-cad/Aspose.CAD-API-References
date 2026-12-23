@@ -1,59 +1,35 @@
-﻿---
-title: "IPsdColorPalette"
-linktitle: "IPsdColorPalette"
-second_title: "Aspose.CAD for Java"
-description: "The pasd color palette"
-type: docs
-weight: 10
-url: /java/com.aspose.cad/ipsdcolorpalette/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.cad.IColorPalette
+title: "IPsdColorPalette Interface"
+linktitle: "IPsdColorPalette"
+articleTitle: "IPsdColorPalette"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IPsdColorPalette interface. The pasd color palette"
+type: docs
+weight: 480
+url: "/java/com.aspose.cad/ipsdcolorpalette/"
+product_version: "26.10"
+---
+## IPsdColorPalette interface
 
 The pasd color palette
 
+```java
+public interface IPsdColorPalette extends IColorPalette
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTransparentIndex()](#getTransparentIndex) |  |
-| [hasTransparentColor()](#hasTransparentColor) |  |
-| [getTransparentColor()](#getTransparentColor) |  |
-| [getRawEntries()](#getRawEntries) |  |
-| [getRawEntriesCount()](#getRawEntriesCount) |  |
+| getRawEntries() |  |
+| getRawEntriesCount() |  |
+| getTransparentColor() |  |
+| getTransparentIndex() |  |
+| hasTransparentColor() |  |
 
-### getTransparentIndex() {#getTransparentIndex}
-```java
-short getTransparentIndex()
-```
+### See Also
 
-**Returns:** short
-
-### hasTransparentColor() {#hasTransparentColor}
-```java
-boolean hasTransparentColor()
-```
-
-**Returns:** boolean
-
-### getTransparentColor() {#getTransparentColor}
-```java
-com.aspose.cad.Color getTransparentColor()
-```
-
-**Returns:** com.aspose.cad.Color
-
-### getRawEntries() {#getRawEntries}
-```java
-byte[] getRawEntries()
-```
-
-**Returns:** byte[]
-
-### getRawEntriesCount() {#getRawEntriesCount}
-```java
-int getRawEntriesCount()
-```
-
-**Returns:** int
+* interface [IColorPalette](../icolorpalette/)
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

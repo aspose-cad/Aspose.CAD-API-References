@@ -1,29 +1,32 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadparameters"
 linktitle: "com.aspose.cad.fileformats.cad.cadparameters"
-second_title: "Aspose.CAD for Java"
-description: "Provides strongly‑typed CAD parameter classes for handling binary, boolean, numeric, and generic values in Aspose.CAD."
+articleTitle: "com.aspose.cad.fileformats.cad.cadparameters"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadparameters namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadparameters/
+url: "/java/com.aspose.cad.fileformats.cad.cadparameters/"
+keywords: "com.aspose.cad.fileformats.cad.cadparameters, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadparameters package
+The **com.aspose.cad.fileformats.cad.cadparameters** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadparameters namespace defines a hierarchy of parameter types such as CadBoolParameter, CadIntParameter, and CadParameterT<T>, enabling precise manipulation of CAD entity attributes during import, export, and conversion operations. These classes encapsulate the underlying data formats and provide convenient getters and setters for seamless integration with the CAD object model.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadBinaryParameter](./cadbinaryparameter/) | The Cad binary parameter. |
 | [CadBoolParameter](./cadboolparameter/) | The Cad boolean parameter. |
 | [CadDoubleParameter](./caddoubleparameter/) | Class for Double values |
 | [CadIntParameter](./cadintparameter/) | The Cad integer parameter. |
 | [CadLongParameter](./cadlongparameter/) | The Cad long parameter. |
-| [CadParameter](./cadparameter/) | Parameter base class |
-| [CadParameterT<T>](./cadparametert/) | Parameter generic base class |
+| [CadParameter](./cadparameter/) | Parameter generic base class |
+| [CadParameterT](./cadparametert/) | Parameter generic base class |
 | [CadShortParameter](./cadshortparameter/) | The Cad short parameter. |
 | [CadStringParameter](./cadstringparameter/) | The Cad string parameter. |
 

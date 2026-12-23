@@ -1,71 +1,164 @@
-﻿---
-title: "CadApplicationCodesContainer"
-linktitle: "CadApplicationCodesContainer"
-second_title: "Aspose.CAD for Java"
-description: "The CadApplicationCodes Container"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadapplicationcodescontainer/
 ---
+title: "CadApplicationCodesContainer Class"
+linktitle: "CadApplicationCodesContainer"
+articleTitle: "CadApplicationCodesContainer"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadApplicationCodesContainer class. The CadApplicationCodes Container"
+type: docs
+weight: 290
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadapplicationcodescontainer/"
+keywords: "CadApplicationCodesContainer, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadApplicationCodesContainer class
 
-The CadApplicationCodes Container
+The [CadApplicationCodes](../cadapplicationcodes/) Container
+
+```java
+public class CadApplicationCodesContainer
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadApplicationCodesContainer()](#CadApplicationCodesContainer) | Initializes a new instance of the CadApplicationCodesContainer class. |
+| [CadApplicationCodesContainer](#constructor)() | Initializes a new instance of the `CadApplicationCodesContainer` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCodes()](#getCodes) | Gets or sets the codes. |
-| [setCodes(HashMap<String,com.aspose.ms.System.Collections.Generic.List<CadApplicationCodes>> value)](#setCodes-java.util.HashMap) | Gets or sets the codes. |
-| [getCodes(String subClassName, String applicationName)](#getCodes-java.lang.String-java.lang.String) | Gets the codes. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getCodes](#getcodes)() | Returns the codes. |
+| [getCodes](#getcodes_1)(String, String) | Returns the codes. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCodes](#setcodes)(List&lt;CadApplicationCodes&gt;&gt;) | Sets the codes. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadApplicationCodesContainer() {#CadApplicationCodesContainer}
+### CadApplicationCodesContainer() {#constructor}
+
+Initializes a new instance of the `CadApplicationCodesContainer` class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadApplicationCodesContainer()
+public boolean equals(Object arg0)
 ```
-
-Initializes a new instance of the CadApplicationCodesContainer class.
-
-### getCodes() {#getCodes}
-```java
-public HashMap<String,com.aspose.ms.System.Collections.Generic.List<CadApplicationCodes>> getCodes()
-```
-
-Gets or sets the codes.
-
-**Returns:** HashMap<String,com.aspose.ms.System.Collections.Generic.List<CadApplicationCodes>> - The codes.
-
-### setCodes(HashMap<String,com.aspose.ms.System.Collections.Generic.List<CadApplicationCodes>> value) {#setCodes-java.util.HashMap}
-```java
-public void setCodes(HashMap<String,com.aspose.ms.System.Collections.Generic.List<CadApplicationCodes>> value)
-```
-
-Gets or sets the codes.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | HashMap<String | The codes. |
+| arg0 | Object |  |
 
-### getCodes(String subClassName, String applicationName) {#getCodes-java.lang.String-java.lang.String}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getCodes() {#getcodes}
+
+Returns the codes.
+
+```java
+public Map<String,com.aspose.ms.System.Collections.Generic.List<CadApplicationCodes>> getCodes()
+```
+
+**Returns:** The codes.
+
+### getCodes(String, String) {#getcodes_1}
+
+Returns the codes.
+
 ```java
 public CadApplicationCodes getCodes(String subClassName, String applicationName)
 ```
-
-Gets the codes.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | subClassName | String | Name of the sub class. |
 | applicationName | String | Name of the application. |
 
-**Returns:** CadApplicationCodes - The Application Codes
+**Returns:** The Application Codes
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCodes(List&lt;CadApplicationCodes&gt;&gt;) {#setcodes}
+
+Sets the codes.
+
+```java
+public void setCodes(Map<String,com.aspose.ms.System.Collections.Generic.List<CadApplicationCodes>> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<CadApplicationCodes>> | The codes. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

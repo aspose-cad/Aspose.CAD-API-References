@@ -1,316 +1,540 @@
-﻿---
-title: "VectorRasterizationOptions"
-linktitle: "VectorRasterizationOptions"
-second_title: "Aspose.CAD for Java"
-description: "The vector rasterization options."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/vectorrasterizationoptions/
 ---
+title: "VectorRasterizationOptions Class"
+linktitle: "VectorRasterizationOptions"
+articleTitle: "VectorRasterizationOptions"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.VectorRasterizationOptions class. The vector rasterization options."
+type: docs
+weight: 570
+url: "/java/com.aspose.cad.imageoptions/vectorrasterizationoptions/"
+keywords: "VectorRasterizationOptions, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## VectorRasterizationOptions class
 
 The vector rasterization options.
 
+```java
+public abstract class VectorRasterizationOptions
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [VectorRasterizationOptions()](#VectorRasterizationOptions) |  |
+| [VectorRasterizationOptions](#constructor)() | Initializes a new instance of the VectorRasterizationOptions class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getBorderX()](#getBorderX) | Deprecated. Please, use Margins property instead |
-| [setBorderX(float value)](#setBorderX-float) | Deprecated. Please, use Margins property instead |
-| [getMargins()](#getMargins) | Gets or sets Margins. |
-| [setMargins(Margins value)](#setMargins-com.aspose.cad.imageoptions.Margins) | Gets or sets Margins. |
-| [getBorderY()](#getBorderY) | Deprecated. Please, use Margins property instead |
-| [setBorderY(float value)](#setBorderY-float) | Deprecated. Please, use Margins property instead |
-| [getPageHeight()](#getPageHeight) | Gets or sets the page height. |
-| [setPageHeight(float value)](#setPageHeight-float) | Gets or sets the page height. |
-| [getPageSize()](#getPageSize) | Gets or sets the page size. |
-| [setPageSize(com.aspose.cad.SizeF value)](#setPageSize-com.aspose.cad.SizeF) | Gets or sets the page size. |
-| [getPageWidth()](#getPageWidth) | Gets or sets the page width. |
-| [setPageWidth(float value)](#setPageWidth-float) | Gets or sets the page width. |
-| [getBackgroundColor()](#getBackgroundColor) | Gets or sets a background color. |
-| [setBackgroundColor(com.aspose.cad.Color value)](#setBackgroundColor-com.aspose.cad.Color) | Gets or sets a background color. |
-| [getEmbedBackground()](#getEmbedBackground) | Wether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color) |
-| [setEmbedBackground(boolean value)](#setEmbedBackground-boolean) | Wether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color) |
-| [getDrawColor()](#getDrawColor) | Gets or sets a foreground color. |
-| [setDrawColor(com.aspose.cad.Color value)](#setDrawColor-com.aspose.cad.Color) | Gets or sets a foreground color. |
-| [getUnitType()](#getUnitType) | Gets or sets unit type of export result. |
-| [setUnitType(int value)](#setUnitType-int) | Gets or sets unit type of export result. |
-| [getContentAsBitmap()](#getContentAsBitmap) | Gets or sets a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false. |
-| [setContentAsBitmap(boolean value)](#setContentAsBitmap-boolean) | Gets or sets a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false. |
-| [getGraphicsOptions()](#getGraphicsOptions) | Gets or sets options to render bitmap inside pdf (if ContentAsBitmap is set to true). |
-| [setGraphicsOptions(com.aspose.cad.imageoptions.GraphicsOptions value)](#setGraphicsOptions-com.aspose.cad.imageoptions.GraphicsOptions) | Gets or sets options to render bitmap inside pdf (if ContentAsBitmap is set to true). |
-| [getLayoutPageSizes()](#getLayoutPageSizes) | Gets or sets the layout page sizes. |
-| [setLayoutPageSizes(HashMap<String,com.aspose.cad.SizeF> value)](#setLayoutPageSizes-java.util.HashMap) | Gets or sets the layout page sizes. |
-| [getRelativeScale()](#getRelativeScale) | Scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document. |
-| [setRelativeScale(float value)](#setRelativeScale-float) | Scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document. |
-| [getRelativePosition()](#getRelativePosition) | Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image. |
-| [setRelativePosition(com.aspose.cad.PointF value)](#setRelativePosition-com.aspose.cad.PointF) | Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image. |
+| [equals](#equals)(Object) |  |
+| [getBackgroundColor](#getbackgroundcolor)() | Returns a background color. |
+| [getBorderX](#getborderx)() | Deprecated. |
+| [getBorderY](#getbordery)() | Deprecated. |
+| [getClass](#getclass)() |  |
+| [getContentAsBitmap](#getcontentasbitmap)() | Returns a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false. |
+| [getDrawColor](#getdrawcolor)() | Returns a foreground color. |
+| [getEmbedBackground](#getembedbackground)() | whether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color) |
+| [getGraphicsOptions](#getgraphicsoptions)() | Returns options to render bitmap inside pdf (if ContentAsBitmap is set to true). |
+| [getLayoutPageSizes](#getlayoutpagesizes)() | Returns the layout page sizes. |
+| [getLineScale](#getlinescale)() | Returns a value of the line thickness scaling factor relative to the original thickness. If you want the line thickness to be increased by 2 times during export, then you need to set the value to 2. If you want the line thickness to be reduced by 4 times during export, then you need to set the value to 0.25. |
+| [getMargins](#getmargins)() | Returns Margins. |
+| [getPageDepth](#getpagedepth)() | Returns the page depth. |
+| [getPageHeight](#getpageheight)() | Returns the page height. |
+| [getPageSize](#getpagesize)() | Returns the page size. |
+| [getPageWidth](#getpagewidth)() | Returns the page width. |
+| [getRelativePosition](#getrelativeposition)() | Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image. |
+| [getRelativeScale](#getrelativescale)() | Scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document. |
+| [getUnitType](#getunittype)() | Returns unit type of export result. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setBackgroundColor](#setbackgroundcolor)(Color) | Sets a background color. |
+| [setBorderX](#setborderx)(float) | Deprecated. |
+| [setBorderY](#setbordery)(float) | Deprecated. |
+| [setContentAsBitmap](#setcontentasbitmap)(boolean) | Sets a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false. |
+| [setDrawColor](#setdrawcolor)(Color) | Sets a foreground color. |
+| [setEmbedBackground](#setembedbackground)(boolean) | whether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color) |
+| [setGraphicsOptions](#setgraphicsoptions)(GraphicsOptions) | Sets options to render bitmap inside pdf (if ContentAsBitmap is set to true). |
+| [setLayoutPageSizes](#setlayoutpagesizes)(Map&lt;String,SizeF&gt;) | Sets the layout page sizes. |
+| [setLineScale](#setlinescale)(float) | Sets a value of the line thickness scaling factor relative to the original thickness. If you want the line thickness to be increased by 2 times during export, then you need to set the value to 2. If you want the line thickness to be reduced by 4 times during export, then you need to set the value to 0.25. |
+| [setMargins](#setmargins)(Margins) | Sets Margins. |
+| [setPageDepth](#setpagedepth)(float) | Sets the page depth. |
+| [setPageHeight](#setpageheight)(float) | Sets the page height. |
+| [setPageSize](#setpagesize)(SizeF) | Sets the page size. |
+| [setPageWidth](#setpagewidth)(float) | Sets the page width. |
+| [setRelativePosition](#setrelativeposition)(PointF) | Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image. |
+| [setRelativeScale](#setrelativescale)(float) | Scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document. |
+| [setUnitType](#setunittype)(UnitType) | Sets unit type of export result. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### VectorRasterizationOptions() {#VectorRasterizationOptions}
+### VectorRasterizationOptions() {#constructor}
+
+Initializes a new instance of the VectorRasterizationOptions class.
+
+### equals(Object) {#equals}
+
 ```java
-public VectorRasterizationOptions()
+public boolean equals(Object arg0)
 ```
 
-### getBorderX() {#getBorderX}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getBackgroundColor() {#getbackgroundcolor}
+
+Returns a background color.
+
 ```java
-@Deprecated public float getBorderX()
+public Color getBackgroundColor()
 ```
 
-Deprecated. Please, use Margins property instead
+**Returns:** a background color.
 
-**Returns:** float - The border X.
+### getBorderX() {#getborderx}
 
-### setBorderX(float value) {#setBorderX-float}
+Deprecated.
+
 ```java
-@Deprecated public void setBorderX(float value)
+public float getBorderX()
 ```
 
-Deprecated. Please, use Margins property instead
+**Returns:** The border X.
 
-**Parameters:**
+Returns the border X.
+
+### getBorderY() {#getbordery}
+
+Deprecated.
+
+```java
+public float getBorderY()
+```
+
+**Returns:** The border Y.
+
+Returns the border Y.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getContentAsBitmap() {#getcontentasbitmap}
+
+Returns a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false.
+
+```java
+public boolean getContentAsBitmap()
+```
+
+**Returns:** a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false.
+
+### getDrawColor() {#getdrawcolor}
+
+Returns a foreground color.
+
+```java
+public Color getDrawColor()
+```
+
+**Returns:** a foreground color.
+
+### getEmbedBackground() {#getembedbackground}
+
+whether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color)
+
+```java
+public final boolean getEmbedBackground()
+```
+
+**Returns:** whether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color).
+
+### getGraphicsOptions() {#getgraphicsoptions}
+
+Returns options to render bitmap inside pdf (if ContentAsBitmap is set to true).
+
+```java
+public GraphicsOptions getGraphicsOptions()
+```
+
+**Returns:** options to render bitmap inside pdf (if ContentAsBitmap is set to true).
+
+### getLayoutPageSizes() {#getlayoutpagesizes}
+
+Returns the layout page sizes.
+
+```java
+public final Map<String,SizeF> getLayoutPageSizes()
+```
+
+**Returns:** The layout page sizes.
+
+### getLineScale() {#getlinescale}
+
+Returns a value of the line thickness scaling factor relative to the original thickness. If you want the line thickness to be increased by 2 times during export, then you need to set the value to 2. If you want the line thickness to be reduced by 4 times during export, then you need to set the value to 0.25.
+
+```java
+public final float getLineScale()
+```
+
+**Returns:** a value of the line thickness scaling factor relative to the original thickness. If you want the line thickness to be increased by 2 times during export, then you need to set the value to 2. If you want the line thickness to be reduced by 4 times during export, then you need to set the value to 0.25.
+
+### getMargins() {#getmargins}
+
+Returns Margins.
+
+```java
+public final Margins getMargins()
+```
+
+**Returns:** margins.
+
+### getPageDepth() {#getpagedepth}
+
+Returns the page depth.
+
+```java
+public final float getPageDepth()
+```
+
+**Returns:** The page depth.
+
+### getPageHeight() {#getpageheight}
+
+Returns the page height.
+
+```java
+public float getPageHeight()
+```
+
+**Returns:** the page height.
+
+### getPageSize() {#getpagesize}
+
+Returns the page size.
+
+```java
+public SizeF getPageSize()
+```
+
+**Returns:** the page size.
+
+### getPageWidth() {#getpagewidth}
+
+Returns the page width.
+
+```java
+public float getPageWidth()
+```
+
+**Returns:** the page width.
+
+### getRelativePosition() {#getrelativeposition}
+
+Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image.
+
+```java
+public final PointF getRelativePosition()
+```
+
+**Returns:** position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image.
+
+### getRelativeScale() {#getrelativescale}
+
+Scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document.
+
+```java
+public final float getRelativeScale()
+```
+
+**Returns:** scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document.
+
+### getUnitType() {#getunittype}
+
+Returns unit type of export result.
+
+```java
+public UnitType getUnitType()
+```
+
+**Returns:** unit type of export result.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBackgroundColor(Color) {#setbackgroundcolor}
+
+Sets a background color.
+
+```java
+public void setBackgroundColor(Color value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color | The value to set. |
+
+### setBorderX(float) {#setborderx}
+
+Deprecated.
+
+```java
+public void setBorderX(float value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | float | The border X. |
 
-### getMargins() {#getMargins}
+Sets the border X.
+
+### setBorderY(float) {#setbordery}
+
+Deprecated.
+
 ```java
-public final Margins getMargins()
+public void setBorderY(float value)
 ```
-
-Gets or sets Margins.
-
-**Returns:** Margins
-
-### setMargins(Margins value) {#setMargins-com.aspose.cad.imageoptions.Margins}
-```java
-public final void setMargins(Margins value)
-```
-
-Gets or sets Margins.
-
-### getBorderY() {#getBorderY}
-```java
-@Deprecated public float getBorderY()
-```
-
-Deprecated. Please, use Margins property instead
-
-**Returns:** float - The border Y.
-
-### setBorderY(float value) {#setBorderY-float}
-```java
-@Deprecated public void setBorderY(float value)
-```
-
-Deprecated. Please, use Margins property instead
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | float | The border Y. |
 
-### getPageHeight() {#getPageHeight}
-```java
-public float getPageHeight()
-```
+Sets the border Y.
 
-Gets or sets the page height.
+### setContentAsBitmap(boolean) {#setcontentasbitmap}
 
-**Returns:** float
+Sets a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false.
 
-### setPageHeight(float value) {#setPageHeight-float}
-```java
-public void setPageHeight(float value)
-```
-
-Gets or sets the page height.
-
-### getPageSize() {#getPageSize}
-```java
-public com.aspose.cad.SizeF getPageSize()
-```
-
-Gets or sets the page size.
-
-**Returns:** com.aspose.cad.SizeF
-
-### setPageSize(com.aspose.cad.SizeF value) {#setPageSize-com.aspose.cad.SizeF}
-```java
-public void setPageSize(com.aspose.cad.SizeF value)
-```
-
-Gets or sets the page size.
-
-### getPageWidth() {#getPageWidth}
-```java
-public float getPageWidth()
-```
-
-Gets or sets the page width.
-
-**Returns:** float
-
-### setPageWidth(float value) {#setPageWidth-float}
-```java
-public void setPageWidth(float value)
-```
-
-Gets or sets the page width.
-
-### getBackgroundColor() {#getBackgroundColor}
-```java
-public com.aspose.cad.Color getBackgroundColor()
-```
-
-Gets or sets a background color.
-
-**Returns:** com.aspose.cad.Color
-
-### setBackgroundColor(com.aspose.cad.Color value) {#setBackgroundColor-com.aspose.cad.Color}
-```java
-public void setBackgroundColor(com.aspose.cad.Color value)
-```
-
-Gets or sets a background color.
-
-### getEmbedBackground() {#getEmbedBackground}
-```java
-public final boolean getEmbedBackground()
-```
-
-Wether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color)
-
-**Returns:** boolean
-
-### setEmbedBackground(boolean value) {#setEmbedBackground-boolean}
-```java
-public final void setEmbedBackground(boolean value)
-```
-
-Wether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color)
-
-### getDrawColor() {#getDrawColor}
-```java
-public com.aspose.cad.Color getDrawColor()
-```
-
-Gets or sets a foreground color.
-
-**Returns:** com.aspose.cad.Color
-
-### setDrawColor(com.aspose.cad.Color value) {#setDrawColor-com.aspose.cad.Color}
-```java
-public void setDrawColor(com.aspose.cad.Color value)
-```
-
-Gets or sets a foreground color.
-
-### getUnitType() {#getUnitType}
-```java
-public int getUnitType()
-```
-
-Gets or sets unit type of export result.
-
-**Returns:** int
-
-### setUnitType(int value) {#setUnitType-int}
-```java
-public void setUnitType(int value)
-```
-
-Gets or sets unit type of export result.
-
-### getContentAsBitmap() {#getContentAsBitmap}
-```java
-public boolean getContentAsBitmap()
-```
-
-Gets or sets a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false.
-
-**Returns:** boolean
-
-### setContentAsBitmap(boolean value) {#setContentAsBitmap-boolean}
 ```java
 public void setContentAsBitmap(boolean value)
 ```
 
-Gets or sets a value indicating whether content of a drawing is represented as image inside Pdf. Applicable only for CAD to Pdf export. Default is false.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
 
-### getGraphicsOptions() {#getGraphicsOptions}
+### setDrawColor(Color) {#setdrawcolor}
+
+Sets a foreground color.
+
 ```java
-public com.aspose.cad.imageoptions.GraphicsOptions getGraphicsOptions()
+public void setDrawColor(Color value)
 ```
-
-Gets or sets options to render bitmap inside pdf (if ContentAsBitmap is set to true).
-
-**Returns:** com.aspose.cad.imageoptions.GraphicsOptions
-
-### setGraphicsOptions(com.aspose.cad.imageoptions.GraphicsOptions value) {#setGraphicsOptions-com.aspose.cad.imageoptions.GraphicsOptions}
-```java
-public void setGraphicsOptions(com.aspose.cad.imageoptions.GraphicsOptions value)
-```
-
-Gets or sets options to render bitmap inside pdf (if ContentAsBitmap is set to true).
-
-### getLayoutPageSizes() {#getLayoutPageSizes}
-```java
-public final HashMap<String,com.aspose.cad.SizeF> getLayoutPageSizes()
-```
-
-Gets or sets the layout page sizes.
-
-**Returns:** HashMap<String,com.aspose.cad.SizeF> - The layout page sizes.
-
-### setLayoutPageSizes(HashMap<String,com.aspose.cad.SizeF> value) {#setLayoutPageSizes-java.util.HashMap}
-```java
-public final void setLayoutPageSizes(HashMap<String,com.aspose.cad.SizeF> value)
-```
-
-Gets or sets the layout page sizes.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | HashMap<String | The layout page sizes. |
+| value | Color | The value to set. |
 
-### getRelativeScale() {#getRelativeScale}
+### setEmbedBackground(boolean) {#setembedbackground}
+
+whether background of color not equal to default background color of output format (white for PDF and SVG, transparent for raster) should be embedded into output image (if not embedded, background will be default of the output render system, but color of the content that depend on background color will be rendered using stated background color)
+
 ```java
-public final float getRelativeScale()
+public final void setEmbedBackground(boolean value)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+### setGraphicsOptions(GraphicsOptions) {#setgraphicsoptions}
+
+Sets options to render bitmap inside pdf (if ContentAsBitmap is set to true).
+
+```java
+public void setGraphicsOptions(GraphicsOptions value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | GraphicsOptions | The value to set. |
+
+### setLayoutPageSizes(Map&lt;String,SizeF&gt;) {#setlayoutpagesizes}
+
+Sets the layout page sizes.
+
+```java
+public final void setLayoutPageSizes(Map<String,SizeF> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Map<String,SizeF> | The layout page sizes. |
+
+### setLineScale(float) {#setlinescale}
+
+Sets a value of the line thickness scaling factor relative to the original thickness. If you want the line thickness to be increased by 2 times during export, then you need to set the value to 2. If you want the line thickness to be reduced by 4 times during export, then you need to set the value to 0.25.
+
+```java
+public final void setLineScale(float value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float | The value to set. |
+
+### setMargins(Margins) {#setmargins}
+
+Sets Margins.
+
+```java
+public final void setMargins(Margins value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Margins | The value to set. |
+
+### setPageDepth(float) {#setpagedepth}
+
+Sets the page depth.
+
+```java
+public final void setPageDepth(float value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float | The page depth. |
+
+### setPageHeight(float) {#setpageheight}
+
+Sets the page height.
+
+```java
+public void setPageHeight(float value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float | The value to set. |
+
+### setPageSize(SizeF) {#setpagesize}
+
+Sets the page size.
+
+```java
+public void setPageSize(SizeF value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | SizeF | The value to set. |
+
+### setPageWidth(float) {#setpagewidth}
+
+Sets the page width.
+
+```java
+public void setPageWidth(float value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float | The value to set. |
+
+### setRelativePosition(PointF) {#setrelativeposition}
+
+Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image.
+
+```java
+public final void setRelativePosition(PointF value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PointF | The value to set. |
+
+### setRelativeScale(float) {#setrelativescale}
 
 Scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document.
 
-**Returns:** float
-
-### setRelativeScale(float value) {#setRelativeScale-float}
 ```java
 public final void setRelativeScale(float value)
 ```
 
-Scale of exported region relative to whole document's image. Calculated as ratio of corresponding dimension of exported region to larger dimension of exported document.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float | The value to set. |
 
-### getRelativePosition() {#getRelativePosition}
+### setUnitType(UnitType) {#setunittype}
+
+Sets unit type of export result.
+
 ```java
-public final com.aspose.cad.PointF getRelativePosition()
+public void setUnitType(UnitType value)
 ```
 
-Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | UnitType | The value to set. |
 
-**Returns:** com.aspose.cad.PointF
+### toString() {#tostring}
 
-### setRelativePosition(com.aspose.cad.PointF value) {#setRelativePosition-com.aspose.cad.PointF}
 ```java
-public final void setRelativePosition(com.aspose.cad.PointF value)
+public String toString()
 ```
 
-Position of top left corner of exported region relative to whole document's image, in relative units - 0,0 is top left, 1,1 is bottom of document's image.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

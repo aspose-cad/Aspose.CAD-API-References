@@ -1,79 +1,125 @@
-﻿---
-title: "MifCodePages"
-linktitle: "MifCodePages"
-second_title: "Aspose.CAD for Java"
-description: "Code pages used in MIF symbols"
-type: docs
-weight: 10
-url: /java/com.aspose.cad/mifcodepages/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "MifCodePages Class"
+linktitle: "MifCodePages"
+articleTitle: "MifCodePages"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.MifCodePages class. Code pages used in MIF symbols"
+type: docs
+weight: 670
+url: "/java/com.aspose.cad/mifcodepages/"
+keywords: "MifCodePages, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## MifCodePages class
 
 Code pages used in MIF symbols
 
-## Enum Values
+```java
+public final class MifCodePages extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Default](#Default) | Autodetect MIF encoding from n symbol in M+nXXXX format. |
-| [Japanese](#Japanese) | Codepage index 1 - Windows 932 |
-| [TradChinese](#TradChinese) | Codepage index 2 - Windows 950 |
-| [KoreanWansung](#KoreanWansung) | Codepage index 3 - Windows 949 |
-| [SimpChinese](#SimpChinese) | Codepage index 4 - Windows 936 |
-| [KoreanJohab](#KoreanJohab) | Codepage index 5 - Windows 1361 |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Default {#Default}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Default | Autodetect MIF encoding from n symbol in M+nXXXX format. |
+| static Japanese | Codepage index 1 - Windows 932 |
+| static KoreanJohab | Codepage index 5 - Windows 1361 |
+| static KoreanWansung | Codepage index 3 - Windows 949 |
+| static SimpChinese | Codepage index 4 - Windows 936 |
+| static TradChinese | Codepage index 2 - Windows 950 |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int Default
+public boolean equals(Object arg0)
 ```
 
-Autodetect MIF encoding from n symbol in M+nXXXX format.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Japanese {#Japanese}
+### notify() {#notify}
+
 ```java
-public static final int Japanese
+public final void notify()
 ```
 
-Codepage index 1 - Windows 932
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### TradChinese {#TradChinese}
 ```java
-public static final int TradChinese
+public final void notifyAll()
 ```
 
-Codepage index 2 - Windows 950
+### toString() {#tostring}
 
-**Returns:** int
-
-### KoreanWansung {#KoreanWansung}
 ```java
-public static final int KoreanWansung
+public String toString()
 ```
 
-Codepage index 3 - Windows 949
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### SimpChinese {#SimpChinese}
 ```java
-public static final int SimpChinese
+public final void wait()
 ```
 
-Codepage index 4 - Windows 936
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### KoreanJohab {#KoreanJohab}
 ```java
-public static final int KoreanJohab
+public final void wait(long arg0)
 ```
 
-Codepage index 5 - Windows 1361
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

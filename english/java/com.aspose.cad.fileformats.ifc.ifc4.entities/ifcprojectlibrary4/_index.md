@@ -1,0 +1,157 @@
+---
+title: "IfcProjectLibrary4 Class"
+linktitle: "IfcProjectLibrary4"
+articleTitle: "IfcProjectLibrary4"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.ifc.ifc4.entities.IfcProjectLibrary4 class. IfcProjectLibrary"
+type: docs
+weight: 4610
+url: "/java/com.aspose.cad.fileformats.ifc.ifc4.entities/ifcprojectlibrary4/"
+keywords: "IfcProjectLibrary4, com.aspose.cad.fileformats.ifc.ifc4.entities, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## IfcProjectLibrary4 class
+
+IfcProjectLibrary
+
+```java
+public class IfcProjectLibrary4 extends IfcContext4
+```
+
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| [IfcProjectLibrary4](#constructor)() | Initializes a new instance of the IfcProjectLibrary4 class. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getDeclares](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#getdeclares)() |  |
+| [getDecomposes](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcobjectdefinition4/#getdecomposes)() |  |
+| [getDescription](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#getdescription)() |  |
+| [getEntityLabel](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#getentitylabel)() | Returns the entity label. Each entity has its label, which is unique and represents it in the file |
+| [getGlobalId](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#getglobalid)() |  |
+| [getId](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getLongName](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#getlongname)() |  |
+| [getName](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#getname)() |  |
+| [getNests](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcobjectdefinition4/#getnests)() |  |
+| [getObjectType](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#getobjecttype)() |  |
+| [getOwnerHistory](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#getownerhistory)() |  |
+| [getPhase](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#getphase)() |  |
+| [getRepresentationContexts](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#getrepresentationcontexts)() |  |
+| [getUnitsInContext](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#getunitsincontext)() |  |
+| [hasAssignments](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcobjectdefinition4/#hasassignments)() |  |
+| [hasAssociations](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcobjectdefinition4/#hasassociations)() |  |
+| [hasContext](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcobjectdefinition4/#hascontext)() |  |
+| [hashCode](#hashcode)() |  |
+| [isDecomposedBy](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcobjectdefinition4/#isdecomposedby)() |  |
+| [isDefinedBy](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#isdefinedby)() |  |
+| [isNestedBy](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcobjectdefinition4/#isnestedby)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| static [op_Equality](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#op_equality)(IfcEntityBase, IfcEntityBase) | Implements the operator ==. Used to compare two entities for equal |
+| static [op_Inequality](../../com.aspose.cad.fileformats.ifc/ifcentitybase/#op_inequality)(IfcEntityBase, IfcEntityBase) | Implements the operator !=. Used to compare two entities to does not equal |
+| [setDescription](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#setdescription)(IfcText4) |  |
+| [setGlobalId](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#setglobalid)(IfcGloballyUniqueId4) |  |
+| [setLongName](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#setlongname)(IfcLabel4) |  |
+| [setName](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#setname)(IfcLabel4) |  |
+| [setObjectType](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#setobjecttype)(IfcLabel4) |  |
+| [setOwnerHistory](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifcroot4/#setownerhistory)(IfcOwnerHistory4) |  |
+| [setPhase](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#setphase)(IfcLabel4) |  |
+| [setRepresentationContexts](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#setrepresentationcontexts)(IfcCollection&lt;IfcRepresentationContext4&gt;) |  |
+| [setUnitsInContext](../../com.aspose.cad.fileformats.ifc.ifc4.entities/ifccontext4/#setunitsincontext)(IfcUnitAssignment4) |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+
+### IfcProjectLibrary4() {#constructor}
+
+Initializes a new instance of the IfcProjectLibrary4 class.
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [IfcContext4](../ifccontext4/)
+* namespace [com.aspose.cad.fileformats.ifc.ifc4.entities](../../com.aspose.cad.fileformats.ifc.ifc4.entities/)
+* assembly [Aspose.CAD](../../)
+

@@ -1,95 +1,189 @@
-﻿---
-title: "CadXdata"
-linktitle: "CadXdata"
-second_title: "Aspose.CAD for Java"
-description: "The Cad xdata."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadxdata/
 ---
+title: "CadXdata Class"
+linktitle: "CadXdata"
+articleTitle: "CadXdata"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadXdata class. The Cad xdata."
+type: docs
+weight: 1470
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadxdata/"
+keywords: "CadXdata, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadXdata class
 
 The Cad xdata.
 
+```java
+public class CadXdata
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadXdata()](#CadXdata) | Initializes a new instance of the CadXdata class. Initializes a new instance of the class. |
+| [CadXdata](#constructor)() | Initializes a new instance of the `CadXdata` class. Initializes a new instance of the class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getDataList()](#getDataList) | Gets or sets the data list. |
-| [setDataList(List<CadCodeValue> value)](#setDataList-java.util.List) | Gets or sets the data list. |
-| [getName()](#getName) | Gets or sets the name. |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the name. |
-| [getFirstValue(CadXdata xdata, int attribute)](#getFirstValue-com.aspose.cad.fileformats.cad.cadobjects.CadXdata-int) | Get first occurrence of an attribute from XData |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getDataList](#getdatalist)() | Returns the data list. |
+| static [getFirstValue](#getfirstvalue)(CadXdata, int) | Get first occurrence of an attribute from XData |
+| [getName](#getname)() | Returns the name. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setDataList](#setdatalist)(List&lt;CadCodeValue&gt;) | Sets the data list. |
+| [setName](#setname)(String) | Sets the name. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadXdata() {#CadXdata}
+### CadXdata() {#constructor}
+
+Initializes a new instance of the `CadXdata` class.
+Initializes a new instance of the class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadXdata()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadXdata class. Initializes a new instance of the class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getDataList() {#getDataList}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDataList() {#getdatalist}
+
+Returns the data list.
+
 ```java
 public List<CadCodeValue> getDataList()
 ```
 
-Gets or sets the data list.
+**Returns:** The data list.
 
-**Returns:** List<CadCodeValue> - The data list.
-
-### setDataList(List<CadCodeValue> value) {#setDataList-java.util.List}
-```java
-public void setDataList(List<CadCodeValue> value)
-```
-
-Gets or sets the data list.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<CadCodeValue> | The data list. |
-
-### getName() {#getName}
-```java
-public String getName()
-```
-
-Gets or sets the name.
-
-**Returns:** String - The name.
-
-### setName(String value) {#setName-java.lang.String}
-```java
-public void setName(String value)
-```
-
-Gets or sets the name.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name. |
-
-### getFirstValue(CadXdata xdata, int attribute) {#getFirstValue-com.aspose.cad.fileformats.cad.cadobjects.CadXdata-int}
-```java
-public static CadCodeValue getFirstValue(CadXdata xdata, int attribute)
-```
+### getFirstValue(CadXdata, int) {#getfirstvalue}
 
 Get first occurrence of an attribute from XData
 
-**Parameters:**
+```java
+public static CadCodeValue getFirstValue(CadXdata xdata, int attribute)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | xdata | CadXdata | Xdata array |
 | attribute | int | Attribute code |
 
-**Returns:** CadCodeValue - CadCodeValue representation of a value
+**Returns:** [`CadCodeValue`](../../com.aspose.cad.fileformats.cad/cadcodevalue/) representation of a value
+
+### getName() {#getname}
+
+Returns the name.
+
+```java
+public String getName()
+```
+
+**Returns:** The name.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDataList(List&lt;CadCodeValue&gt;) {#setdatalist}
+
+Sets the data list.
+
+```java
+public void setDataList(List<CadCodeValue> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<CadCodeValue> | The data list. |
+
+### setName(String) {#setname}
+
+Sets the name.
+
+```java
+public void setName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The name. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,150 +1,244 @@
-﻿---
-title: "ImageResizeSettings"
-linktitle: "ImageResizeSettings"
-second_title: "Aspose.CAD for Java"
-description: "Image resize settings class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad/imageresizesettings/
 ---
+title: "ImageResizeSettings Class"
+linktitle: "ImageResizeSettings"
+articleTitle: "ImageResizeSettings"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.ImageResizeSettings class. Image resize settings class"
+type: docs
+weight: 540
+url: "/java/com.aspose.cad/imageresizesettings/"
+keywords: "ImageResizeSettings, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ImageResizeSettings class
 
-Image resize settings class
+[Image](../image/) resize settings class
+
+```java
+public class ImageResizeSettings
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ImageResizeSettings()](#ImageResizeSettings) | Initializes a new instance of the ImageResizeSettings class. |
+| [ImageResizeSettings](#constructor)() | Initializes a new instance of the `ImageResizeSettings` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getEntriesCount()](#getEntriesCount) | Gets or sets the entries count |
-| [setEntriesCount(int value)](#setEntriesCount-int) | Gets or sets the entries count |
-| [getMode()](#getMode) | Gets or sets the interpolation mode. |
-| [setMode(int value)](#setMode-int) | Gets or sets the interpolation mode. |
-| [getFilterType()](#getFilterType) | Gets or sets the type of the filter. |
-| [setFilterType(int value)](#setFilterType-int) | Gets or sets the type of the filter. |
-| [getColorQuantizationMethod()](#getColorQuantizationMethod) | Gets or sets the color quantization method. |
-| [setColorQuantizationMethod(int value)](#setColorQuantizationMethod-int) | Gets or sets the color quantization method. |
-| [getColorCompareMethod()](#getColorCompareMethod) | Gets or sets the color compare method. |
-| [setColorCompareMethod(int value)](#setColorCompareMethod-int) | Gets or sets the color compare method. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getColorCompareMethod](#getcolorcomparemethod)() | Returns the color compare method. |
+| [getColorQuantizationMethod](#getcolorquantizationmethod)() | Returns the color quantization method. |
+| [getEntriesCount](#getentriescount)() | Returns the entries count |
+| [getFilterType](#getfiltertype)() | Returns the type of the filter. |
+| [getMode](#getmode)() | Returns the interpolation mode. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setColorCompareMethod](#setcolorcomparemethod)(int) | Sets the color compare method. |
+| [setColorQuantizationMethod](#setcolorquantizationmethod)(int) | Sets the color quantization method. |
+| [setEntriesCount](#setentriescount)(int) | Sets the entries count |
+| [setFilterType](#setfiltertype)(ImageFilterType) | Sets the type of the filter. |
+| [setMode](#setmode)(ResizeType) | Sets the interpolation mode. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ImageResizeSettings() {#ImageResizeSettings}
+### ImageResizeSettings() {#constructor}
+
+Initializes a new instance of the `ImageResizeSettings` class.
+
+### equals(Object) {#equals}
+
 ```java
-public ImageResizeSettings()
+public boolean equals(Object arg0)
 ```
-
-Initializes a new instance of the ImageResizeSettings class.
-
-### getEntriesCount() {#getEntriesCount}
-```java
-public int getEntriesCount()
-```
-
-Gets or sets the entries count
-
-**Returns:** int - The entries count
-
-### setEntriesCount(int value) {#setEntriesCount-int}
-```java
-public void setEntriesCount(int value)
-```
-
-Gets or sets the entries count
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The entries count |
+| arg0 | Object |  |
 
-### getMode() {#getMode}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public int getMode()
+public final Class getClass()
 ```
 
-Gets or sets the interpolation mode.
+**Returns:** Class
 
-**Returns:** int - The mode.
+### getColorCompareMethod() {#getcolorcomparemethod}
 
-### setMode(int value) {#setMode-int}
+Returns the color compare method.
+
 ```java
-public void setMode(int value)
+public int getColorCompareMethod()
 ```
 
-Gets or sets the interpolation mode.
+**Returns:** The color compare method.
 
-**Parameters:**
+### getColorQuantizationMethod() {#getcolorquantizationmethod}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The mode. |
+Returns the color quantization method.
 
-### getFilterType() {#getFilterType}
-```java
-public int getFilterType()
-```
-
-Gets or sets the type of the filter.
-
-**Returns:** int - The type of the filter.
-
-### setFilterType(int value) {#setFilterType-int}
-```java
-public void setFilterType(int value)
-```
-
-Gets or sets the type of the filter.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The type of the filter. |
-
-### getColorQuantizationMethod() {#getColorQuantizationMethod}
 ```java
 public int getColorQuantizationMethod()
 ```
 
-Gets or sets the color quantization method.
+**Returns:** The color quantization method.
 
-**Returns:** int - The color quantization method.
+### getEntriesCount() {#getentriescount}
 
-### setColorQuantizationMethod(int value) {#setColorQuantizationMethod-int}
+Returns the entries count
+
+```java
+public int getEntriesCount()
+```
+
+**Returns:** The entries count
+
+### getFilterType() {#getfiltertype}
+
+Returns the type of the filter.
+
+```java
+public ImageFilterType getFilterType()
+```
+
+**Returns:** The type of the filter.
+
+### getMode() {#getmode}
+
+Returns the interpolation mode.
+
+```java
+public ResizeType getMode()
+```
+
+**Returns:** The mode.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setColorCompareMethod(int) {#setcolorcomparemethod}
+
+Sets the color compare method.
+
+```java
+public void setColorCompareMethod(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The color compare method. |
+
+### setColorQuantizationMethod(int) {#setcolorquantizationmethod}
+
+Sets the color quantization method.
+
 ```java
 public void setColorQuantizationMethod(int value)
 ```
-
-Gets or sets the color quantization method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The color quantization method. |
 
-### getColorCompareMethod() {#getColorCompareMethod}
+### setEntriesCount(int) {#setentriescount}
+
+Sets the entries count
+
 ```java
-public int getColorCompareMethod()
+public void setEntriesCount(int value)
 ```
-
-Gets or sets the color compare method.
-
-**Returns:** int - The color compare method.
-
-### setColorCompareMethod(int value) {#setColorCompareMethod-int}
-```java
-public void setColorCompareMethod(int value)
-```
-
-Gets or sets the color compare method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The color compare method. |
+| value | int | The entries count |
+
+### setFilterType(ImageFilterType) {#setfiltertype}
+
+Sets the type of the filter.
+
+```java
+public void setFilterType(ImageFilterType value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ImageFilterType | The type of the filter. |
+
+### setMode(ResizeType) {#setmode}
+
+Sets the interpolation mode.
+
+```java
+public void setMode(ResizeType value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ResizeType | The mode. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

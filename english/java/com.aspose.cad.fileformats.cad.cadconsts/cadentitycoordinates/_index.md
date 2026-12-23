@@ -1,119 +1,129 @@
-﻿---
-title: "CadEntityCoordinates"
-linktitle: "CadEntityCoordinates"
-second_title: "Aspose.CAD for Java"
-description: "The Cad entity coordinates."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadentitycoordinates/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadEntityCoordinates Class"
+linktitle: "CadEntityCoordinates"
+articleTitle: "CadEntityCoordinates"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadEntityCoordinates class. The Cad entity coordinates."
+type: docs
+weight: 110
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadentitycoordinates/"
+keywords: "CadEntityCoordinates, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadEntityCoordinates class
 
 The Cad entity coordinates.
 
-## Enum Values
+```java
+public final class CadEntityCoordinates extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Cad10](#Cad10) | The Cad 10. |
-| [Cad11](#Cad11) | The Cad 11. |
-| [Cad12](#Cad12) | The Cad 12. |
-| [Cad13](#Cad13) | The Cad 13. |
-| [Cad14](#Cad14) | The Cad 14. |
-| [Cad15](#Cad15) | The Cad 15. |
-| [Cad16](#Cad16) | The Cad 16. |
-| [Cad17](#Cad17) | The Cad 17. |
-| [Cad18](#Cad18) | The Cad 18. |
-| [Cad210](#Cad210) | The Cad 210. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Cad10 {#Cad10}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Cad10 | The Cad 10. |
+| static Cad11 | The Cad 11. |
+| static Cad12 | The Cad 12. |
+| static Cad13 | The Cad 13. |
+| static Cad14 | The Cad 14. |
+| static Cad15 | The Cad 15. |
+| static Cad16 | The Cad 16. |
+| static Cad17 | The Cad 17. |
+| static Cad18 | The Cad 18. |
+| static Cad210 | The Cad 210. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int Cad10
+public boolean equals(Object arg0)
 ```
 
-The Cad 10.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Cad11 {#Cad11}
+### notify() {#notify}
+
 ```java
-public static final int Cad11
+public final void notify()
 ```
 
-The Cad 11.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Cad12 {#Cad12}
 ```java
-public static final int Cad12
+public final void notifyAll()
 ```
 
-The Cad 12.
+### toString() {#tostring}
 
-**Returns:** int
-
-### Cad13 {#Cad13}
 ```java
-public static final int Cad13
+public String toString()
 ```
 
-The Cad 13.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### Cad14 {#Cad14}
 ```java
-public static final int Cad14
+public final void wait()
 ```
 
-The Cad 14.
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Cad15 {#Cad15}
 ```java
-public static final int Cad15
+public final void wait(long arg0)
 ```
 
-The Cad 15.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### Cad16 {#Cad16}
 ```java
-public static final int Cad16
+public final void wait(long arg0, int arg1)
 ```
 
-The Cad 16.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### Cad17 {#Cad17}
-```java
-public static final int Cad17
-```
-
-The Cad 17.
-
-**Returns:** int
-
-### Cad18 {#Cad18}
-```java
-public static final int Cad18
-```
-
-The Cad 18.
-
-**Returns:** int
-
-### Cad210 {#Cad210}
-```java
-public static final int Cad210
-```
-
-The Cad 210.
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

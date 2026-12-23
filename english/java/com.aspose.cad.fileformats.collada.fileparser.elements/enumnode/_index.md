@@ -1,48 +1,131 @@
-﻿---
-title: "EnumNode"
-linktitle: "EnumNode"
-second_title: "Aspose.CAD for Java"
-description: "The node type enumeration."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/enumnode/
 ---
+title: "EnumNode Class"
+linktitle: "EnumNode"
+articleTitle: "EnumNode"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.EnumNode class. The node type enumeration."
+type: docs
+weight: 370
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/enumnode/"
+keywords: "EnumNode, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## EnumNode class
 
 The node type enumeration.
 
+```java
+public final class EnumNode
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [EnumNode()](#EnumNode) |  |
+| [EnumNode](#constructor)() | Initializes a new instance of the EnumNode class. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
 ## Fields
 
-| Field | Description |
+| Name | Description |
 | --- | --- |
-| [JOINT](#JOINT) | The joint. |
-| [NODE](#NODE) | The node. |
+| static JOINT | The joint. |
+| static NODE | The node. |
 
-### EnumNode() {#EnumNode}
+### EnumNode() {#constructor}
+
+Initializes a new instance of the EnumNode class.
+
+### equals(Object) {#equals}
+
 ```java
-public EnumNode()
+public boolean equals(Object arg0)
 ```
 
-### JOINT {#JOINT}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public static final String JOINT
+public final Class getClass()
 ```
 
-The joint.
+**Returns:** Class
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### NODE {#NODE}
 ```java
-public static final String NODE
+public int hashCode()
 ```
 
-The node.
+**Returns:** int
 
-**Returns:** String
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

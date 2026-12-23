@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.plt.pltparsers.pltparser"
 linktitle: "com.aspose.cad.fileformats.plt.pltparsers.pltparser"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.plt.pltparsers.pltparser namespace provides classes for parsing and handling HPGL/PLT plot files in Aspose.CAD for Java."
+articleTitle: "com.aspose.cad.fileformats.plt.pltparsers.pltparser"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.plt.pltparsers.pltparser namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.plt.pltparsers.pltparser/
+url: "/java/com.aspose.cad.fileformats.plt.pltparsers.pltparser/"
+keywords: "com.aspose.cad.fileformats.plt.pltparsers.pltparser, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.plt.pltparsers.pltparser package
+The **com.aspose.cad.fileformats.plt.pltparsers.pltparser** namespace provides classes.
 
-It includes core types such as PltPlotPage, which represents an individual plot page, and PltPlotProperties, which encapsulates global plot settings. Use these classes to access page geometry, pen attributes, and other HPGL directives when processing PLT files.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [PltPlotPage](./pltplotpage/) | The PLT page with draw items. |
 | [PltPlotProperties](./pltplotproperties/) | The PLT plot properties. |

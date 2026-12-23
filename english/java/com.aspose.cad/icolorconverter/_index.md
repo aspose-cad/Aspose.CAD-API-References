@@ -1,25 +1,30 @@
-﻿---
-title: "IColorConverter"
-linktitle: "IColorConverter"
-second_title: "Aspose.CAD for Java"
-description: "The color converter."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/icolorconverter/
 ---
+title: "IColorConverter Interface"
+linktitle: "IColorConverter"
+articleTitle: "IColorConverter"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IColorConverter interface. The color converter."
+type: docs
+weight: 350
+url: "/java/com.aspose.cad/icolorconverter/"
+product_version: "26.10"
+---
+## IColorConverter interface
 
 The color converter.
 
-## Methods
-
-| Method | Description |
-| --- | --- |
-| [convert(PixelDataFormat sourceFormat, byte[] data, int offset, int bitStart, int samplesCount, int linesCount, PixelDataFormat destFormat, byte[] outputData, int outputOffset)](#convert-com.aspose.cad.PixelDataFormat-byte:A-int-int-int-int-com.aspose.cad.PixelDataFormat-byte:A-int) |  |
-
-### convert(PixelDataFormat sourceFormat, byte[] data, int offset, int bitStart, int samplesCount, int linesCount, PixelDataFormat destFormat, byte[] outputData, int outputOffset) {#convert-com.aspose.cad.PixelDataFormat-byte:A-int-int-int-int-com.aspose.cad.PixelDataFormat-byte:A-int}
 ```java
-int convert(PixelDataFormat sourceFormat, byte[] data, int offset, int bitStart, int samplesCount, int linesCount, PixelDataFormat destFormat, byte[] outputData, int outputOffset)
+public interface IColorConverter
 ```
 
-**Returns:** int
+## Methods
+
+| Name | Description |
+| --- | --- |
+| convert(PixelDataFormat, byte[], int, int, int, int, PixelDataFormat, byte[], int) |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

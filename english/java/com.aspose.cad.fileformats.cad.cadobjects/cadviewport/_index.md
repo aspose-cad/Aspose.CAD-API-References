@@ -1,948 +1,1434 @@
-﻿---
-title: "CadViewport"
-linktitle: "CadViewport"
-second_title: "Aspose.CAD for Java"
-description: "The Cad view port."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadviewport/
 ---
-
-**Inheritance:** java.lang.Object, CadBaseEntity
+title: "CadViewport Class"
+linktitle: "CadViewport"
+articleTitle: "CadViewport"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadViewport class. The Cad view port."
+type: docs
+weight: 1410
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadviewport/"
+keywords: "CadViewport, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadViewport class
 
 The Cad view port.
 
+```java
+public class CadViewport extends CadEntityBase
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadViewport()](#CadViewport) | Initializes a new instance of the CadViewport class. |
+| [CadViewport](#constructor)() | Initializes a new instance of the `CadViewport` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTypeName()](#getTypeName) | Gets the name of the type. |
-| [getAmbientElement1()](#getAmbientElement1) | Gets or sets the ambient element 1. |
-| [setAmbientElement1(Short value)](#setAmbientElement1-java.lang.Short) | Gets or sets the ambient element 1. |
-| [getAmbientElement2()](#getAmbientElement2) | Gets or sets the ambient element 2. |
-| [setAmbientElement2(Integer value)](#setAmbientElement2-java.lang.Integer) | Gets or sets the ambient element 2. |
-| [getAmbientElement3()](#getAmbientElement3) | Gets or sets the ambient element 3. |
-| [setAmbientElement3(String value)](#setAmbientElement3-java.lang.String) | Gets or sets the ambient element 3. |
-| [getAxisXOfUcs()](#getAxisXOfUcs) | Gets or sets the axis x of UCS. |
-| [setAxisXOfUcs(Cad3DPoint value)](#setAxisXOfUcs-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the axis x of UCS. |
-| [getAxisYOfUcs()](#getAxisYOfUcs) | Gets or sets the axis y of UCS. |
-| [setAxisYOfUcs(Cad3DPoint value)](#setAxisYOfUcs-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the axis y of UCS. |
-| [getBackClipZValue()](#getBackClipZValue) | Gets or sets the back clip z value. |
-| [setBackClipZValue(double value)](#setBackClipZValue-double) | Gets or sets the back clip z value. |
-| [getBackgroundHandle()](#getBackgroundHandle) | Gets or sets the background handle. |
-| [setBackgroundHandle(String value)](#setBackgroundHandle-java.lang.String) | Gets or sets the background handle. |
-| [getCenterPoint()](#getCenterPoint) | Gets or sets the center point. |
-| [setCenterPoint(Cad3DPoint value)](#setCenterPoint-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the center point. |
-| [getCircleZoomPresent()](#getCircleZoomPresent) | Gets or sets the circle zoom present. |
-| [setCircleZoomPresent(short value)](#setCircleZoomPresent-short) | Gets or sets the circle zoom present. |
-| [getDefaultLigtingFlag()](#getDefaultLigtingFlag) | Gets or sets a value indicating whether default ligting flag. |
-| [setDefaultLigtingFlag(Boolean value)](#setDefaultLigtingFlag-java.lang.Boolean) | Gets or sets a value indicating whether default ligting flag. |
-| [getDefaultLigtingType()](#getDefaultLigtingType) | Gets or sets the default ligting type. |
-| [setDefaultLigtingType(Short value)](#setDefaultLigtingType-java.lang.Short) | Gets or sets the default ligting type. |
-| [getDisplayUcs()](#getDisplayUcs) | Gets or sets the display UCS. |
-| [setDisplayUcs(short value)](#setDisplayUcs-short) | Gets or sets the display UCS. |
-| [getElevation()](#getElevation) | Gets or sets the elevation. |
-| [setElevation(double value)](#setElevation-double) | Gets or sets the elevation. |
-| [getFrontClipZValue()](#getFrontClipZValue) | Gets or sets the front clip z value. |
-| [setFrontClipZValue(double value)](#setFrontClipZValue-double) | Gets or sets the front clip z value. |
-| [getFrozenLayerObjectIdList()](#getFrozenLayerObjectIdList) | Gets or sets the frozen layer object identifier list. |
-| [setFrozenLayerObjectIdList(List<String> value)](#setFrozenLayerObjectIdList-java.util.List) | Gets or sets the frozen layer object identifier list. |
-| [getGridFrequency()](#getGridFrequency) | Gets or sets the grid frequency. |
-| [setGridFrequency(Short value)](#setGridFrequency-java.lang.Short) | Gets or sets the grid frequency. |
-| [getGridSpacing()](#getGridSpacing) | Gets or sets the grid spacing. |
-| [setGridSpacing(Cad2DPoint value)](#setGridSpacing-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint) | Gets or sets the grid spacing. |
-| [getHeight()](#getHeight) | Gets or sets the height. |
-| [setHeight(double value)](#setHeight-double) | Gets or sets the height. |
-| [getOriginUcs()](#getOriginUcs) | Gets or sets the origin UCS. |
-| [setOriginUcs(Cad3DPoint value)](#setOriginUcs-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the origin UCS. |
-| [getOrthographic()](#getOrthographic) | Gets or sets the orthographic. |
-| [setOrthographic(short value)](#setOrthographic-short) | Gets or sets the orthographic. |
-| [getPerspectiveLensLength()](#getPerspectiveLensLength) | Gets or sets the perspective lens length. |
-| [setPerspectiveLensLength(double value)](#setPerspectiveLensLength-double) | Gets or sets the perspective lens length. |
-| [getPlotStyleSheetName()](#getPlotStyleSheetName) | Gets or sets the plot style sheet name. |
-| [setPlotStyleSheetName(String value)](#setPlotStyleSheetName-java.lang.String) | Gets or sets the plot style sheet name. |
-| [getReferenceToTableRecord()](#getReferenceToTableRecord) | Gets or sets the reference to table record. |
-| [setReferenceToTableRecord(String value)](#setReferenceToTableRecord-java.lang.String) | Gets or sets the reference to table record. |
-| [getReferenceToTableRecordOrthoGraphic()](#getReferenceToTableRecordOrthoGraphic) | Gets or sets the reference to table record ortho graphic. |
-| [setReferenceToTableRecordOrthoGraphic(String value)](#setReferenceToTableRecordOrthoGraphic-java.lang.String) | Gets or sets the reference to table record ortho graphic. |
-| [getRenderMode()](#getRenderMode) | Gets or sets the render mode. |
-| [setRenderMode(short value)](#setRenderMode-short) | Gets or sets the render mode. |
-| [getShadeHandle()](#getShadeHandle) | Gets or sets the shade handle. |
-| [setShadeHandle(String value)](#setShadeHandle-java.lang.String) | Gets or sets the shade handle. |
-| [getShadePlotMode()](#getShadePlotMode) | Gets or sets the shade plot mode. |
-| [setShadePlotMode(short value)](#setShadePlotMode-short) | Gets or sets the shade plot mode. |
-| [getSnapAngle()](#getSnapAngle) | Gets or sets the snap angle. |
-| [setSnapAngle(double value)](#setSnapAngle-double) | Gets or sets the snap angle. |
-| [getSnapBasePoint()](#getSnapBasePoint) | Gets or sets the snap base point. |
-| [setSnapBasePoint(Cad2DPoint value)](#setSnapBasePoint-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint) | Gets or sets the snap base point. |
-| [getSnapSpacing()](#getSnapSpacing) | Gets or sets the snap spacing. |
-| [setSnapSpacing(Cad2DPoint value)](#setSnapSpacing-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint) | Gets or sets the snap spacing. |
-| [getStatus()](#getStatus) | Gets or sets the status. (DXF 68 status) |
-| [setStatus(short value)](#setStatus-short) | Gets or sets the status. (DXF 68 status) |
-| [getSunHandle()](#getSunHandle) | Gets or sets the sun handle. |
-| [setSunHandle(String value)](#setSunHandle-java.lang.String) | Gets or sets the sun handle. |
-| [getTwistAngle()](#getTwistAngle) | Gets or sets the twist angle. |
-| [setTwistAngle(double value)](#setTwistAngle-double) | Gets or sets the twist angle. |
-| [getUcsPerViewPort()](#getUcsPerViewPort) | Gets or sets the UCS per view port. |
-| [setUcsPerViewPort(short value)](#setUcsPerViewPort-short) | Gets or sets the UCS per view port. |
-| [getViewHeight()](#getViewHeight) | Gets or sets the view height. |
-| [setViewHeight(double value)](#setViewHeight-double) | Gets or sets the view height. |
-| [getViewBrigtness()](#getViewBrigtness) | Gets or sets the view brigtness. |
-| [setViewBrigtness(Double value)](#setViewBrigtness-java.lang.Double) | Gets or sets the view brigtness. |
-| [getViewCenterPoint()](#getViewCenterPoint) | Gets or sets the view center point. |
-| [setViewCenterPoint(Cad2DPoint value)](#setViewCenterPoint-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint) | Gets or sets the view center point. |
-| [getViewContrast()](#getViewContrast) | Gets or sets the view contrast. |
-| [setViewContrast(Double value)](#setViewContrast-java.lang.Double) | Gets or sets the view contrast. |
-| [getViewDirectionVector()](#getViewDirectionVector) | Gets or sets the view direction vector. |
-| [setViewDirectionVector(Cad3DPoint value)](#setViewDirectionVector-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the view direction vector. |
-| [getViewPointRef1()](#getViewPointRef1) | Gets or sets the view point ref 1. |
-| [setViewPointRef1(String value)](#setViewPointRef1-java.lang.String) | Gets or sets the view point ref 1. |
-| [getViewPointRef2()](#getViewPointRef2) | Gets or sets the view point ref 2. |
-| [setViewPointRef2(String value)](#setViewPointRef2-java.lang.String) | Gets or sets the view point ref 2. |
-| [getViewPointRef3()](#getViewPointRef3) | Gets or sets the view point ref 3. |
-| [setViewPointRef3(String value)](#setViewPointRef3-java.lang.String) | Gets or sets the view point ref 3. |
-| [getViewPointRef4()](#getViewPointRef4) | Gets or sets the view point ref 4. |
-| [setViewPointRef4(Integer value)](#setViewPointRef4-java.lang.Integer) | Gets or sets the view point ref 4. |
-| [getViewPortId()](#getViewPortId) | Gets or sets the view port id. |
-| [setViewPortId(short value)](#setViewPortId-short) | Gets or sets the view port id. |
-| [getViewPortStatus()](#getViewPortStatus) | Gets or sets the view port status. (DXF 90) |
-| [setViewPortStatus(int value)](#setViewPortStatus-int) | Gets or sets the view port status. (DXF 90) |
-| [hasNewStatus()](#hasNewStatus) | Wether entity has new viewport status field (DXF 90) |
-| [setNewStatus(boolean value)](#setNewStatus-boolean) | Wether entity has new viewport status field (DXF 90) |
-| [getViewTargetVector()](#getViewTargetVector) | Gets or sets the view target vector. |
-| [setViewTargetVector(Cad3DPoint value)](#setViewTargetVector-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the view target vector. |
-| [getViewportClippingObjectId()](#getViewportClippingObjectId) | Gets or sets the viewport clipping object id. |
-| [setViewportClippingObjectId(String value)](#setViewportClippingObjectId-java.lang.String) | Gets or sets the viewport clipping object id. |
-| [getVisualStyleHandle()](#getVisualStyleHandle) | Gets or sets the visual style handle. |
-| [setVisualStyleHandle(String value)](#setVisualStyleHandle-java.lang.String) | Gets or sets the visual style handle. |
-| [getWidth()](#getWidth) | Gets or sets the width. |
-| [setWidth(double value)](#setWidth-double) | Gets or sets the width. |
+| [equals](#equals)(Object) |  |
+| [getAmbientElement1](#getambientelement1)() | Returns the ambient element 1. |
+| [getAmbientElement2](#getambientelement2)() | Returns the ambient element 2. |
+| [getAmbientElement3](#getambientelement3)() | Returns the ambient element 3. |
+| [getAnnotationScale](#getannotationscale)() | Returns the annotation scale of the viewport. |
+| [getAnnotationScales](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getannotationscales)() | Returns the distinct annotation scales bound to this entity. |
+| [getApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getapplicationcodescontainer)() | Returns the application defined codes container. |
+| [getArea](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getarea)() | Returns the area of the entity. |
+| [getAssocViewPortHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getassocviewporthandle)() | Returns of the associated view port handle. |
+| [getAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattribute102values)() | Returns the attribute102 values. |
+| [getAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattributes)() | Returns the attributes. |
+| [getAxisXOfUcs](#getaxisxofucs)() | Returns the axis x of UCS. |
+| [getAxisYOfUcs](#getaxisyofucs)() | Returns the axis y of UCS. |
+| [getBackClipZValue](#getbackclipzvalue)() | Returns the back clip z value. |
+| [getBackgroundHandle](#getbackgroundhandle)() | Returns the background handle. |
+| [getBounds](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getbounds)() | Minimal and maximal points of entity. Filled after GetBounds is called for CadImage. |
+| [getCenterPoint](#getcenterpoint)() | Returns the center point. |
+| [getChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getchildobjects)() | Returns the child entities that make up the current entity. |
+| [getChilds](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getchilds)() | Gets the collection of a nested entities. |
+| [getCircleZoomPresent](#getcirclezoompresent)() | Returns the circle zoom present. |
+| [getClass](#getclass)() |  |
+| [getColorHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorhandle)() | Returns the color handle. |
+| [getColorId](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorid)() | Returns the color id (ACI color) of the entity. |
+| [getColorName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorname)() | Returns the name of the color. |
+| [getColorValue](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorvalue)() | Returns the true color value (RGB) of the entity. |
+| [getDefaultLigtingFlag](#getdefaultligtingflag)() | Returns a value indicating whether default ligting flag. |
+| [getDefaultLigtingType](#getdefaultligtingtype)() | Returns the default ligting type. |
+| [getDisplayUcs](#getdisplayucs)() | Returns the display UCS. |
+| [getElevation](#getelevation)() | Returns the elevation. |
+| [getEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getembeddedobjectscontainer)() | Returns the embedded objects container. |
+| [getEntmode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getentmode)() | Returns the entity mode. |
+| [getFrontClipZValue](#getfrontclipzvalue)() | Returns the front clip z value. |
+| [getFrozenLayerObjectIdList](#getfrozenlayerobjectidlist)() | Returns the frozen layer object identifier list. |
+| [getGridFrequency](#getgridfrequency)() | Returns the grid frequency. |
+| [getGridSpacing](#getgridspacing)() | Returns the grid spacing. |
+| [getGroupHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getgrouphandle)() | The group handle. |
+| [getHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#gethardowner)() | Returns the hard owner. |
+| [getHeight](#getheight)() | Returns the height. |
+| [getHyperlink](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#gethyperlink)() | Returns a hyperlink to an entity and displays the hyperlink name or description (if one is specified). |
+| [getId](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getid)() | Returns the identifier. |
+| [getLType](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getltype)() | Returns a value the current linetype of the entity. |
+| [getLayerName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlayername)() | Returns the name of the layer the entity belongs to. |
+| [getLayoutTabName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlayouttabname)() | Returns the name of the layout tab. |
+| [getLength](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlength)() | Returns the length of the entity. |
+| [getLineScale](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlinescale)() | Returns the linetype scale factor of the entity. |
+| [getLineTypeName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlinetypename)() | Returns the name of the line type based on the `LType` value. |
+| [getLineWeight](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlineweight)() | Returns the line weight for the entity. |
+| [getMaterial](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getmaterial)() | Returns the material. |
+| [getNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getnumreactors)() | The Numreactors. |
+| [getObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getobjecthandle)() | Returns the object handle. |
+| [getOriginUcs](#getoriginucs)() | Returns the origin UCS. |
+| [getOrthographic](#getorthographic)() | Returns the orthographic. |
+| [getPerspectiveLensLength](#getperspectivelenslength)() | Returns the perspective lens length. |
+| [getPlotStyle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getplotstyle)() | Returns the plot style. Returns the plot style handle. |
+| [getPlotStyleFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getplotstyleflag)() | Returns a value the current plot style of the entity. |
+| [getPlotStyleSheetName](#getplotstylesheetname)() | Returns the plot style sheet name. |
+| [getProxyBytesCount](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getproxybytescount)() | Returns the proxy bytes count. |
+| [getProxyData](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getproxydata)() | Returns the proxy data. |
+| [getReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getreactors)() | Get or sets the reactors handle. |
+| [getReferenceToTableRecord](#getreferencetotablerecord)() | Returns the reference to table record. |
+| [getReferenceToTableRecordOrthoGraphic](#getreferencetotablerecordorthographic)() | Returns the reference to table record ortho graphic. |
+| [getRenderMode](#getrendermode)() | Returns the render mode. |
+| [getShadeHandle](#getshadehandle)() | Returns the shade handle. |
+| [getShadePlotMode](#getshadeplotmode)() | Returns the shade plot mode. |
+| [getShadowMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getshadowmode)() | Returns the shadow mode. |
+| [getSnapAngle](#getsnapangle)() | Returns the snap angle. |
+| [getSnapBasePoint](#getsnapbasepoint)() | Returns the snap base point. |
+| [getSnapSpacing](#getsnapspacing)() | Returns the snap spacing. |
+| [getSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getsoftowner)() | Returns the soft owner. |
+| [getSpaceMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getspacemode)() | Returns a value indicating which space the entity belongs to. |
+| [getStatus](#getstatus)() | Returns the status. (DXF 68 status). |
+| [getStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getstorageflag)() | Returns a value indicating that this entity has associated binary data in the data store. |
+| [getSunHandle](#getsunhandle)() | Returns the sun handle. |
+| [getTransparency](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#gettransparency)() | Returns the transparency value for the entity. |
+| [getTwistAngle](#gettwistangle)() | Returns the twist angle. |
+| [getTypeName](#gettypename)() | Returns the name of the type. |
+| [getUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getuid)() | Identifier to use if object handle doesn't work. Done as method not to disturb FileComparer's property comparer |
+| [getUcsPerViewPort](#getucsperviewport)() | Returns the UCS per view port. |
+| [getViewBrigtness](#getviewbrigtness)() | Returns the view brigtness. |
+| [getViewCenterPoint](#getviewcenterpoint)() | Returns the view center point. |
+| [getViewContrast](#getviewcontrast)() | Returns the view contrast. |
+| [getViewDirectionVector](#getviewdirectionvector)() | Returns the view direction vector. |
+| [getViewHeight](#getviewheight)() | Returns the view height. |
+| [getViewPointRef1](#getviewpointref1)() | Returns the view point ref 1. |
+| [getViewPointRef2](#getviewpointref2)() | Returns the view point ref 2. |
+| [getViewPointRef3](#getviewpointref3)() | Returns the view point ref 3. |
+| [getViewPointRef4](#getviewpointref4)() | Returns the view point ref 4. |
+| [getViewPortId](#getviewportid)() | Returns the view port id. |
+| [getViewPortStatus](#getviewportstatus)() | Returns the view port status. (DXF 90). |
+| [getViewTargetVector](#getviewtargetvector)() | Returns the view target vector. |
+| [getViewportClippingObjectId](#getviewportclippingobjectid)() | Returns the viewport clipping object id. |
+| [getVisible](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getvisible)() | Gets or sets a value indicating whether this [`CadEntityBase`](../cadentitybase/) is visible. |
+| [getVisualStyleHandle](#getvisualstylehandle)() | Returns the visual style handle. |
+| [getWidth](#getwidth)() | Returns the width. |
+| [getXDirMissingFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getxdirmissingflag)() | Returns a value indicating that no XDictionary handle is stored for this entity. |
+| [getXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getxdatacontainer)() | Returns the xdata container. |
+| [hasNewStatus](#hasnewstatus)() | whether entity has new viewport status field (DXF 90) |
+| [hashCode](#hashcode)() |  |
+| [isAssocViewPortHandleSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#isassocviewporthandleset)() | Returns a value indicating whether associated view port handle is set. |
+| [isByLayer](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#isbylayer)() | Returns a value indicating that the entity has linetype set by layer. |
+| [isNoLinks](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#isnolinks)() | Returns a value indicating that the entity has no links. |
+| [isSoftOwnerSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#issoftownerset)() | Returns a value indicating whether soft owner is set. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAmbientElement1](#setambientelement1)(Short) | Sets the ambient element 1. |
+| [setAmbientElement2](#setambientelement2)(Integer) | Sets the ambient element 2. |
+| [setAmbientElement3](#setambientelement3)(String) | Sets the ambient element 3. |
+| [setApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application defined codes container. |
+| [setAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattribute102values)(List&lt;CadCodeValue&gt;) | Sets the attribute102 values. |
+| [setAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattributes)(List&lt;CadObjectAttribute&gt;) | Sets the attributes. |
+| [setAxisXOfUcs](#setaxisxofucs)(Cad3DPoint) | Sets the axis x of UCS. |
+| [setAxisYOfUcs](#setaxisyofucs)(Cad3DPoint) | Sets the axis y of UCS. |
+| [setBackClipZValue](#setbackclipzvalue)(double) | Sets the back clip z value. |
+| [setBackgroundHandle](#setbackgroundhandle)(String) | Sets the background handle. |
+| [setBounds](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setbounds)(List&lt;Cad3DPoint&gt;) | Minimal and maximal points of entity. Filled after GetBounds is called for CadImage. |
+| [setByLayer](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setbylayer)(boolean) | Sets a value indicating that the entity has linetype set by layer. |
+| [setCenterPoint](#setcenterpoint)(Cad3DPoint) | Sets the center point. |
+| [setChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setchildobjects)(List&lt;CadEntityBase&gt;) | Sets the child entities that make up the current entity. |
+| [setCircleZoomPresent](#setcirclezoompresent)(short) | Sets the circle zoom present. |
+| [setColorHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorhandle)(String) | Sets the color handle. |
+| [setColorId](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorid)(short) | Sets the color id (ACI color) of the entity. |
+| [setColorName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorname)(String) | Sets the name of the color. |
+| [setColorValue](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorvalue)(Integer) | Sets the true color value (RGB) of the entity. |
+| [setDefaultLigtingFlag](#setdefaultligtingflag)(Boolean) | Sets a value indicating whether default ligting flag. |
+| [setDefaultLigtingType](#setdefaultligtingtype)(Short) | Sets the default ligting type. |
+| [setDisplayUcs](#setdisplayucs)(short) | Sets the display UCS. |
+| [setElevation](#setelevation)(double) | Sets the elevation. |
+| [setEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setembeddedobjectscontainer)(CadEmbeddedObjectContainer) | Sets the embedded objects container. |
+| [setEntmode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setentmode)(byte) | Sets the entity mode |
+| [setFrontClipZValue](#setfrontclipzvalue)(double) | Sets the front clip z value. |
+| [setFrozenLayerObjectIdList](#setfrozenlayerobjectidlist)(List&lt;String&gt;) | Sets the frozen layer object identifier list. |
+| [setGridFrequency](#setgridfrequency)(Short) | Sets the grid frequency. |
+| [setGridSpacing](#setgridspacing)(Cad2DPoint) | Sets the grid spacing. |
+| [setGroupHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setgrouphandle)(String) | The group handle |
+| [setHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#sethardowner)(String) | Sets the hard owner. |
+| [setHeight](#setheight)(double) | Sets the height. |
+| [setHyperlink](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#sethyperlink)(String) | Sets a hyperlink to an entity and displays the hyperlink name or description (if one is specified). |
+| [setId](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setid)(String) | Sets the identifier. |
+| [setLType](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setltype)(byte) | Sets a value the current linetype of the entity. |
+| [setLayerName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlayername)(String) | Sets the name of the layer the entity belongs to. |
+| [setLayoutTabName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlayouttabname)(String) | Sets the name of the layout tab. |
+| [setLineScale](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlinescale)(double) | Sets the linetype scale factor of the entity. |
+| [setLineTypeName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlinetypename)(String) | Sets the name of the line type based on the `LType` value. |
+| [setLineWeight](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlineweight)(short) | Sets the line weight for the entity. |
+| [setMaterial](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setmaterial)(String) | Sets the material. |
+| [setNewStatus](#setnewstatus)(boolean) | whether entity has new viewport status field (DXF 90) |
+| [setNoLinks](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setnolinks)(boolean) | Sets a value indicating that the entity has no links. |
+| [setNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setnumreactors)(int) | The Numreactors |
+| [setObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setobjecthandle)(String) | Sets the object handle. |
+| [setOriginUcs](#setoriginucs)(Cad3DPoint) | Sets the origin UCS. |
+| [setOrthographic](#setorthographic)(short) | Sets the orthographic. |
+| [setPerspectiveLensLength](#setperspectivelenslength)(double) | Sets the perspective lens length. |
+| [setPlotStyle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setplotstyle)(String) | Sets the plot style. Sets the plot style handle. |
+| [setPlotStyleFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setplotstyleflag)(byte) | Sets a value the current plot style of the entity |
+| [setPlotStyleSheetName](#setplotstylesheetname)(String) | Sets the plot style sheet name. |
+| [setProxyBytesCount](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setproxybytescount)(Integer) | Sets the proxy bytes count. |
+| [setProxyData](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setproxydata)(byte[]) | Sets the proxy data. |
+| [setReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setreactors)(List&lt;String&gt;) | Get or sets the reactors handle |
+| [setReferenceToTableRecord](#setreferencetotablerecord)(String) | Sets the reference to table record. |
+| [setReferenceToTableRecordOrthoGraphic](#setreferencetotablerecordorthographic)(String) | Sets the reference to table record ortho graphic. |
+| [setRenderMode](#setrendermode)(short) | Sets the render mode. |
+| [setShadeHandle](#setshadehandle)(String) | Sets the shade handle. |
+| [setShadePlotMode](#setshadeplotmode)(short) | Sets the shade plot mode. |
+| [setShadowMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setshadowmode)(CadShadowMode) | Sets the shadow mode. |
+| [setSnapAngle](#setsnapangle)(double) | Sets the snap angle. |
+| [setSnapBasePoint](#setsnapbasepoint)(Cad2DPoint) | Sets the snap base point. |
+| [setSnapSpacing](#setsnapspacing)(Cad2DPoint) | Sets the snap spacing. |
+| [setSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setsoftowner)(String) | Sets the soft owner. |
+| [setSpaceMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setspacemode)(CadEntitySpaceMode) | Sets a value indicating which space the entity belongs to. |
+| [setStatus](#setstatus)(short) | Sets the status. (DXF 68 status) |
+| [setStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setstorageflag)(boolean) | Sets a value indicating that this entity has associated binary data in the data store. |
+| [setSunHandle](#setsunhandle)(String) | Sets the sun handle. |
+| [setTransparency](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#settransparency)(Integer) | Sets the transparency value for the entity. |
+| [setTwistAngle](#settwistangle)(double) | Sets the twist angle. |
+| [setUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setuid)(String) | Sets |
+| [setUcsPerViewPort](#setucsperviewport)(short) | Sets the UCS per view port. |
+| [setViewBrigtness](#setviewbrigtness)(Double) | Sets the view brigtness. |
+| [setViewCenterPoint](#setviewcenterpoint)(Cad2DPoint) | Sets the view center point. |
+| [setViewContrast](#setviewcontrast)(Double) | Sets the view contrast. |
+| [setViewDirectionVector](#setviewdirectionvector)(Cad3DPoint) | Sets the view direction vector. |
+| [setViewHeight](#setviewheight)(double) | Sets the view height. |
+| [setViewPointRef1](#setviewpointref1)(String) | Sets the view point ref 1. |
+| [setViewPointRef2](#setviewpointref2)(String) | Sets the view point ref 2. |
+| [setViewPointRef3](#setviewpointref3)(String) | Sets the view point ref 3. |
+| [setViewPointRef4](#setviewpointref4)(Integer) | Sets the view point ref 4. |
+| [setViewPortId](#setviewportid)(short) | Sets the view port id. |
+| [setViewPortStatus](#setviewportstatus)(int) | Sets the view port status. (DXF 90) |
+| [setViewTargetVector](#setviewtargetvector)(Cad3DPoint) | Sets the view target vector. |
+| [setViewportClippingObjectId](#setviewportclippingobjectid)(String) | Sets the viewport clipping object id. |
+| [setVisible](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setvisible)(short) | Sets a value indicating whether this [`CadEntityBase`](../cadentitybase/) is visible. |
+| [setVisualStyleHandle](#setvisualstylehandle)(String) | Sets the visual style handle. |
+| [setWidth](#setwidth)(double) | Sets the width. |
+| [setXDirMissingFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setxdirmissingflag)(boolean) | Sets a value indicating that no XDictionary handle is stored for this entity. |
+| [setXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setxdatacontainer)(CadXdataContainer) | Sets the xdata container. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadViewport() {#CadViewport}
+### CadViewport() {#constructor}
+
+Initializes a new instance of the [`CadViewport`](../cadviewport/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadViewport()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadViewport class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getTypeName() {#getTypeName}
-```java
-public int getTypeName()
-```
+**Returns:** boolean
 
-Gets the name of the type.
+### getAmbientElement1() {#getambientelement1}
 
-**Returns:** int - The name of the type.
+Returns the ambient element 1.
 
-### getAmbientElement1() {#getAmbientElement1}
 ```java
 public final Short getAmbientElement1()
 ```
 
-Gets or sets the ambient element 1.
+**Returns:** the ambient element 1.
 
-**Returns:** Short
+### getAmbientElement2() {#getambientelement2}
 
-### setAmbientElement1(Short value) {#setAmbientElement1-java.lang.Short}
-```java
-public final void setAmbientElement1(Short value)
-```
+Returns the ambient element 2.
 
-Gets or sets the ambient element 1.
-
-### getAmbientElement2() {#getAmbientElement2}
 ```java
 public final Integer getAmbientElement2()
 ```
 
-Gets or sets the ambient element 2.
+**Returns:** the ambient element 2.
 
-**Returns:** Integer
+### getAmbientElement3() {#getambientelement3}
 
-### setAmbientElement2(Integer value) {#setAmbientElement2-java.lang.Integer}
-```java
-public final void setAmbientElement2(Integer value)
-```
+Returns the ambient element 3.
 
-Gets or sets the ambient element 2.
-
-### getAmbientElement3() {#getAmbientElement3}
 ```java
 public final String getAmbientElement3()
 ```
 
-Gets or sets the ambient element 3.
+**Returns:** the ambient element 3.
 
-**Returns:** String
+### getAnnotationScale() {#getannotationscale}
 
-### setAmbientElement3(String value) {#setAmbientElement3-java.lang.String}
+Returns the annotation scale of the viewport.
+
 ```java
-public final void setAmbientElement3(String value)
+public final CadScale getAnnotationScale()
 ```
 
-Gets or sets the ambient element 3.
+**Returns:** the annotation scale, or `null` when the viewport has no annotation scale.
 
-### getAxisXOfUcs() {#getAxisXOfUcs}
+### getAxisXOfUcs() {#getaxisxofucs}
+
+Returns the axis x of UCS.
+
 ```java
 public final Cad3DPoint getAxisXOfUcs()
 ```
 
-Gets or sets the axis x of UCS.
+**Returns:** the axis x of UCS.
 
-**Returns:** Cad3DPoint
+### getAxisYOfUcs() {#getaxisyofucs}
 
-### setAxisXOfUcs(Cad3DPoint value) {#setAxisXOfUcs-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setAxisXOfUcs(Cad3DPoint value)
-```
+Returns the axis y of UCS.
 
-Gets or sets the axis x of UCS.
-
-### getAxisYOfUcs() {#getAxisYOfUcs}
 ```java
 public final Cad3DPoint getAxisYOfUcs()
 ```
 
-Gets or sets the axis y of UCS.
+**Returns:** the axis y of UCS.
 
-**Returns:** Cad3DPoint
+### getBackClipZValue() {#getbackclipzvalue}
 
-### setAxisYOfUcs(Cad3DPoint value) {#setAxisYOfUcs-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setAxisYOfUcs(Cad3DPoint value)
-```
+Returns the back clip z value.
 
-Gets or sets the axis y of UCS.
-
-### getBackClipZValue() {#getBackClipZValue}
 ```java
 public final double getBackClipZValue()
 ```
 
-Gets or sets the back clip z value.
+**Returns:** the back clip z value.
 
-**Returns:** double
+### getBackgroundHandle() {#getbackgroundhandle}
 
-### setBackClipZValue(double value) {#setBackClipZValue-double}
-```java
-public final void setBackClipZValue(double value)
-```
+Returns the background handle.
 
-Gets or sets the back clip z value.
-
-### getBackgroundHandle() {#getBackgroundHandle}
 ```java
 public final String getBackgroundHandle()
 ```
 
-Gets or sets the background handle.
+**Returns:** the background handle.
 
-**Returns:** String
+### getCenterPoint() {#getcenterpoint}
 
-### setBackgroundHandle(String value) {#setBackgroundHandle-java.lang.String}
-```java
-public final void setBackgroundHandle(String value)
-```
+Returns the center point.
 
-Gets or sets the background handle.
-
-### getCenterPoint() {#getCenterPoint}
 ```java
 public final Cad3DPoint getCenterPoint()
 ```
 
-Gets or sets the center point.
+**Returns:** the center point.
 
-**Returns:** Cad3DPoint
+### getCircleZoomPresent() {#getcirclezoompresent}
 
-### setCenterPoint(Cad3DPoint value) {#setCenterPoint-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setCenterPoint(Cad3DPoint value)
-```
+Returns the circle zoom present.
 
-Gets or sets the center point.
-
-### getCircleZoomPresent() {#getCircleZoomPresent}
 ```java
 public final short getCircleZoomPresent()
 ```
 
-Gets or sets the circle zoom present.
+**Returns:** the circle zoom present.
 
-**Returns:** short
+### getClass() {#getclass}
 
-### setCircleZoomPresent(short value) {#setCircleZoomPresent-short}
 ```java
-public final void setCircleZoomPresent(short value)
+public final Class getClass()
 ```
 
-Gets or sets the circle zoom present.
+**Returns:** Class
 
-### getDefaultLigtingFlag() {#getDefaultLigtingFlag}
+### getDefaultLigtingFlag() {#getdefaultligtingflag}
+
+Returns a value indicating whether default ligting flag.
+
 ```java
 public final Boolean getDefaultLigtingFlag()
 ```
 
-Gets or sets a value indicating whether default ligting flag.
+**Returns:** a value indicating whether default ligting flag.
 
-**Returns:** Boolean
+### getDefaultLigtingType() {#getdefaultligtingtype}
 
-### setDefaultLigtingFlag(Boolean value) {#setDefaultLigtingFlag-java.lang.Boolean}
-```java
-public final void setDefaultLigtingFlag(Boolean value)
-```
+Returns the default ligting type.
 
-Gets or sets a value indicating whether default ligting flag.
-
-### getDefaultLigtingType() {#getDefaultLigtingType}
 ```java
 public final Short getDefaultLigtingType()
 ```
 
-Gets or sets the default ligting type.
+**Returns:** the default ligting type.
 
-**Returns:** Short
+### getDisplayUcs() {#getdisplayucs}
 
-### setDefaultLigtingType(Short value) {#setDefaultLigtingType-java.lang.Short}
-```java
-public final void setDefaultLigtingType(Short value)
-```
+Returns the display UCS.
 
-Gets or sets the default ligting type.
-
-### getDisplayUcs() {#getDisplayUcs}
 ```java
 public final short getDisplayUcs()
 ```
 
-Gets or sets the display UCS.
+**Returns:** the display UCS.
 
-**Returns:** short
+### getElevation() {#getelevation}
 
-### setDisplayUcs(short value) {#setDisplayUcs-short}
-```java
-public final void setDisplayUcs(short value)
-```
+Returns the elevation.
 
-Gets or sets the display UCS.
-
-### getElevation() {#getElevation}
 ```java
 public final double getElevation()
 ```
 
-Gets or sets the elevation.
+**Returns:** the elevation.
 
-**Returns:** double
+### getFrontClipZValue() {#getfrontclipzvalue}
 
-### setElevation(double value) {#setElevation-double}
-```java
-public final void setElevation(double value)
-```
+Returns the front clip z value.
 
-Gets or sets the elevation.
-
-### getFrontClipZValue() {#getFrontClipZValue}
 ```java
 public final double getFrontClipZValue()
 ```
 
-Gets or sets the front clip z value.
+**Returns:** the front clip z value.
 
-**Returns:** double
+### getFrozenLayerObjectIdList() {#getfrozenlayerobjectidlist}
 
-### setFrontClipZValue(double value) {#setFrontClipZValue-double}
-```java
-public final void setFrontClipZValue(double value)
-```
+Returns the frozen layer object identifier list.
 
-Gets or sets the front clip z value.
-
-### getFrozenLayerObjectIdList() {#getFrozenLayerObjectIdList}
 ```java
 public final List<String> getFrozenLayerObjectIdList()
 ```
 
-Gets or sets the frozen layer object identifier list.
+**Returns:** The frozen layer object identifier list.
 
-**Returns:** List<String> - The frozen layer object identifier list.
+### getGridFrequency() {#getgridfrequency}
 
-### setFrozenLayerObjectIdList(List<String> value) {#setFrozenLayerObjectIdList-java.util.List}
+Returns the grid frequency.
+
+```java
+public final Short getGridFrequency()
+```
+
+**Returns:** the grid frequency.
+
+### getGridSpacing() {#getgridspacing}
+
+Returns the grid spacing.
+
+```java
+public final Cad2DPoint getGridSpacing()
+```
+
+**Returns:** the grid spacing.
+
+### getHeight() {#getheight}
+
+Returns the height.
+
+```java
+public final double getHeight()
+```
+
+**Returns:** the height.
+
+### getOriginUcs() {#getoriginucs}
+
+Returns the origin UCS.
+
+```java
+public final Cad3DPoint getOriginUcs()
+```
+
+**Returns:** the origin UCS.
+
+### getOrthographic() {#getorthographic}
+
+Returns the orthographic.
+
+```java
+public final short getOrthographic()
+```
+
+**Returns:** the orthographic.
+
+### getPerspectiveLensLength() {#getperspectivelenslength}
+
+Returns the perspective lens length.
+
+```java
+public final double getPerspectiveLensLength()
+```
+
+**Returns:** the perspective lens length.
+
+### getPlotStyleSheetName() {#getplotstylesheetname}
+
+Returns the plot style sheet name.
+
+```java
+public final String getPlotStyleSheetName()
+```
+
+**Returns:** the plot style sheet name.
+
+### getReferenceToTableRecord() {#getreferencetotablerecord}
+
+Returns the reference to table record.
+
+```java
+public final String getReferenceToTableRecord()
+```
+
+**Returns:** the reference to table record.
+
+### getReferenceToTableRecordOrthoGraphic() {#getreferencetotablerecordorthographic}
+
+Returns the reference to table record ortho graphic.
+
+```java
+public final String getReferenceToTableRecordOrthoGraphic()
+```
+
+**Returns:** the reference to table record ortho graphic.
+
+### getRenderMode() {#getrendermode}
+
+Returns the render mode.
+
+```java
+public final short getRenderMode()
+```
+
+**Returns:** the render mode.
+
+### getShadeHandle() {#getshadehandle}
+
+Returns the shade handle.
+
+```java
+public final String getShadeHandle()
+```
+
+**Returns:** the shade handle.
+
+### getShadePlotMode() {#getshadeplotmode}
+
+Returns the shade plot mode.
+
+```java
+public final short getShadePlotMode()
+```
+
+**Returns:** the shade plot mode.
+
+### getSnapAngle() {#getsnapangle}
+
+Returns the snap angle.
+
+```java
+public final double getSnapAngle()
+```
+
+**Returns:** the snap angle.
+
+### getSnapBasePoint() {#getsnapbasepoint}
+
+Returns the snap base point.
+
+```java
+public final Cad2DPoint getSnapBasePoint()
+```
+
+**Returns:** the snap base point.
+
+### getSnapSpacing() {#getsnapspacing}
+
+Returns the snap spacing.
+
+```java
+public final Cad2DPoint getSnapSpacing()
+```
+
+**Returns:** the snap spacing.
+
+### getStatus() {#getstatus}
+
+Returns the status. (DXF 68 status).
+
+```java
+public final short getStatus()
+```
+
+**Returns:** the status. (DXF 68 status).
+
+### getSunHandle() {#getsunhandle}
+
+Returns the sun handle.
+
+```java
+public final String getSunHandle()
+```
+
+**Returns:** the sun handle.
+
+### getTwistAngle() {#gettwistangle}
+
+Returns the twist angle.
+
+```java
+public final double getTwistAngle()
+```
+
+**Returns:** the twist angle.
+
+### getTypeName() {#gettypename}
+
+Returns the name of the type.
+
+```java
+public CadEntityTypeName getTypeName()
+```
+
+**Returns:** The name of the type.
+
+### getUcsPerViewPort() {#getucsperviewport}
+
+Returns the UCS per view port.
+
+```java
+public final short getUcsPerViewPort()
+```
+
+**Returns:** the UCS per view port.
+
+### getViewBrigtness() {#getviewbrigtness}
+
+Returns the view brigtness.
+
+```java
+public final Double getViewBrigtness()
+```
+
+**Returns:** the view brigtness.
+
+### getViewCenterPoint() {#getviewcenterpoint}
+
+Returns the view center point.
+
+```java
+public final Cad2DPoint getViewCenterPoint()
+```
+
+**Returns:** the view center point.
+
+### getViewContrast() {#getviewcontrast}
+
+Returns the view contrast.
+
+```java
+public final Double getViewContrast()
+```
+
+**Returns:** the view contrast.
+
+### getViewDirectionVector() {#getviewdirectionvector}
+
+Returns the view direction vector.
+
+```java
+public final Cad3DPoint getViewDirectionVector()
+```
+
+**Returns:** the view direction vector.
+
+### getViewHeight() {#getviewheight}
+
+Returns the view height.
+
+```java
+public final double getViewHeight()
+```
+
+**Returns:** the view height.
+
+### getViewPointRef1() {#getviewpointref1}
+
+Returns the view point ref 1.
+
+```java
+public final String getViewPointRef1()
+```
+
+**Returns:** the view point ref 1.
+
+### getViewPointRef2() {#getviewpointref2}
+
+Returns the view point ref 2.
+
+```java
+public final String getViewPointRef2()
+```
+
+**Returns:** the view point ref 2.
+
+### getViewPointRef3() {#getviewpointref3}
+
+Returns the view point ref 3.
+
+```java
+public final String getViewPointRef3()
+```
+
+**Returns:** the view point ref 3.
+
+### getViewPointRef4() {#getviewpointref4}
+
+Returns the view point ref 4.
+
+```java
+public final Integer getViewPointRef4()
+```
+
+**Returns:** the view point ref 4.
+
+### getViewPortId() {#getviewportid}
+
+Returns the view port id.
+
+```java
+public final short getViewPortId()
+```
+
+**Returns:** the view port id.
+
+### getViewPortStatus() {#getviewportstatus}
+
+Returns the view port status. (DXF 90).
+
+```java
+public final int getViewPortStatus()
+```
+
+**Returns:** the view port status. (DXF 90).
+
+### getViewTargetVector() {#getviewtargetvector}
+
+Returns the view target vector.
+
+```java
+public final Cad3DPoint getViewTargetVector()
+```
+
+**Returns:** the view target vector.
+
+### getViewportClippingObjectId() {#getviewportclippingobjectid}
+
+Returns the viewport clipping object id.
+
+```java
+public final String getViewportClippingObjectId()
+```
+
+**Returns:** the viewport clipping object id.
+
+### getVisualStyleHandle() {#getvisualstylehandle}
+
+Returns the visual style handle.
+
+```java
+public final String getVisualStyleHandle()
+```
+
+**Returns:** the visual style handle.
+
+### getWidth() {#getwidth}
+
+Returns the width.
+
+```java
+public final double getWidth()
+```
+
+**Returns:** the width.
+
+### hasNewStatus() {#hasnewstatus}
+
+whether entity has new viewport status field (DXF 90)
+
+```java
+public final boolean hasNewStatus()
+```
+
+**Returns:** boolean
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAmbientElement1(Short) {#setambientelement1}
+
+Sets the ambient element 1.
+
+```java
+public final void setAmbientElement1(Short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | The value to set. |
+
+### setAmbientElement2(Integer) {#setambientelement2}
+
+Sets the ambient element 2.
+
+```java
+public final void setAmbientElement2(Integer value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Integer | The value to set. |
+
+### setAmbientElement3(String) {#setambientelement3}
+
+Sets the ambient element 3.
+
+```java
+public final void setAmbientElement3(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setAxisXOfUcs(Cad3DPoint) {#setaxisxofucs}
+
+Sets the axis x of UCS.
+
+```java
+public final void setAxisXOfUcs(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setAxisYOfUcs(Cad3DPoint) {#setaxisyofucs}
+
+Sets the axis y of UCS.
+
+```java
+public final void setAxisYOfUcs(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setBackClipZValue(double) {#setbackclipzvalue}
+
+Sets the back clip z value.
+
+```java
+public final void setBackClipZValue(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setBackgroundHandle(String) {#setbackgroundhandle}
+
+Sets the background handle.
+
+```java
+public final void setBackgroundHandle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setCenterPoint(Cad3DPoint) {#setcenterpoint}
+
+Sets the center point.
+
+```java
+public final void setCenterPoint(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setCircleZoomPresent(short) {#setcirclezoompresent}
+
+Sets the circle zoom present.
+
+```java
+public final void setCircleZoomPresent(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setDefaultLigtingFlag(Boolean) {#setdefaultligtingflag}
+
+Sets a value indicating whether default ligting flag.
+
+```java
+public final void setDefaultLigtingFlag(Boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Boolean | The value to set. |
+
+### setDefaultLigtingType(Short) {#setdefaultligtingtype}
+
+Sets the default ligting type.
+
+```java
+public final void setDefaultLigtingType(Short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | The value to set. |
+
+### setDisplayUcs(short) {#setdisplayucs}
+
+Sets the display UCS.
+
+```java
+public final void setDisplayUcs(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setElevation(double) {#setelevation}
+
+Sets the elevation.
+
+```java
+public final void setElevation(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setFrontClipZValue(double) {#setfrontclipzvalue}
+
+Sets the front clip z value.
+
+```java
+public final void setFrontClipZValue(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setFrozenLayerObjectIdList(List&lt;String&gt;) {#setfrozenlayerobjectidlist}
+
+Sets the frozen layer object identifier list.
+
 ```java
 public final void setFrozenLayerObjectIdList(List<String> value)
 ```
-
-Gets or sets the frozen layer object identifier list.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | List<String> | The frozen layer object identifier list. |
 
-### getGridFrequency() {#getGridFrequency}
-```java
-public final Short getGridFrequency()
-```
+### setGridFrequency(Short) {#setgridfrequency}
 
-Gets or sets the grid frequency.
+Sets the grid frequency.
 
-**Returns:** Short
-
-### setGridFrequency(Short value) {#setGridFrequency-java.lang.Short}
 ```java
 public final void setGridFrequency(Short value)
 ```
 
-Gets or sets the grid frequency.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | The value to set. |
 
-### getGridSpacing() {#getGridSpacing}
-```java
-public final Cad2DPoint getGridSpacing()
-```
+### setGridSpacing(Cad2DPoint) {#setgridspacing}
 
-Gets or sets the grid spacing.
+Sets the grid spacing.
 
-**Returns:** Cad2DPoint
-
-### setGridSpacing(Cad2DPoint value) {#setGridSpacing-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint}
 ```java
 public final void setGridSpacing(Cad2DPoint value)
 ```
 
-Gets or sets the grid spacing.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad2DPoint | The value to set. |
 
-### getHeight() {#getHeight}
-```java
-public final double getHeight()
-```
+### setHeight(double) {#setheight}
 
-Gets or sets the height.
+Sets the height.
 
-**Returns:** double
-
-### setHeight(double value) {#setHeight-double}
 ```java
 public final void setHeight(double value)
 ```
 
-Gets or sets the height.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
 
-### getOriginUcs() {#getOriginUcs}
-```java
-public final Cad3DPoint getOriginUcs()
-```
+### setNewStatus(boolean) {#setnewstatus}
 
-Gets or sets the origin UCS.
+whether entity has new viewport status field (DXF 90)
 
-**Returns:** Cad3DPoint
-
-### setOriginUcs(Cad3DPoint value) {#setOriginUcs-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setOriginUcs(Cad3DPoint value)
-```
-
-Gets or sets the origin UCS.
-
-### getOrthographic() {#getOrthographic}
-```java
-public final short getOrthographic()
-```
-
-Gets or sets the orthographic.
-
-**Returns:** short
-
-### setOrthographic(short value) {#setOrthographic-short}
-```java
-public final void setOrthographic(short value)
-```
-
-Gets or sets the orthographic.
-
-### getPerspectiveLensLength() {#getPerspectiveLensLength}
-```java
-public final double getPerspectiveLensLength()
-```
-
-Gets or sets the perspective lens length.
-
-**Returns:** double
-
-### setPerspectiveLensLength(double value) {#setPerspectiveLensLength-double}
-```java
-public final void setPerspectiveLensLength(double value)
-```
-
-Gets or sets the perspective lens length.
-
-### getPlotStyleSheetName() {#getPlotStyleSheetName}
-```java
-public final String getPlotStyleSheetName()
-```
-
-Gets or sets the plot style sheet name.
-
-**Returns:** String
-
-### setPlotStyleSheetName(String value) {#setPlotStyleSheetName-java.lang.String}
-```java
-public final void setPlotStyleSheetName(String value)
-```
-
-Gets or sets the plot style sheet name.
-
-### getReferenceToTableRecord() {#getReferenceToTableRecord}
-```java
-public final String getReferenceToTableRecord()
-```
-
-Gets or sets the reference to table record.
-
-**Returns:** String
-
-### setReferenceToTableRecord(String value) {#setReferenceToTableRecord-java.lang.String}
-```java
-public final void setReferenceToTableRecord(String value)
-```
-
-Gets or sets the reference to table record.
-
-### getReferenceToTableRecordOrthoGraphic() {#getReferenceToTableRecordOrthoGraphic}
-```java
-public final String getReferenceToTableRecordOrthoGraphic()
-```
-
-Gets or sets the reference to table record ortho graphic.
-
-**Returns:** String
-
-### setReferenceToTableRecordOrthoGraphic(String value) {#setReferenceToTableRecordOrthoGraphic-java.lang.String}
-```java
-public final void setReferenceToTableRecordOrthoGraphic(String value)
-```
-
-Gets or sets the reference to table record ortho graphic.
-
-### getRenderMode() {#getRenderMode}
-```java
-public final short getRenderMode()
-```
-
-Gets or sets the render mode.
-
-**Returns:** short
-
-### setRenderMode(short value) {#setRenderMode-short}
-```java
-public final void setRenderMode(short value)
-```
-
-Gets or sets the render mode.
-
-### getShadeHandle() {#getShadeHandle}
-```java
-public final String getShadeHandle()
-```
-
-Gets or sets the shade handle.
-
-**Returns:** String
-
-### setShadeHandle(String value) {#setShadeHandle-java.lang.String}
-```java
-public final void setShadeHandle(String value)
-```
-
-Gets or sets the shade handle.
-
-### getShadePlotMode() {#getShadePlotMode}
-```java
-public final short getShadePlotMode()
-```
-
-Gets or sets the shade plot mode.
-
-**Returns:** short
-
-### setShadePlotMode(short value) {#setShadePlotMode-short}
-```java
-public final void setShadePlotMode(short value)
-```
-
-Gets or sets the shade plot mode.
-
-### getSnapAngle() {#getSnapAngle}
-```java
-public final double getSnapAngle()
-```
-
-Gets or sets the snap angle.
-
-**Returns:** double
-
-### setSnapAngle(double value) {#setSnapAngle-double}
-```java
-public final void setSnapAngle(double value)
-```
-
-Gets or sets the snap angle.
-
-### getSnapBasePoint() {#getSnapBasePoint}
-```java
-public final Cad2DPoint getSnapBasePoint()
-```
-
-Gets or sets the snap base point.
-
-**Returns:** Cad2DPoint
-
-### setSnapBasePoint(Cad2DPoint value) {#setSnapBasePoint-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint}
-```java
-public final void setSnapBasePoint(Cad2DPoint value)
-```
-
-Gets or sets the snap base point.
-
-### getSnapSpacing() {#getSnapSpacing}
-```java
-public final Cad2DPoint getSnapSpacing()
-```
-
-Gets or sets the snap spacing.
-
-**Returns:** Cad2DPoint
-
-### setSnapSpacing(Cad2DPoint value) {#setSnapSpacing-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint}
-```java
-public final void setSnapSpacing(Cad2DPoint value)
-```
-
-Gets or sets the snap spacing.
-
-### getStatus() {#getStatus}
-```java
-public final short getStatus()
-```
-
-Gets or sets the status. (DXF 68 status)
-
-**Returns:** short
-
-### setStatus(short value) {#setStatus-short}
-```java
-public final void setStatus(short value)
-```
-
-Gets or sets the status. (DXF 68 status)
-
-### getSunHandle() {#getSunHandle}
-```java
-public final String getSunHandle()
-```
-
-Gets or sets the sun handle.
-
-**Returns:** String
-
-### setSunHandle(String value) {#setSunHandle-java.lang.String}
-```java
-public final void setSunHandle(String value)
-```
-
-Gets or sets the sun handle.
-
-### getTwistAngle() {#getTwistAngle}
-```java
-public final double getTwistAngle()
-```
-
-Gets or sets the twist angle.
-
-**Returns:** double
-
-### setTwistAngle(double value) {#setTwistAngle-double}
-```java
-public final void setTwistAngle(double value)
-```
-
-Gets or sets the twist angle.
-
-### getUcsPerViewPort() {#getUcsPerViewPort}
-```java
-public final short getUcsPerViewPort()
-```
-
-Gets or sets the UCS per view port.
-
-**Returns:** short
-
-### setUcsPerViewPort(short value) {#setUcsPerViewPort-short}
-```java
-public final void setUcsPerViewPort(short value)
-```
-
-Gets or sets the UCS per view port.
-
-### getViewHeight() {#getViewHeight}
-```java
-public final double getViewHeight()
-```
-
-Gets or sets the view height.
-
-**Returns:** double
-
-### setViewHeight(double value) {#setViewHeight-double}
-```java
-public final void setViewHeight(double value)
-```
-
-Gets or sets the view height.
-
-### getViewBrigtness() {#getViewBrigtness}
-```java
-public final Double getViewBrigtness()
-```
-
-Gets or sets the view brigtness.
-
-**Returns:** Double
-
-### setViewBrigtness(Double value) {#setViewBrigtness-java.lang.Double}
-```java
-public final void setViewBrigtness(Double value)
-```
-
-Gets or sets the view brigtness.
-
-### getViewCenterPoint() {#getViewCenterPoint}
-```java
-public final Cad2DPoint getViewCenterPoint()
-```
-
-Gets or sets the view center point.
-
-**Returns:** Cad2DPoint
-
-### setViewCenterPoint(Cad2DPoint value) {#setViewCenterPoint-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint}
-```java
-public final void setViewCenterPoint(Cad2DPoint value)
-```
-
-Gets or sets the view center point.
-
-### getViewContrast() {#getViewContrast}
-```java
-public final Double getViewContrast()
-```
-
-Gets or sets the view contrast.
-
-**Returns:** Double
-
-### setViewContrast(Double value) {#setViewContrast-java.lang.Double}
-```java
-public final void setViewContrast(Double value)
-```
-
-Gets or sets the view contrast.
-
-### getViewDirectionVector() {#getViewDirectionVector}
-```java
-public final Cad3DPoint getViewDirectionVector()
-```
-
-Gets or sets the view direction vector.
-
-**Returns:** Cad3DPoint
-
-### setViewDirectionVector(Cad3DPoint value) {#setViewDirectionVector-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setViewDirectionVector(Cad3DPoint value)
-```
-
-Gets or sets the view direction vector.
-
-### getViewPointRef1() {#getViewPointRef1}
-```java
-public final String getViewPointRef1()
-```
-
-Gets or sets the view point ref 1.
-
-**Returns:** String
-
-### setViewPointRef1(String value) {#setViewPointRef1-java.lang.String}
-```java
-public final void setViewPointRef1(String value)
-```
-
-Gets or sets the view point ref 1.
-
-### getViewPointRef2() {#getViewPointRef2}
-```java
-public final String getViewPointRef2()
-```
-
-Gets or sets the view point ref 2.
-
-**Returns:** String
-
-### setViewPointRef2(String value) {#setViewPointRef2-java.lang.String}
-```java
-public final void setViewPointRef2(String value)
-```
-
-Gets or sets the view point ref 2.
-
-### getViewPointRef3() {#getViewPointRef3}
-```java
-public final String getViewPointRef3()
-```
-
-Gets or sets the view point ref 3.
-
-**Returns:** String
-
-### setViewPointRef3(String value) {#setViewPointRef3-java.lang.String}
-```java
-public final void setViewPointRef3(String value)
-```
-
-Gets or sets the view point ref 3.
-
-### getViewPointRef4() {#getViewPointRef4}
-```java
-public final Integer getViewPointRef4()
-```
-
-Gets or sets the view point ref 4.
-
-**Returns:** Integer
-
-### setViewPointRef4(Integer value) {#setViewPointRef4-java.lang.Integer}
-```java
-public final void setViewPointRef4(Integer value)
-```
-
-Gets or sets the view point ref 4.
-
-### getViewPortId() {#getViewPortId}
-```java
-public final short getViewPortId()
-```
-
-Gets or sets the view port id.
-
-**Returns:** short
-
-### setViewPortId(short value) {#setViewPortId-short}
-```java
-public final void setViewPortId(short value)
-```
-
-Gets or sets the view port id.
-
-### getViewPortStatus() {#getViewPortStatus}
-```java
-public final int getViewPortStatus()
-```
-
-Gets or sets the view port status. (DXF 90)
-
-**Returns:** int
-
-### setViewPortStatus(int value) {#setViewPortStatus-int}
-```java
-public final void setViewPortStatus(int value)
-```
-
-Gets or sets the view port status. (DXF 90)
-
-### hasNewStatus() {#hasNewStatus}
-```java
-public final boolean hasNewStatus()
-```
-
-Wether entity has new viewport status field (DXF 90)
-
-**Returns:** boolean
-
-### setNewStatus(boolean value) {#setNewStatus-boolean}
 ```java
 public final void setNewStatus(boolean value)
 ```
 
-Wether entity has new viewport status field (DXF 90)
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | whether entity has new viewport status field (DXF 90). |
 
-### getViewTargetVector() {#getViewTargetVector}
+### setOriginUcs(Cad3DPoint) {#setoriginucs}
+
+Sets the origin UCS.
+
 ```java
-public final Cad3DPoint getViewTargetVector()
+public final void setOriginUcs(Cad3DPoint value)
 ```
 
-Gets or sets the view target vector.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
 
-**Returns:** Cad3DPoint
+### setOrthographic(short) {#setorthographic}
 
-### setViewTargetVector(Cad3DPoint value) {#setViewTargetVector-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
+Sets the orthographic.
+
+```java
+public final void setOrthographic(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setPerspectiveLensLength(double) {#setperspectivelenslength}
+
+Sets the perspective lens length.
+
+```java
+public final void setPerspectiveLensLength(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setPlotStyleSheetName(String) {#setplotstylesheetname}
+
+Sets the plot style sheet name.
+
+```java
+public final void setPlotStyleSheetName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setReferenceToTableRecord(String) {#setreferencetotablerecord}
+
+Sets the reference to table record.
+
+```java
+public final void setReferenceToTableRecord(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setReferenceToTableRecordOrthoGraphic(String) {#setreferencetotablerecordorthographic}
+
+Sets the reference to table record ortho graphic.
+
+```java
+public final void setReferenceToTableRecordOrthoGraphic(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setRenderMode(short) {#setrendermode}
+
+Sets the render mode.
+
+```java
+public final void setRenderMode(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setShadeHandle(String) {#setshadehandle}
+
+Sets the shade handle.
+
+```java
+public final void setShadeHandle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setShadePlotMode(short) {#setshadeplotmode}
+
+Sets the shade plot mode.
+
+```java
+public final void setShadePlotMode(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setSnapAngle(double) {#setsnapangle}
+
+Sets the snap angle.
+
+```java
+public final void setSnapAngle(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setSnapBasePoint(Cad2DPoint) {#setsnapbasepoint}
+
+Sets the snap base point.
+
+```java
+public final void setSnapBasePoint(Cad2DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad2DPoint | The value to set. |
+
+### setSnapSpacing(Cad2DPoint) {#setsnapspacing}
+
+Sets the snap spacing.
+
+```java
+public final void setSnapSpacing(Cad2DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad2DPoint | The value to set. |
+
+### setStatus(short) {#setstatus}
+
+Sets the status. (DXF 68 status)
+
+```java
+public final void setStatus(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setSunHandle(String) {#setsunhandle}
+
+Sets the sun handle.
+
+```java
+public final void setSunHandle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setTwistAngle(double) {#settwistangle}
+
+Sets the twist angle.
+
+```java
+public final void setTwistAngle(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setUcsPerViewPort(short) {#setucsperviewport}
+
+Sets the UCS per view port.
+
+```java
+public final void setUcsPerViewPort(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setViewBrigtness(Double) {#setviewbrigtness}
+
+Sets the view brigtness.
+
+```java
+public final void setViewBrigtness(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | The value to set. |
+
+### setViewCenterPoint(Cad2DPoint) {#setviewcenterpoint}
+
+Sets the view center point.
+
+```java
+public final void setViewCenterPoint(Cad2DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad2DPoint | The value to set. |
+
+### setViewContrast(Double) {#setviewcontrast}
+
+Sets the view contrast.
+
+```java
+public final void setViewContrast(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | The value to set. |
+
+### setViewDirectionVector(Cad3DPoint) {#setviewdirectionvector}
+
+Sets the view direction vector.
+
+```java
+public final void setViewDirectionVector(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setViewHeight(double) {#setviewheight}
+
+Sets the view height.
+
+```java
+public final void setViewHeight(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### setViewPointRef1(String) {#setviewpointref1}
+
+Sets the view point ref 1.
+
+```java
+public final void setViewPointRef1(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setViewPointRef2(String) {#setviewpointref2}
+
+Sets the view point ref 2.
+
+```java
+public final void setViewPointRef2(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setViewPointRef3(String) {#setviewpointref3}
+
+Sets the view point ref 3.
+
+```java
+public final void setViewPointRef3(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setViewPointRef4(Integer) {#setviewpointref4}
+
+Sets the view point ref 4.
+
+```java
+public final void setViewPointRef4(Integer value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Integer | The value to set. |
+
+### setViewPortId(short) {#setviewportid}
+
+Sets the view port id.
+
+```java
+public final void setViewPortId(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setViewPortStatus(int) {#setviewportstatus}
+
+Sets the view port status. (DXF 90)
+
+```java
+public final void setViewPortStatus(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setViewTargetVector(Cad3DPoint) {#setviewtargetvector}
+
+Sets the view target vector.
+
 ```java
 public final void setViewTargetVector(Cad3DPoint value)
 ```
 
-Gets or sets the view target vector.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
 
-### getViewportClippingObjectId() {#getViewportClippingObjectId}
-```java
-public final String getViewportClippingObjectId()
-```
+### setViewportClippingObjectId(String) {#setviewportclippingobjectid}
 
-Gets or sets the viewport clipping object id.
+Sets the viewport clipping object id.
 
-**Returns:** String
-
-### setViewportClippingObjectId(String value) {#setViewportClippingObjectId-java.lang.String}
 ```java
 public final void setViewportClippingObjectId(String value)
 ```
 
-Gets or sets the viewport clipping object id.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
 
-### getVisualStyleHandle() {#getVisualStyleHandle}
-```java
-public final String getVisualStyleHandle()
-```
+### setVisualStyleHandle(String) {#setvisualstylehandle}
 
-Gets or sets the visual style handle.
+Sets the visual style handle.
 
-**Returns:** String
-
-### setVisualStyleHandle(String value) {#setVisualStyleHandle-java.lang.String}
 ```java
 public final void setVisualStyleHandle(String value)
 ```
 
-Gets or sets the visual style handle.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
 
-### getWidth() {#getWidth}
-```java
-public final double getWidth()
-```
+### setWidth(double) {#setwidth}
 
-Gets or sets the width.
+Sets the width.
 
-**Returns:** double
-
-### setWidth(double value) {#setWidth-double}
 ```java
 public final void setWidth(double value)
 ```
 
-Gets or sets the width.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadEntityBase](../cadentitybase/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

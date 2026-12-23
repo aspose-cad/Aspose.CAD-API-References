@@ -1,59 +1,123 @@
-﻿---
-title: "CadMultiLineFlag"
-linktitle: "CadMultiLineFlag"
-second_title: "Aspose.CAD for Java"
-description: "The Cad MULTILINE flags."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadmultilineflag/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadMultiLineFlag Class"
+linktitle: "CadMultiLineFlag"
+articleTitle: "CadMultiLineFlag"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadMultiLineFlag class. The Cad MULTILINE flags."
+type: docs
+weight: 380
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadmultilineflag/"
+keywords: "CadMultiLineFlag, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadMultiLineFlag class
 
 The Cad MULTILINE flags.
 
-## Enum Values
+```java
+public final class CadMultiLineFlag extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Unlocked](#Unlocked) | The unlocked flag. |
-| [Closed](#Closed) | The closed flag. |
-| [Suppress_start_caps](#Suppress_start_caps) | The suppress start caps flag. |
-| [Suppress_end_caps](#Suppress_end_caps) | The suppress end caps flag. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Unlocked {#Unlocked}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Closed | The closed flag. |
+| static Suppress_end_caps | The suppress end caps flag. |
+| static Suppress_start_caps | The suppress start caps flag. |
+| static Unlocked | The unlocked flag. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final short Unlocked
+public boolean equals(Object arg0)
 ```
 
-The unlocked flag.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### Closed {#Closed}
+### getClass() {#getclass}
+
 ```java
-public static final short Closed
+public final Class getClass()
 ```
 
-The closed flag.
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### Suppress_start_caps {#Suppress_start_caps}
 ```java
-public static final short Suppress_start_caps
+public int hashCode()
 ```
 
-The suppress start caps flag.
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### Suppress_end_caps {#Suppress_end_caps}
 ```java
-public static final short Suppress_end_caps
+public final void notify()
 ```
 
-The suppress end caps flag.
+### notifyAll() {#notifyall}
 
-**Returns:** short
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

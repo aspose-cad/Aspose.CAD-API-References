@@ -1,79 +1,183 @@
-﻿---
-title: "DgnSharedCellElement"
-linktitle: "DgnSharedCellElement"
-second_title: "Aspose.CAD for Java"
-description: "Represents shared cell definition element"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgnsharedcellelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnDrawingElementBase
+title: "DgnSharedCellElement Class"
+linktitle: "DgnSharedCellElement"
+articleTitle: "DgnSharedCellElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnSharedCellElement class. Represents shared cell definition element"
+type: docs
+weight: 240
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgnsharedcellelement/"
+keywords: "DgnSharedCellElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnSharedCellElement class
 
 Represents shared cell definition element
 
+```java
+public class DgnSharedCellElement extends DgnDrawableEntityBase
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getName()](#getName) | Gets the name. |
-| [getId()](#getId) | Gets the identifier. |
-| [getOrigin()](#getOrigin) | Gets cell's origin point |
-| [getDefinition()](#getDefinition) | Gets the definition. |
-| [getMinPoint()](#getMinPoint) | Gets the min point of object. |
-| [getMaxPoint()](#getMaxPoint) | Gets the max point of object. |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getDefinition](#getdefinition)() | Returns the definition. |
+| [getId](#getid)() | Returns the identifier. |
+| [getMaxPoint](#getmaxpoint)() | Returns the max point of object. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getMinPoint](#getminpoint)() | Returns the min point of object. |
+| [getName](#getname)() | Returns the name. |
+| [getOrigin](#getorigin)() | Returns cell's origin point |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### getName() {#getName}
+### equals(Object) {#equals}
+
 ```java
-public final String getName()
+public boolean equals(Object arg0)
 ```
 
-Gets the name.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** String - The name.
+**Returns:** boolean
 
-### getId() {#getId}
+### getClass() {#getclass}
+
 ```java
-public final int getId()
+public final Class getClass()
 ```
 
-Gets the identifier.
+**Returns:** Class
 
-**Returns:** int - The identifier.
+### getDefinition() {#getdefinition}
 
-### getOrigin() {#getOrigin}
-```java
-public final DgnPoint getOrigin()
-```
+Returns the definition.
 
-Gets cell's origin point
-
-**Returns:** DgnPoint
-
-### getDefinition() {#getDefinition}
 ```java
 public final DgnSharedCellDefinitionElement getDefinition()
 ```
 
-Gets the definition.
+**Returns:** The definition.
 
-**Returns:** DgnSharedCellDefinitionElement - The definition.
+### getId() {#getid}
 
-### getMinPoint() {#getMinPoint}
+Returns the identifier.
+
 ```java
-public Cad3DPoint getMinPoint()
+public String getId()
 ```
 
-Gets the min point of object.
+**Returns:** The identifier.
 
-**Returns:** Cad3DPoint - Min point of object.
+### getMaxPoint() {#getmaxpoint}
 
-### getMaxPoint() {#getMaxPoint}
+Returns the max point of object.
+
 ```java
 public Cad3DPoint getMaxPoint()
 ```
 
-Gets the max point of object.
+**Returns:** Max point of object.
 
-**Returns:** Cad3DPoint - Max point of object.
+### getMinPoint() {#getminpoint}
+
+Returns the min point of object.
+
+```java
+public Cad3DPoint getMinPoint()
+```
+
+**Returns:** Min point of object.
+
+### getName() {#getname}
+
+Returns the name.
+
+```java
+public final String getName()
+```
+
+**Returns:** The name.
+
+### getOrigin() {#getorigin}
+
+Returns cell's origin point
+
+```java
+public final DgnPoint getOrigin()
+```
+
+**Returns:** cell's origin point.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnDrawableEntityBase](../dgndrawableentitybase/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

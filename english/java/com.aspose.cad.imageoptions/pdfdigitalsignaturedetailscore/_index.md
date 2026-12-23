@@ -1,160 +1,229 @@
-﻿---
-title: "PdfDigitalSignatureDetailsCore"
-linktitle: "PdfDigitalSignatureDetailsCore"
-second_title: "Aspose.CAD for Java"
-description: "Contains details for a PDF digital signature."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/pdfdigitalsignaturedetailscore/
 ---
+title: "PdfDigitalSignatureDetailsCore Class"
+linktitle: "PdfDigitalSignatureDetailsCore"
+articleTitle: "PdfDigitalSignatureDetailsCore"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.PdfDigitalSignatureDetailsCore class. Contains details for a PDF digital signature."
+type: docs
+weight: 360
+url: "/java/com.aspose.cad.imageoptions/pdfdigitalsignaturedetailscore/"
+keywords: "PdfDigitalSignatureDetailsCore, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## PdfDigitalSignatureDetailsCore class
 
 Contains details for a PDF digital signature.
 
+```java
+public class PdfDigitalSignatureDetailsCore
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [PdfDigitalSignatureDetailsCore(com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 certificate, String reason, String location, Date signatureDate, int hashAlgorithm)](#PdfDigitalSignatureDetailsCore-com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2-java.lang.String-java.lang.String-java.util.Date-int) | Initializes a new instance of the PdfDigitalSignatureDetailsCore class. |
+| [PdfDigitalSignatureDetailsCore](#constructor)(String, String, String, String, Date, PdfDigitalSignatureHashAlgorithmCore) | Initializes a new instance of the `PdfDigitalSignatureDetailsCore` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCertificate()](#getCertificate) | Certificate to sign with. |
-| [setCertificate(com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 value)](#setCertificate-com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2) | Certificate to sign with. |
-| [getReason()](#getReason) | The reason of signing. |
-| [setReason(String value)](#setReason-java.lang.String) | The reason of signing. |
-| [getLocation()](#getLocation) | Location of signing. |
-| [setLocation(String value)](#setLocation-java.lang.String) | Location of signing. |
-| [getSignatureDate()](#getSignatureDate) | Date of signing. |
-| [setSignatureDate(Date value)](#setSignatureDate-java.util.Date) | Date of signing. |
-| [getHashAlgorithm()](#getHashAlgorithm) | Hash algorithm. |
-| [setHashAlgorithm(int value)](#setHashAlgorithm-int) | Hash algorithm. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getHashAlgorithm](#gethashalgorithm)() | Hash algorithm. |
+| [getLocation](#getlocation)() | Location of signing. |
+| [getReason](#getreason)() | The reason of signing. |
+| [getSignatureDate](#getsignaturedate)() | Date of signing. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setHashAlgorithm](#sethashalgorithm)(PdfDigitalSignatureHashAlgorithmCore) | Hash algorithm. |
+| [setLocation](#setlocation)(String) | Location of signing. |
+| [setReason](#setreason)(String) | The reason of signing. |
+| [setSignatureDate](#setsignaturedate)(Date) | Date of signing. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### PdfDigitalSignatureDetailsCore(com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 certificate, String reason, String location, Date signatureDate, int hashAlgorithm) {#PdfDigitalSignatureDetailsCore-com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2-java.lang.String-java.lang.String-java.util.Date-int}
-```java
-public PdfDigitalSignatureDetailsCore(com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 certificate, String reason, String location, Date signatureDate, int hashAlgorithm)
-```
+### PdfDigitalSignatureDetailsCore(String, String, String, String, Date, PdfDigitalSignatureHashAlgorithmCore) {#constructor}
 
-Initializes a new instance of the PdfDigitalSignatureDetailsCore class.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| certificate | com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 | The certificate. |
-| reason | String | The reason. |
-| location | String | The location. |
-| signatureDate | Date | The signature date. |
-| hashAlgorithm | int | The hash algorithm. |
-
-### getCertificate() {#getCertificate}
-```java
-public final com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 getCertificate()
-```
-
-Certificate to sign with.
-
-**Returns:** com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 - The certificate.
-
-### setCertificate(com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 value) {#setCertificate-com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2}
-```java
-public final void setCertificate(com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 value)
-```
-
-Certificate to sign with.
-
-**Parameters:**
+Initializes a new instance of the [`PdfDigitalSignatureDetailsCore`](../pdfdigitalsignaturedetailscore/) class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | com.aspose.ms.System.Security.Cryptography.X509Certificates.X509Certificate2 | The certificate. |
+| certificate | String | The certificate. |
+| password | String | The reason. |
+| reason | String | The location. |
+| location | String | The signature date. |
+| signatureDate | Date | The hash algorithm. |
+| hashAlgorithm | PdfDigitalSignatureHashAlgorithmCore |  |
 
-### getReason() {#getReason}
+### equals(Object) {#equals}
+
 ```java
-public final String getReason()
+public boolean equals(Object arg0)
 ```
-
-The reason of signing.
-
-**Returns:** String - The reason.
-
-### setReason(String value) {#setReason-java.lang.String}
-```java
-public final void setReason(String value)
-```
-
-The reason of signing.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The reason. |
+| arg0 | Object |  |
 
-### getLocation() {#getLocation}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getHashAlgorithm() {#gethashalgorithm}
+
+Hash algorithm.
+
+```java
+public final PdfDigitalSignatureHashAlgorithmCore getHashAlgorithm()
+```
+
+**Returns:** The hash algorithm.
+
+### getLocation() {#getlocation}
+
+Location of signing.
+
 ```java
 public final String getLocation()
 ```
 
+**Returns:** The location.
+
+### getReason() {#getreason}
+
+The reason of signing.
+
+```java
+public final String getReason()
+```
+
+**Returns:** The reason.
+
+### getSignatureDate() {#getsignaturedate}
+
+Date of signing.
+
+```java
+public final Date getSignatureDate()
+```
+
+**Returns:** The signature date.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setHashAlgorithm(PdfDigitalSignatureHashAlgorithmCore) {#sethashalgorithm}
+
+Hash algorithm.
+
+```java
+public final void setHashAlgorithm(PdfDigitalSignatureHashAlgorithmCore value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PdfDigitalSignatureHashAlgorithmCore | The hash algorithm. |
+
+### setLocation(String) {#setlocation}
+
 Location of signing.
 
-**Returns:** String - The location.
-
-### setLocation(String value) {#setLocation-java.lang.String}
 ```java
 public final void setLocation(String value)
 ```
-
-Location of signing.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The location. |
 
-### getSignatureDate() {#getSignatureDate}
+### setReason(String) {#setreason}
+
+The reason of signing.
+
 ```java
-public final Date getSignatureDate()
+public final void setReason(String value)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The reason. |
+
+### setSignatureDate(Date) {#setsignaturedate}
 
 Date of signing.
 
-**Returns:** Date - The signature date.
-
-### setSignatureDate(Date value) {#setSignatureDate-java.util.Date}
 ```java
 public final void setSignatureDate(Date value)
 ```
-
-Date of signing.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Date | The signature date. |
 
-### getHashAlgorithm() {#getHashAlgorithm}
+### toString() {#tostring}
+
 ```java
-public final int getHashAlgorithm()
+public String toString()
 ```
 
-Hash algorithm.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int - The hash algorithm.
+### wait() {#wait}
 
-### setHashAlgorithm(int value) {#setHashAlgorithm-int}
 ```java
-public final void setHashAlgorithm(int value)
+public final void wait()
 ```
 
-Hash algorithm.
+### wait(long) {#wait_1}
 
-**Parameters:**
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The hash algorithm. |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.stl"
 linktitle: "com.aspose.cad.fileformats.stl"
-second_title: "Aspose.CAD for Java"
-description: "Provides Java classes for loading, processing, and rendering STL (stereolithography) files, notably the StlImage class."
+articleTitle: "com.aspose.cad.fileformats.stl"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.stl namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.stl/
+url: "/java/com.aspose.cad.fileformats.stl/"
+keywords: "com.aspose.cad.fileformats.stl, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.stl package
+The **com.aspose.cad.fileformats.stl** namespace provides classes.
 
-The com.aspose.cad.fileformats.stl namespace groups all STL‑specific functionality, allowing developers to read, inspect, and render STL images within Java applications. Use the StlImage class to access image data, metadata, and rendering options.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [StlImage](./stlimage/) | STL image class. |
 

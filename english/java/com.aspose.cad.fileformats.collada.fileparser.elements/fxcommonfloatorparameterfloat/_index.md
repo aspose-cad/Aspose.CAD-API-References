@@ -1,66 +1,174 @@
-﻿---
-title: "FxCommonFloatOrParameterFloat"
-linktitle: "FxCommonFloatOrParameterFloat"
-second_title: "Aspose.CAD for Java"
-description: "The FX common float or parameter float."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/fxcommonfloatorparameterfloat/
 ---
+title: "FxCommonFloatOrParameterFloat Class"
+linktitle: "FxCommonFloatOrParameterFloat"
+articleTitle: "FxCommonFloatOrParameterFloat"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameterFloat class. The FX common float or parameter float. The value is represented ..."
+type: docs
+weight: 480
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/fxcommonfloatorparameterfloat/"
+keywords: "FxCommonFloatOrParameterFloat, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## FxCommonFloatOrParameterFloat class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The FX common float or parameter float.
+The value is represented by a literal floating-point scalar.
 
-The FX common float or parameter float. The value is represented by a literal floating-point scalar.
+```java
+public class FxCommonFloatOrParameterFloat extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [FxCommonFloatOrParameterFloat()](#FxCommonFloatOrParameterFloat) |  |
+| [FxCommonFloatOrParameterFloat](#constructor)() | Initializes a new instance of the FxCommonFloatOrParameterFloat class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSid()](#getSid) | Gets or sets the sid. The sid attribute is optional. |
-| [setSid(String value)](#setSid-java.lang.String) | Gets or sets the sid. The sid attribute is optional. |
-| [getValue()](#getValue) | Gets or sets the value as text. |
-| [setValue(String value)](#setValue-java.lang.String) | Gets or sets the value as text. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getSid](#getsid)() | Returns the sid. The sid attribute is optional. |
+| [getValue](#getvalue)() | Returns the value as text. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setSid](#setsid)(String) | Sets the sid. The sid attribute is optional. |
+| [setValue](#setvalue)(String) | Sets the value as text. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### FxCommonFloatOrParameterFloat() {#FxCommonFloatOrParameterFloat}
+### FxCommonFloatOrParameterFloat() {#constructor}
+
+Initializes a new instance of the FxCommonFloatOrParameterFloat class.
+
+### equals(Object) {#equals}
+
 ```java
-public FxCommonFloatOrParameterFloat()
+public boolean equals(Object arg0)
 ```
 
-### getSid() {#getSid}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getSid() {#getsid}
+
+Returns the sid. The sid attribute is optional.
+
 ```java
 public final String getSid()
 ```
 
-Gets or sets the sid. The sid attribute is optional.
+**Returns:** the sid. The sid attribute is optional.
 
-**Returns:** String
+### getValue() {#getvalue}
 
-### setSid(String value) {#setSid-java.lang.String}
-```java
-public final void setSid(String value)
-```
+Returns the value as text.
 
-Gets or sets the sid. The sid attribute is optional.
-
-### getValue() {#getValue}
 ```java
 public final String getValue()
 ```
 
-Gets or sets the value as text.
+**Returns:** the value as text.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setValue(String value) {#setValue-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setSid(String) {#setsid}
+
+Sets the sid. The sid attribute is optional.
+
+```java
+public final void setSid(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the sid. The sid attribute is optional. |
+
+### setValue(String) {#setvalue}
+
+Sets the value as text.
+
 ```java
 public final void setValue(String value)
 ```
 
-Gets or sets the value as text.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

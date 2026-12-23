@@ -1,479 +1,200 @@
-﻿---
-title: "CodePages"
-linktitle: "CodePages"
-second_title: "Aspose.CAD for Java"
-description: "Available codepages"
-type: docs
-weight: 10
-url: /java/com.aspose.cad/codepages/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CodePages Enum"
+linktitle: "CodePages"
+articleTitle: "CodePages"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.CodePages enum. Available codepages"
+type: docs
+weight: 90
+url: "/java/com.aspose.cad/codepages/"
+product_version: "26.10"
+---
+## CodePages enumeration
 
 Available codepages
 
-## Enum Values
+```java
+public enum CodePages extends Enum<CodePages>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Default |  | The default code page - undefined, use system encoding |
+| Thai |  | Thai language - Windows 874 |
+| Japanese |  | Japanese language - Windows 932 |
+| SimpChinese |  | Simple chinese language - Windows 936 |
+| Korean |  | Korean language - Windows 949 |
+| TradChinese |  | Traditional chinese language - Windows 950 |
+| CentralEurope |  | Central europe language - Windows 1250 |
+| Cyrillic |  | Cyrillic language - Windows 1251 |
+| English |  | English language - Windows 1252 |
+| Greek |  | Greek language - Windows 1253 |
+| Turkish |  | Turkish language - Windows 1254 |
+| Hebrew |  | Hebrew language - Windows 1255 |
+| Arabic |  | Arabic language - Windows 1256 |
+| Baltic |  | Baltic language - Windows 1257 |
+| Vietnam |  | Vietnam language - Windows 1258 |
+| WesternEuropeanIso |  | Western Europe - ISO 8859-1 - Latin-1 |
+| CentralEuropeanIso |  | Central Europe - ISO 8859-2 - Latin-2 |
+| Latin3Iso |  | ISO Latin 3 - ISO 8859-3 |
+| BalticIso |  | Baltic ISO - ISO 8859-4 |
+| CyrillicIso |  | Cyrillic ISO - ISO 8859-5 - Latin/Cyrillic |
+| ArabicIso |  | Arabic ISO - ISO 8859-6 - Latin/Arabic |
+| GreekIso |  | Greek ISO - ISO 8859-7 |
+| HebrewIso |  | Hebrew ISO - ISO 8859-8 |
+| Latin5Iso |  | Latin 5 - ISO 8859-9 |
+| UsAscii |  | US-ASCII |
+| OemUs |  | IBM CP 437 - OEM US |
+| WesternEuropeanDos |  | IBM CP 850 - Wester European DOS |
+| CentralEuropeanDos |  | IBM CP 852 - Central European DOS |
+| CyrillicDos |  | IBM CP 855 - Cyrillic DOS |
+| TurkishDos |  | IBM CP 857 - Turkish DOS |
+| PortugeseDos |  | IBM CP 860 - Portugese DOS |
+| IcelandicDos |  | IBM CP 861 - Icelandic DOS |
+| FrenchCanadaDos |  | IBM CP 863 - French Canadian DOS |
+| ArabicDos |  | IBM CP 864 - Arabic DOS |
+| NordicDos |  | IBM CP 865 - Nordic DOS |
+| GreekModernDos |  | IBM CP 869 - Greek Modern (2) DOS |
+| JapaneseDos |  | IBM CP 932 - Japanese - JIS X 0201:1976 + JIS X 0208:1983 |
+| MacintoshRoman |  | Apple Standard Roman (=Windows 10000) |
+| TradChineseBig5 |  | Original Big5 |
+| KoreanKsc5601 |  | Korean KS C 5601-1987 |
+| KoreanJohab |  | Korean Johab |
+| CyrillicDos866 |  | IBM CP 866 - Cyrillic DOS |
+| SimpChineseOtherGb2312 |  | Simplified Chinese GB2312 |
+| KoreanJohabWin |  | Korean Johab Windows (=Windows 1361) |
+| Utf16 |  | Unicode UTF-16 (=Windows 1200) |
+| Utf8 |  | Unicode UTF-8 (=Windows 65001) |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Default](#Default) | The default code page - undefined, use system encoding |
-| [Thai](#Thai) | Thai language - Windows 874 |
-| [Japanese](#Japanese) | Japanese language - Windows 932 |
-| [SimpChinese](#SimpChinese) | Simple chinese language - Windows 936 |
-| [Korean](#Korean) | Korean language - Windows 949 |
-| [TradChinese](#TradChinese) | Traditional chinese language - Windows 950 |
-| [CentralEurope](#CentralEurope) | Central europe language - Windows 1250 |
-| [Cyrillic](#Cyrillic) | Cyrillic language - Windows 1251 |
-| [English](#English) | English language - Windows 1252 |
-| [Greek](#Greek) | Greek language - Windows 1253 |
-| [Turkish](#Turkish) | Turkish language - Windows 1254 |
-| [Hebrew](#Hebrew) | Hebrew language - Windows 1255 |
-| [Arabic](#Arabic) | Arabic language - Windows 1256 |
-| [Baltic](#Baltic) | Baltic language - Windows 1257 |
-| [Vietnam](#Vietnam) | Vietnam language - Windows 1258 |
-| [WesternEuropeanIso](#WesternEuropeanIso) | Western Europe - ISO 8859-1 - Latin-1 |
-| [CentralEuropeanIso](#CentralEuropeanIso) | Central Europe - ISO 8859-2 - Latin-2 |
-| [Latin3Iso](#Latin3Iso) | ISO Latin 3 - ISO 8859-3 |
-| [BalticIso](#BalticIso) | Baltic ISO - ISO 8859-4 |
-| [CyrillicIso](#CyrillicIso) | Cyrillic ISO - ISO 8859-5 - Latin/Cyrillic |
-| [ArabicIso](#ArabicIso) | Arabic ISO - ISO 8859-6 - Latin/Arabic |
-| [GreekIso](#GreekIso) | Greek ISO - ISO 8859-7 |
-| [HebrewIso](#HebrewIso) | Hebrew ISO - ISO 8859-8 |
-| [Latin5Iso](#Latin5Iso) | Latin 5 - ISO 8859-9 |
-| [UsAscii](#UsAscii) | US-ASCII |
-| [OemUs](#OemUs) | IBM CP 437 - OEM US |
-| [WesternEuropeanDos](#WesternEuropeanDos) | IBM CP 850 - Wester European DOS |
-| [CentralEuropeanDos](#CentralEuropeanDos) | IBM CP 852 - Central European DOS |
-| [CyrillicDos](#CyrillicDos) | IBM CP 855 - Cyrillic DOS |
-| [TurkishDos](#TurkishDos) | IBM CP 857 - Turkish DOS |
-| [PortugeseDos](#PortugeseDos) | IBM CP 860 - Portugese DOS |
-| [IcelandicDos](#IcelandicDos) | IBM CP 861 - Icelandic DOS |
-| [FrenchCanadaDos](#FrenchCanadaDos) | IBM CP 863 - French Canadian DOS |
-| [ArabicDos](#ArabicDos) | IBM CP 864 - Arabic DOS |
-| [NordicDos](#NordicDos) | IBM CP 865 - Nordic DOS |
-| [GreekModernDos](#GreekModernDos) | IBM CP 869 - Greek Modern (2) DOS |
-| [JapaneseDos](#JapaneseDos) | IBM CP 932 - Japanese - JIS X 0201:1976 + JIS X 0208:1983 |
-| [MacintoshRoman](#MacintoshRoman) | Apple Standard Roman (=Windows 10000) |
-| [TradChineseBig5](#TradChineseBig5) | Original Big5 |
-| [KoreanKsc5601](#KoreanKsc5601) | Korean KS C 5601-1987 |
-| [KoreanJohab](#KoreanJohab) | Korean Johab |
-| [CyrillicDos866](#CyrillicDos866) | IBM CP 866 - Cyrillic DOS |
-| [SimpChineseOtherGb2312](#SimpChineseOtherGb2312) | Simplified Chinese GB2312 |
-| [KoreanJohabWin](#KoreanJohabWin) | Korean Johab Windows (=Windows 1361) |
-| [Utf16](#Utf16) | Unicode UTF-16 (=Windows 1200) |
-| [Utf8](#Utf8) | Unicode UTF-8 (=Windows 65001) |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Default {#Default}
+### equals(Object) {#equals}
+
 ```java
-public static final int Default
+public boolean equals(Object arg0)
 ```
 
-The default code page - undefined, use system encoding
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Thai {#Thai}
+### notify() {#notify}
+
 ```java
-public static final int Thai
+public final void notify()
 ```
 
-Thai language - Windows 874
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Japanese {#Japanese}
 ```java
-public static final int Japanese
+public final void notifyAll()
 ```
 
-Japanese language - Windows 932
+### toString() {#tostring}
 
-**Returns:** int
-
-### SimpChinese {#SimpChinese}
 ```java
-public static final int SimpChinese
+public String toString()
 ```
 
-Simple chinese language - Windows 936
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### Korean {#Korean}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int Korean
+public static CodePages valueOf(String name)
 ```
 
-Korean language - Windows 949
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### TradChinese {#TradChinese}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int TradChinese
+public static CodePages[] values()
 ```
 
-Traditional chinese language - Windows 950
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### CentralEurope {#CentralEurope}
 ```java
-public static final int CentralEurope
+public final void wait()
 ```
 
-Central europe language - Windows 1250
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Cyrillic {#Cyrillic}
 ```java
-public static final int Cyrillic
+public final void wait(long arg0)
 ```
 
-Cyrillic language - Windows 1251
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### English {#English}
 ```java
-public static final int English
+public final void wait(long arg0, int arg1)
 ```
 
-English language - Windows 1252
-
-**Returns:** int
-
-### Greek {#Greek}
-```java
-public static final int Greek
-```
-
-Greek language - Windows 1253
-
-**Returns:** int
-
-### Turkish {#Turkish}
-```java
-public static final int Turkish
-```
-
-Turkish language - Windows 1254
-
-**Returns:** int
-
-### Hebrew {#Hebrew}
-```java
-public static final int Hebrew
-```
-
-Hebrew language - Windows 1255
-
-**Returns:** int
-
-### Arabic {#Arabic}
-```java
-public static final int Arabic
-```
-
-Arabic language - Windows 1256
-
-**Returns:** int
-
-### Baltic {#Baltic}
-```java
-public static final int Baltic
-```
-
-Baltic language - Windows 1257
-
-**Returns:** int
-
-### Vietnam {#Vietnam}
-```java
-public static final int Vietnam
-```
-
-Vietnam language - Windows 1258
-
-**Returns:** int
-
-### WesternEuropeanIso {#WesternEuropeanIso}
-```java
-public static final int WesternEuropeanIso
-```
-
-Western Europe - ISO 8859-1 - Latin-1
-
-**Returns:** int
-
-### CentralEuropeanIso {#CentralEuropeanIso}
-```java
-public static final int CentralEuropeanIso
-```
-
-Central Europe - ISO 8859-2 - Latin-2
-
-**Returns:** int
-
-### Latin3Iso {#Latin3Iso}
-```java
-public static final int Latin3Iso
-```
-
-ISO Latin 3 - ISO 8859-3
-
-**Returns:** int
-
-### BalticIso {#BalticIso}
-```java
-public static final int BalticIso
-```
-
-Baltic ISO - ISO 8859-4
-
-**Returns:** int
-
-### CyrillicIso {#CyrillicIso}
-```java
-public static final int CyrillicIso
-```
-
-Cyrillic ISO - ISO 8859-5 - Latin/Cyrillic
-
-**Returns:** int
-
-### ArabicIso {#ArabicIso}
-```java
-public static final int ArabicIso
-```
-
-Arabic ISO - ISO 8859-6 - Latin/Arabic
-
-**Returns:** int
-
-### GreekIso {#GreekIso}
-```java
-public static final int GreekIso
-```
-
-Greek ISO - ISO 8859-7
-
-**Returns:** int
-
-### HebrewIso {#HebrewIso}
-```java
-public static final int HebrewIso
-```
-
-Hebrew ISO - ISO 8859-8
-
-**Returns:** int
-
-### Latin5Iso {#Latin5Iso}
-```java
-public static final int Latin5Iso
-```
-
-Latin 5 - ISO 8859-9
-
-**Returns:** int
-
-### UsAscii {#UsAscii}
-```java
-public static final int UsAscii
-```
-
-US-ASCII
-
-**Returns:** int
-
-### OemUs {#OemUs}
-```java
-public static final int OemUs
-```
-
-IBM CP 437 - OEM US
-
-**Returns:** int
-
-### WesternEuropeanDos {#WesternEuropeanDos}
-```java
-public static final int WesternEuropeanDos
-```
-
-IBM CP 850 - Wester European DOS
-
-**Returns:** int
-
-### CentralEuropeanDos {#CentralEuropeanDos}
-```java
-public static final int CentralEuropeanDos
-```
-
-IBM CP 852 - Central European DOS
-
-**Returns:** int
-
-### CyrillicDos {#CyrillicDos}
-```java
-public static final int CyrillicDos
-```
-
-IBM CP 855 - Cyrillic DOS
-
-**Returns:** int
-
-### TurkishDos {#TurkishDos}
-```java
-public static final int TurkishDos
-```
-
-IBM CP 857 - Turkish DOS
-
-**Returns:** int
-
-### PortugeseDos {#PortugeseDos}
-```java
-public static final int PortugeseDos
-```
-
-IBM CP 860 - Portugese DOS
-
-**Returns:** int
-
-### IcelandicDos {#IcelandicDos}
-```java
-public static final int IcelandicDos
-```
-
-IBM CP 861 - Icelandic DOS
-
-**Returns:** int
-
-### FrenchCanadaDos {#FrenchCanadaDos}
-```java
-public static final int FrenchCanadaDos
-```
-
-IBM CP 863 - French Canadian DOS
-
-**Returns:** int
-
-### ArabicDos {#ArabicDos}
-```java
-public static final int ArabicDos
-```
-
-IBM CP 864 - Arabic DOS
-
-**Returns:** int
-
-### NordicDos {#NordicDos}
-```java
-public static final int NordicDos
-```
-
-IBM CP 865 - Nordic DOS
-
-**Returns:** int
-
-### GreekModernDos {#GreekModernDos}
-```java
-public static final int GreekModernDos
-```
-
-IBM CP 869 - Greek Modern (2) DOS
-
-**Returns:** int
-
-### JapaneseDos {#JapaneseDos}
-```java
-public static final int JapaneseDos
-```
-
-IBM CP 932 - Japanese - JIS X 0201:1976 + JIS X 0208:1983
-
-**Returns:** int
-
-### MacintoshRoman {#MacintoshRoman}
-```java
-public static final int MacintoshRoman
-```
-
-Apple Standard Roman (=Windows 10000)
-
-**Returns:** int
-
-### TradChineseBig5 {#TradChineseBig5}
-```java
-public static final int TradChineseBig5
-```
-
-Original Big5
-
-**Returns:** int
-
-### KoreanKsc5601 {#KoreanKsc5601}
-```java
-public static final int KoreanKsc5601
-```
-
-Korean KS C 5601-1987
-
-**Returns:** int
-
-### KoreanJohab {#KoreanJohab}
-```java
-public static final int KoreanJohab
-```
-
-Korean Johab
-
-**Returns:** int
-
-### CyrillicDos866 {#CyrillicDos866}
-```java
-public static final int CyrillicDos866
-```
-
-IBM CP 866 - Cyrillic DOS
-
-**Returns:** int
-
-### SimpChineseOtherGb2312 {#SimpChineseOtherGb2312}
-```java
-public static final int SimpChineseOtherGb2312
-```
-
-Simplified Chinese GB2312
-
-**Returns:** int
-
-### KoreanJohabWin {#KoreanJohabWin}
-```java
-public static final int KoreanJohabWin
-```
-
-Korean Johab Windows (=Windows 1361)
-
-**Returns:** int
-
-### Utf16 {#Utf16}
-```java
-public static final int Utf16
-```
-
-Unicode UTF-16 (=Windows 1200)
-
-**Returns:** int
-
-### Utf8 {#Utf8}
-```java
-public static final int Utf8
-```
-
-Unicode UTF-8 (=Windows 65001)
-
-**Returns:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

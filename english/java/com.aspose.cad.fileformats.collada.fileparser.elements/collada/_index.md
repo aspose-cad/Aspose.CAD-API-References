@@ -1,140 +1,269 @@
-﻿---
-title: "Collada"
-linktitle: "Collada"
-second_title: "Aspose.CAD for Java"
-description: "The COLLADA element declares the root of the document that comprises some of the content in the COLLADA schema."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/collada/
 ---
-
-**Inheritance:** java.lang.Object, ColladaElement
+title: "Collada Class"
+linktitle: "Collada"
+articleTitle: "Collada"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Collada class. The COLLADA element declares the root of the document that comprises some of the conten..."
+type: docs
+weight: 170
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/collada/"
+keywords: "Collada, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Collada class
 
 The COLLADA element declares the root of the document that comprises some of the content in the COLLADA schema.
 
+```java
+public class Collada extends ColladaElement
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Collada()](#Collada) | Initializes a new instance of the Collada class. |
+| [Collada](#constructor)() | Initializes a new instance of the `Collada` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAsset()](#getAsset) | Gets or sets the asset element. |
-| [setAsset(Asset value)](#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset) | Gets or sets the asset element. |
-| [getItems()](#getItems) | Gets or sets the libraries items. |
-| [setItems(Object[] value)](#setItems-java.lang.Object:A) | Gets or sets the libraries items. |
-| [getScene()](#getScene) | Gets or sets the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools. |
-| [setScene(Scene value)](#setScene-com.aspose.cad.fileformats.collada.fileparser.elements.Scene) | Gets or sets the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
-| [getVersion()](#getVersion) | Gets or sets the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute. |
-| [setVersion(String value)](#setVersion-java.lang.String) | Gets or sets the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute. |
-| [getBase()](#getBase) | Gets or sets the base. The base attribute allows you to define the base URI for this COLLADA document. |
-| [setBase(String value)](#setBase-java.lang.String) | Gets or sets the base. The base attribute allows you to define the base URI for this COLLADA document. |
+| [equals](#equals)(Object) |  |
+| [getAsset](#getasset)() | Returns the asset element. |
+| [getBase](#getbase)() | Returns the base. The base attribute allows you to define the base URI for this COLLADA document. |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getItems](#getitems)() | Returns the libraries items. |
+| [getScene](#getscene)() | Returns the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools. |
+| [getVersion](#getversion)() | Returns the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAsset](#setasset)(Asset) | Sets the asset element. |
+| [setBase](#setbase)(String) | Sets the base. The base attribute allows you to define the base URI for this COLLADA document. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setItems](#setitems)(ColladaElement[]) | Sets the libraries items. |
+| [setScene](#setscene)(Scene) | Sets the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools. |
+| [setVersion](#setversion)(String) | Sets the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Collada() {#Collada}
+### Collada() {#constructor}
+
+Initializes a new instance of the [`Collada`](../collada/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public Collada()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the Collada class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getAsset() {#getAsset}
+**Returns:** boolean
+
+### getAsset() {#getasset}
+
+Returns the asset element.
+
 ```java
 public final Asset getAsset()
 ```
 
-Gets or sets the asset element.
+**Returns:** the asset element.
 
-**Returns:** Asset
+### getBase() {#getbase}
 
-### setAsset(Asset value) {#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset}
-```java
-public final void setAsset(Asset value)
-```
+Returns the base. The base attribute allows you to define the base URI for this COLLADA document.
 
-Gets or sets the asset element.
-
-### getItems() {#getItems}
-```java
-public final Object[] getItems()
-```
-
-Gets or sets the libraries items.
-
-**Returns:** Object[]
-
-### setItems(Object[] value) {#setItems-java.lang.Object:A}
-```java
-public final void setItems(Object[] value)
-```
-
-Gets or sets the libraries items.
-
-### getScene() {#getScene}
-```java
-public final Scene getScene()
-```
-
-Gets or sets the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools.
-
-**Returns:** Scene
-
-### setScene(Scene value) {#setScene-com.aspose.cad.fileformats.collada.fileparser.elements.Scene}
-```java
-public final void setScene(Scene value)
-```
-
-Gets or sets the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools.
-
-### getExtra() {#getExtra}
-```java
-public final Extra[] getExtra()
-```
-
-Gets or sets the extra.
-
-**Returns:** Extra[]
-
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
-
-Gets or sets the extra.
-
-### getVersion() {#getVersion}
-```java
-public final String getVersion()
-```
-
-Gets or sets the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute.
-
-**Returns:** String
-
-### setVersion(String value) {#setVersion-java.lang.String}
-```java
-public final void setVersion(String value)
-```
-
-Gets or sets the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute.
-
-### getBase() {#getBase}
 ```java
 public final String getBase()
 ```
 
-Gets or sets the base. The base attribute allows you to define the base URI for this COLLADA document.
+**Returns:** the base. The base attribute allows you to define the base URI for this COLLADA document.
 
-**Returns:** String
+### getClass() {#getclass}
 
-### setBase(String value) {#setBase-java.lang.String}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getExtra() {#getextra}
+
+Returns the extra.
+
+```java
+public final Extra[] getExtra()
+```
+
+**Returns:** the extra.
+
+### getItems() {#getitems}
+
+Returns the libraries items.
+
+```java
+public final ColladaElement[] getItems()
+```
+
+**Returns:** the libraries items.
+
+### getScene() {#getscene}
+
+Returns the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools.
+
+```java
+public final Scene getScene()
+```
+
+**Returns:** the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools.
+
+### getVersion() {#getversion}
+
+Returns the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute.
+
+```java
+public final String getVersion()
+```
+
+**Returns:** the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAsset(Asset) {#setasset}
+
+Sets the asset element.
+
+```java
+public final void setAsset(Asset value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Asset | The value to set. |
+
+### setBase(String) {#setbase}
+
+Sets the base. The base attribute allows you to define the base URI for this COLLADA document.
+
 ```java
 public final void setBase(String value)
 ```
 
-Gets or sets the base. The base attribute allows you to define the base URI for this COLLADA document.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setItems(ColladaElement[]) {#setitems}
+
+Sets the libraries items.
+
+```java
+public final void setItems(ColladaElement[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ColladaElement[] | The value to set. |
+
+### setScene(Scene) {#setscene}
+
+Sets the scene. The scene embodies the entire set of information that can be visualized from the contents of a COLLADA resource. The scene element declares the base of the scene hierarchy or scene graph. The scene contains elements that comprise much of the visual and transformational information content as created by the authoring tools.
+
+```java
+public final void setScene(Scene value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Scene | The value to set. |
+
+### setVersion(String) {#setversion}
+
+Sets the version. The version attribute is the COLLADA schema revision with which the instance document conforms. Required Attribute.
+
+```java
+public final void setVersion(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

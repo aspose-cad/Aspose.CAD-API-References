@@ -1,42 +1,54 @@
-﻿---
-title: "DgnTagValue"
-linktitle: "DgnTagValue"
-second_title: "Aspose.CAD for Java"
-description: "DgnTagValue class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn/dgntagvalue/
 ---
+title: "DgnTagValue Class"
+linktitle: "DgnTagValue"
+articleTitle: "DgnTagValue"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.DgnTagValue class. DgnTagValue class"
+type: docs
+weight: 190
+url: "/java/com.aspose.cad.fileformats.dgn/dgntagvalue/"
+keywords: "DgnTagValue, com.aspose.cad.fileformats.dgn, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnTagValue class
 
 DgnTagValue class
 
+```java
+public class DgnTagValue
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DgnTagValue(int type, byte[] rawData, int nDataOffset)](#DgnTagValue-int-byte:A-int) | Initializes a new instance of the DgnTagValue class. |
+| [DgnTagValue](#constructor)(int, byte[], int) | Initializes a new instance of the `DgnTagValue` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getType()](#getType) | Gets or sets tag type |
-| [setType(int value)](#setType-int) | Gets or sets tag type |
-| [getStringValue()](#getStringValue) | Gets or sets the string value. |
-| [setStringValue(String value)](#setStringValue-java.lang.String) | Gets or sets the string value. |
-| [getIntegerValue()](#getIntegerValue) | Gets or sets the integer value. |
-| [setIntegerValue(long value)](#setIntegerValue-long) | Gets or sets the integer value. |
-| [getFloatValue()](#getFloatValue) | Gets or sets the float value. |
-| [setFloatValue(double value)](#setFloatValue-double) | Gets or sets the float value. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getFloatValue](#getfloatvalue)() | Returns the float value. |
+| [getIntegerValue](#getintegervalue)() | Returns the integer value. |
+| [getStringValue](#getstringvalue)() | Returns the string value. |
+| [getType](#gettype)() | Returns tag type |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setFloatValue](#setfloatvalue)(double) | Sets the float value. |
+| [setIntegerValue](#setintegervalue)(long) | Sets the integer value. |
+| [setStringValue](#setstringvalue)(String) | Sets the string value. |
+| [setType](#settype)(int) | Sets tag type |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DgnTagValue(int type, byte[] rawData, int nDataOffset) {#DgnTagValue-int-byte:A-int}
-```java
-public DgnTagValue(int type, byte[] rawData, int nDataOffset)
-```
+### DgnTagValue(int, byte[], int) {#constructor}
 
-Initializes a new instance of the DgnTagValue class.
-
-**Parameters:**
+Initializes a new instance of the [`DgnTagValue`](../dgntagvalue/) class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -44,85 +56,171 @@ Initializes a new instance of the DgnTagValue class.
 | rawData | byte[] | The raw data. |
 | nDataOffset | int | The n data offset. |
 
-### getType() {#getType}
+### equals(Object) {#equals}
+
 ```java
-public final int getType()
+public boolean equals(Object arg0)
 ```
-
-Gets or sets tag type
-
-**Returns:** int
-
-### setType(int value) {#setType-int}
-```java
-public final void setType(int value)
-```
-
-Gets or sets tag type
-
-### getStringValue() {#getStringValue}
-```java
-public final String getStringValue()
-```
-
-Gets or sets the string value.
-
-**Returns:** String - The string value.
-
-### setStringValue(String value) {#setStringValue-java.lang.String}
-```java
-public final void setStringValue(String value)
-```
-
-Gets or sets the string value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The string value. |
+| arg0 | Object |  |
 
-### getIntegerValue() {#getIntegerValue}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getFloatValue() {#getfloatvalue}
+
+Returns the float value.
+
+```java
+public final double getFloatValue()
+```
+
+**Returns:** The float value.
+
+### getIntegerValue() {#getintegervalue}
+
+Returns the integer value.
+
 ```java
 public final long getIntegerValue()
 ```
 
-Gets or sets the integer value.
+**Returns:** The integer value.
 
-**Returns:** long - The integer value.
+### getStringValue() {#getstringvalue}
 
-### setIntegerValue(long value) {#setIntegerValue-long}
+Returns the string value.
+
+```java
+public final String getStringValue()
+```
+
+**Returns:** The string value.
+
+### getType() {#gettype}
+
+Returns tag type
+
+```java
+public final int getType()
+```
+
+**Returns:** tag type.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setFloatValue(double) {#setfloatvalue}
+
+Sets the float value.
+
+```java
+public final void setFloatValue(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The float value. |
+
+### setIntegerValue(long) {#setintegervalue}
+
+Sets the integer value.
+
 ```java
 public final void setIntegerValue(long value)
 ```
-
-Gets or sets the integer value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | long | The integer value. |
 
-### getFloatValue() {#getFloatValue}
+### setStringValue(String) {#setstringvalue}
+
+Sets the string value.
+
 ```java
-public final double getFloatValue()
+public final void setStringValue(String value)
 ```
-
-Gets or sets the float value.
-
-**Returns:** double - The float value.
-
-### setFloatValue(double value) {#setFloatValue-double}
-```java
-public final void setFloatValue(double value)
-```
-
-Gets or sets the float value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | double | The float value. |
+| value | String | The string value. |
+
+### setType(int) {#settype}
+
+Sets tag type
+
+```java
+public final void setType(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | tag type. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dgn](../../com.aspose.cad.fileformats.dgn/)
+* assembly [Aspose.CAD](../../)
 

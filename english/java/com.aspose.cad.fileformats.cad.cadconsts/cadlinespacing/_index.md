@@ -1,39 +1,121 @@
-﻿---
-title: "CadLineSpacing"
-linktitle: "CadLineSpacing"
-second_title: "Aspose.CAD for Java"
-description: "The Cad line spacing."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadlinespacing/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadLineSpacing Class"
+linktitle: "CadLineSpacing"
+articleTitle: "CadLineSpacing"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadLineSpacing class. The Cad line spacing."
+type: docs
+weight: 250
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadlinespacing/"
+keywords: "CadLineSpacing, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadLineSpacing class
 
 The Cad line spacing.
 
-## Enum Values
+```java
+public final class CadLineSpacing extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [AtLeast](#AtLeast) | The at least. |
-| [Exact](#Exact) | The exact. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### AtLeast {#AtLeast}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static AtLeast | The at least. |
+| static Exact | The exact. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int AtLeast
+public boolean equals(Object arg0)
 ```
 
-The at least.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Exact {#Exact}
+### notify() {#notify}
+
 ```java
-public static final int Exact
+public final void notify()
 ```
 
-The exact.
+### notifyAll() {#notifyall}
 
-**Returns:** int
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

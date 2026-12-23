@@ -1,69 +1,159 @@
-﻿---
-title: "SvgColorMode"
-linktitle: "SvgColorMode"
-second_title: "Aspose.CAD for Java"
-description: "Сolor mode for SVG images."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions.svgoptionsparameters/svgcolormode/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "SvgColorMode Enum"
+linktitle: "SvgColorMode"
+articleTitle: "SvgColorMode"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.svgoptionsparameters.SvgColorMode enum. Сolor mode for SVG images."
+type: docs
+weight: 60
+url: "/java/com.aspose.cad.imageoptions.svgoptionsparameters/svgcolormode/"
+product_version: "26.10"
+---
+## SvgColorMode enumeration
 
 Сolor mode for SVG images.
 
-## Enum Values
+```java
+public enum SvgColorMode extends Enum<SvgColorMode>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Grayscale |  | The Grayscale image. |
+| YCbCr |  | YCbCr image, standard option for SVG images. |
+| Cmyk |  | CMYK image. |
+| Ycck |  | The YCCK color image. |
+| Rgb |  | The RGB Color mode. |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Grayscale](#Grayscale) | The Grayscale image. |
-| [YCbCr](#YCbCr) | YCbCr image, standard option for SVG images. |
-| [Cmyk](#Cmyk) | CMYK image. |
-| [Ycck](#Ycck) | The YCCK color image. |
-| [Rgb](#Rgb) | The RGB Color mode. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Grayscale {#Grayscale}
+### equals(Object) {#equals}
+
 ```java
-public static final int Grayscale
+public boolean equals(Object arg0)
 ```
 
-The Grayscale image.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### YCbCr {#YCbCr}
+### notify() {#notify}
+
 ```java
-public static final int YCbCr
+public final void notify()
 ```
 
-YCbCr image, standard option for SVG images.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Cmyk {#Cmyk}
 ```java
-public static final int Cmyk
+public final void notifyAll()
 ```
 
-CMYK image.
+### toString() {#tostring}
 
-**Returns:** int
-
-### Ycck {#Ycck}
 ```java
-public static final int Ycck
+public String toString()
 ```
 
-The YCCK color image.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### Rgb {#Rgb}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int Rgb
+public static SvgColorMode valueOf(String name)
 ```
 
-The RGB Color mode.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static SvgColorMode[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions.svgoptionsparameters](../../com.aspose.cad.imageoptions.svgoptionsparameters/)
+* assembly [Aspose.CAD](../../)
 

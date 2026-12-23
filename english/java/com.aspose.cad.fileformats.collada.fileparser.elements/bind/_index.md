@@ -1,66 +1,174 @@
-﻿---
-title: "Bind"
-linktitle: "Bind"
-second_title: "Aspose.CAD for Java"
-description: "The bind."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/bind/
 ---
+title: "Bind Class"
+linktitle: "Bind"
+articleTitle: "Bind"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Bind class. The bind. The bind element binds values to effect parameters upon instantiation."
+type: docs
+weight: 60
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/bind/"
+keywords: "Bind, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Bind class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The bind.
+The bind element binds values to effect parameters upon instantiation.
 
-The bind. The bind element binds values to effect parameters upon instantiation.
+```java
+public class Bind extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Bind()](#Bind) |  |
+| [Bind](#constructor)() | Initializes a new instance of the Bind class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSemantic()](#getSemantic) | Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind. |
-| [setSemantic(String value)](#setSemantic-java.lang.String) | Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind. |
-| [getTarget()](#getTarget) | Gets or sets the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section. |
-| [setTarget(String value)](#setTarget-java.lang.String) | Gets or sets the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getSemantic](#getsemantic)() | Returns the semantic. The semantic attribute specifies which effect parameter to bind. |
+| [getTarget](#gettarget)() | Returns the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setSemantic](#setsemantic)(String) | Sets the semantic. The semantic attribute specifies which effect parameter to bind. |
+| [setTarget](#settarget)(String) | Sets the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Bind() {#Bind}
+### Bind() {#constructor}
+
+Initializes a new instance of the Bind class.
+
+### equals(Object) {#equals}
+
 ```java
-public Bind()
+public boolean equals(Object arg0)
 ```
 
-### getSemantic() {#getSemantic}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getSemantic() {#getsemantic}
+
+Returns the semantic. The semantic attribute specifies which effect parameter to bind.
+
 ```java
 public final String getSemantic()
 ```
 
-Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind.
+**Returns:** the semantic. The semantic attribute specifies which effect parameter to bind.
 
-**Returns:** String
+### getTarget() {#gettarget}
 
-### setSemantic(String value) {#setSemantic-java.lang.String}
-```java
-public final void setSemantic(String value)
-```
+Returns the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section.
 
-Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind.
-
-### getTarget() {#getTarget}
 ```java
 public final String getTarget()
 ```
 
-Gets or sets the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section.
+**Returns:** the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setTarget(String value) {#setTarget-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setSemantic(String) {#setsemantic}
+
+Sets the semantic. The semantic attribute specifies which effect parameter to bind.
+
+```java
+public final void setSemantic(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the semantic. The semantic attribute specifies which effect parameter to bind. |
+
+### setTarget(String) {#settarget}
+
+Sets the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section.
+
 ```java
 public final void setTarget(String value)
 ```
 
-Gets or sets the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the target. The target attribute specifies the location of the value to bind to the specified semantic. This text string is a path-name following a simple syntax described in the "Addressing Syntax" section. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

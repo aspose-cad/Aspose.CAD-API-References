@@ -1,65 +1,164 @@
-﻿---
-title: "DgnSharedCellDefinitionElement"
-linktitle: "DgnSharedCellDefinitionElement"
-second_title: "Aspose.CAD for Java"
-description: "Represents shared cell definition element"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgnsharedcelldefinitionelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnElement
-
-**All Implemented Interfaces:** ICompositeDgnElement
+title: "DgnSharedCellDefinitionElement Class"
+linktitle: "DgnSharedCellDefinitionElement"
+articleTitle: "DgnSharedCellDefinitionElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnSharedCellDefinitionElement class. Represents shared cell definition element"
+type: docs
+weight: 230
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgnsharedcelldefinitionelement/"
+keywords: "DgnSharedCellDefinitionElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnSharedCellDefinitionElement class
 
 Represents shared cell definition element
 
-## Methods
-
-| Method | Description |
-| --- | --- |
-| [getTotallength()](#getTotallength) | Gets cell total length |
-| [getName()](#getName) | Gets the name. |
-| [getChilds()](#getChilds) | Gets childs of the composite element |
-| [addChild(DgnElement child)](#addChild-com.aspose.cad.fileformats.dgn.dgnelements.DgnElement) | Adds element as a child |
-
-### getTotallength() {#getTotallength}
 ```java
-public final int getTotallength()
+public class DgnSharedCellDefinitionElement extends DgnElementBase implements ICompositeDgnElement
 ```
 
-Gets cell total length
+## Methods
 
-**Returns:** int
+| Name | Description |
+| --- | --- |
+| [addChild](#addchild)(DgnElementBase) | Adds element as a child |
+| [equals](#equals)(Object) |  |
+| [getChilds](#getchilds)() | Returns childs of the composite element |
+| [getClass](#getclass)() |  |
+| [getId](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getName](#getname)() | Returns the name. |
+| [getTotallength](#gettotallength)() | Returns cell total length |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### getName() {#getName}
+### addChild(DgnElementBase) {#addchild}
+
+Adds element as a child
+
+```java
+public final void addChild(DgnElementBase child)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| child | DgnElementBase | element to add as a child |
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getChilds() {#getchilds}
+
+Returns childs of the composite element
+
+```java
+public final List<IDrawingEntity> getChilds()
+```
+
+**Returns:** childs of the composite element.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getName() {#getname}
+
+Returns the name.
+
 ```java
 public final String getName()
 ```
 
-Gets the name.
+**Returns:** The name.
 
-**Returns:** String - The name.
+### getTotallength() {#gettotallength}
 
-### getChilds() {#getChilds}
+Returns cell total length
+
 ```java
-public final List<DgnDrawingElementBase> getChilds()
+public final int getTotallength()
 ```
 
-Gets childs of the composite element
+**Returns:** cell total length.
 
-**Returns:** List<DgnDrawingElementBase>
+### hashCode() {#hashcode}
 
-### addChild(DgnElement child) {#addChild-com.aspose.cad.fileformats.dgn.dgnelements.DgnElement}
 ```java
-public final void addChild(DgnElement child)
+public int hashCode()
 ```
 
-Adds element as a child
+**Returns:** int
 
-**Parameters:**
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| child | DgnElement | element to add as a child |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnElementBase](../dgnelementbase/)
+* interface [ICompositeDgnElement](../icompositedgnelement/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

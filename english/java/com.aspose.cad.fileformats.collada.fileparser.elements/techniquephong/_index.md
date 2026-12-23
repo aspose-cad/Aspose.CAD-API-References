@@ -1,210 +1,366 @@
-﻿---
-title: "TechniquePhong"
-linktitle: "TechniquePhong"
-second_title: "Aspose.CAD for Java"
-description: "The technique PHONG."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/techniquephong/
 ---
+title: "TechniquePhong Class"
+linktitle: "TechniquePhong"
+articleTitle: "TechniquePhong"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.TechniquePhong class. The technique PHONG. Produces a shaded surface where the specular reflection is ..."
+type: docs
+weight: 1250
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/techniquephong/"
+keywords: "TechniquePhong, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## TechniquePhong class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The technique PHONG.
+Produces a shaded surface where the specular reflection is shaded according the PHONG BRDF approximation.
 
-The technique PHONG. Produces a shaded surface where the specular reflection is shaded according the PHONG BRDF approximation.
+```java
+public class TechniquePhong extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [TechniquePhong()](#TechniquePhong) |  |
+| [TechniquePhong](#constructor)() | Initializes a new instance of the TechniquePhong class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getEmission()](#getEmission) | Gets or sets the emission. Declares the amount of light emitted from the surface of this object. |
-| [setEmission(FxCommonColorOrTexture value)](#setEmission-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture) | Gets or sets the emission. Declares the amount of light emitted from the surface of this object. |
-| [getAmbient()](#getAmbient) | Gets or sets the ambient. Declares the amount of ambient light emitted from the surface of this object. |
-| [setAmbient(FxCommonColorOrTexture value)](#setAmbient-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture) | Gets or sets the ambient. Declares the amount of ambient light emitted from the surface of this object. |
-| [getDiffuse()](#getDiffuse) | Gets or sets the diffuse. Declares the amount of light diffusely reflected from the surface of this object. |
-| [setDiffuse(FxCommonColorOrTexture value)](#setDiffuse-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture) | Gets or sets the diffuse. Declares the amount of light diffusely reflected from the surface of this object. |
-| [getSpecular()](#getSpecular) | Gets or sets the specular. Declares the color of light specular reflected from the surface of this object. |
-| [setSpecular(FxCommonColorOrTexture value)](#setSpecular-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture) | Gets or sets the specular. Declares the color of light specular reflected from the surface of this object. |
-| [getShininess()](#getShininess) | Gets or sets the shininess. Declares the specular or roughness of the specular reflection lobe. |
-| [setShininess(FxCommonFloatOrParameter value)](#setShininess-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter) | Gets or sets the shininess. Declares the specular or roughness of the specular reflection lobe. |
-| [getReflective()](#getReflective) | Gets or sets the reflective. Declares the color of a perfect mirror reflection. |
-| [setReflective(FxCommonColorOrTexture value)](#setReflective-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture) | Gets or sets the reflective. Declares the color of a perfect mirror reflection. |
-| [getReflectivity()](#getReflectivity) | Gets or sets the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0. |
-| [setReflectivity(FxCommonFloatOrParameter value)](#setReflectivity-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter) | Gets or sets the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0. |
-| [getTransparent()](#getTransparent) | Gets or sets the transparent. Declares the color of perfectly refracted light. |
-| [setTransparent(FxCommonTransparent value)](#setTransparent-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonTransparent) | Gets or sets the transparent. Declares the color of perfectly refracted light. |
-| [getTransparency()](#getTransparency) | Gets or sets the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0. |
-| [setTransparency(FxCommonFloatOrParameter value)](#setTransparency-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter) | Gets or sets the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0. |
-| [getIndexOfRefraction()](#getIndexOfRefraction) | Gets or sets the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index. |
-| [setIndexOfRefraction(FxCommonFloatOrParameter value)](#setIndexOfRefraction-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter) | Gets or sets the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index. |
+| [equals](#equals)(Object) |  |
+| [getAmbient](#getambient)() | Returns the ambient. Declares the amount of ambient light emitted from the surface of this object. |
+| [getClass](#getclass)() |  |
+| [getDiffuse](#getdiffuse)() | Returns the diffuse. Declares the amount of light diffusely reflected from the surface of this object. |
+| [getEmission](#getemission)() | Returns the emission. Declares the amount of light emitted from the surface of this object. |
+| [getIndexOfRefraction](#getindexofrefraction)() | Returns the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index. |
+| [getReflective](#getreflective)() | Returns the reflective. Declares the color of a perfect mirror reflection. |
+| [getReflectivity](#getreflectivity)() | Returns the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0. |
+| [getShininess](#getshininess)() | Returns the shininess. Declares the specular or roughness of the specular reflection lobe. |
+| [getSpecular](#getspecular)() | Returns the specular. Declares the color of light specular reflected from the surface of this object. |
+| [getTransparency](#gettransparency)() | Returns the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0. |
+| [getTransparent](#gettransparent)() | Returns the transparent. Declares the color of perfectly refracted light. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAmbient](#setambient)(FxCommonColorOrTexture) | Sets the ambient. Declares the amount of ambient light emitted from the surface of this object. |
+| [setDiffuse](#setdiffuse)(FxCommonColorOrTexture) | Sets the diffuse. Declares the amount of light diffusely reflected from the surface of this object. |
+| [setEmission](#setemission)(FxCommonColorOrTexture) | Sets the emission. Declares the amount of light emitted from the surface of this object. |
+| [setIndexOfRefraction](#setindexofrefraction)(FxCommonFloatOrParameter) | Sets the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index. |
+| [setReflective](#setreflective)(FxCommonColorOrTexture) | Sets the reflective. Declares the color of a perfect mirror reflection. |
+| [setReflectivity](#setreflectivity)(FxCommonFloatOrParameter) | Sets the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0. |
+| [setShininess](#setshininess)(FxCommonFloatOrParameter) | Sets the shininess. Declares the specular or roughness of the specular reflection lobe. |
+| [setSpecular](#setspecular)(FxCommonColorOrTexture) | Sets the specular. Declares the color of light specular reflected from the surface of this object. |
+| [setTransparency](#settransparency)(FxCommonFloatOrParameter) | Sets the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0. |
+| [setTransparent](#settransparent)(FxCommonTransparent) | Sets the transparent. Declares the color of perfectly refracted light. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### TechniquePhong() {#TechniquePhong}
+### TechniquePhong() {#constructor}
+
+Initializes a new instance of the TechniquePhong class.
+
+### equals(Object) {#equals}
+
 ```java
-public TechniquePhong()
+public boolean equals(Object arg0)
 ```
 
-### getEmission() {#getEmission}
-```java
-public final FxCommonColorOrTexture getEmission()
-```
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-Gets or sets the emission. Declares the amount of light emitted from the surface of this object.
+**Returns:** boolean
 
-**Returns:** FxCommonColorOrTexture
+### getAmbient() {#getambient}
 
-### setEmission(FxCommonColorOrTexture value) {#setEmission-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture}
-```java
-public final void setEmission(FxCommonColorOrTexture value)
-```
+Returns the ambient. Declares the amount of ambient light emitted from the surface of this object.
 
-Gets or sets the emission. Declares the amount of light emitted from the surface of this object.
-
-### getAmbient() {#getAmbient}
 ```java
 public final FxCommonColorOrTexture getAmbient()
 ```
 
-Gets or sets the ambient. Declares the amount of ambient light emitted from the surface of this object.
+**Returns:** the ambient. Declares the amount of ambient light emitted from the surface of this object.
 
-**Returns:** FxCommonColorOrTexture
+### getClass() {#getclass}
 
-### setAmbient(FxCommonColorOrTexture value) {#setAmbient-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture}
 ```java
-public final void setAmbient(FxCommonColorOrTexture value)
+public final Class getClass()
 ```
 
-Gets or sets the ambient. Declares the amount of ambient light emitted from the surface of this object.
+**Returns:** Class
 
-### getDiffuse() {#getDiffuse}
+### getDiffuse() {#getdiffuse}
+
+Returns the diffuse. Declares the amount of light diffusely reflected from the surface of this object.
+
 ```java
 public final FxCommonColorOrTexture getDiffuse()
 ```
 
-Gets or sets the diffuse. Declares the amount of light diffusely reflected from the surface of this object.
+**Returns:** the diffuse. Declares the amount of light diffusely reflected from the surface of this object.
 
-**Returns:** FxCommonColorOrTexture
+### getEmission() {#getemission}
 
-### setDiffuse(FxCommonColorOrTexture value) {#setDiffuse-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture}
+Returns the emission. Declares the amount of light emitted from the surface of this object.
+
 ```java
-public final void setDiffuse(FxCommonColorOrTexture value)
+public final FxCommonColorOrTexture getEmission()
 ```
 
-Gets or sets the diffuse. Declares the amount of light diffusely reflected from the surface of this object.
+**Returns:** the emission. Declares the amount of light emitted from the surface of this object.
 
-### getSpecular() {#getSpecular}
-```java
-public final FxCommonColorOrTexture getSpecular()
-```
+### getIndexOfRefraction() {#getindexofrefraction}
 
-Gets or sets the specular. Declares the color of light specular reflected from the surface of this object.
+Returns the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index.
 
-**Returns:** FxCommonColorOrTexture
-
-### setSpecular(FxCommonColorOrTexture value) {#setSpecular-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture}
-```java
-public final void setSpecular(FxCommonColorOrTexture value)
-```
-
-Gets or sets the specular. Declares the color of light specular reflected from the surface of this object.
-
-### getShininess() {#getShininess}
-```java
-public final FxCommonFloatOrParameter getShininess()
-```
-
-Gets or sets the shininess. Declares the specular or roughness of the specular reflection lobe.
-
-**Returns:** FxCommonFloatOrParameter
-
-### setShininess(FxCommonFloatOrParameter value) {#setShininess-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter}
-```java
-public final void setShininess(FxCommonFloatOrParameter value)
-```
-
-Gets or sets the shininess. Declares the specular or roughness of the specular reflection lobe.
-
-### getReflective() {#getReflective}
-```java
-public final FxCommonColorOrTexture getReflective()
-```
-
-Gets or sets the reflective. Declares the color of a perfect mirror reflection.
-
-**Returns:** FxCommonColorOrTexture
-
-### setReflective(FxCommonColorOrTexture value) {#setReflective-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture}
-```java
-public final void setReflective(FxCommonColorOrTexture value)
-```
-
-Gets or sets the reflective. Declares the color of a perfect mirror reflection.
-
-### getReflectivity() {#getReflectivity}
-```java
-public final FxCommonFloatOrParameter getReflectivity()
-```
-
-Gets or sets the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0.
-
-**Returns:** FxCommonFloatOrParameter
-
-### setReflectivity(FxCommonFloatOrParameter value) {#setReflectivity-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter}
-```java
-public final void setReflectivity(FxCommonFloatOrParameter value)
-```
-
-Gets or sets the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0.
-
-### getTransparent() {#getTransparent}
-```java
-public final FxCommonTransparent getTransparent()
-```
-
-Gets or sets the transparent. Declares the color of perfectly refracted light.
-
-**Returns:** FxCommonTransparent
-
-### setTransparent(FxCommonTransparent value) {#setTransparent-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonTransparent}
-```java
-public final void setTransparent(FxCommonTransparent value)
-```
-
-Gets or sets the transparent. Declares the color of perfectly refracted light.
-
-### getTransparency() {#getTransparency}
-```java
-public final FxCommonFloatOrParameter getTransparency()
-```
-
-Gets or sets the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0.
-
-**Returns:** FxCommonFloatOrParameter
-
-### setTransparency(FxCommonFloatOrParameter value) {#setTransparency-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter}
-```java
-public final void setTransparency(FxCommonFloatOrParameter value)
-```
-
-Gets or sets the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0.
-
-### getIndexOfRefraction() {#getIndexOfRefraction}
 ```java
 public final FxCommonFloatOrParameter getIndexOfRefraction()
 ```
 
-Gets or sets the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index.
+**Returns:** the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index.
 
-**Returns:** FxCommonFloatOrParameter
+### getReflective() {#getreflective}
 
-### setIndexOfRefraction(FxCommonFloatOrParameter value) {#setIndexOfRefraction-com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonFloatOrParameter}
+Returns the reflective. Declares the color of a perfect mirror reflection.
+
+```java
+public final FxCommonColorOrTexture getReflective()
+```
+
+**Returns:** the reflective. Declares the color of a perfect mirror reflection.
+
+### getReflectivity() {#getreflectivity}
+
+Returns the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0.
+
+```java
+public final FxCommonFloatOrParameter getReflectivity()
+```
+
+**Returns:** the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0.
+
+### getShininess() {#getshininess}
+
+Returns the shininess. Declares the specular or roughness of the specular reflection lobe.
+
+```java
+public final FxCommonFloatOrParameter getShininess()
+```
+
+**Returns:** the shininess. Declares the specular or roughness of the specular reflection lobe.
+
+### getSpecular() {#getspecular}
+
+Returns the specular. Declares the color of light specular reflected from the surface of this object.
+
+```java
+public final FxCommonColorOrTexture getSpecular()
+```
+
+**Returns:** the specular. Declares the color of light specular reflected from the surface of this object.
+
+### getTransparency() {#gettransparency}
+
+Returns the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0.
+
+```java
+public final FxCommonFloatOrParameter getTransparency()
+```
+
+**Returns:** the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0.
+
+### getTransparent() {#gettransparent}
+
+Returns the transparent. Declares the color of perfectly refracted light.
+
+```java
+public final FxCommonTransparent getTransparent()
+```
+
+**Returns:** the transparent. Declares the color of perfectly refracted light.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAmbient(FxCommonColorOrTexture) {#setambient}
+
+Sets the ambient. Declares the amount of ambient light emitted from the surface of this object.
+
+```java
+public final void setAmbient(FxCommonColorOrTexture value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonColorOrTexture | the ambient. Declares the amount of ambient light emitted from the surface of this object. |
+
+### setDiffuse(FxCommonColorOrTexture) {#setdiffuse}
+
+Sets the diffuse. Declares the amount of light diffusely reflected from the surface of this object.
+
+```java
+public final void setDiffuse(FxCommonColorOrTexture value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonColorOrTexture | the diffuse. Declares the amount of light diffusely reflected from the surface of this object. |
+
+### setEmission(FxCommonColorOrTexture) {#setemission}
+
+Sets the emission. Declares the amount of light emitted from the surface of this object.
+
+```java
+public final void setEmission(FxCommonColorOrTexture value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonColorOrTexture | the emission. Declares the amount of light emitted from the surface of this object. |
+
+### setIndexOfRefraction(FxCommonFloatOrParameter) {#setindexofrefraction}
+
+Sets the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index.
+
 ```java
 public final void setIndexOfRefraction(FxCommonFloatOrParameter value)
 ```
 
-Gets or sets the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonFloatOrParameter | the index of refraction. Declares the index of refraction for perfectly refracted light as a single scalar index. |
+
+### setReflective(FxCommonColorOrTexture) {#setreflective}
+
+Sets the reflective. Declares the color of a perfect mirror reflection.
+
+```java
+public final void setReflective(FxCommonColorOrTexture value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonColorOrTexture | the reflective. Declares the color of a perfect mirror reflection. |
+
+### setReflectivity(FxCommonFloatOrParameter) {#setreflectivity}
+
+Sets the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0.
+
+```java
+public final void setReflectivity(FxCommonFloatOrParameter value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonFloatOrParameter | the reflectivity. Declares the amount of perfect mirror reflection to be added to the reflected light as a value between 0.0 and 1.0. |
+
+### setShininess(FxCommonFloatOrParameter) {#setshininess}
+
+Sets the shininess. Declares the specular or roughness of the specular reflection lobe.
+
+```java
+public final void setShininess(FxCommonFloatOrParameter value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonFloatOrParameter | the shininess. Declares the specular or roughness of the specular reflection lobe. |
+
+### setSpecular(FxCommonColorOrTexture) {#setspecular}
+
+Sets the specular. Declares the color of light specular reflected from the surface of this object.
+
+```java
+public final void setSpecular(FxCommonColorOrTexture value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonColorOrTexture | the specular. Declares the color of light specular reflected from the surface of this object. |
+
+### setTransparency(FxCommonFloatOrParameter) {#settransparency}
+
+Sets the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0.
+
+```java
+public final void setTransparency(FxCommonFloatOrParameter value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonFloatOrParameter | the transparency. Declares the amount of perfectly refracted light added to the reflected color as a scalar value between 0.0 and 1.0. |
+
+### setTransparent(FxCommonTransparent) {#settransparent}
+
+Sets the transparent. Declares the color of perfectly refracted light.
+
+```java
+public final void setTransparent(FxCommonTransparent value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | FxCommonTransparent | the transparent. Declares the color of perfectly refracted light. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

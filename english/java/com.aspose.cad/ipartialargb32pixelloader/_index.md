@@ -1,23 +1,30 @@
-﻿---
-title: "IPartialArgb32PixelLoader"
-linktitle: "IPartialArgb32PixelLoader"
-second_title: "Aspose.CAD for Java"
-description: "Conforms to the 32-bit ARGB pixels loaded partially."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/ipartialargb32pixelloader/
 ---
+title: "IPartialArgb32PixelLoader Interface"
+linktitle: "IPartialArgb32PixelLoader"
+articleTitle: "IPartialArgb32PixelLoader"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IPartialArgb32PixelLoader interface. Conforms to the 32-bit ARGB pixels loaded partially."
+type: docs
+weight: 450
+url: "/java/com.aspose.cad/ipartialargb32pixelloader/"
+product_version: "26.10"
+---
+## IPartialArgb32PixelLoader interface
 
 Conforms to the 32-bit ARGB pixels loaded partially.
 
+```java
+public interface IPartialArgb32PixelLoader
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [process(com.aspose.cad.Rectangle pixelsRectangle, int[] pixels, com.aspose.cad.Point start, com.aspose.cad.Point end)](#process-com.aspose.cad.Rectangle-int:A-com.aspose.cad.Point-com.aspose.cad.Point) |  |
+| process(Rectangle, int[], Point, Point) |  |
 
-### process(com.aspose.cad.Rectangle pixelsRectangle, int[] pixels, com.aspose.cad.Point start, com.aspose.cad.Point end) {#process-com.aspose.cad.Rectangle-int:A-com.aspose.cad.Point-com.aspose.cad.Point}
-```java
-void process(com.aspose.cad.Rectangle pixelsRectangle, int[] pixels, com.aspose.cad.Point start, com.aspose.cad.Point end)
-```
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,122 +1,246 @@
-﻿---
-title: "Nurbs"
-linktitle: "Nurbs"
-second_title: "Aspose.CAD for Java"
-description: "The NURBS."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/nurbs/
 ---
+title: "Nurbs Class"
+linktitle: "Nurbs"
+articleTitle: "Nurbs"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Nurbs class. The NURBS. Describes a NURBS curve in 3D space."
+type: docs
+weight: 850
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/nurbs/"
+keywords: "Nurbs, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Nurbs class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The NURBS.
+Describes a NURBS curve in 3D space.
 
-The NURBS. Describes a NURBS curve in 3D space.
+```java
+public class Nurbs extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Nurbs()](#Nurbs) | Initializes a new instance of the Nurbs class. |
+| [Nurbs](#constructor)() | Initializes a new instance of the `Nurbs` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSource()](#getSource) | Gets or sets the source. |
-| [setSource(Source[] value)](#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A) | Gets or sets the source. |
-| [getControlVertices()](#getControlVertices) | Gets or sets the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline. |
-| [setControlVertices(ControlVertices value)](#setControlVertices-com.aspose.cad.fileformats.collada.fileparser.elements.ControlVertices) | Gets or sets the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
-| [getDegree()](#getDegree) | Gets or sets the degree. Specifies the degree of the NURBS curve. |
-| [setDegree(long value)](#setDegree-long) | Gets or sets the degree. Specifies the degree of the NURBS curve. |
-| [getClosed()](#getClosed) | Gets or sets a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional. |
-| [setClosed(boolean value)](#setClosed-boolean) | Gets or sets a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getClosed](#getclosed)() | Returns a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional. |
+| [getControlVertices](#getcontrolvertices)() | Returns the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline. |
+| [getDegree](#getdegree)() | Returns the degree. Specifies the degree of the NURBS curve. |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getSource](#getsource)() | Returns the source. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setClosed](#setclosed)(boolean) | Sets a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional. |
+| [setControlVertices](#setcontrolvertices)(ControlVertices) | Sets the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline. |
+| [setDegree](#setdegree)(long) | Sets the degree. Specifies the degree of the NURBS curve. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setSource](#setsource)(Source[]) | Sets the source. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Nurbs() {#Nurbs}
+### Nurbs() {#constructor}
+
+Initializes a new instance of the [`Nurbs`](../nurbs/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public Nurbs()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the Nurbs class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getSource() {#getSource}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final Source[] getSource()
+public final Class getClass()
 ```
 
-Gets or sets the source.
+**Returns:** Class
 
-**Returns:** Source[]
+### getClosed() {#getclosed}
 
-### setSource(Source[] value) {#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A}
-```java
-public final void setSource(Source[] value)
-```
+Returns a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional.
 
-Gets or sets the source.
-
-### getControlVertices() {#getControlVertices}
-```java
-public final ControlVertices getControlVertices()
-```
-
-Gets or sets the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline.
-
-**Returns:** ControlVertices
-
-### setControlVertices(ControlVertices value) {#setControlVertices-com.aspose.cad.fileformats.collada.fileparser.elements.ControlVertices}
-```java
-public final void setControlVertices(ControlVertices value)
-```
-
-Gets or sets the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline.
-
-### getExtra() {#getExtra}
-```java
-public final Extra[] getExtra()
-```
-
-Gets or sets the extra.
-
-**Returns:** Extra[]
-
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
-
-Gets or sets the extra.
-
-### getDegree() {#getDegree}
-```java
-public final long getDegree()
-```
-
-Gets or sets the degree. Specifies the degree of the NURBS curve.
-
-**Returns:** long
-
-### setDegree(long value) {#setDegree-long}
-```java
-public final void setDegree(long value)
-```
-
-Gets or sets the degree. Specifies the degree of the NURBS curve.
-
-### getClosed() {#getClosed}
 ```java
 public final boolean getClosed()
 ```
 
-Gets or sets a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional.
+**Returns:** a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional.
 
-**Returns:** boolean
+### getControlVertices() {#getcontrolvertices}
 
-### setClosed(boolean value) {#setClosed-boolean}
+Returns the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline.
+
+```java
+public final ControlVertices getControlVertices()
+```
+
+**Returns:** the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline.
+
+### getDegree() {#getdegree}
+
+Returns the degree. Specifies the degree of the NURBS curve.
+
+```java
+public final long getDegree()
+```
+
+**Returns:** the degree. Specifies the degree of the NURBS curve.
+
+### getExtra() {#getextra}
+
+Returns the extra.
+
+```java
+public final Extra[] getExtra()
+```
+
+**Returns:** the extra.
+
+### getSource() {#getsource}
+
+Returns the source.
+
+```java
+public final Source[] getSource()
+```
+
+**Returns:** the source.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setClosed(boolean) {#setclosed}
+
+Sets a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional.
+
 ```java
 public final void setClosed(boolean value)
 ```
 
-Gets or sets a value indicating whether curve is closed. Specifies whether a NURBS curve is closed. The default is false. Optional.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+### setControlVertices(ControlVertices) {#setcontrolvertices}
+
+Sets the control vertices. The control vertices element must occur exactly one time. It is used to describe the CVs of the spline.
+
+```java
+public final void setControlVertices(ControlVertices value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ControlVertices | The value to set. |
+
+### setDegree(long) {#setdegree}
+
+Sets the degree. Specifies the degree of the NURBS curve.
+
+```java
+public final void setDegree(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The value to set. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setSource(Source[]) {#setsource}
+
+Sets the source.
+
+```java
+public final void setSource(Source[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Source[] | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

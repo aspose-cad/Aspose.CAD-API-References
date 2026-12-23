@@ -1,249 +1,177 @@
-﻿---
-title: "CadClassTypeName"
-linktitle: "CadClassTypeName"
-second_title: "Aspose.CAD for Java"
-description: "The Cad class type names."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadclasstypename/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadClassTypeName Enum"
+linktitle: "CadClassTypeName"
+articleTitle: "CadClassTypeName"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadClassTypeName enum. The Cad class type names."
+type: docs
+weight: 440
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadclasstypename/"
+product_version: "26.10"
+---
+## CadClassTypeName enumeration
 
 The Cad class type names.
 
-## Enum Values
+```java
+public enum CadClassTypeName extends Enum<CadClassTypeName>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | NONE - default type |
+| ACDBDICTIONARYWDFLT |  | ACDBDICTIONARYWDFLT class |
+| ACDBPLACEHOLDER |  | ACDBPLACEHOLDER class |
+| ARCALIGNEDTEXT |  | ARCALIGNEDTEXT class |
+| DICTIONARYVAR |  | DICTIONARYVAR class |
+| HATCH |  | HATCH class |
+| IDBUFFER |  | IDBUFFER class |
+| IMAGE |  | IMAGE class |
+| IMAGEDEF |  | IMAGEDEF class |
+| IMAGEDEF_REACTOR |  | IMAGEDEF_REACTOR class |
+| LAYER_INDEX |  | LAYER_INDEX class |
+| LAYOUT |  | LAYOUT class |
+| LWPOLYLINE |  | LWPOLYLINE class |
+| OBJECT_PTR |  | OBJECT_PTR class |
+| OLE2FRAME |  | OLE2FRAME class |
+| PLOTSETTINGS |  | PLOTSETTINGS class |
+| RASTERVARIABLES |  | RASTERVARIABLES class |
+| RTEXT |  | RTEXT class |
+| SORTENTSTABLE |  | SORTENTSTABLE class |
+| SPATIAL_INDEX |  | SPATIAL_INDEX class |
+| SPATIAL_FILTER |  | SPATIAL_FILTER class |
+| WIPEOUT |  | WIPEOUT class |
+| WIPEOUTVARIABLES |  | WIPEOUTVARIABLES class |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [NONE](#NONE) | NONE - default type |
-| [ACDBDICTIONARYWDFLT](#ACDBDICTIONARYWDFLT) | ACDBDICTIONARYWDFLT class |
-| [ACDBPLACEHOLDER](#ACDBPLACEHOLDER) | ACDBPLACEHOLDER class |
-| [ARCALIGNEDTEXT](#ARCALIGNEDTEXT) | ARCALIGNEDTEXT class |
-| [DICTIONARYVAR](#DICTIONARYVAR) | DICTIONARYVAR class |
-| [HATCH](#HATCH) | HATCH class |
-| [IDBUFFER](#IDBUFFER) | IDBUFFER class |
-| [IMAGE](#IMAGE) | IMAGE class |
-| [IMAGEDEF](#IMAGEDEF) | IMAGEDEF class |
-| [IMAGEDEF_REACTOR](#IMAGEDEF_REACTOR) | IMAGEDEF_REACTOR class |
-| [LAYER_INDEX](#LAYER_INDEX) | LAYER_INDEX class |
-| [LAYOUT](#LAYOUT) | LAYOUT class |
-| [LWPOLYLINE](#LWPOLYLINE) | LWPOLYLINE class |
-| [OBJECT_PTR](#OBJECT_PTR) | OBJECT_PTR class |
-| [OLE2FRAME](#OLE2FRAME) | OLE2FRAME class |
-| [PLOTSETTINGS](#PLOTSETTINGS) | PLOTSETTINGS class |
-| [RASTERVARIABLES](#RASTERVARIABLES) | RASTERVARIABLES class |
-| [RTEXT](#RTEXT) | RTEXT class |
-| [SORTENTSTABLE](#SORTENTSTABLE) | SORTENTSTABLE class |
-| [SPATIAL_INDEX](#SPATIAL_INDEX) | SPATIAL_INDEX class |
-| [SPATIAL_FILTER](#SPATIAL_FILTER) | SPATIAL_FILTER class |
-| [WIPEOUT](#WIPEOUT) | WIPEOUT class |
-| [WIPEOUTVARIABLES](#WIPEOUTVARIABLES) | WIPEOUTVARIABLES class |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### NONE {#NONE}
+### equals(Object) {#equals}
+
 ```java
-public static final int NONE
+public boolean equals(Object arg0)
 ```
 
-NONE - default type
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### ACDBDICTIONARYWDFLT {#ACDBDICTIONARYWDFLT}
+### notify() {#notify}
+
 ```java
-public static final int ACDBDICTIONARYWDFLT
+public final void notify()
 ```
 
-ACDBDICTIONARYWDFLT class
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### ACDBPLACEHOLDER {#ACDBPLACEHOLDER}
 ```java
-public static final int ACDBPLACEHOLDER
+public final void notifyAll()
 ```
 
-ACDBPLACEHOLDER class
+### toString() {#tostring}
 
-**Returns:** int
-
-### ARCALIGNEDTEXT {#ARCALIGNEDTEXT}
 ```java
-public static final int ARCALIGNEDTEXT
+public String toString()
 ```
 
-ARCALIGNEDTEXT class
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### DICTIONARYVAR {#DICTIONARYVAR}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int DICTIONARYVAR
+public static CadClassTypeName valueOf(String name)
 ```
 
-DICTIONARYVAR class
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### HATCH {#HATCH}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int HATCH
+public static CadClassTypeName[] values()
 ```
 
-HATCH class
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### IDBUFFER {#IDBUFFER}
 ```java
-public static final int IDBUFFER
+public final void wait()
 ```
 
-IDBUFFER class
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### IMAGE {#IMAGE}
 ```java
-public static final int IMAGE
+public final void wait(long arg0)
 ```
 
-IMAGE class
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### IMAGEDEF {#IMAGEDEF}
 ```java
-public static final int IMAGEDEF
+public final void wait(long arg0, int arg1)
 ```
 
-IMAGEDEF class
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### IMAGEDEF_REACTOR {#IMAGEDEF_REACTOR}
-```java
-public static final int IMAGEDEF_REACTOR
-```
-
-IMAGEDEF_REACTOR class
-
-**Returns:** int
-
-### LAYER_INDEX {#LAYER_INDEX}
-```java
-public static final int LAYER_INDEX
-```
-
-LAYER_INDEX class
-
-**Returns:** int
-
-### LAYOUT {#LAYOUT}
-```java
-public static final int LAYOUT
-```
-
-LAYOUT class
-
-**Returns:** int
-
-### LWPOLYLINE {#LWPOLYLINE}
-```java
-public static final int LWPOLYLINE
-```
-
-LWPOLYLINE class
-
-**Returns:** int
-
-### OBJECT_PTR {#OBJECT_PTR}
-```java
-public static final int OBJECT_PTR
-```
-
-OBJECT_PTR class
-
-**Returns:** int
-
-### OLE2FRAME {#OLE2FRAME}
-```java
-public static final int OLE2FRAME
-```
-
-OLE2FRAME class
-
-**Returns:** int
-
-### PLOTSETTINGS {#PLOTSETTINGS}
-```java
-public static final int PLOTSETTINGS
-```
-
-PLOTSETTINGS class
-
-**Returns:** int
-
-### RASTERVARIABLES {#RASTERVARIABLES}
-```java
-public static final int RASTERVARIABLES
-```
-
-RASTERVARIABLES class
-
-**Returns:** int
-
-### RTEXT {#RTEXT}
-```java
-public static final int RTEXT
-```
-
-RTEXT class
-
-**Returns:** int
-
-### SORTENTSTABLE {#SORTENTSTABLE}
-```java
-public static final int SORTENTSTABLE
-```
-
-SORTENTSTABLE class
-
-**Returns:** int
-
-### SPATIAL_INDEX {#SPATIAL_INDEX}
-```java
-public static final int SPATIAL_INDEX
-```
-
-SPATIAL_INDEX class
-
-**Returns:** int
-
-### SPATIAL_FILTER {#SPATIAL_FILTER}
-```java
-public static final int SPATIAL_FILTER
-```
-
-SPATIAL_FILTER class
-
-**Returns:** int
-
-### WIPEOUT {#WIPEOUT}
-```java
-public static final int WIPEOUT
-```
-
-WIPEOUT class
-
-**Returns:** int
-
-### WIPEOUTVARIABLES {#WIPEOUTVARIABLES}
-```java
-public static final int WIPEOUTVARIABLES
-```
-
-WIPEOUTVARIABLES class
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

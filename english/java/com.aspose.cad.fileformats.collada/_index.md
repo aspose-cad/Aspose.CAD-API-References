@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.collada"
 linktitle: "com.aspose.cad.fileformats.collada"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.collada namespace offers classes and enums for working with COLLADA file format components in Aspose.CAD for Java."
+articleTitle: "com.aspose.cad.fileformats.collada"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.collada namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.collada/
+url: "/java/com.aspose.cad.fileformats.collada/"
+keywords: "com.aspose.cad.fileformats.collada, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.collada package
+The **com.aspose.cad.fileformats.collada** namespace provides classes.
 
-This namespace groups the objects that represent COLLADA assets, enabling developers to read, manipulate, and export COLLADA data such as geometry, materials, and images. Key types include ColladaImage, which encapsulates image references used in the model.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [ColladaImage](./colladaimage/) | COLLADA image |
 

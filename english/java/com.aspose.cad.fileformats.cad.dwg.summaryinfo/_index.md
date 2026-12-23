@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.dwg.summaryinfo"
 linktitle: "com.aspose.cad.fileformats.cad.dwg.summaryinfo"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes for accessing and modifying DWG file summary information, including standard and custom metadata fields."
+articleTitle: "com.aspose.cad.fileformats.cad.dwg.summaryinfo"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.dwg.summaryinfo namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.dwg.summaryinfo/
+url: "/java/com.aspose.cad.fileformats.cad.dwg.summaryinfo/"
+keywords: "com.aspose.cad.fileformats.cad.dwg.summaryinfo, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.dwg.summaryinfo package
+The **com.aspose.cad.fileformats.cad.dwg.summaryinfo** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.dwg.summaryinfo namespace groups types that represent DWG summary data. Use SummaryInfoData to read, update, or create metadata such as title, author, and custom properties.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [SummaryInfoData](./summaryinfodata/) | SummaryInfoData class |
 

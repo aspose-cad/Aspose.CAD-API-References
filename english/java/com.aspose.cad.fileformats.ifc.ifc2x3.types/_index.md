@@ -1,352 +1,355 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.ifc.ifc2x3.types"
 linktitle: "com.aspose.cad.fileformats.ifc.ifc2x3.types"
-second_title: "Aspose.CAD for Java"
-description: "Provides Java classes and enums representing IFC 2x3 measurement types and selection interfaces for CAD data handling."
+articleTitle: "com.aspose.cad.fileformats.ifc.ifc2x3.types"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.ifc.ifc2x3.types namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.ifc.ifc2x3.types/
+url: "/java/com.aspose.cad.fileformats.ifc.ifc2x3.types/"
+keywords: "com.aspose.cad.fileformats.ifc.ifc2x3.types, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.ifc.ifc2x3.types package
+The **com.aspose.cad.fileformats.ifc.ifc2x3.types** namespace provides classes.
 
-The com.aspose.cad.fileformats.ifc.ifc2x3.types namespace defines the concrete data types used in the IFC2x3 schema, such as measures for dose, acceleration, area, and angular velocity, as well as selection interfaces like IfcActorSelect. These types enable precise modeling and manipulation of building information within Aspose.CAD for Java.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
-| [IfcAbsorbedDoseMeasure](./ifcabsorbeddosemeasure/) |  |
-| [IfcAccelerationMeasure](./ifcaccelerationmeasure/) |  |
-| [IfcActorSelect](./ifcactorselect/) |  |
-| [IfcAmountOfSubstanceMeasure](./ifcamountofsubstancemeasure/) |  |
-| [IfcAngularVelocityMeasure](./ifcangularvelocitymeasure/) |  |
-| [IfcAppliedValueSelect](./ifcappliedvalueselect/) |  |
-| [IfcAreaMeasure](./ifcareameasure/) |  |
-| [IfcAxis2Placement](./ifcaxis2placement/) |  |
-| [IfcBoolean](./ifcboolean/) |  |
-| [IfcBooleanOperand](./ifcbooleanoperand/) |  |
-| [IfcBoxAlignment](./ifcboxalignment/) |  |
-| [IfcCharacterStyleSelect](./ifccharacterstyleselect/) |  |
-| [IfcClassificationNotationSelect](./ifcclassificationnotationselect/) |  |
-| [IfcColour](./ifccolour/) |  |
-| [IfcColourOrFactor](./ifccolourorfactor/) |  |
-| [IfcComplexNumber](./ifccomplexnumber/) |  |
-| [IfcCompoundPlaneAngleMeasure](./ifccompoundplaneanglemeasure/) |  |
-| [IfcConditionCriterionSelect](./ifcconditioncriterionselect/) |  |
-| [IfcContextDependentMeasure](./ifccontextdependentmeasure/) |  |
-| [IfcCountMeasure](./ifccountmeasure/) |  |
-| [IfcCsgSelect](./ifccsgselect/) |  |
-| [IfcCurvatureMeasure](./ifccurvaturemeasure/) |  |
-| [IfcCurveFontOrScaledCurveFontSelect](./ifccurvefontorscaledcurvefontselect/) |  |
-| [IfcCurveOrEdgeCurve](./ifccurveoredgecurve/) |  |
-| [IfcCurveStyleFontSelect](./ifccurvestylefontselect/) |  |
-| [IfcDateTimeSelect](./ifcdatetimeselect/) |  |
-| [IfcDayInMonthNumber](./ifcdayinmonthnumber/) |  |
-| [IfcDaylightSavingHour](./ifcdaylightsavinghour/) |  |
-| [IfcDefinedSymbolSelect](./ifcdefinedsymbolselect/) |  |
-| [IfcDerivedMeasureValue](./ifcderivedmeasurevalue/) |  |
-| [IfcDescriptiveMeasure](./ifcdescriptivemeasure/) |  |
-| [IfcDimensionCount](./ifcdimensioncount/) |  |
-| [IfcDocumentSelect](./ifcdocumentselect/) |  |
-| [IfcDoseEquivalentMeasure](./ifcdoseequivalentmeasure/) |  |
-| [IfcDraughtingCalloutElement](./ifcdraughtingcalloutelement/) |  |
-| [IfcDynamicViscosityMeasure](./ifcdynamicviscositymeasure/) |  |
-| [IfcElectricCapacitanceMeasure](./ifcelectriccapacitancemeasure/) |  |
-| [IfcElectricChargeMeasure](./ifcelectricchargemeasure/) |  |
-| [IfcElectricConductanceMeasure](./ifcelectricconductancemeasure/) |  |
-| [IfcElectricCurrentMeasure](./ifcelectriccurrentmeasure/) |  |
-| [IfcElectricResistanceMeasure](./ifcelectricresistancemeasure/) |  |
-| [IfcElectricVoltageMeasure](./ifcelectricvoltagemeasure/) |  |
-| [IfcEnergyMeasure](./ifcenergymeasure/) |  |
-| [IfcFillAreaStyleTileShapeSelect](./ifcfillareastyletileshapeselect/) |  |
-| [IfcFillStyleSelect](./ifcfillstyleselect/) |  |
-| [IfcFontStyle](./ifcfontstyle/) |  |
-| [IfcFontVariant](./ifcfontvariant/) |  |
-| [IfcFontWeight](./ifcfontweight/) |  |
-| [IfcForceMeasure](./ifcforcemeasure/) |  |
-| [IfcFrequencyMeasure](./ifcfrequencymeasure/) |  |
-| [IfcGeometricSetSelect](./ifcgeometricsetselect/) |  |
-| [IfcGloballyUniqueId](./ifcgloballyuniqueid/) |  |
-| [IfcHatchLineDistanceSelect](./ifchatchlinedistanceselect/) |  |
-| [IfcHeatFluxDensityMeasure](./ifcheatfluxdensitymeasure/) |  |
-| [IfcHeatingValueMeasure](./ifcheatingvaluemeasure/) |  |
-| [IfcHourInDay](./ifchourinday/) |  |
-| [IfcIdentifier](./ifcidentifier/) |  |
-| [IfcIlluminanceMeasure](./ifcilluminancemeasure/) |  |
-| [IfcInductanceMeasure](./ifcinductancemeasure/) |  |
-| [IfcInteger](./ifcinteger/) |  |
-| [IfcIntegerCountRateMeasure](./ifcintegercountratemeasure/) |  |
-| [IfcIonConcentrationMeasure](./ifcionconcentrationmeasure/) |  |
-| [IfcIsothermalMoistureCapacityMeasure](./ifcisothermalmoisturecapacitymeasure/) |  |
-| [IfcKinematicViscosityMeasure](./ifckinematicviscositymeasure/) |  |
-| [IfcLabel](./ifclabel/) |  |
-| [IfcLayeredItem](./ifclayereditem/) |  |
-| [IfcLengthMeasure](./ifclengthmeasure/) |  |
-| [IfcLibrarySelect](./ifclibraryselect/) |  |
-| [IfcLightDistributionDataSourceSelect](./ifclightdistributiondatasourceselect/) |  |
-| [IfcLinearForceMeasure](./ifclinearforcemeasure/) |  |
-| [IfcLinearMomentMeasure](./ifclinearmomentmeasure/) |  |
-| [IfcLinearStiffnessMeasure](./ifclinearstiffnessmeasure/) |  |
-| [IfcLinearVelocityMeasure](./ifclinearvelocitymeasure/) |  |
-| [IfcLogical](./ifclogical/) |  |
-| [IfcLuminousFluxMeasure](./ifcluminousfluxmeasure/) |  |
-| [IfcLuminousIntensityDistributionMeasure](./ifcluminousintensitydistributionmeasure/) |  |
-| [IfcLuminousIntensityMeasure](./ifcluminousintensitymeasure/) |  |
-| [IfcMagneticFluxDensityMeasure](./ifcmagneticfluxdensitymeasure/) |  |
-| [IfcMagneticFluxMeasure](./ifcmagneticfluxmeasure/) |  |
-| [IfcMassDensityMeasure](./ifcmassdensitymeasure/) |  |
-| [IfcMassFlowRateMeasure](./ifcmassflowratemeasure/) |  |
-| [IfcMassMeasure](./ifcmassmeasure/) |  |
-| [IfcMassPerLengthMeasure](./ifcmassperlengthmeasure/) |  |
-| [IfcMaterialSelect](./ifcmaterialselect/) |  |
-| [IfcMeasureValue](./ifcmeasurevalue/) |  |
-| [IfcMetricValueSelect](./ifcmetricvalueselect/) |  |
-| [IfcMinuteInHour](./ifcminuteinhour/) |  |
-| [IfcModulusOfElasticityMeasure](./ifcmodulusofelasticitymeasure/) |  |
-| [IfcModulusOfLinearSubgradeReactionMeasure](./ifcmodulusoflinearsubgradereactionmeasure/) |  |
-| [IfcModulusOfRotationalSubgradeReactionMeasure](./ifcmodulusofrotationalsubgradereactionmeasure/) |  |
-| [IfcModulusOfSubgradeReactionMeasure](./ifcmodulusofsubgradereactionmeasure/) |  |
-| [IfcMoistureDiffusivityMeasure](./ifcmoisturediffusivitymeasure/) |  |
-| [IfcMolecularWeightMeasure](./ifcmolecularweightmeasure/) |  |
-| [IfcMomentOfInertiaMeasure](./ifcmomentofinertiameasure/) |  |
-| [IfcMonetaryMeasure](./ifcmonetarymeasure/) |  |
-| [IfcMonthInYearNumber](./ifcmonthinyearnumber/) |  |
-| [IfcNormalisedRatioMeasure](./ifcnormalisedratiomeasure/) |  |
-| [IfcNumericMeasure](./ifcnumericmeasure/) |  |
-| [IfcObjectReferenceSelect](./ifcobjectreferenceselect/) |  |
-| [IfcOrientationSelect](./ifcorientationselect/) |  |
-| [IfcPHMeasure](./ifcphmeasure/) |  |
-| [IfcParameterValue](./ifcparametervalue/) |  |
-| [IfcPlanarForceMeasure](./ifcplanarforcemeasure/) |  |
-| [IfcPlaneAngleMeasure](./ifcplaneanglemeasure/) |  |
-| [IfcPointOrVertexPoint](./ifcpointorvertexpoint/) |  |
-| [IfcPositiveLengthMeasure](./ifcpositivelengthmeasure/) |  |
-| [IfcPositivePlaneAngleMeasure](./ifcpositiveplaneanglemeasure/) |  |
-| [IfcPositiveRatioMeasure](./ifcpositiveratiomeasure/) |  |
-| [IfcPowerMeasure](./ifcpowermeasure/) |  |
-| [IfcPresentableText](./ifcpresentabletext/) |  |
-| [IfcPresentationStyleSelect](./ifcpresentationstyleselect/) |  |
-| [IfcPressureMeasure](./ifcpressuremeasure/) |  |
-| [IfcRadioActivityMeasure](./ifcradioactivitymeasure/) |  |
-| [IfcRatioMeasure](./ifcratiomeasure/) |  |
-| [IfcReal](./ifcreal/) |  |
-| [IfcRotationalFrequencyMeasure](./ifcrotationalfrequencymeasure/) |  |
-| [IfcRotationalMassMeasure](./ifcrotationalmassmeasure/) |  |
-| [IfcRotationalStiffnessMeasure](./ifcrotationalstiffnessmeasure/) |  |
-| [IfcSecondInMinute](./ifcsecondinminute/) |  |
-| [IfcSectionModulusMeasure](./ifcsectionmodulusmeasure/) |  |
-| [IfcSectionalAreaIntegralMeasure](./ifcsectionalareaintegralmeasure/) |  |
-| [IfcShearModulusMeasure](./ifcshearmodulusmeasure/) |  |
-| [IfcShell](./ifcshell/) |  |
-| [IfcSimpleValue](./ifcsimplevalue/) |  |
-| [IfcSizeSelect](./ifcsizeselect/) |  |
-| [IfcSolidAngleMeasure](./ifcsolidanglemeasure/) |  |
-| [IfcSoundPowerMeasure](./ifcsoundpowermeasure/) |  |
-| [IfcSoundPressureMeasure](./ifcsoundpressuremeasure/) |  |
-| [IfcSpecificHeatCapacityMeasure](./ifcspecificheatcapacitymeasure/) |  |
-| [IfcSpecularExponent](./ifcspecularexponent/) |  |
-| [IfcSpecularHighlightSelect](./ifcspecularhighlightselect/) |  |
-| [IfcSpecularRoughness](./ifcspecularroughness/) |  |
-| [IfcStructuralActivityAssignmentSelect](./ifcstructuralactivityassignmentselect/) |  |
-| [IfcSurfaceOrFaceSurface](./ifcsurfaceorfacesurface/) |  |
-| [IfcSurfaceStyleElementSelect](./ifcsurfacestyleelementselect/) |  |
-| [IfcSymbolStyleSelect](./ifcsymbolstyleselect/) |  |
-| [IfcTemperatureGradientMeasure](./ifctemperaturegradientmeasure/) |  |
-| [IfcText](./ifctext/) |  |
-| [IfcTextAlignment](./ifctextalignment/) |  |
-| [IfcTextDecoration](./ifctextdecoration/) |  |
-| [IfcTextFontName](./ifctextfontname/) |  |
-| [IfcTextFontSelect](./ifctextfontselect/) |  |
-| [IfcTextStyleSelect](./ifctextstyleselect/) |  |
-| [IfcTextTransformation](./ifctexttransformation/) |  |
-| [IfcThermalAdmittanceMeasure](./ifcthermaladmittancemeasure/) |  |
-| [IfcThermalConductivityMeasure](./ifcthermalconductivitymeasure/) |  |
-| [IfcThermalExpansionCoefficientMeasure](./ifcthermalexpansioncoefficientmeasure/) |  |
-| [IfcThermalResistanceMeasure](./ifcthermalresistancemeasure/) |  |
-| [IfcThermalTransmittanceMeasure](./ifcthermaltransmittancemeasure/) |  |
-| [IfcThermodynamicTemperatureMeasure](./ifcthermodynamictemperaturemeasure/) |  |
-| [IfcTimeMeasure](./ifctimemeasure/) |  |
-| [IfcTimeStamp](./ifctimestamp/) |  |
-| [IfcTorqueMeasure](./ifctorquemeasure/) |  |
-| [IfcTrimmingSelect](./ifctrimmingselect/) |  |
-| [IfcUnit](./ifcunit/) |  |
-| [IfcValue](./ifcvalue/) |  |
-| [IfcVaporPermeabilityMeasure](./ifcvaporpermeabilitymeasure/) |  |
-| [IfcVectorOrDirection](./ifcvectorordirection/) |  |
-| [IfcVolumeMeasure](./ifcvolumemeasure/) |  |
-| [IfcVolumetricFlowRateMeasure](./ifcvolumetricflowratemeasure/) |  |
-| [IfcWarpingConstantMeasure](./ifcwarpingconstantmeasure/) |  |
-| [IfcWarpingMomentMeasure](./ifcwarpingmomentmeasure/) |  |
-| [IfcYearNumber](./ifcyearnumber/) |  |
+| [IfcAbsorbedDoseMeasure2X3](./ifcabsorbeddosemeasure2x3/) | IfcAbsorbedDoseMeasure |
+| [IfcAccelerationMeasure2X3](./ifcaccelerationmeasure2x3/) | IfcAccelerationMeasure |
+| [IfcActorSelect2X3](./ifcactorselect2x3/) | IfcActorSelect |
+| [IfcAmountOfSubstanceMeasure2X3](./ifcamountofsubstancemeasure2x3/) | IfcAmountOfSubstanceMeasure |
+| [IfcAngularVelocityMeasure2X3](./ifcangularvelocitymeasure2x3/) | IfcAngularVelocityMeasure |
+| [IfcAppliedValueSelect2X3](./ifcappliedvalueselect2x3/) | IfcAppliedValueSelect |
+| [IfcAreaMeasure2X3](./ifcareameasure2x3/) | IfcAreaMeasure |
+| [IfcAxis2Placement2X3](./ifcaxis2placement2x3/) | IfcAxis2Placement |
+| [IfcBoolean2X3](./ifcboolean2x3/) | IfcBoolean |
+| [IfcBooleanOperand2X3](./ifcbooleanoperand2x3/) | IfcBooleanOperand |
+| [IfcBoxAlignment2X3](./ifcboxalignment2x3/) | IfcBoxAlignment |
+| [IfcCharacterStyleSelect2X3](./ifccharacterstyleselect2x3/) | IfcCharacterStyleSelect |
+| [IfcClassificationNotationSelect2X3](./ifcclassificationnotationselect2x3/) | IfcClassificationNotationSelect |
+| [IfcColour2X3](./ifccolour2x3/) | IfcColour |
+| [IfcColourOrFactor2X3](./ifccolourorfactor2x3/) | IfcColourOrFactor |
+| [IfcComplexNumber2X3](./ifccomplexnumber2x3/) | IfcComplexNumber |
+| [IfcCompoundPlaneAngleMeasure2X3](./ifccompoundplaneanglemeasure2x3/) | IfcCompoundPlaneAngleMeasure |
+| [IfcConditionCriterionSelect2X3](./ifcconditioncriterionselect2x3/) | IfcConditionCriterionSelect |
+| [IfcContextDependentMeasure2X3](./ifccontextdependentmeasure2x3/) | IfcContextDependentMeasure |
+| [IfcCountMeasure2X3](./ifccountmeasure2x3/) | IfcCountMeasure |
+| [IfcCsgSelect2X3](./ifccsgselect2x3/) | IfcCsgSelect |
+| [IfcCurvatureMeasure2X3](./ifccurvaturemeasure2x3/) | IfcCurvatureMeasure |
+| [IfcCurveFontOrScaledCurveFontSelect2X3](./ifccurvefontorscaledcurvefontselect2x3/) | IfcCurveFontOrScaledCurveFontSelect |
+| [IfcCurveOrEdgeCurve2X3](./ifccurveoredgecurve2x3/) | IfcCurveOrEdgeCurve |
+| [IfcCurveStyleFontSelect2X3](./ifccurvestylefontselect2x3/) | IfcCurveStyleFontSelect |
+| [IfcDateTimeSelect2X3](./ifcdatetimeselect2x3/) | IfcDateTimeSelect |
+| [IfcDayInMonthNumber2X3](./ifcdayinmonthnumber2x3/) | IfcDayInMonthNumber |
+| [IfcDaylightSavingHour2X3](./ifcdaylightsavinghour2x3/) | IfcDaylightSavingHour |
+| [IfcDefinedSymbolSelect2X3](./ifcdefinedsymbolselect2x3/) | IfcDefinedSymbolSelect |
+| [IfcDerivedMeasureValue2X3](./ifcderivedmeasurevalue2x3/) | IfcDerivedMeasureValue |
+| [IfcDescriptiveMeasure2X3](./ifcdescriptivemeasure2x3/) | IfcDescriptiveMeasure |
+| [IfcDimensionCount2X3](./ifcdimensioncount2x3/) | IfcDimensionCount |
+| [IfcDocumentSelect2X3](./ifcdocumentselect2x3/) | IfcDocumentSelect |
+| [IfcDoseEquivalentMeasure2X3](./ifcdoseequivalentmeasure2x3/) | IfcDoseEquivalentMeasure |
+| [IfcDraughtingCalloutElement2X3](./ifcdraughtingcalloutelement2x3/) | IfcDraughtingCalloutElement |
+| [IfcDynamicViscosityMeasure2X3](./ifcdynamicviscositymeasure2x3/) | IfcDynamicViscosityMeasure |
+| [IfcElectricCapacitanceMeasure2X3](./ifcelectriccapacitancemeasure2x3/) | IfcElectricCapacitanceMeasure |
+| [IfcElectricChargeMeasure2X3](./ifcelectricchargemeasure2x3/) | IfcElectricChargeMeasure |
+| [IfcElectricConductanceMeasure2X3](./ifcelectricconductancemeasure2x3/) | IfcElectricConductanceMeasure |
+| [IfcElectricCurrentMeasure2X3](./ifcelectriccurrentmeasure2x3/) | IfcElectricCurrentMeasure |
+| [IfcElectricResistanceMeasure2X3](./ifcelectricresistancemeasure2x3/) | IfcElectricResistanceMeasure |
+| [IfcElectricVoltageMeasure2X3](./ifcelectricvoltagemeasure2x3/) | IfcElectricVoltageMeasure |
+| [IfcEnergyMeasure2X3](./ifcenergymeasure2x3/) | IfcEnergyMeasure |
+| [IfcFillAreaStyleTileShapeSelect2X3](./ifcfillareastyletileshapeselect2x3/) | IfcFillAreaStyleTileShapeSelect |
+| [IfcFillStyleSelect2X3](./ifcfillstyleselect2x3/) | IfcFillStyleSelect |
+| [IfcFontStyle2X3](./ifcfontstyle2x3/) | IfcFontStyle |
+| [IfcFontVariant2X3](./ifcfontvariant2x3/) | IfcFontVariant |
+| [IfcFontWeight2X3](./ifcfontweight2x3/) | IfcFontWeight |
+| [IfcForceMeasure2X3](./ifcforcemeasure2x3/) | IfcForceMeasure |
+| [IfcFrequencyMeasure2X3](./ifcfrequencymeasure2x3/) | IfcFrequencyMeasure |
+| [IfcGeometricSetSelect2X3](./ifcgeometricsetselect2x3/) | IfcGeometricSetSelect |
+| [IfcGloballyUniqueId2X3](./ifcgloballyuniqueid2x3/) | IfcGloballyUniqueId |
+| [IfcHatchLineDistanceSelect2X3](./ifchatchlinedistanceselect2x3/) | IfcHatchLineDistanceSelect |
+| [IfcHeatFluxDensityMeasure2X3](./ifcheatfluxdensitymeasure2x3/) | IfcHeatFluxDensityMeasure |
+| [IfcHeatingValueMeasure2X3](./ifcheatingvaluemeasure2x3/) | IfcHeatingValueMeasure |
+| [IfcHourInDay2X3](./ifchourinday2x3/) | IfcHourInDay |
+| [IfcIdentifier2X3](./ifcidentifier2x3/) | IfcIdentifier |
+| [IfcIlluminanceMeasure2X3](./ifcilluminancemeasure2x3/) | IfcIlluminanceMeasure |
+| [IfcInductanceMeasure2X3](./ifcinductancemeasure2x3/) | IfcInductanceMeasure |
+| [IfcInteger2X3](./ifcinteger2x3/) | IfcInteger |
+| [IfcIntegerCountRateMeasure2X3](./ifcintegercountratemeasure2x3/) | IfcIntegerCountRateMeasure |
+| [IfcIonConcentrationMeasure2X3](./ifcionconcentrationmeasure2x3/) | IfcIonConcentrationMeasure |
+| [IfcIsothermalMoistureCapacityMeasure2X3](./ifcisothermalmoisturecapacitymeasure2x3/) | IfcIsothermalMoistureCapacityMeasure |
+| [IfcKinematicViscosityMeasure2X3](./ifckinematicviscositymeasure2x3/) | IfcKinematicViscosityMeasure |
+| [IfcLabel2X3](./ifclabel2x3/) | IfcLabel |
+| [IfcLayeredItem2X3](./ifclayereditem2x3/) | IfcLayeredItem |
+| [IfcLengthMeasure2X3](./ifclengthmeasure2x3/) |  |
+| [IfcLibrarySelect2X3](./ifclibraryselect2x3/) | IfcLibrarySelect |
+| [IfcLightDistributionDataSourceSelect2X3](./ifclightdistributiondatasourceselect2x3/) | IfcLightDistributionDataSourceSelect |
+| [IfcLinearForceMeasure2X3](./ifclinearforcemeasure2x3/) | IfcLinearForceMeasure |
+| [IfcLinearMomentMeasure2X3](./ifclinearmomentmeasure2x3/) | IfcLinearMomentMeasure |
+| [IfcLinearStiffnessMeasure2X3](./ifclinearstiffnessmeasure2x3/) | IfcLinearStiffnessMeasure |
+| [IfcLinearVelocityMeasure2X3](./ifclinearvelocitymeasure2x3/) | IfcLinearVelocityMeasure |
+| [IfcLogical2X3](./ifclogical2x3/) | IfcLogical |
+| [IfcLuminousFluxMeasure2X3](./ifcluminousfluxmeasure2x3/) | IfcLuminousFluxMeasure |
+| [IfcLuminousIntensityDistributionMeasure2X3](./ifcluminousintensitydistributionmeasure2x3/) | IfcLuminousIntensityDistributionMeasure |
+| [IfcLuminousIntensityMeasure2X3](./ifcluminousintensitymeasure2x3/) | IfcLuminousIntensityMeasure |
+| [IfcMagneticFluxDensityMeasure2X3](./ifcmagneticfluxdensitymeasure2x3/) | IfcMagneticFluxDensityMeasure |
+| [IfcMagneticFluxMeasure2X3](./ifcmagneticfluxmeasure2x3/) | IfcMagneticFluxMeasure |
+| [IfcMassDensityMeasure2X3](./ifcmassdensitymeasure2x3/) | IfcMassDensityMeasure |
+| [IfcMassFlowRateMeasure2X3](./ifcmassflowratemeasure2x3/) | IfcMassFlowRateMeasure |
+| [IfcMassMeasure2X3](./ifcmassmeasure2x3/) | IfcMassMeasure |
+| [IfcMassPerLengthMeasure2X3](./ifcmassperlengthmeasure2x3/) | IfcMassPerLengthMeasure |
+| [IfcMaterialSelect2X3](./ifcmaterialselect2x3/) | IfcMaterialSelect |
+| [IfcMeasureValue2X3](./ifcmeasurevalue2x3/) | IfcMeasureValue |
+| [IfcMetricValueSelect2X3](./ifcmetricvalueselect2x3/) | IfcMetricValueSelect |
+| [IfcMinuteInHour2X3](./ifcminuteinhour2x3/) | IfcMinuteInHour |
+| [IfcModulusOfElasticityMeasure2X3](./ifcmodulusofelasticitymeasure2x3/) | IfcModulusOfElasticityMeasure |
+| [IfcModulusOfLinearSubgradeReactionMeasure2X3](./ifcmodulusoflinearsubgradereactionmeasure2x3/) | IfcModulusOfLinearSubgradeReactionMeasure |
+| [IfcModulusOfRotationalSubgradeReactionMeasure2X3](./ifcmodulusofrotationalsubgradereactionmeasure2x3/) | IfcModulusOfRotationalSubgradeReactionMeasure |
+| [IfcModulusOfSubgradeReactionMeasure2X3](./ifcmodulusofsubgradereactionmeasure2x3/) | IfcModulusOfSubgradeReactionMeasure |
+| [IfcMoistureDiffusivityMeasure2X3](./ifcmoisturediffusivitymeasure2x3/) | IfcMoistureDiffusivityMeasure |
+| [IfcMolecularWeightMeasure2X3](./ifcmolecularweightmeasure2x3/) | IfcMolecularWeightMeasure |
+| [IfcMomentOfInertiaMeasure2X3](./ifcmomentofinertiameasure2x3/) | IfcMomentOfInertiaMeasure |
+| [IfcMonetaryMeasure2X3](./ifcmonetarymeasure2x3/) | IfcMonetaryMeasure |
+| [IfcMonthInYearNumber2X3](./ifcmonthinyearnumber2x3/) | IfcMonthInYearNumber |
+| [IfcNormalisedRatioMeasure2X3](./ifcnormalisedratiomeasure2x3/) | IfcNormalisedRatioMeasure |
+| [IfcNumericMeasure2X3](./ifcnumericmeasure2x3/) | IfcNumericMeasure |
+| [IfcObjectReferenceSelect2X3](./ifcobjectreferenceselect2x3/) | IfcObjectReferenceSelect |
+| [IfcOrientationSelect2X3](./ifcorientationselect2x3/) | IfcOrientationSelect |
+| [IfcPHMeasure2X3](./ifcphmeasure2x3/) | IfcPHMeasure |
+| [IfcParameterValue2X3](./ifcparametervalue2x3/) |  |
+| [IfcPlanarForceMeasure2X3](./ifcplanarforcemeasure2x3/) | IfcPlanarForceMeasure |
+| [IfcPlaneAngleMeasure2X3](./ifcplaneanglemeasure2x3/) | IfcPlaneAngleMeasure |
+| [IfcPointOrVertexPoint2X3](./ifcpointorvertexpoint2x3/) | IfcPointOrVertexPoint |
+| [IfcPositiveLengthMeasure2X3](./ifcpositivelengthmeasure2x3/) | IfcPositiveLengthMeasure |
+| [IfcPositivePlaneAngleMeasure2X3](./ifcpositiveplaneanglemeasure2x3/) | IfcPositivePlaneAngleMeasure |
+| [IfcPositiveRatioMeasure2X3](./ifcpositiveratiomeasure2x3/) | IfcPositiveRatioMeasure |
+| [IfcPowerMeasure2X3](./ifcpowermeasure2x3/) | IfcPowerMeasure |
+| [IfcPresentableText2X3](./ifcpresentabletext2x3/) | IfcPresentableText |
+| [IfcPresentationStyleSelect2X3](./ifcpresentationstyleselect2x3/) | IfcPresentationStyleSelect |
+| [IfcPressureMeasure2X3](./ifcpressuremeasure2x3/) | IfcPressureMeasure |
+| [IfcRadioActivityMeasure2X3](./ifcradioactivitymeasure2x3/) | IfcRadioActivityMeasure |
+| [IfcRatioMeasure2X3](./ifcratiomeasure2x3/) | IfcRatioMeasure |
+| [IfcReal2X3](./ifcreal2x3/) | IfcReal |
+| [IfcRotationalFrequencyMeasure2X3](./ifcrotationalfrequencymeasure2x3/) | IfcRotationalFrequencyMeasure |
+| [IfcRotationalMassMeasure2X3](./ifcrotationalmassmeasure2x3/) | IfcRotationalMassMeasure |
+| [IfcRotationalStiffnessMeasure2X3](./ifcrotationalstiffnessmeasure2x3/) | IfcRotationalStiffnessMeasure |
+| [IfcSecondInMinute2X3](./ifcsecondinminute2x3/) | IfcSecondInMinute |
+| [IfcSectionModulusMeasure2X3](./ifcsectionmodulusmeasure2x3/) | IfcSectionModulusMeasure |
+| [IfcSectionalAreaIntegralMeasure2X3](./ifcsectionalareaintegralmeasure2x3/) | IfcSectionalAreaIntegralMeasure |
+| [IfcShearModulusMeasure2X3](./ifcshearmodulusmeasure2x3/) | IfcShearModulusMeasure |
+| [IfcShell2X3](./ifcshell2x3/) | IfcShell |
+| [IfcSimpleValue2X3](./ifcsimplevalue2x3/) | IfcSimpleValue |
+| [IfcSizeSelect2X3](./ifcsizeselect2x3/) | IfcSizeSelect |
+| [IfcSolidAngleMeasure2X3](./ifcsolidanglemeasure2x3/) | IfcSolidAngleMeasure |
+| [IfcSoundPowerMeasure2X3](./ifcsoundpowermeasure2x3/) | IfcSoundPowerMeasure |
+| [IfcSoundPressureMeasure2X3](./ifcsoundpressuremeasure2x3/) | IfcSoundPressureMeasure |
+| [IfcSpecificHeatCapacityMeasure2X3](./ifcspecificheatcapacitymeasure2x3/) | IfcSpecificHeatCapacityMeasure |
+| [IfcSpecularExponent2X3](./ifcspecularexponent2x3/) | IfcSpecularExponent |
+| [IfcSpecularHighlightSelect2X3](./ifcspecularhighlightselect2x3/) | IfcSpecularHighlightSelect |
+| [IfcSpecularRoughness2X3](./ifcspecularroughness2x3/) | IfcSpecularRoughness |
+| [IfcStructuralActivityAssignmentSelect2X3](./ifcstructuralactivityassignmentselect2x3/) | IfcStructuralActivityAssignmentSelect |
+| [IfcSurfaceOrFaceSurface2X3](./ifcsurfaceorfacesurface2x3/) | IfcSurfaceOrFaceSurface |
+| [IfcSurfaceStyleElementSelect2X3](./ifcsurfacestyleelementselect2x3/) | IfcSurfaceStyleElementSelect |
+| [IfcSymbolStyleSelect2X3](./ifcsymbolstyleselect2x3/) | IfcSymbolStyleSelect |
+| [IfcTemperatureGradientMeasure2X3](./ifctemperaturegradientmeasure2x3/) | IfcTemperatureGradientMeasure |
+| [IfcText2X3](./ifctext2x3/) | IfcText |
+| [IfcTextAlignment2X3](./ifctextalignment2x3/) | IfcTextAlignment |
+| [IfcTextDecoration2X3](./ifctextdecoration2x3/) | IfcTextDecoration |
+| [IfcTextFontName2X3](./ifctextfontname2x3/) | IfcTextFontName |
+| [IfcTextFontSelect2X3](./ifctextfontselect2x3/) | IfcTextFontSelect |
+| [IfcTextStyleSelect2X3](./ifctextstyleselect2x3/) | IfcTextStyleSelect |
+| [IfcTextTransformation2X3](./ifctexttransformation2x3/) | IfcTextTransformation |
+| [IfcThermalAdmittanceMeasure2X3](./ifcthermaladmittancemeasure2x3/) | IfcThermalAdmittanceMeasure |
+| [IfcThermalConductivityMeasure2X3](./ifcthermalconductivitymeasure2x3/) | IfcThermalConductivityMeasure |
+| [IfcThermalExpansionCoefficientMeasure2X3](./ifcthermalexpansioncoefficientmeasure2x3/) | IfcThermalExpansionCoefficientMeasure |
+| [IfcThermalResistanceMeasure2X3](./ifcthermalresistancemeasure2x3/) | IfcThermalResistanceMeasure |
+| [IfcThermalTransmittanceMeasure2X3](./ifcthermaltransmittancemeasure2x3/) | IfcThermalTransmittanceMeasure |
+| [IfcThermodynamicTemperatureMeasure2X3](./ifcthermodynamictemperaturemeasure2x3/) | IfcThermodynamicTemperatureMeasure |
+| [IfcTimeMeasure2X3](./ifctimemeasure2x3/) | IfcTimeMeasure |
+| [IfcTimeStamp2X3](./ifctimestamp2x3/) | IfcTimeStamp |
+| [IfcTorqueMeasure2X3](./ifctorquemeasure2x3/) | IfcTorqueMeasure |
+| [IfcTrimmingSelect2X3](./ifctrimmingselect2x3/) | IfcTrimmingSelect |
+| [IfcUnit2X3](./ifcunit2x3/) | IfcUnit |
+| [IfcValue2X3](./ifcvalue2x3/) | IfcValue |
+| [IfcVaporPermeabilityMeasure2X3](./ifcvaporpermeabilitymeasure2x3/) | IfcVaporPermeabilityMeasure |
+| [IfcVectorOrDirection2X3](./ifcvectorordirection2x3/) | IfcVectorOrDirection |
+| [IfcVolumeMeasure2X3](./ifcvolumemeasure2x3/) | IfcVolumeMeasure |
+| [IfcVolumetricFlowRateMeasure2X3](./ifcvolumetricflowratemeasure2x3/) | IfcVolumetricFlowRateMeasure |
+| [IfcWarpingConstantMeasure2X3](./ifcwarpingconstantmeasure2x3/) | IfcWarpingConstantMeasure |
+| [IfcWarpingMomentMeasure2X3](./ifcwarpingmomentmeasure2x3/) | IfcWarpingMomentMeasure |
+| [IfcYearNumber2X3](./ifcyearnumber2x3/) | IfcYearNumber |
 
-## Enums
+## Enumeration
 
-| Name | Description |
+| Enumeration | Description |
 | --- | --- |
-| [IfcActionSourceTypeEnum](./ifcactionsourcetypeenum/) |  |
-| [IfcActionTypeEnum](./ifcactiontypeenum/) |  |
-| [IfcActuatorTypeEnum](./ifcactuatortypeenum/) |  |
-| [IfcAddressTypeEnum](./ifcaddresstypeenum/) |  |
-| [IfcAheadOrBehind](./ifcaheadorbehind/) |  |
-| [IfcAirTerminalBoxTypeEnum](./ifcairterminalboxtypeenum/) |  |
-| [IfcAirTerminalTypeEnum](./ifcairterminaltypeenum/) |  |
-| [IfcAirToAirHeatRecoveryTypeEnum](./ifcairtoairheatrecoverytypeenum/) |  |
-| [IfcAlarmTypeEnum](./ifcalarmtypeenum/) |  |
-| [IfcAnalysisModelTypeEnum](./ifcanalysismodeltypeenum/) |  |
-| [IfcAnalysisTheoryTypeEnum](./ifcanalysistheorytypeenum/) |  |
-| [IfcArithmeticOperatorEnum](./ifcarithmeticoperatorenum/) |  |
-| [IfcAssemblyPlaceEnum](./ifcassemblyplaceenum/) |  |
-| [IfcBSplineCurveForm](./ifcbsplinecurveform/) |  |
-| [IfcBeamTypeEnum](./ifcbeamtypeenum/) |  |
-| [IfcBenchmarkEnum](./ifcbenchmarkenum/) |  |
-| [IfcBoilerTypeEnum](./ifcboilertypeenum/) |  |
-| [IfcBooleanOperator](./ifcbooleanoperator/) |  |
-| [IfcBuildingElementProxyTypeEnum](./ifcbuildingelementproxytypeenum/) |  |
-| [IfcCableCarrierFittingTypeEnum](./ifccablecarrierfittingtypeenum/) |  |
-| [IfcCableCarrierSegmentTypeEnum](./ifccablecarriersegmenttypeenum/) |  |
-| [IfcCableSegmentTypeEnum](./ifccablesegmenttypeenum/) |  |
-| [IfcChangeActionEnum](./ifcchangeactionenum/) |  |
-| [IfcChillerTypeEnum](./ifcchillertypeenum/) |  |
-| [IfcCoilTypeEnum](./ifccoiltypeenum/) |  |
-| [IfcColumnTypeEnum](./ifccolumntypeenum/) |  |
-| [IfcCompressorTypeEnum](./ifccompressortypeenum/) |  |
-| [IfcCondenserTypeEnum](./ifccondensertypeenum/) |  |
-| [IfcConnectionTypeEnum](./ifcconnectiontypeenum/) |  |
-| [IfcConstraintEnum](./ifcconstraintenum/) |  |
-| [IfcControllerTypeEnum](./ifccontrollertypeenum/) |  |
-| [IfcCooledBeamTypeEnum](./ifccooledbeamtypeenum/) |  |
-| [IfcCoolingTowerTypeEnum](./ifccoolingtowertypeenum/) |  |
-| [IfcCostScheduleTypeEnum](./ifccostscheduletypeenum/) |  |
-| [IfcCoveringTypeEnum](./ifccoveringtypeenum/) |  |
-| [IfcCurrencyEnum](./ifccurrencyenum/) |  |
-| [IfcCurtainWallTypeEnum](./ifccurtainwalltypeenum/) |  |
-| [IfcDamperTypeEnum](./ifcdampertypeenum/) |  |
-| [IfcDataOriginEnum](./ifcdataoriginenum/) |  |
-| [IfcDerivedUnitEnum](./ifcderivedunitenum/) |  |
-| [IfcDimensionExtentUsage](./ifcdimensionextentusage/) |  |
-| [IfcDirectionSenseEnum](./ifcdirectionsenseenum/) |  |
-| [IfcDistributionChamberElementTypeEnum](./ifcdistributionchamberelementtypeenum/) |  |
-| [IfcDocumentConfidentialityEnum](./ifcdocumentconfidentialityenum/) |  |
-| [IfcDocumentStatusEnum](./ifcdocumentstatusenum/) |  |
-| [IfcDoorPanelOperationEnum](./ifcdoorpaneloperationenum/) |  |
-| [IfcDoorPanelPositionEnum](./ifcdoorpanelpositionenum/) |  |
-| [IfcDoorStyleConstructionEnum](./ifcdoorstyleconstructionenum/) |  |
-| [IfcDoorStyleOperationEnum](./ifcdoorstyleoperationenum/) |  |
-| [IfcDuctFittingTypeEnum](./ifcductfittingtypeenum/) |  |
-| [IfcDuctSegmentTypeEnum](./ifcductsegmenttypeenum/) |  |
-| [IfcDuctSilencerTypeEnum](./ifcductsilencertypeenum/) |  |
-| [IfcElectricApplianceTypeEnum](./ifcelectricappliancetypeenum/) |  |
-| [IfcElectricCurrentEnum](./ifcelectriccurrentenum/) |  |
-| [IfcElectricDistributionPointFunctionEnum](./ifcelectricdistributionpointfunctionenum/) |  |
-| [IfcElectricFlowStorageDeviceTypeEnum](./ifcelectricflowstoragedevicetypeenum/) |  |
-| [IfcElectricGeneratorTypeEnum](./ifcelectricgeneratortypeenum/) |  |
-| [IfcElectricHeaterTypeEnum](./ifcelectricheatertypeenum/) |  |
-| [IfcElectricMotorTypeEnum](./ifcelectricmotortypeenum/) |  |
-| [IfcElectricTimeControlTypeEnum](./ifcelectrictimecontroltypeenum/) |  |
-| [IfcElementAssemblyTypeEnum](./ifcelementassemblytypeenum/) |  |
-| [IfcElementCompositionEnum](./ifcelementcompositionenum/) |  |
-| [IfcEnergySequenceEnum](./ifcenergysequenceenum/) |  |
-| [IfcEnvironmentalImpactCategoryEnum](./ifcenvironmentalimpactcategoryenum/) |  |
-| [IfcEvaporativeCoolerTypeEnum](./ifcevaporativecoolertypeenum/) |  |
-| [IfcEvaporatorTypeEnum](./ifcevaporatortypeenum/) |  |
-| [IfcFanTypeEnum](./ifcfantypeenum/) |  |
-| [IfcFilterTypeEnum](./ifcfiltertypeenum/) |  |
-| [IfcFireSuppressionTerminalTypeEnum](./ifcfiresuppressionterminaltypeenum/) |  |
-| [IfcFlowDirectionEnum](./ifcflowdirectionenum/) |  |
-| [IfcFlowInstrumentTypeEnum](./ifcflowinstrumenttypeenum/) |  |
-| [IfcFlowMeterTypeEnum](./ifcflowmetertypeenum/) |  |
-| [IfcFootingTypeEnum](./ifcfootingtypeenum/) |  |
-| [IfcGasTerminalTypeEnum](./ifcgasterminaltypeenum/) |  |
-| [IfcGeometricProjectionEnum](./ifcgeometricprojectionenum/) |  |
-| [IfcGlobalOrLocalEnum](./ifcglobalorlocalenum/) |  |
-| [IfcHeatExchangerTypeEnum](./ifcheatexchangertypeenum/) |  |
-| [IfcHumidifierTypeEnum](./ifchumidifiertypeenum/) |  |
-| [IfcInternalOrExternalEnum](./ifcinternalorexternalenum/) |  |
-| [IfcInventoryTypeEnum](./ifcinventorytypeenum/) |  |
-| [IfcJunctionBoxTypeEnum](./ifcjunctionboxtypeenum/) |  |
-| [IfcLampTypeEnum](./ifclamptypeenum/) |  |
-| [IfcLayerSetDirectionEnum](./ifclayersetdirectionenum/) |  |
-| [IfcLightDistributionCurveEnum](./ifclightdistributioncurveenum/) |  |
-| [IfcLightEmissionSourceEnum](./ifclightemissionsourceenum/) |  |
-| [IfcLightFixtureTypeEnum](./ifclightfixturetypeenum/) |  |
-| [IfcLoadGroupTypeEnum](./ifcloadgrouptypeenum/) |  |
-| [IfcLogicalOperatorEnum](./ifclogicaloperatorenum/) |  |
-| [IfcMemberTypeEnum](./ifcmembertypeenum/) |  |
-| [IfcMotorConnectionTypeEnum](./ifcmotorconnectiontypeenum/) |  |
-| [IfcNullStyle](./ifcnullstyle/) |  |
-| [IfcObjectTypeEnum](./ifcobjecttypeenum/) |  |
-| [IfcObjectiveEnum](./ifcobjectiveenum/) |  |
-| [IfcOccupantTypeEnum](./ifcoccupanttypeenum/) |  |
-| [IfcOutletTypeEnum](./ifcoutlettypeenum/) |  |
-| [IfcPermeableCoveringOperationEnum](./ifcpermeablecoveringoperationenum/) |  |
-| [IfcPhysicalOrVirtualEnum](./ifcphysicalorvirtualenum/) |  |
-| [IfcPileConstructionEnum](./ifcpileconstructionenum/) |  |
-| [IfcPileTypeEnum](./ifcpiletypeenum/) |  |
-| [IfcPipeFittingTypeEnum](./ifcpipefittingtypeenum/) |  |
-| [IfcPipeSegmentTypeEnum](./ifcpipesegmenttypeenum/) |  |
-| [IfcPlateTypeEnum](./ifcplatetypeenum/) |  |
-| [IfcProcedureTypeEnum](./ifcproceduretypeenum/) |  |
-| [IfcProfileTypeEnum](./ifcprofiletypeenum/) |  |
-| [IfcProjectOrderRecordTypeEnum](./ifcprojectorderrecordtypeenum/) |  |
-| [IfcProjectOrderTypeEnum](./ifcprojectordertypeenum/) |  |
-| [IfcProjectedOrTrueLengthEnum](./ifcprojectedortruelengthenum/) |  |
-| [IfcPropertySourceEnum](./ifcpropertysourceenum/) |  |
-| [IfcProtectiveDeviceTypeEnum](./ifcprotectivedevicetypeenum/) |  |
-| [IfcPumpTypeEnum](./ifcpumptypeenum/) |  |
-| [IfcRailingTypeEnum](./ifcrailingtypeenum/) |  |
-| [IfcRampFlightTypeEnum](./ifcrampflighttypeenum/) |  |
-| [IfcRampTypeEnum](./ifcramptypeenum/) |  |
-| [IfcReflectanceMethodEnum](./ifcreflectancemethodenum/) |  |
-| [IfcReinforcingBarRoleEnum](./ifcreinforcingbarroleenum/) |  |
-| [IfcReinforcingBarSurfaceEnum](./ifcreinforcingbarsurfaceenum/) |  |
-| [IfcResourceConsumptionEnum](./ifcresourceconsumptionenum/) |  |
-| [IfcRibPlateDirectionEnum](./ifcribplatedirectionenum/) |  |
-| [IfcRoleEnum](./ifcroleenum/) |  |
-| [IfcRoofTypeEnum](./ifcrooftypeenum/) |  |
-| [IfcSIPrefix](./ifcsiprefix/) |  |
-| [IfcSIUnitName](./ifcsiunitname/) |  |
-| [IfcSanitaryTerminalTypeEnum](./ifcsanitaryterminaltypeenum/) |  |
-| [IfcSectionTypeEnum](./ifcsectiontypeenum/) |  |
-| [IfcSensorTypeEnum](./ifcsensortypeenum/) |  |
-| [IfcSequenceEnum](./ifcsequenceenum/) |  |
-| [IfcServiceLifeFactorTypeEnum](./ifcservicelifefactortypeenum/) |  |
-| [IfcServiceLifeTypeEnum](./ifcservicelifetypeenum/) |  |
-| [IfcSlabTypeEnum](./ifcslabtypeenum/) |  |
-| [IfcSoundScaleEnum](./ifcsoundscaleenum/) |  |
-| [IfcSpaceHeaterTypeEnum](./ifcspaceheatertypeenum/) |  |
-| [IfcSpaceTypeEnum](./ifcspacetypeenum/) |  |
-| [IfcStackTerminalTypeEnum](./ifcstackterminaltypeenum/) |  |
-| [IfcStairFlightTypeEnum](./ifcstairflighttypeenum/) |  |
-| [IfcStairTypeEnum](./ifcstairtypeenum/) |  |
-| [IfcStateEnum](./ifcstateenum/) |  |
-| [IfcStructuralCurveTypeEnum](./ifcstructuralcurvetypeenum/) |  |
-| [IfcStructuralSurfaceTypeEnum](./ifcstructuralsurfacetypeenum/) |  |
-| [IfcSurfaceSide](./ifcsurfaceside/) |  |
-| [IfcSurfaceTextureEnum](./ifcsurfacetextureenum/) |  |
-| [IfcSwitchingDeviceTypeEnum](./ifcswitchingdevicetypeenum/) |  |
-| [IfcTankTypeEnum](./ifctanktypeenum/) |  |
-| [IfcTendonTypeEnum](./ifctendontypeenum/) |  |
-| [IfcTextPath](./ifctextpath/) |  |
-| [IfcThermalLoadSourceEnum](./ifcthermalloadsourceenum/) |  |
-| [IfcThermalLoadTypeEnum](./ifcthermalloadtypeenum/) |  |
-| [IfcTimeSeriesDataTypeEnum](./ifctimeseriesdatatypeenum/) |  |
-| [IfcTimeSeriesScheduleTypeEnum](./ifctimeseriesscheduletypeenum/) |  |
-| [IfcTransformerTypeEnum](./ifctransformertypeenum/) |  |
-| [IfcTransitionCode](./ifctransitioncode/) |  |
-| [IfcTransportElementTypeEnum](./ifctransportelementtypeenum/) |  |
-| [IfcTrimmingPreference](./ifctrimmingpreference/) |  |
-| [IfcTubeBundleTypeEnum](./ifctubebundletypeenum/) |  |
-| [IfcUnitEnum](./ifcunitenum/) |  |
-| [IfcUnitaryEquipmentTypeEnum](./ifcunitaryequipmenttypeenum/) |  |
-| [IfcValveTypeEnum](./ifcvalvetypeenum/) |  |
-| [IfcVibrationIsolatorTypeEnum](./ifcvibrationisolatortypeenum/) |  |
-| [IfcWallTypeEnum](./ifcwalltypeenum/) |  |
-| [IfcWasteTerminalTypeEnum](./ifcwasteterminaltypeenum/) |  |
-| [IfcWindowPanelOperationEnum](./ifcwindowpaneloperationenum/) |  |
-| [IfcWindowPanelPositionEnum](./ifcwindowpanelpositionenum/) |  |
-| [IfcWindowStyleConstructionEnum](./ifcwindowstyleconstructionenum/) |  |
-| [IfcWindowStyleOperationEnum](./ifcwindowstyleoperationenum/) |  |
-| [IfcWorkControlTypeEnum](./ifcworkcontroltypeenum/) |  |
+| [IfcActionSourceTypeEnum2X3](./ifcactionsourcetypeenum2x3/) | IfcActionSourceTypeEnum |
+| [IfcActionTypeEnum2X3](./ifcactiontypeenum2x3/) | IfcActionTypeEnum |
+| [IfcActuatorTypeEnum2X3](./ifcactuatortypeenum2x3/) | IfcActuatorTypeEnum |
+| [IfcAddressTypeEnum2X3](./ifcaddresstypeenum2x3/) | IfcAddressTypeEnum |
+| [IfcAheadOrBehind2X3](./ifcaheadorbehind2x3/) | IfcAheadOrBehind |
+| [IfcAirTerminalBoxTypeEnum2X3](./ifcairterminalboxtypeenum2x3/) | IfcAirTerminalBoxTypeEnum |
+| [IfcAirTerminalTypeEnum2X3](./ifcairterminaltypeenum2x3/) | IfcAirTerminalTypeEnum |
+| [IfcAirToAirHeatRecoveryTypeEnum2X3](./ifcairtoairheatrecoverytypeenum2x3/) | IfcAirToAirHeatRecoveryTypeEnum |
+| [IfcAlarmTypeEnum2X3](./ifcalarmtypeenum2x3/) | IfcAlarmTypeEnum |
+| [IfcAnalysisModelTypeEnum2X3](./ifcanalysismodeltypeenum2x3/) | IfcAnalysisModelTypeEnum |
+| [IfcAnalysisTheoryTypeEnum2X3](./ifcanalysistheorytypeenum2x3/) | IfcAnalysisTheoryTypeEnum |
+| [IfcArithmeticOperatorEnum2X3](./ifcarithmeticoperatorenum2x3/) | IfcArithmeticOperatorEnum |
+| [IfcAssemblyPlaceEnum2X3](./ifcassemblyplaceenum2x3/) | IfcAssemblyPlaceEnum |
+| [IfcBSplineCurveForm2X3](./ifcbsplinecurveform2x3/) | IfcBSplineCurveForm |
+| [IfcBeamTypeEnum2X3](./ifcbeamtypeenum2x3/) | IfcBeamTypeEnum |
+| [IfcBenchmarkEnum2X3](./ifcbenchmarkenum2x3/) | IfcBenchmarkEnum |
+| [IfcBoilerTypeEnum2X3](./ifcboilertypeenum2x3/) | IfcBoilerTypeEnum |
+| [IfcBooleanOperator2X3](./ifcbooleanoperator2x3/) | IfcBooleanOperator |
+| [IfcBuildingElementProxyTypeEnum2X3](./ifcbuildingelementproxytypeenum2x3/) | IfcBuildingElementProxyTypeEnum |
+| [IfcCableCarrierFittingTypeEnum2X3](./ifccablecarrierfittingtypeenum2x3/) | IfcCableCarrierFittingTypeEnum |
+| [IfcCableCarrierSegmentTypeEnum2X3](./ifccablecarriersegmenttypeenum2x3/) | IfcCableCarrierSegmentTypeEnum |
+| [IfcCableSegmentTypeEnum2X3](./ifccablesegmenttypeenum2x3/) | IfcCableSegmentTypeEnum |
+| [IfcChangeActionEnum2X3](./ifcchangeactionenum2x3/) | IfcChangeActionEnum |
+| [IfcChillerTypeEnum2X3](./ifcchillertypeenum2x3/) | IfcChillerTypeEnum |
+| [IfcCoilTypeEnum2X3](./ifccoiltypeenum2x3/) | IfcCoilTypeEnum |
+| [IfcColumnTypeEnum2X3](./ifccolumntypeenum2x3/) | IfcColumnTypeEnum |
+| [IfcCompressorTypeEnum2X3](./ifccompressortypeenum2x3/) | IfcCompressorTypeEnum |
+| [IfcCondenserTypeEnum2X3](./ifccondensertypeenum2x3/) | IfcCondenserTypeEnum |
+| [IfcConnectionTypeEnum2X3](./ifcconnectiontypeenum2x3/) | IfcConnectionTypeEnum |
+| [IfcConstraintEnum2X3](./ifcconstraintenum2x3/) | IfcConstraintEnum |
+| [IfcControllerTypeEnum2X3](./ifccontrollertypeenum2x3/) | IfcControllerTypeEnum |
+| [IfcCooledBeamTypeEnum2X3](./ifccooledbeamtypeenum2x3/) | IfcCooledBeamTypeEnum |
+| [IfcCoolingTowerTypeEnum2X3](./ifccoolingtowertypeenum2x3/) | IfcCoolingTowerTypeEnum |
+| [IfcCostScheduleTypeEnum2X3](./ifccostscheduletypeenum2x3/) | IfcCostScheduleTypeEnum |
+| [IfcCoveringTypeEnum2X3](./ifccoveringtypeenum2x3/) | IfcCoveringTypeEnum |
+| [IfcCurrencyEnum2X3](./ifccurrencyenum2x3/) | IfcCurrencyEnum |
+| [IfcCurtainWallTypeEnum2X3](./ifccurtainwalltypeenum2x3/) | IfcCurtainWallTypeEnum |
+| [IfcDamperTypeEnum2X3](./ifcdampertypeenum2x3/) | IfcDamperTypeEnum |
+| [IfcDataOriginEnum2X3](./ifcdataoriginenum2x3/) | IfcDataOriginEnum |
+| [IfcDerivedUnitEnum2X3](./ifcderivedunitenum2x3/) | IfcDerivedUnitEnum |
+| [IfcDimensionExtentUsage2X3](./ifcdimensionextentusage2x3/) | IfcDimensionExtentUsage |
+| [IfcDirectionSenseEnum2X3](./ifcdirectionsenseenum2x3/) | IfcDirectionSenseEnum |
+| [IfcDistributionChamberElementTypeEnum2X3](./ifcdistributionchamberelementtypeenum2x3/) | IfcDistributionChamberElementTypeEnum |
+| [IfcDocumentConfidentialityEnum2X3](./ifcdocumentconfidentialityenum2x3/) | IfcDocumentConfidentialityEnum |
+| [IfcDocumentStatusEnum2X3](./ifcdocumentstatusenum2x3/) | IfcDocumentStatusEnum |
+| [IfcDoorPanelOperationEnum2X3](./ifcdoorpaneloperationenum2x3/) | IfcDoorPanelOperationEnum |
+| [IfcDoorPanelPositionEnum2X3](./ifcdoorpanelpositionenum2x3/) | IfcDoorPanelPositionEnum |
+| [IfcDoorStyleConstructionEnum2X3](./ifcdoorstyleconstructionenum2x3/) | IfcDoorStyleConstructionEnum |
+| [IfcDoorStyleOperationEnum2X3](./ifcdoorstyleoperationenum2x3/) | IfcDoorStyleOperationEnum |
+| [IfcDuctFittingTypeEnum2X3](./ifcductfittingtypeenum2x3/) | IfcDuctFittingTypeEnum |
+| [IfcDuctSegmentTypeEnum2X3](./ifcductsegmenttypeenum2x3/) | IfcDuctSegmentTypeEnum |
+| [IfcDuctSilencerTypeEnum2X3](./ifcductsilencertypeenum2x3/) | IfcDuctSilencerTypeEnum |
+| [IfcElectricApplianceTypeEnum2X3](./ifcelectricappliancetypeenum2x3/) | IfcElectricApplianceTypeEnum |
+| [IfcElectricCurrentEnum2X3](./ifcelectriccurrentenum2x3/) | IfcElectricCurrentEnum |
+| [IfcElectricDistributionPointFunctionEnum2X3](./ifcelectricdistributionpointfunctionenum2x3/) | IfcElectricDistributionPointFunctionEnum |
+| [IfcElectricFlowStorageDeviceTypeEnum2X3](./ifcelectricflowstoragedevicetypeenum2x3/) | IfcElectricFlowStorageDeviceTypeEnum |
+| [IfcElectricGeneratorTypeEnum2X3](./ifcelectricgeneratortypeenum2x3/) | IfcElectricGeneratorTypeEnum |
+| [IfcElectricHeaterTypeEnum2X3](./ifcelectricheatertypeenum2x3/) | IfcElectricHeaterTypeEnum |
+| [IfcElectricMotorTypeEnum2X3](./ifcelectricmotortypeenum2x3/) | IfcElectricMotorTypeEnum |
+| [IfcElectricTimeControlTypeEnum2X3](./ifcelectrictimecontroltypeenum2x3/) | IfcElectricTimeControlTypeEnum |
+| [IfcElementAssemblyTypeEnum2X3](./ifcelementassemblytypeenum2x3/) | IfcElementAssemblyTypeEnum |
+| [IfcElementCompositionEnum2X3](./ifcelementcompositionenum2x3/) | IfcElementCompositionEnum |
+| [IfcEnergySequenceEnum2X3](./ifcenergysequenceenum2x3/) | IfcEnergySequenceEnum |
+| [IfcEnvironmentalImpactCategoryEnum2X3](./ifcenvironmentalimpactcategoryenum2x3/) | IfcEnvironmentalImpactCategoryEnum |
+| [IfcEvaporativeCoolerTypeEnum2X3](./ifcevaporativecoolertypeenum2x3/) | IfcEvaporativeCoolerTypeEnum |
+| [IfcEvaporatorTypeEnum2X3](./ifcevaporatortypeenum2x3/) | IfcEvaporatorTypeEnum |
+| [IfcFanTypeEnum2X3](./ifcfantypeenum2x3/) | IfcFanTypeEnum |
+| [IfcFilterTypeEnum2X3](./ifcfiltertypeenum2x3/) | IfcFilterTypeEnum |
+| [IfcFireSuppressionTerminalTypeEnum2X3](./ifcfiresuppressionterminaltypeenum2x3/) | IfcFireSuppressionTerminalTypeEnum |
+| [IfcFlowDirectionEnum2X3](./ifcflowdirectionenum2x3/) | IfcFlowDirectionEnum |
+| [IfcFlowInstrumentTypeEnum2X3](./ifcflowinstrumenttypeenum2x3/) | IfcFlowInstrumentTypeEnum |
+| [IfcFlowMeterTypeEnum2X3](./ifcflowmetertypeenum2x3/) | IfcFlowMeterTypeEnum |
+| [IfcFootingTypeEnum2X3](./ifcfootingtypeenum2x3/) | IfcFootingTypeEnum |
+| [IfcGasTerminalTypeEnum2X3](./ifcgasterminaltypeenum2x3/) | IfcGasTerminalTypeEnum |
+| [IfcGeometricProjectionEnum2X3](./ifcgeometricprojectionenum2x3/) | IfcGeometricProjectionEnum |
+| [IfcGlobalOrLocalEnum2X3](./ifcglobalorlocalenum2x3/) | IfcGlobalOrLocalEnum |
+| [IfcHeatExchangerTypeEnum2X3](./ifcheatexchangertypeenum2x3/) | IfcHeatExchangerTypeEnum |
+| [IfcHumidifierTypeEnum2X3](./ifchumidifiertypeenum2x3/) | IfcHumidifierTypeEnum |
+| [IfcInternalOrExternalEnum2X3](./ifcinternalorexternalenum2x3/) | IfcInternalOrExternalEnum |
+| [IfcInventoryTypeEnum2X3](./ifcinventorytypeenum2x3/) | IfcInventoryTypeEnum |
+| [IfcJunctionBoxTypeEnum2X3](./ifcjunctionboxtypeenum2x3/) | IfcJunctionBoxTypeEnum |
+| [IfcLampTypeEnum2X3](./ifclamptypeenum2x3/) | IfcLampTypeEnum |
+| [IfcLayerSetDirectionEnum2X3](./ifclayersetdirectionenum2x3/) | IfcLayerSetDirectionEnum |
+| [IfcLightDistributionCurveEnum2X3](./ifclightdistributioncurveenum2x3/) | IfcLightDistributionCurveEnum |
+| [IfcLightEmissionSourceEnum2X3](./ifclightemissionsourceenum2x3/) | IfcLightEmissionSourceEnum |
+| [IfcLightFixtureTypeEnum2X3](./ifclightfixturetypeenum2x3/) | IfcLightFixtureTypeEnum |
+| [IfcLoadGroupTypeEnum2X3](./ifcloadgrouptypeenum2x3/) | IfcLoadGroupTypeEnum |
+| [IfcLogicalOperatorEnum2X3](./ifclogicaloperatorenum2x3/) | IfcLogicalOperatorEnum |
+| [IfcMemberTypeEnum2X3](./ifcmembertypeenum2x3/) | IfcMemberTypeEnum |
+| [IfcMotorConnectionTypeEnum2X3](./ifcmotorconnectiontypeenum2x3/) | IfcMotorConnectionTypeEnum |
+| [IfcNullStyle2X3](./ifcnullstyle2x3/) | IfcNullStyle |
+| [IfcObjectTypeEnum2X3](./ifcobjecttypeenum2x3/) | IfcObjectTypeEnum |
+| [IfcObjectiveEnum2X3](./ifcobjectiveenum2x3/) | IfcObjectiveEnum |
+| [IfcOccupantTypeEnum2X3](./ifcoccupanttypeenum2x3/) | IfcOccupantTypeEnum |
+| [IfcOutletTypeEnum2X3](./ifcoutlettypeenum2x3/) | IfcOutletTypeEnum |
+| [IfcPermeableCoveringOperationEnum2X3](./ifcpermeablecoveringoperationenum2x3/) | IfcPermeableCoveringOperationEnum |
+| [IfcPhysicalOrVirtualEnum2X3](./ifcphysicalorvirtualenum2x3/) | IfcPhysicalOrVirtualEnum |
+| [IfcPileConstructionEnum2X3](./ifcpileconstructionenum2x3/) | IfcPileConstructionEnum |
+| [IfcPileTypeEnum2X3](./ifcpiletypeenum2x3/) | IfcPileTypeEnum |
+| [IfcPipeFittingTypeEnum2X3](./ifcpipefittingtypeenum2x3/) | IfcPipeFittingTypeEnum |
+| [IfcPipeSegmentTypeEnum2X3](./ifcpipesegmenttypeenum2x3/) | IfcPipeSegmentTypeEnum |
+| [IfcPlateTypeEnum2X3](./ifcplatetypeenum2x3/) | IfcPlateTypeEnum |
+| [IfcProcedureTypeEnum2X3](./ifcproceduretypeenum2x3/) | IfcProcedureTypeEnum |
+| [IfcProfileTypeEnum2X3](./ifcprofiletypeenum2x3/) | IfcProfileTypeEnum |
+| [IfcProjectOrderRecordTypeEnum2X3](./ifcprojectorderrecordtypeenum2x3/) | IfcProjectOrderRecordTypeEnum |
+| [IfcProjectOrderTypeEnum2X3](./ifcprojectordertypeenum2x3/) | IfcProjectOrderTypeEnum |
+| [IfcProjectedOrTrueLengthEnum2X3](./ifcprojectedortruelengthenum2x3/) | IfcProjectedOrTrueLengthEnum |
+| [IfcPropertySourceEnum2X3](./ifcpropertysourceenum2x3/) | IfcPropertySourceEnum |
+| [IfcProtectiveDeviceTypeEnum2X3](./ifcprotectivedevicetypeenum2x3/) | IfcProtectiveDeviceTypeEnum |
+| [IfcPumpTypeEnum2X3](./ifcpumptypeenum2x3/) | IfcPumpTypeEnum |
+| [IfcRailingTypeEnum2X3](./ifcrailingtypeenum2x3/) | IfcRailingTypeEnum |
+| [IfcRampFlightTypeEnum2X3](./ifcrampflighttypeenum2x3/) | IfcRampFlightTypeEnum |
+| [IfcRampTypeEnum2X3](./ifcramptypeenum2x3/) | IfcRampTypeEnum |
+| [IfcReflectanceMethodEnum2X3](./ifcreflectancemethodenum2x3/) | IfcReflectanceMethodEnum |
+| [IfcReinforcingBarRoleEnum2X3](./ifcreinforcingbarroleenum2x3/) | IfcReinforcingBarRoleEnum |
+| [IfcReinforcingBarSurfaceEnum2X3](./ifcreinforcingbarsurfaceenum2x3/) | IfcReinforcingBarSurfaceEnum |
+| [IfcResourceConsumptionEnum2X3](./ifcresourceconsumptionenum2x3/) | IfcResourceConsumptionEnum |
+| [IfcRibPlateDirectionEnum2X3](./ifcribplatedirectionenum2x3/) | IfcRibPlateDirectionEnum |
+| [IfcRoleEnum2X3](./ifcroleenum2x3/) | IfcRoleEnum |
+| [IfcRoofTypeEnum2X3](./ifcrooftypeenum2x3/) | IfcRoofTypeEnum |
+| [IfcSIPrefix2X3](./ifcsiprefix2x3/) | IfcSIPrefix |
+| [IfcSIUnitName2X3](./ifcsiunitname2x3/) | IfcSIUnitName |
+| [IfcSanitaryTerminalTypeEnum2X3](./ifcsanitaryterminaltypeenum2x3/) | IfcSanitaryTerminalTypeEnum |
+| [IfcSectionTypeEnum2X3](./ifcsectiontypeenum2x3/) | IfcSectionTypeEnum |
+| [IfcSensorTypeEnum2X3](./ifcsensortypeenum2x3/) | IfcSensorTypeEnum |
+| [IfcSequenceEnum2X3](./ifcsequenceenum2x3/) | IfcSequenceEnum |
+| [IfcServiceLifeFactorTypeEnum2X3](./ifcservicelifefactortypeenum2x3/) | IfcServiceLifeFactorTypeEnum |
+| [IfcServiceLifeTypeEnum2X3](./ifcservicelifetypeenum2x3/) | IfcServiceLifeTypeEnum |
+| [IfcSlabTypeEnum2X3](./ifcslabtypeenum2x3/) | IfcSlabTypeEnum |
+| [IfcSoundScaleEnum2X3](./ifcsoundscaleenum2x3/) | IfcSoundScaleEnum |
+| [IfcSpaceHeaterTypeEnum2X3](./ifcspaceheatertypeenum2x3/) | IfcSpaceHeaterTypeEnum |
+| [IfcSpaceTypeEnum2X3](./ifcspacetypeenum2x3/) | IfcSpaceTypeEnum |
+| [IfcStackTerminalTypeEnum2X3](./ifcstackterminaltypeenum2x3/) | IfcStackTerminalTypeEnum |
+| [IfcStairFlightTypeEnum2X3](./ifcstairflighttypeenum2x3/) | IfcStairFlightTypeEnum |
+| [IfcStairTypeEnum2X3](./ifcstairtypeenum2x3/) | IfcStairTypeEnum |
+| [IfcStateEnum2X3](./ifcstateenum2x3/) | IfcStateEnum |
+| [IfcStructuralCurveTypeEnum2X3](./ifcstructuralcurvetypeenum2x3/) | IfcStructuralCurveTypeEnum |
+| [IfcStructuralSurfaceTypeEnum2X3](./ifcstructuralsurfacetypeenum2x3/) | IfcStructuralSurfaceTypeEnum |
+| [IfcSurfaceSide2X3](./ifcsurfaceside2x3/) | IfcSurfaceSide |
+| [IfcSurfaceTextureEnum2X3](./ifcsurfacetextureenum2x3/) | IfcSurfaceTextureEnum |
+| [IfcSwitchingDeviceTypeEnum2X3](./ifcswitchingdevicetypeenum2x3/) | IfcSwitchingDeviceTypeEnum |
+| [IfcTankTypeEnum2X3](./ifctanktypeenum2x3/) | IfcTankTypeEnum |
+| [IfcTendonTypeEnum2X3](./ifctendontypeenum2x3/) | IfcTendonTypeEnum |
+| [IfcTextPath2X3](./ifctextpath2x3/) | IfcTextPath |
+| [IfcThermalLoadSourceEnum2X3](./ifcthermalloadsourceenum2x3/) | IfcThermalLoadSourceEnum |
+| [IfcThermalLoadTypeEnum2X3](./ifcthermalloadtypeenum2x3/) | IfcThermalLoadTypeEnum |
+| [IfcTimeSeriesDataTypeEnum2X3](./ifctimeseriesdatatypeenum2x3/) | IfcTimeSeriesDataTypeEnum |
+| [IfcTimeSeriesScheduleTypeEnum2X3](./ifctimeseriesscheduletypeenum2x3/) | IfcTimeSeriesScheduleTypeEnum |
+| [IfcTransformerTypeEnum2X3](./ifctransformertypeenum2x3/) | IfcTransformerTypeEnum |
+| [IfcTransitionCode2X3](./ifctransitioncode2x3/) | IfcTransitionCode |
+| [IfcTransportElementTypeEnum2X3](./ifctransportelementtypeenum2x3/) | IfcTransportElementTypeEnum |
+| [IfcTrimmingPreference2X3](./ifctrimmingpreference2x3/) | IfcTrimmingPreference |
+| [IfcTubeBundleTypeEnum2X3](./ifctubebundletypeenum2x3/) | IfcTubeBundleTypeEnum |
+| [IfcUnitEnum2X3](./ifcunitenum2x3/) | IfcUnitEnum |
+| [IfcUnitaryEquipmentTypeEnum2X3](./ifcunitaryequipmenttypeenum2x3/) | IfcUnitaryEquipmentTypeEnum |
+| [IfcValveTypeEnum2X3](./ifcvalvetypeenum2x3/) | IfcValveTypeEnum |
+| [IfcVibrationIsolatorTypeEnum2X3](./ifcvibrationisolatortypeenum2x3/) | IfcVibrationIsolatorTypeEnum |
+| [IfcWallTypeEnum2X3](./ifcwalltypeenum2x3/) | IfcWallTypeEnum |
+| [IfcWasteTerminalTypeEnum2X3](./ifcwasteterminaltypeenum2x3/) | IfcWasteTerminalTypeEnum |
+| [IfcWindowPanelOperationEnum2X3](./ifcwindowpaneloperationenum2x3/) | IfcWindowPanelOperationEnum |
+| [IfcWindowPanelPositionEnum2X3](./ifcwindowpanelpositionenum2x3/) | IfcWindowPanelPositionEnum |
+| [IfcWindowStyleConstructionEnum2X3](./ifcwindowstyleconstructionenum2x3/) | IfcWindowStyleConstructionEnum |
+| [IfcWindowStyleOperationEnum2X3](./ifcwindowstyleoperationenum2x3/) | IfcWindowStyleOperationEnum |
+| [IfcWorkControlTypeEnum2X3](./ifcworkcontroltypeenum2x3/) | IfcWorkControlTypeEnum |
 

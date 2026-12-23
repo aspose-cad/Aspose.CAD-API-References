@@ -1,89 +1,127 @@
-﻿---
-title: "DwfWhipImageFormat"
-linktitle: "DwfWhipImageFormat"
-second_title: "Aspose.CAD for Java"
-description: "Represents image format"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip/dwfwhipimageformat/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "DwfWhipImageFormat Class"
+linktitle: "DwfWhipImageFormat"
+articleTitle: "DwfWhipImageFormat"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dwf.whip.DwfWhipImageFormat class. Represents image format"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.dwf.whip/dwfwhipimageformat/"
+keywords: "DwfWhipImageFormat, com.aspose.cad.fileformats.dwf.whip, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DwfWhipImageFormat class
 
 Represents image format
 
-## Enum Values
+```java
+public final class DwfWhipImageFormat extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [BitonalMapped](#BitonalMapped) | The bitonal mapped |
-| [Group3XMapped](#Group3XMapped) | The group3 x mapped |
-| [Indexed](#Indexed) | The indexed |
-| [Mapped](#Mapped) | The mapped |
-| [RGB](#RGB) | The RGB |
-| [RGBA](#RGBA) | The RGB |
-| [JPEG](#JPEG) | The JPEG |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### BitonalMapped {#BitonalMapped}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static BitonalMapped | The bitonal mapped |
+| static Group3XMapped | The group3 x mapped |
+| static Indexed | The indexed |
+| static JPEG | The JPEG |
+| static Mapped | The mapped |
+| static RGB | The RGB |
+| static RGBA | The RGB |
+| static Undefined | The undefined. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int BitonalMapped
+public boolean equals(Object arg0)
 ```
 
-The bitonal mapped
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Group3XMapped {#Group3XMapped}
+### notify() {#notify}
+
 ```java
-public static final int Group3XMapped
+public final void notify()
 ```
 
-The group3 x mapped
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Indexed {#Indexed}
 ```java
-public static final int Indexed
+public final void notifyAll()
 ```
 
-The indexed
+### toString() {#tostring}
 
-**Returns:** int
-
-### Mapped {#Mapped}
 ```java
-public static final int Mapped
+public String toString()
 ```
 
-The mapped
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### RGB {#RGB}
 ```java
-public static final int RGB
+public final void wait()
 ```
 
-The RGB
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### RGBA {#RGBA}
 ```java
-public static final int RGBA
+public final void wait(long arg0)
 ```
 
-The RGB
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### JPEG {#JPEG}
 ```java
-public static final int JPEG
+public final void wait(long arg0, int arg1)
 ```
 
-The JPEG
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dwf.whip](../../com.aspose.cad.fileformats.dwf.whip/)
+* assembly [Aspose.CAD](../../)
 

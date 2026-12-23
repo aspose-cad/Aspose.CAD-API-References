@@ -1,80 +1,198 @@
-﻿---
-title: "CadHeader"
-linktitle: "CadHeader"
-second_title: "Aspose.CAD for Java"
-description: "Class describing Cad header"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadheader/
 ---
+title: "CadHeader Class"
+linktitle: "CadHeader"
+articleTitle: "CadHeader"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadHeader class. Class describing Cad header"
+type: docs
+weight: 670
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadheader/"
+keywords: "CadHeader, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadHeader class
 
 Class describing Cad header
 
+```java
+public class CadHeader
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadHeader()](#CadHeader) | Initializes a new instance of the CadHeader class. |
+| [CadHeader](#constructor)() | Initializes a new instance of the `CadHeader` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getHeaderProperties()](#getHeaderProperties) | Gets or sets the header properties. |
-| [getCustomProperties()](#getCustomProperties) | Gets or sets the custom properties. |
-| [getAcadVersion()](#getAcadVersion) | Gets the acad version. |
-| [getSummaryInfo()](#getSummaryInfo) | Gets the (DWG) summary information. |
-| [getPropertiesSummaryInfoWrapper()](#getPropertiesSummaryInfoWrapper) | Gets the summary information wrapper for HeaderProperties ( CadHeader.getHeaderProperties() ). |
+| [equals](#equals)(Object) |  |
+| [getAcadVersion](#getacadversion)() | Returns the acad version. |
+| [getAppInfo](#getappinfo)() | Returns the (DWG) app information. |
+| [getClass](#getclass)() |  |
+| [getHeaderProperties](#getheaderproperties)() | Returns the header properties. |
+| [getPropertiesSummaryInfoWrapper](#getpropertiessummaryinfowrapper)() | Returns the summary information wrapper for the CAD header properties. |
+| [getSummaryInfo](#getsummaryinfo)() | Returns the (DWG) summary information. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAppInfo](#setappinfo)(AppInfoData) | Sets the (DWG) app information. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadHeader() {#CadHeader}
+## Other Members
+
+| Name | Description |
+| --- | --- |
+| class [SummaryInfoWrapper](../../com.aspose.cad.fileformats.cad.cadobjects/cadheader.summaryinfowrapper) | The summary info wrapper for Cad (Dxf and Dwg) header. |
+
+### CadHeader() {#constructor}
+
+Initializes a new instance of the `CadHeader` class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadHeader()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadHeader class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getHeaderProperties() {#getHeaderProperties}
+**Returns:** boolean
+
+### getAcadVersion() {#getacadversion}
+
+Returns the acad version.
+
 ```java
-public HashMap<Integer,com.aspose.ms.System.Collections.Generic.List<CadParameter>> getHeaderProperties()
+public CadAcadVersion getAcadVersion()
 ```
 
-Gets or sets the header properties.
+**Returns:** The acad version.
 
-**Returns:** HashMap<Integer,com.aspose.ms.System.Collections.Generic.List<CadParameter>> - The header properties.
+### getAppInfo() {#getappinfo}
 
-### getCustomProperties() {#getCustomProperties}
+Returns the (DWG) app information.
+
 ```java
-public HashMap<String,String> getCustomProperties()
+public final AppInfoData getAppInfo()
 ```
 
-Gets or sets the custom properties.
+**Returns:** the (DWG) app information.
 
-**Returns:** HashMap<String,String> - The custom properties.
+### getClass() {#getclass}
 
-### getAcadVersion() {#getAcadVersion}
 ```java
-public int getAcadVersion()
+public final Class getClass()
 ```
 
-Gets the acad version.
+**Returns:** Class
 
-**Returns:** int - The acad version.
+### getHeaderProperties() {#getheaderproperties}
 
-### getSummaryInfo() {#getSummaryInfo}
+Returns the header properties.
+
 ```java
-public final SummaryInfoData getSummaryInfo()
+public Map<CadHeaderAttribute,List<CadParameter>> getHeaderProperties()
 ```
 
-Gets the (DWG) summary information.
+**Returns:** The header properties.
 
-**Returns:** SummaryInfoData - The summary information.
+### getPropertiesSummaryInfoWrapper() {#getpropertiessummaryinfowrapper}
 
-### getPropertiesSummaryInfoWrapper() {#getPropertiesSummaryInfoWrapper}
+Returns the summary information wrapper for the CAD header properties.
+
 ```java
 public final CadHeader.SummaryInfoWrapper getPropertiesSummaryInfoWrapper()
 ```
 
-Gets the summary information wrapper for HeaderProperties ( CadHeader.getHeaderProperties() ).
+**Returns:** the summary information wrapper for the CAD header properties
 
-**Returns:** CadHeader.SummaryInfoWrapper - The summary information wrapper for HeaderProperties ( CadHeader.getHeaderProperties() ).
+### getSummaryInfo() {#getsummaryinfo}
+
+Returns the (DWG) summary information.
+
+```java
+public final SummaryInfoData getSummaryInfo()
+```
+
+**Returns:** The summary information.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAppInfo(AppInfoData) {#setappinfo}
+
+Sets the (DWG) app information.
+
+```java
+public final void setAppInfo(AppInfoData value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | AppInfoData | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

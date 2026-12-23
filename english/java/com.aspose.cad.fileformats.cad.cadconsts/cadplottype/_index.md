@@ -1,79 +1,161 @@
-﻿---
-title: "CadPlotType"
-linktitle: "CadPlotType"
-second_title: "Aspose.CAD for Java"
-description: "Plot type (portion of paper space to output to the media)."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadplottype/
 ---
+title: "CadPlotType Enum"
+linktitle: "CadPlotType"
+articleTitle: "CadPlotType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadPlotType enum. Plot type (portion of paper space to output to the media). CadPlotSettings"
+type: docs
+weight: 460
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadplottype/"
+product_version: "26.10"
+---
+## CadPlotType enumeration
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+Plot type (portion of paper space to output to the media).
+[`CadPlotSettings`](../../com.aspose.cad.fileformats.cad.cadobjects/cadplotsettings/)
 
-Plot type (portion of paper space to output to the media). CadPlotSettings
+```java
+public enum CadPlotType extends Enum<CadPlotType>
+```
 
-## Enum Values
+### Values
 
-| Field | Description |
+| Name | Value | Description |
+| --- | --- | --- |
+| LastScreenDisplay |  | Last screen display. |
+| Extents |  | Drawing extents. |
+| Limits |  | Drawing limits. |
+| View6 |  | View specified by code 6. |
+| Window |  | Window specified by codes 48, 49, 140, 141. |
+| LayoutInformation |  | Layout information. |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [LastScreenDisplay](#LastScreenDisplay) | Last screen display. |
-| [Extents](#Extents) | Drawing extents. |
-| [Limits](#Limits) | Drawing limits. |
-| [View6](#View6) | View specified by code 6. |
-| [Window](#Window) | Window specified by codes 48, 49, 140, 141. |
-| [LayoutInformation](#LayoutInformation) | Layout information. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### LastScreenDisplay {#LastScreenDisplay}
+### equals(Object) {#equals}
+
 ```java
-public static final short LastScreenDisplay
+public boolean equals(Object arg0)
 ```
 
-Last screen display.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### Extents {#Extents}
+### getClass() {#getclass}
+
 ```java
-public static final short Extents
+public final Class getClass()
 ```
 
-Drawing extents.
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### Limits {#Limits}
 ```java
-public static final short Limits
+public int hashCode()
 ```
 
-Drawing limits.
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
 
-### View6 {#View6}
 ```java
-public static final short View6
+public final void notify()
 ```
 
-View specified by code 6.
+### notifyAll() {#notifyall}
 
-**Returns:** short
-
-### Window {#Window}
 ```java
-public static final short Window
+public final void notifyAll()
 ```
 
-Window specified by codes 48, 49, 140, 141.
+### toString() {#tostring}
 
-**Returns:** short
-
-### LayoutInformation {#LayoutInformation}
 ```java
-public static final short LayoutInformation
+public String toString()
 ```
 
-Layout information.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** short
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static CadPlotType valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static CadPlotType[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

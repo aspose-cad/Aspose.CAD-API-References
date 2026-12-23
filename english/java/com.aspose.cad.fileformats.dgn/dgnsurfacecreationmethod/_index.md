@@ -1,149 +1,167 @@
-﻿---
-title: "DgnSurfaceCreationMethod"
-linktitle: "DgnSurfaceCreationMethod"
-second_title: "Aspose.CAD for Java"
-description: "Represents creation method of 3d surface and 3d solid"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn/dgnsurfacecreationmethod/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "DgnSurfaceCreationMethod Enum"
+linktitle: "DgnSurfaceCreationMethod"
+articleTitle: "DgnSurfaceCreationMethod"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.DgnSurfaceCreationMethod enum. Represents creation method of 3d surface and 3d solid"
+type: docs
+weight: 160
+url: "/java/com.aspose.cad.fileformats.dgn/dgnsurfacecreationmethod/"
+product_version: "26.10"
+---
+## DgnSurfaceCreationMethod enumeration
 
 Represents creation method of 3d surface and 3d solid
 
-## Enum Values
+```java
+public enum DgnSurfaceCreationMethod extends Enum<DgnSurfaceCreationMethod>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| SurfaceOfProjection |  | Surface of projection |
+| BoundedPlane |  | Bounded Plane |
+| BoundedPlane2 |  | Bounded Plane |
+| RightCircularCylinder |  | Right circular cylinder |
+| RightCircularCone |  | Right circular cone |
+| TabulatedCylinder |  | Tabulated cylinder |
+| TabulatedCone |  | Tabulated cone |
+| Convolute |  | Convolute object |
+| SurfaceOfRevolution |  | Surface of revolution |
+| WarpedSurface |  | Warped surface |
+| VolumeOfProjection |  | Volume of projection |
+| VolumeOfRevolution |  | Volume of revolution |
+| VolumeDefinedByBoundaryElement |  | Volume defined by boundary element |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [SurfaceOfProjection](#SurfaceOfProjection) | Surface of projection |
-| [BoundedPlane](#BoundedPlane) | Bounded Plane |
-| [BoundedPlane2](#BoundedPlane2) | Bounded Plane |
-| [RightCircularCylinder](#RightCircularCylinder) | Right circular cylinder |
-| [RightCircularCone](#RightCircularCone) | Right circular cone |
-| [TabulatedCylinder](#TabulatedCylinder) | Tabulated cylinder |
-| [TabulatedCone](#TabulatedCone) | Tabulated cone |
-| [Convolute](#Convolute) | Convolute object |
-| [SurfaceOfRevolution](#SurfaceOfRevolution) | Surface of revolution |
-| [WarpedSurface](#WarpedSurface) | Warped surface |
-| [VolumeOfProjection](#VolumeOfProjection) | Volume of projection |
-| [VolumeOfRevolution](#VolumeOfRevolution) | Volume of revolution |
-| [VolumeDefinedByBoundaryElement](#VolumeDefinedByBoundaryElement) | Volume defined by boundary element |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### SurfaceOfProjection {#SurfaceOfProjection}
+### equals(Object) {#equals}
+
 ```java
-public static final int SurfaceOfProjection
+public boolean equals(Object arg0)
 ```
 
-Surface of projection
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### BoundedPlane {#BoundedPlane}
+### notify() {#notify}
+
 ```java
-public static final int BoundedPlane
+public final void notify()
 ```
 
-Bounded Plane
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### BoundedPlane2 {#BoundedPlane2}
 ```java
-public static final int BoundedPlane2
+public final void notifyAll()
 ```
 
-Bounded Plane
+### toString() {#tostring}
 
-**Returns:** int
-
-### RightCircularCylinder {#RightCircularCylinder}
 ```java
-public static final int RightCircularCylinder
+public String toString()
 ```
 
-Right circular cylinder
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### RightCircularCone {#RightCircularCone}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int RightCircularCone
+public static DgnSurfaceCreationMethod valueOf(String name)
 ```
 
-Right circular cone
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### TabulatedCylinder {#TabulatedCylinder}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int TabulatedCylinder
+public static DgnSurfaceCreationMethod[] values()
 ```
 
-Tabulated cylinder
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### TabulatedCone {#TabulatedCone}
 ```java
-public static final int TabulatedCone
+public final void wait()
 ```
 
-Tabulated cone
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Convolute {#Convolute}
 ```java
-public static final int Convolute
+public final void wait(long arg0)
 ```
 
-Convolute object
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### SurfaceOfRevolution {#SurfaceOfRevolution}
 ```java
-public static final int SurfaceOfRevolution
+public final void wait(long arg0, int arg1)
 ```
 
-Surface of revolution
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### WarpedSurface {#WarpedSurface}
-```java
-public static final int WarpedSurface
-```
-
-Warped surface
-
-**Returns:** int
-
-### VolumeOfProjection {#VolumeOfProjection}
-```java
-public static final int VolumeOfProjection
-```
-
-Volume of projection
-
-**Returns:** int
-
-### VolumeOfRevolution {#VolumeOfRevolution}
-```java
-public static final int VolumeOfRevolution
-```
-
-Volume of revolution
-
-**Returns:** int
-
-### VolumeDefinedByBoundaryElement {#VolumeDefinedByBoundaryElement}
-```java
-public static final int VolumeDefinedByBoundaryElement
-```
-
-Volume defined by boundary element
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.dgn](../../com.aspose.cad.fileformats.dgn/)
+* assembly [Aspose.CAD](../../)
 

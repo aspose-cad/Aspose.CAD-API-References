@@ -1,134 +1,248 @@
-﻿---
-title: "DgnBSplineCurveElement"
-linktitle: "DgnBSplineCurveElement"
-second_title: "Aspose.CAD for Java"
-description: "B-spline curve element"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgnbsplinecurveelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnDrawingElementBase
+title: "DgnBSplineCurveElement Class"
+linktitle: "DgnBSplineCurveElement"
+articleTitle: "DgnBSplineCurveElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnBSplineCurveElement class. B-spline curve element"
+type: docs
+weight: 50
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgnbsplinecurveelement/"
+keywords: "DgnBSplineCurveElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnBSplineCurveElement class
 
 B-spline curve element
 
+```java
+public class DgnBSplineCurveElement extends DgnDrawableEntityBase
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DgnBSplineCurveElement(byte[] rawData)](#DgnBSplineCurveElement-byte:A) | Initializes a new instance of the DgnBSplineCurveElement class from raw data Initializes a new instance of the DgnBSplineCurveElement class |
+| [DgnBSplineCurveElement](#constructor)(byte[]) | Initializes a new instance of the `DgnBSplineCurveElement` class from raw data |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getOrder()](#getOrder) | Gets B-spline order: 2-15 |
-| [isClosed()](#isClosed) | Gets a value indicating whether B-spline is closed |
-| [isRational()](#isRational) | Gets a value indicating whether B-spline is rational |
-| [getCurveType()](#getCurveType) | Gets curve type |
-| [getKnotElement()](#getKnotElement) | Gets or sets KNOT element |
-| [setKnotElement(DgnSplineKnotElement value)](#setKnotElement-com.aspose.cad.fileformats.dgn.dgnelements.DgnSplineKnotElement) | Gets or sets KNOT element |
-| [getPoleElement()](#getPoleElement) | Gets or sets pole element |
-| [setPoleElement(DgnSplinePoleElement value)](#setPoleElement-com.aspose.cad.fileformats.dgn.dgnelements.DgnSplinePoleElement) | Gets or sets pole element |
-| [getMinPoint()](#getMinPoint) | Gets the min point of object. |
-| [getMaxPoint()](#getMaxPoint) | Gets the max point of object. |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getCurveType](#getcurvetype)() | Returns curve type |
+| [getId](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getKnotElement](#getknotelement)() | Returns KNOT element |
+| [getMaxPoint](#getmaxpoint)() | Returns the max point of object. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getMinPoint](#getminpoint)() | Returns the min point of object. |
+| [getOrder](#getorder)() | Returns B-spline order: 2-15 |
+| [getPoleElement](#getpoleelement)() | Returns pole element |
+| [hashCode](#hashcode)() |  |
+| [isClosed](#isclosed)() | Returns a value indicating whether B-spline is closed |
+| [isRational](#isrational)() | Returns a value indicating whether B-spline is rational |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setKnotElement](#setknotelement)(DgnSplineKnotElement) | Sets KNOT element |
+| [setPoleElement](#setpoleelement)(DgnSplinePoleElement) | Sets pole element |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DgnBSplineCurveElement(byte[] rawData) {#DgnBSplineCurveElement-byte:A}
-```java
-public DgnBSplineCurveElement(byte[] rawData)
-```
+### DgnBSplineCurveElement(byte[]) {#constructor}
 
-Initializes a new instance of the DgnBSplineCurveElement class from raw data Initializes a new instance of the DgnBSplineCurveElement class
+Initializes a new instance of the `DgnBSplineCurveElement` class from raw data
 
-**Parameters:**
+Initializes a new instance of the `DgnBSplineCurveElement` class
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | rawData | byte[] | Raw data |
 
-### getOrder() {#getOrder}
+### equals(Object) {#equals}
+
 ```java
-public byte getOrder()
+public boolean equals(Object arg0)
 ```
 
-Gets B-spline order: 2-15
-
-**Returns:** byte
-
-### isClosed() {#isClosed}
-```java
-public boolean isClosed()
-```
-
-Gets a value indicating whether B-spline is closed
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
 **Returns:** boolean
 
-### isRational() {#isRational}
+### getClass() {#getclass}
+
 ```java
-public boolean isRational()
+public final Class getClass()
 ```
 
-Gets a value indicating whether B-spline is rational
+**Returns:** Class
 
-**Returns:** boolean
+### getCurveType() {#getcurvetype}
 
-### getCurveType() {#getCurveType}
+Returns curve type
+
 ```java
 public byte getCurveType()
 ```
 
-Gets curve type
+**Returns:** curve type.
 
-**Returns:** byte
+### getKnotElement() {#getknotelement}
 
-### getKnotElement() {#getKnotElement}
+Returns KNOT element
+
 ```java
 public DgnSplineKnotElement getKnotElement()
 ```
 
-Gets or sets KNOT element
+**Returns:** kNOT element.
 
-**Returns:** DgnSplineKnotElement
+### getMaxPoint() {#getmaxpoint}
 
-### setKnotElement(DgnSplineKnotElement value) {#setKnotElement-com.aspose.cad.fileformats.dgn.dgnelements.DgnSplineKnotElement}
-```java
-public void setKnotElement(DgnSplineKnotElement value)
-```
+Returns the max point of object.
 
-Gets or sets KNOT element
-
-### getPoleElement() {#getPoleElement}
-```java
-public DgnSplinePoleElement getPoleElement()
-```
-
-Gets or sets pole element
-
-**Returns:** DgnSplinePoleElement
-
-### setPoleElement(DgnSplinePoleElement value) {#setPoleElement-com.aspose.cad.fileformats.dgn.dgnelements.DgnSplinePoleElement}
-```java
-public void setPoleElement(DgnSplinePoleElement value)
-```
-
-Gets or sets pole element
-
-### getMinPoint() {#getMinPoint}
-```java
-public Cad3DPoint getMinPoint()
-```
-
-Gets the min point of object.
-
-**Returns:** Cad3DPoint - Min point of object.
-
-### getMaxPoint() {#getMaxPoint}
 ```java
 public Cad3DPoint getMaxPoint()
 ```
 
-Gets the max point of object.
+**Returns:** Max point of object.
 
-**Returns:** Cad3DPoint - Max point of object.
+### getMinPoint() {#getminpoint}
+
+Returns the min point of object.
+
+```java
+public Cad3DPoint getMinPoint()
+```
+
+**Returns:** Min point of object.
+
+### getOrder() {#getorder}
+
+Returns B-spline order: 2-15
+
+```java
+public byte getOrder()
+```
+
+**Returns:** b-spline order: 2-15.
+
+### getPoleElement() {#getpoleelement}
+
+Returns pole element
+
+```java
+public DgnSplinePoleElement getPoleElement()
+```
+
+**Returns:** pole element.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isClosed() {#isclosed}
+
+Returns a value indicating whether B-spline is closed
+
+```java
+public boolean isClosed()
+```
+
+**Returns:** a value indicating whether B-spline is closed.
+
+### isRational() {#isrational}
+
+Returns a value indicating whether B-spline is rational
+
+```java
+public boolean isRational()
+```
+
+**Returns:** a value indicating whether B-spline is rational.
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setKnotElement(DgnSplineKnotElement) {#setknotelement}
+
+Sets KNOT element
+
+```java
+public void setKnotElement(DgnSplineKnotElement value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DgnSplineKnotElement | kNOT element. |
+
+### setPoleElement(DgnSplinePoleElement) {#setpoleelement}
+
+Sets pole element
+
+```java
+public void setPoleElement(DgnSplinePoleElement value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DgnSplinePoleElement | pole element. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnDrawableEntityBase](../dgndrawableentitybase/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

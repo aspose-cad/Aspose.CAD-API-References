@@ -1,153 +1,250 @@
-﻿---
-title: "ResourceBlock"
-linktitle: "ResourceBlock"
-second_title: "Aspose.CAD for Java"
-description: "The resource block."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.psd/resourceblock/
 ---
+title: "ResourceBlock Class"
+linktitle: "ResourceBlock"
+articleTitle: "ResourceBlock"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.psd.ResourceBlock class. The resource block."
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.psd/resourceblock/"
+keywords: "ResourceBlock, com.aspose.cad.fileformats.psd, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ResourceBlock class
 
 The resource block.
 
+```java
+public abstract class ResourceBlock
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ResourceBlock()](#ResourceBlock) |  |
-
-## Fields
-
-| Field | Description |
-| --- | --- |
-| [RESOUCE_BLOCK_SIGNATURE](#RESOUCE_BLOCK_SIGNATURE) | The resource signature. |
+| [ResourceBlock](#constructor)() | Initializes a new instance of the ResourceBlock class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSignature()](#getSignature) | Gets the resource signature. Should be always '8BIM'. |
-| [getID()](#getID) | Gets or sets the unique identifier for the resource. |
-| [setID(short value)](#setID-short) | Gets or sets the unique identifier for the resource. |
-| [getName()](#getName) | Gets or sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0). |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0). |
-| [getDataSize()](#getDataSize) | Gets the resource data size in bytes. |
-| [getSize()](#getSize) | Gets the resource block size in bytes including its data. |
-| [getMinimalVersion()](#getMinimalVersion) | Gets the minimal required PSD version. |
-| [save(com.aspose.cad.StreamContainer stream)](#save-com.aspose.cad.StreamContainer) | Saves the resource block to the specified stream. |
-| [validateValues()](#validateValues) | Validates the resource values. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| abstract [getDataSize](#getdatasize)() | Returns the resource data size in bytes. |
+| [getID](#getid)() | Returns the unique identifier for the resource. |
+| abstract [getMinimalVersion](#getminimalversion)() | Returns the minimal required PSD version. |
+| [getName](#getname)() | Returns the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0). |
+| [getSignature](#getsignature)() | Returns the resource signature. Should be always '8BIM'. |
+| [getSize](#getsize)() | Returns the resource block size in bytes including its data. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [save](#save)(StreamContainer) | Saves the resource block to the specified stream. |
+| [setID](#setid)(short) | Sets the unique identifier for the resource. |
+| [setName](#setname)(String) | Sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0). |
+| [toString](#tostring)() |  |
+| [validateValues](#validatevalues)() | Validates the resource values. |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ResourceBlock() {#ResourceBlock}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static RESOUCE_BLOCK_SIGNATURE | The resource signature. |
+
+## Other Members
+
+| Name | Description |
+| --- | --- |
+| enum [ResourceBlockState](../../com.aspose.cad.fileformats.psd/resourceblock.resourceblockstate) | Represents resource block state. |
+
+### ResourceBlock() {#constructor}
+
+Initializes a new instance of the ResourceBlock class.
+
+### equals(Object) {#equals}
+
 ```java
-public ResourceBlock()
+public boolean equals(Object arg0)
 ```
 
-### RESOUCE_BLOCK_SIGNATURE {#RESOUCE_BLOCK_SIGNATURE}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public static final int RESOUCE_BLOCK_SIGNATURE
+public final Class getClass()
 ```
 
-The resource signature.
+**Returns:** Class
 
-**Returns:** int
+### getDataSize() {#getdatasize}
 
-### getSignature() {#getSignature}
+Returns the resource data size in bytes.
+
 ```java
-public int getSignature()
+public abstract int getDataSize()
 ```
 
-Gets the resource signature. Should be always '8BIM'.
+**Returns:** The resource data size.
 
-**Returns:** int - The resource signature.
+### getID() {#getid}
 
-### getID() {#getID}
+Returns the unique identifier for the resource.
+
 ```java
 public short getID()
 ```
 
-Gets or sets the unique identifier for the resource.
+**Returns:** The unique identifier for the resource.
 
-**Returns:** short - The unique identifier for the resource.
+### getMinimalVersion() {#getminimalversion}
 
-### setID(short value) {#setID-short}
+Returns the minimal required PSD version.
+
+```java
+public abstract int getMinimalVersion()
+```
+
+**Returns:** The minimal PSD version.
+
+### getName() {#getname}
+
+Returns the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0).
+
+```java
+public String getName()
+```
+
+**Returns:** The resource name.
+
+### getSignature() {#getsignature}
+
+Returns the resource signature. Should be always '8BIM'.
+
+```java
+public int getSignature()
+```
+
+**Returns:** The resource signature.
+
+### getSize() {#getsize}
+
+Returns the resource block size in bytes including its data.
+
+```java
+public int getSize()
+```
+
+**Returns:** The resource block size.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### save(StreamContainer) {#save}
+
+Saves the resource block to the specified stream.
+
+```java
+public void save(StreamContainer stream)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | StreamContainer | The stream to save the resource block to. |
+
+### setID(short) {#setid}
+
+Sets the unique identifier for the resource.
+
 ```java
 public void setID(short value)
 ```
-
-Gets or sets the unique identifier for the resource.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The unique identifier for the resource. |
 
-### getName() {#getName}
-```java
-public String getName()
-```
+### setName(String) {#setname}
 
-Gets or sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0).
+Sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0).
 
-**Returns:** String - The resource name.
-
-### setName(String value) {#setName-java.lang.String}
 ```java
 public void setName(String value)
 ```
-
-Gets or sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0).
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The resource name. |
 
-### getDataSize() {#getDataSize}
+### toString() {#tostring}
+
 ```java
-public abstract int getDataSize()
+public String toString()
 ```
 
-Gets the resource data size in bytes.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int - The resource data size.
+### validateValues() {#validatevalues}
 
-### getSize() {#getSize}
-```java
-public int getSize()
-```
+Validates the resource values.
 
-Gets the resource block size in bytes including its data.
-
-**Returns:** int - The resource block size.
-
-### getMinimalVersion() {#getMinimalVersion}
-```java
-public abstract int getMinimalVersion()
-```
-
-Gets the minimal required PSD version.
-
-**Returns:** int - The minimal PSD version.
-
-### save(com.aspose.cad.StreamContainer stream) {#save-com.aspose.cad.StreamContainer}
-```java
-public void save(com.aspose.cad.StreamContainer stream)
-```
-
-Saves the resource block to the specified stream.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stream | com.aspose.cad.StreamContainer | The stream to save the resource block to. |
-
-### validateValues() {#validateValues}
 ```java
 public void validateValues()
 ```
 
-Validates the resource values.
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.psd](../../com.aspose.cad.fileformats.psd/)
+* assembly [Aspose.CAD](../../)
 

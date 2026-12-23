@@ -1,82 +1,195 @@
-﻿---
-title: "CadViewList"
-linktitle: "CadViewList"
-second_title: "Aspose.CAD for Java"
-description: "The cad view dictionary The following group codes apply to VPORT symbol table entries."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad/cadviewlist/
 ---
+title: "CadViewList Class"
+linktitle: "CadViewList"
+articleTitle: "CadViewList"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.CadViewList class. The cad view dictionary The following group codes apply to VPORT symbol table entries. The VPORT table is u..."
+type: docs
+weight: 180
+url: "/java/com.aspose.cad.fileformats.cad/cadviewlist/"
+keywords: "CadViewList, com.aspose.cad.fileformats.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadViewList class
 
-**Inheritance:** java.lang.Object, NonGenericList
+The cad view dictionary
+The following group codes apply to VPORT symbol table entries. The VPORT
+table is unique: it may contain several entries with the same name (indicating
+a multiple-viewport configuration). The entries corresponding to the active
+viewport configuration all have the name *ACTIVE. The first such entry
+describes the current viewport.
+Since the name is not unique, we use List as a container
 
-**All Implemented Interfaces:** com.aspose.ms.System.ICloneable, com.aspose.cad_internal.dxf.core.fileformats.cad.ICadSymbolTableGroupCodes
-
-The cad view dictionary The following group codes apply to VPORT symbol table entries. The VPORT table is unique: it may contain several entries with the same name (indicating a multiple-viewport configuration). The entries corresponding to the active viewport configuration all have the name *ACTIVE. The first such entry describes the current viewport. Since the name is not unique, we use List as a container
+```java
+public class CadViewList extends NonGenericList implements com.aspose.ms.System.ICloneable, com.aspose.cad_internal.dxf.core.fileformats.cad.ICadSymbolTableGroupCodes
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadViewList()](#CadViewList) | Initializes a new instance of the CadViewList class. |
+| [CadViewList](#constructor)() | Initializes a new instance of the `CadViewList` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCadSymbolTableGroupCodes()](#getCadSymbolTableGroupCodes) | Gets or sets the cad symbol table group codes. |
-| [setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes value)](#setCadSymbolTableGroupCodes-com.aspose.cad.fileformats.cad.cadtables.CadSymbolTableGroupCodes) | Gets or sets the cad symbol table group codes. |
-| [deepClone()](#deepClone) | The clone. |
-| [addRange(CadViewTableObject[] objects)](#addRange-com.aspose.cad.fileformats.cad.cadtables.CadViewTableObject:A) | Adds the range of the objects to container. |
+| [addItem](../../com.aspose.cad/nongenericlist/#additem)(Object) | Adds an item to the `java.util.List`. |
+| [addRange](#addrange)(CadViewTableObject[]) | Adds the range of the objects to container. |
+| [clear](../../com.aspose.cad/nongenericlist/#clear)() | Removes all items from the `IList`. |
+| [contains](../../com.aspose.cad/nongenericlist/#contains)(Object) | Determines whether the `IList` contains a specific value. |
+| [copyTo](../../com.aspose.cad/nongenericlist/#copyto)(Array, int) | Copies the elements of this collection to an `Array`, starting at a particular array index. |
+| [deepClone](#deepclone)() | The clone. |
+| [equals](#equals)(Object) |  |
+| [getCadSymbolTableGroupCodes](#getcadsymboltablegroupcodes)() | Returns the cad symbol table group codes. |
+| [getClass](#getclass)() |  |
+| [getSyncRoot](../../com.aspose.cad/nongenericlist/#getsyncroot)() | Returns an object that can be used to synchronize access to this collection. |
+| [get_Item](../../com.aspose.cad/nongenericlist/#get_item)(int) | Returns the element at the specified index. |
+| [hashCode](#hashcode)() |  |
+| [indexOf](../../com.aspose.cad/nongenericlist/#indexof)(Object) | Determines the index of a specific item in the `IList`. |
+| [insertItem](../../com.aspose.cad/nongenericlist/#insertitem)(int, Object) | Inserts an item to the `java.util.List` at the specified index. |
+| [isFixedSize](../../com.aspose.cad/nongenericlist/#isfixedsize)() | Returns a value indicating whether the `IList` has a fixed size. |
+| [isReadOnly](../../com.aspose.cad/nongenericlist/#isreadonly)() | Returns a value indicating whether the `IList` is read-only. |
+| [isSynchronized](../../com.aspose.cad/nongenericlist/#issynchronized)() | Returns a value indicating whether access to this collection is synchronized (thread safe). |
+| [iterator](../../com.aspose.cad/nongenericlist/#iterator)() | Returns an enumerator that iterates through a collection. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [removeAt](../../com.aspose.cad/nongenericlist/#removeat)(int) | Removes the `IList` item at the specified index. |
+| [removeItem](../../com.aspose.cad/nongenericlist/#removeitem)(Object) | Removes the first occurrence of a specific object from the `java.util.List`. |
+| [setCadSymbolTableGroupCodes](#setcadsymboltablegroupcodes)(CadSymbolTableGroupCodes) | Sets the cad symbol table group codes. |
+| [set_Item](../../com.aspose.cad/nongenericlist/#set_item)(int, Object) | Sets the element at the specified index. |
+| [size](../../com.aspose.cad/nongenericlist/#size)() | Gets the number of elements contained in the `T:System.Collections.ICollection`. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadViewList() {#CadViewList}
+### CadViewList() {#constructor}
+
+Initializes a new instance of the [`CadViewList`](../cadviewlist/) class.
+
+### addRange(CadViewTableObject[]) {#addrange}
+
+Adds the range of the objects to container.
+
 ```java
-public CadViewList()
+public final void addRange(CadViewTableObject[] objects)
 ```
 
-Initializes a new instance of the CadViewList class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| objects | CadViewTableObject[] | The objects array. |
 
-### getCadSymbolTableGroupCodes() {#getCadSymbolTableGroupCodes}
+### deepClone() {#deepclone}
+
+The clone.
+
+```java
+public final Object deepClone()
+```
+
+**Returns:** The `Object`.
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getCadSymbolTableGroupCodes() {#getcadsymboltablegroupcodes}
+
+Returns the cad symbol table group codes.
+
 ```java
 public final CadSymbolTableGroupCodes getCadSymbolTableGroupCodes()
 ```
 
-Gets or sets the cad symbol table group codes.
+**Returns:** The cad symbol table group codes.
 
-**Returns:** CadSymbolTableGroupCodes - The cad symbol table group codes.
+### getClass() {#getclass}
 
-### setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes value) {#setCadSymbolTableGroupCodes-com.aspose.cad.fileformats.cad.cadtables.CadSymbolTableGroupCodes}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes) {#setcadsymboltablegroupcodes}
+
+Sets the cad symbol table group codes.
+
 ```java
 public final void setCadSymbolTableGroupCodes(CadSymbolTableGroupCodes value)
 ```
-
-Gets or sets the cad symbol table group codes.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | CadSymbolTableGroupCodes | The cad symbol table group codes. |
 
-### deepClone() {#deepClone}
+### toString() {#tostring}
+
 ```java
-public final Object deepClone()
+public String toString()
 ```
 
-The clone.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** Object - The Object .
+### wait() {#wait}
 
-### addRange(CadViewTableObject[] objects) {#addRange-com.aspose.cad.fileformats.cad.cadtables.CadViewTableObject:A}
 ```java
-public final void addRange(CadViewTableObject[] objects)
+public final void wait()
 ```
 
-Adds the range of the objects to container.
+### wait(long) {#wait_1}
 
-**Parameters:**
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| objects | CadViewTableObject[] | The objects array. |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [NonGenericList](../../com.aspose.cad/nongenericlist/)
+* namespace [com.aspose.cad.fileformats.cad](../../com.aspose.cad.fileformats.cad/)
+* assembly [Aspose.CAD](../../)
 

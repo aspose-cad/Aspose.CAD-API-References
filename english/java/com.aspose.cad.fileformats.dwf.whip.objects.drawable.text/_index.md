@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dwf.whip.objects.drawable.text"
 linktitle: "com.aspose.cad.fileformats.dwf.whip.objects.drawable.text"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes for representing and rendering text objects in DWF WHIP files, with options for bounding boxes and scoring."
+articleTitle: "com.aspose.cad.fileformats.dwf.whip.objects.drawable.text"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dwf.whip.objects.drawable.text namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip.objects.drawable.text/
+url: "/java/com.aspose.cad.fileformats.dwf.whip.objects.drawable.text/"
+keywords: "com.aspose.cad.fileformats.dwf.whip.objects.drawable.text, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dwf.whip.objects.drawable.text package
+The **com.aspose.cad.fileformats.dwf.whip.objects.drawable.text** namespace provides classes.
 
-The com.aspose.cad.fileformats.dwf.whip.objects.drawable.text namespace groups types that model text elements within DWF WHIP drawings. It includes DwfWhipText for the text entity itself and option classes DwfWhipTextOptionBounds and DwfWhipTextOptionScoring to control layout and scoring behavior.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [DwfWhipText](./dwfwhiptext/) | Represents Text object |
 | [DwfWhipTextOptionBounds](./dwfwhiptextoptionbounds/) | Represents Text option Bounds object |

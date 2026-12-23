@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes that represent and manipulate multi‑line style definitions in CAD files."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject package
+The **com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.mlinestyleobject namespace contains the CadMLineStyleObject class, which encapsulates a multi‑line style, and the CadMLineStyleElement class, representing individual elements of that style. Use these types to read, modify, or create MLINE style information programmatically.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadMLineStyleElement](./cadmlinestyleelement/) | The CadMLineStyleElement data |
 | [CadMLineStyleObject](./cadmlinestyleobject/) | Class describing MLine Style object. |

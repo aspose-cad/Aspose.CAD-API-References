@@ -1,102 +1,222 @@
-﻿---
-title: "BindMaterial"
-linktitle: "BindMaterial"
-second_title: "Aspose.CAD for Java"
-description: "The bind material."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/bindmaterial/
 ---
+title: "BindMaterial Class"
+linktitle: "BindMaterial"
+articleTitle: "BindMaterial"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.BindMaterial class. The bind material. Bind a specific material to a piece of geometry, binding varyin..."
+type: docs
+weight: 70
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/bindmaterial/"
+keywords: "BindMaterial, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## BindMaterial class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The bind material.
+[Bind](../bind/) a specific material to a piece of geometry, binding varying and uniform parameters at the same time.
 
-The bind material. Bind a specific material to a piece of geometry, binding varying and uniform parameters at the same time.
+```java
+public class BindMaterial extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [BindMaterial()](#BindMaterial) |  |
+| [BindMaterial](#constructor)() | Initializes a new instance of the BindMaterial class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getParameter()](#getParameter) | Gets or sets the parameter. The bind_material element may contain any number of parameter elements. |
-| [setParameter(Parameter[] value)](#setParameter-com.aspose.cad.fileformats.collada.fileparser.elements.Parameter:A) | Gets or sets the parameter. The bind_material element may contain any number of parameter elements. |
-| [getTechniqueCommon()](#getTechniqueCommon) | Gets or sets the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support. |
-| [setTechniqueCommon(InstanceMaterialGeometry[] value)](#setTechniqueCommon-com.aspose.cad.fileformats.collada.fileparser.elements.InstanceMaterialGeometry:A) | Gets or sets the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support. |
-| [getTechnique()](#getTechnique) | Gets or sets the technique. This element may contain any number of non-common profile techniques. |
-| [setTechnique(Technique[] value)](#setTechnique-com.aspose.cad.fileformats.collada.fileparser.elements.Technique:A) | Gets or sets the technique. This element may contain any number of non-common profile techniques. |
-| [getExtra()](#getExtra) | Gets or sets the extra. The extra element may appear any number of times. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. The extra element may appear any number of times. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. The extra element may appear any number of times. |
+| [getParameter](#getparameter)() | Returns the parameter. The bind_material element may contain any number of parameter elements. |
+| [getTechnique](#gettechnique)() | Returns the technique. This element may contain any number of non-common profile techniques. |
+| [getTechniqueCommon](#gettechniquecommon)() | Returns the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. The extra element may appear any number of times. |
+| [setParameter](#setparameter)(Parameter[]) | Sets the parameter. The bind_material element may contain any number of parameter elements. |
+| [setTechnique](#settechnique)(Technique[]) | Sets the technique. This element may contain any number of non-common profile techniques. |
+| [setTechniqueCommon](#settechniquecommon)(InstanceMaterialGeometry[]) | Sets the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### BindMaterial() {#BindMaterial}
+### BindMaterial() {#constructor}
+
+Initializes a new instance of the BindMaterial class.
+
+### equals(Object) {#equals}
+
 ```java
-public BindMaterial()
+public boolean equals(Object arg0)
 ```
 
-### getParameter() {#getParameter}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final Parameter[] getParameter()
+public final Class getClass()
 ```
 
-Gets or sets the parameter. The bind_material element may contain any number of parameter elements.
+**Returns:** Class
 
-**Returns:** Parameter[]
+### getExtra() {#getextra}
 
-### setParameter(Parameter[] value) {#setParameter-com.aspose.cad.fileformats.collada.fileparser.elements.Parameter:A}
-```java
-public final void setParameter(Parameter[] value)
-```
+Returns the extra. The extra element may appear any number of times.
 
-Gets or sets the parameter. The bind_material element may contain any number of parameter elements.
-
-### getTechniqueCommon() {#getTechniqueCommon}
-```java
-public final InstanceMaterialGeometry[] getTechniqueCommon()
-```
-
-Gets or sets the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support.
-
-**Returns:** InstanceMaterialGeometry[]
-
-### setTechniqueCommon(InstanceMaterialGeometry[] value) {#setTechniqueCommon-com.aspose.cad.fileformats.collada.fileparser.elements.InstanceMaterialGeometry:A}
-```java
-public final void setTechniqueCommon(InstanceMaterialGeometry[] value)
-```
-
-Gets or sets the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support.
-
-### getTechnique() {#getTechnique}
-```java
-public final Technique[] getTechnique()
-```
-
-Gets or sets the technique. This element may contain any number of non-common profile techniques.
-
-**Returns:** Technique[]
-
-### setTechnique(Technique[] value) {#setTechnique-com.aspose.cad.fileformats.collada.fileparser.elements.Technique:A}
-```java
-public final void setTechnique(Technique[] value)
-```
-
-Gets or sets the technique. This element may contain any number of non-common profile techniques.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra. The extra element may appear any number of times.
+**Returns:** the extra. The extra element may appear any number of times.
 
-**Returns:** Extra[]
+### getParameter() {#getparameter}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the parameter. The bind_material element may contain any number of parameter elements.
+
+```java
+public final Parameter[] getParameter()
+```
+
+**Returns:** the parameter. The bind_material element may contain any number of parameter elements.
+
+### getTechnique() {#gettechnique}
+
+Returns the technique. This element may contain any number of non-common profile techniques.
+
+```java
+public final Technique[] getTechnique()
+```
+
+**Returns:** the technique. This element may contain any number of non-common profile techniques.
+
+### getTechniqueCommon() {#gettechniquecommon}
+
+Returns the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support.
+
+```java
+public final InstanceMaterialGeometry[] getTechniqueCommon()
+```
+
+**Returns:** the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra. The extra element may appear any number of times.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra. The extra element may appear any number of times.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. The extra element may appear any number of times. |
+
+### setParameter(Parameter[]) {#setparameter}
+
+Sets the parameter. The bind_material element may contain any number of parameter elements.
+
+```java
+public final void setParameter(Parameter[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Parameter[] | the parameter. The bind_material element may contain any number of parameter elements. |
+
+### setTechnique(Technique[]) {#settechnique}
+
+Sets the technique. This element may contain any number of non-common profile techniques.
+
+```java
+public final void setTechnique(Technique[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Technique[] | the technique. This element may contain any number of non-common profile techniques. |
+
+### setTechniqueCommon(InstanceMaterialGeometry[]) {#settechniquecommon}
+
+Sets the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support.
+
+```java
+public final void setTechniqueCommon(InstanceMaterialGeometry[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | InstanceMaterialGeometry[] | the technique common. The technique_common element specifies the bind_material information for the common profile which all COLLADA implementations need to support. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

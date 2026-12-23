@@ -1,1482 +1,2344 @@
-﻿---
-title: "CadDimensionStyleTable"
-linktitle: "CadDimensionStyleTable"
-second_title: "Aspose.CAD for Java"
-description: "The Cad dimension style table."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadtables/caddimensionstyletable/
 ---
-
-**Inheritance:** java.lang.Object, CadBaseOwned
+title: "CadDimensionStyleTable Class"
+linktitle: "CadDimensionStyleTable"
+articleTitle: "CadDimensionStyleTable"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadtables.CadDimensionStyleTable class. The Cad dimension style table."
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.cad.cadtables/caddimensionstyletable/"
+keywords: "CadDimensionStyleTable, com.aspose.cad.fileformats.cad.cadtables, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadDimensionStyleTable class
 
 The Cad dimension style table.
 
+```java
+public class CadDimensionStyleTable extends CadOwnedObjectBase
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadDimensionStyleTable()](#CadDimensionStyleTable) |  |
+| [CadDimensionStyleTable](#constructor)() | Initializes a new instance of the CadDimensionStyleTable class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getHandleDimstyle()](#getHandleDimstyle) | Gets or sets the handle dimstyle. |
-| [setHandleDimstyle(String value)](#setHandleDimstyle-java.lang.String) | Gets or sets the handle dimstyle. |
-| [getDimTxtDirection()](#getDimTxtDirection) | Gets or sets the DimTxtDirection. |
-| [setDimTxtDirection(boolean value)](#setDimTxtDirection-boolean) | Gets or sets the DimTxtDirection. |
-| [getDimfxlon()](#getDimfxlon) | Gets or sets the DIMFXLON. |
-| [setDimfxlon(boolean value)](#setDimfxlon-boolean) | Gets or sets the DIMFXLON. |
-| [getDimblk()](#getDimblk) | Gets or sets the dimblk. |
-| [setDimblk(String value)](#setDimblk-java.lang.String) | Gets or sets the dimblk. |
-| [getDimblk1()](#getDimblk1) | Gets or sets the dimblk1. |
-| [setDimblk1(String value)](#setDimblk1-java.lang.String) | Gets or sets the dimblk1. |
-| [getDimblk2()](#getDimblk2) | Gets or sets the dimblk2. |
-| [setDimblk2(String value)](#setDimblk2-java.lang.String) | Gets or sets the dimblk2. |
-| [getDimarcsym()](#getDimarcsym) | Gets or sets the attribute 90. |
-| [setDimarcsym(int value)](#setDimarcsym-int) | Gets or sets the attribute 90. |
-| [getDimadec()](#getDimadec) | Gets or sets The dimadec - 179 |
-| [setDimadec(short value)](#setDimadec-short) | Gets or sets The dimadec - 179 |
-| [getDimalt()](#getDimalt) | Gets or sets The dimalt - 170 |
-| [setDimalt(short value)](#setDimalt-short) | Gets or sets The dimalt - 170 |
-| [getDimaltd()](#getDimaltd) | Gets or sets The dimaltd - 171 |
-| [setDimaltd(short value)](#setDimaltd-short) | Gets or sets The dimaltd - 171 |
-| [getDimaltf()](#getDimaltf) | Gets or sets The dimaltf -143 |
-| [setDimaltf(double value)](#setDimaltf-double) | Gets or sets The dimaltf -143 |
-| [getDimaltrnd()](#getDimaltrnd) | Gets or sets The dimaltrnd - 148 |
-| [setDimaltrnd(double value)](#setDimaltrnd-double) | Gets or sets The dimaltrnd - 148 |
-| [getDimalttd()](#getDimalttd) | Gets or sets The dimalttd - 274 |
-| [setDimalttd(short value)](#setDimalttd-short) | Gets or sets The dimalttd - 274 |
-| [getDimalttz()](#getDimalttz) | Gets or sets The dimalttz - 286 |
-| [setDimalttz(short value)](#setDimalttz-short) | Gets or sets The dimalttz - 286 |
-| [getDimaltu()](#getDimaltu) | Gets or sets The dimaltu - 273 |
-| [setDimaltu(short value)](#setDimaltu-short) | Gets or sets The dimaltu - 273 |
-| [getDimaltz()](#getDimaltz) | Gets or sets The dimaltz - 285 |
-| [setDimaltz(short value)](#setDimaltz-short) | Gets or sets The dimaltz - 285 |
-| [getDimapost()](#getDimapost) | Gets or sets The dimapost - 004 |
-| [setDimapost(String value)](#setDimapost-java.lang.String) | Gets or sets The dimapost - 004 |
-| [getDimasz()](#getDimasz) | Gets or sets The dimasz - 041 |
-| [setDimasz(double value)](#setDimasz-double) | Gets or sets The dimasz - 041 |
-| [getDimatfit()](#getDimatfit) | Gets or sets The dimatfit - 289 |
-| [setDimatfit(short value)](#setDimatfit-short) | Gets or sets The dimatfit - 289 |
-| [getDimaunit()](#getDimaunit) | Gets or sets The dimaunit -275 |
-| [setDimaunit(short value)](#setDimaunit-short) | Gets or sets The dimaunit -275 |
-| [getDimazin()](#getDimazin) | Gets or sets The dimazin 079 |
-| [setDimazin(short value)](#setDimazin-short) | Gets or sets The dimazin 079 |
-| [getDimblkHandle()](#getDimblkHandle) | Gets or sets The dimblk - 342 |
-| [setDimblkHandle(String value)](#setDimblkHandle-java.lang.String) | Gets or sets The dimblk - 342 |
-| [getDimblk1Handle()](#getDimblk1Handle) | Gets or sets The dimblk1 - 343 |
-| [setDimblk1Handle(String value)](#setDimblk1Handle-java.lang.String) | Gets or sets The dimblk1 - 343 |
-| [getDimblk2Handle()](#getDimblk2Handle) | Gets or sets The dimblk2 |
-| [setDimblk2Handle(String value)](#setDimblk2Handle-java.lang.String) | Gets or sets The dimblk2 |
-| [getDimcen()](#getDimcen) | Gets or sets The dimcen - 141 |
-| [setDimcen(double value)](#setDimcen-double) | Gets or sets The dimcen - 141 |
-| [getDimclrd()](#getDimclrd) | Gets or sets The dimclrd - 176 |
-| [setDimclrd(short value)](#setDimclrd-short) | Gets or sets The dimclrd - 176 |
-| [getDimclre()](#getDimclre) | Gets or sets The dimclre - 177 |
-| [setDimclre(short value)](#setDimclre-short) | Gets or sets The dimclre - 177 |
-| [getDimclrt()](#getDimclrt) | Gets or sets The dimclrt - 178 |
-| [setDimclrt(short value)](#setDimclrt-short) | Gets or sets The dimclrt - 178 |
-| [getDimdec()](#getDimdec) | Gets or sets The dimdec 271 |
-| [setDimdec(short value)](#setDimdec-short) | Gets or sets The dimdec 271 |
-| [getDimdle()](#getDimdle) | Gets or sets The dimdle - 046 |
-| [setDimdle(double value)](#setDimdle-double) | Gets or sets The dimdle - 046 |
-| [getDimdli()](#getDimdli) | Gets or sets The dimdli - 043 |
-| [setDimdli(double value)](#setDimdli-double) | Gets or sets The dimdli - 043 |
-| [getDimdsep()](#getDimdsep) | Gets or sets The dimdsep - 278 |
-| [setDimdsep(short value)](#setDimdsep-short) | Gets or sets The dimdsep - 278 |
-| [getDimexe()](#getDimexe) | Gets or sets The dimexe - 044 |
-| [setDimexe(double value)](#setDimexe-double) | Gets or sets The dimexe - 044 |
-| [getDimexo()](#getDimexo) | Gets or sets The dimexo - 042 |
-| [setDimexo(double value)](#setDimexo-double) | Gets or sets The dimexo - 042 |
-| [getDimfit()](#getDimfit) | Gets or sets The dimfit - 287 |
-| [setDimfit(short value)](#setDimfit-short) | Gets or sets The dimfit - 287 |
-| [getDimfrac()](#getDimfrac) | Gets or sets The dimfrac - 276 |
-| [setDimfrac(short value)](#setDimfrac-short) | Gets or sets The dimfrac - 276 |
-| [getDimgap()](#getDimgap) | Gets or sets The dimgap - 147 |
-| [setDimgap(double value)](#setDimgap-double) | Gets or sets The dimgap - 147 |
-| [getDimjust()](#getDimjust) | Gets or sets The dimjust - 280 |
-| [setDimjust(short value)](#setDimjust-short) | Gets or sets The dimjust - 280 |
-| [getDimldrblk()](#getDimldrblk) | Gets or sets The dimldrblk - 341 |
-| [setDimldrblk(String value)](#setDimldrblk-java.lang.String) | Gets or sets The dimldrblk - 341 |
-| [getDimlfac()](#getDimlfac) | Gets or sets The dimlfac - 144 |
-| [setDimlfac(double value)](#setDimlfac-double) | Gets or sets The dimlfac - 144 |
-| [getDimlim()](#getDimlim) | Gets or sets The dimlim - 072 |
-| [setDimlim(short value)](#setDimlim-short) | Gets or sets The dimlim - 072 |
-| [getDimlunit()](#getDimlunit) | Gets or sets The dimlunit - 277 |
-| [setDimlunit(short value)](#setDimlunit-short) | Gets or sets The dimlunit - 277 |
-| [getDimlwd()](#getDimlwd) | Gets or sets The dimlwd - 371 |
-| [setDimlwd(short value)](#setDimlwd-short) | Gets or sets The dimlwd - 371 |
-| [getDimlwe()](#getDimlwe) | Gets or sets The dimlwe - 372 |
-| [setDimlwe(short value)](#setDimlwe-short) | Gets or sets The dimlwe - 372 |
-| [getDimpost()](#getDimpost) | Gets or sets The dimpost - 003 |
-| [setDimpost(String value)](#setDimpost-java.lang.String) | Gets or sets The dimpost - 003 |
-| [getDimrnd()](#getDimrnd) | Gets or sets The dimrnd - 045 |
-| [setDimrnd(double value)](#setDimrnd-double) | Gets or sets The dimrnd - 045 |
-| [getDimsah()](#getDimsah) | Gets or sets The dimsah - 173 |
-| [setDimsah(short value)](#setDimsah-short) | Gets or sets The dimsah - 173 |
-| [getDimscale()](#getDimscale) | Gets or sets The dimscale - 040 |
-| [setDimscale(double value)](#setDimscale-double) | Gets or sets The dimscale - 040 |
-| [getDimsd1()](#getDimsd1) | Gets or sets The dimsd1 - 281 |
-| [setDimsd1(short value)](#setDimsd1-short) | Gets or sets The dimsd1 - 281 |
-| [getDimsd2()](#getDimsd2) | Gets or sets The dimsd2 - 282 |
-| [setDimsd2(short value)](#setDimsd2-short) | Gets or sets The dimsd2 - 282 |
-| [getDimse1()](#getDimse1) | Gets or sets The dimse1 - 075 |
-| [setDimse1(short value)](#setDimse1-short) | Gets or sets The dimse1 - 075 |
-| [getDimse2()](#getDimse2) | Gets or sets The dimse2 - 076 |
-| [setDimse2(short value)](#setDimse2-short) | Gets or sets The dimse2 - 076 |
-| [getDimsoxd()](#getDimsoxd) | Gets or sets The dimsoxd - 175 |
-| [setDimsoxd(short value)](#setDimsoxd-short) | Gets or sets The dimsoxd - 175 |
-| [getDimtad()](#getDimtad) | Gets or sets The dimtad - 077 |
-| [setDimtad(short value)](#setDimtad-short) | Gets or sets The dimtad - 077 |
-| [getDimtdec()](#getDimtdec) | Gets or sets The dimtdec - 272 |
-| [setDimtdec(short value)](#setDimtdec-short) | Gets or sets The dimtdec - 272 |
-| [getDimtfac()](#getDimtfac) | Gets or sets The dimtfac - 146 |
-| [setDimtfac(double value)](#setDimtfac-double) | Gets or sets The dimtfac - 146 |
-| [getDimtih()](#getDimtih) | Gets or sets The dimtih - 073 |
-| [setDimtih(Short value)](#setDimtih-java.lang.Short) | Gets or sets The dimtih - 073 |
-| [getDimtix()](#getDimtix) | Gets or sets The dimtix - 174 |
-| [setDimtix(short value)](#setDimtix-short) | Gets or sets The dimtix - 174 |
-| [getDimtm()](#getDimtm) | Gets or sets The dimtm - 048 |
-| [setDimtm(double value)](#setDimtm-double) | Gets or sets The dimtm - 048 |
-| [getDimfxl()](#getDimfxl) | Gets or sets the dimfxl - 049 |
-| [setDimfxl(double value)](#setDimfxl-double) | Gets or sets the dimfxl - 049 |
-| [getDimjogang()](#getDimjogang) | Gets or sets the dimtm - 050 |
-| [setDimjogang(double value)](#setDimjogang-double) | Gets or sets the dimtm - 050 |
-| [getDimtfill()](#getDimtfill) | Gets or sets the dimtfill. |
-| [setDimtfill(short value)](#setDimtfill-short) | Gets or sets the dimtfill. |
-| [getDimtmove()](#getDimtmove) | Gets or sets The dimtmove - 279 |
-| [setDimtmove(short value)](#setDimtmove-short) | Gets or sets The dimtmove - 279 |
-| [getDimtofl()](#getDimtofl) | Gets or sets The dimtofl - 172 |
-| [setDimtofl(short value)](#setDimtofl-short) | Gets or sets The dimtofl - 172 |
-| [getDimtoh()](#getDimtoh) | Gets or sets The dimtoh - 074 |
-| [setDimtoh(Short value)](#setDimtoh-java.lang.Short) | Gets or sets The dimtoh - 074 |
-| [getDimtol()](#getDimtol) | Gets or sets The dimtol - 071 |
-| [setDimtol(short value)](#setDimtol-short) | Gets or sets The dimtol - 071 |
-| [getDimtolj()](#getDimtolj) | Gets or sets The dimtolj - 283 |
-| [setDimtolj(short value)](#setDimtolj-short) | Gets or sets The dimtolj - 283 |
-| [getDimtp()](#getDimtp) | Gets or sets The dimtp - 047 |
-| [setDimtp(double value)](#setDimtp-double) | Gets or sets The dimtp - 047 |
-| [getDimtsz()](#getDimtsz) | Gets or sets The dimtsz -142 |
-| [setDimtsz(double value)](#setDimtsz-double) | Gets or sets The dimtsz -142 |
-| [getDimtvp()](#getDimtvp) | Gets or sets The dimtvp - 145 |
-| [setDimtvp(double value)](#setDimtvp-double) | Gets or sets The dimtvp - 145 |
-| [getDimtxsty()](#getDimtxsty) | Gets or sets The DIMTXSTY - 340 |
-| [setDimtxsty(String value)](#setDimtxsty-java.lang.String) | Gets or sets The DIMTXSTY - 340 |
-| [getDimtxt()](#getDimtxt) | Gets or sets The dimtxt - 140 |
-| [setDimtxt(double value)](#setDimtxt-double) | Gets or sets The dimtxt - 140 |
-| [getDimtzin()](#getDimtzin) | Gets or sets The dimtzin - 284 |
-| [setDimtzin(short value)](#setDimtzin-short) | Gets or sets The dimtzin - 284 |
-| [getDimunit()](#getDimunit) | Gets or sets The dimunit 270 |
-| [setDimunit(short value)](#setDimunit-short) | Gets or sets The dimunit 270 |
-| [getDimupt()](#getDimupt) | Gets or sets The dimupt - 288 |
-| [setDimupt(short value)](#setDimupt-short) | Gets or sets The dimupt - 288 |
-| [getDimzin()](#getDimzin) | Gets or sets The dimzin - 078 |
-| [setDimzin(short value)](#setDimzin-short) | Gets or sets The dimzin - 078 |
-| [getStandardFlag()](#getStandardFlag) | Gets or sets The standard flag - 070 |
-| [setStandardFlag(short value)](#setStandardFlag-short) | Gets or sets The standard flag - 070 |
-| [getStyleName()](#getStyleName) | Gets or sets The style name - 002 |
-| [setStyleName(String value)](#setStyleName-java.lang.String) | Gets or sets The style name - 002 |
+| [equals](#equals)(Object) |  |
+| [getApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getapplicationcodescontainer)() | Returns the application defined codes container. |
+| [getAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattribute102values)() | Returns the attribute102 values. |
+| [getAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattributes)() | Returns the attributes. |
+| [getClass](#getclass)() |  |
+| [getDimAltMzf](#getdimaltmzf)() | Returns alternate sub-zero factor for dimensions. |
+| [getDimAltMzs](#getdimaltmzs)() | Returns alternate sub-zero suffix for dimensions. |
+| [getDimMzf](#getdimmzf)() | Returns sub-zero factor for dimensions. |
+| [getDimMzs](#getdimmzs)() | Returns sub-zero suffix for dimensions. |
+| [getDimTxtDirection](#getdimtxtdirection)() | Returns the reading direction of the text in dimension. 0 (false) value corresponds to left-to-right, 1 (true) corresponds to right-to-left. |
+| [getDimadec](#getdimadec)() | Returns the number of precision places displayed in angular dimensions. |
+| [getDimalt](#getdimalt)() | Returns the mode for displaying alternate units in dimension. If value is 0 alternate units are off, if the value is 1 alternate units are on. |
+| [getDimaltd](#getdimaltd)() | Returns the number of decimal places in alternate units. If Dimalt is turned on, this value sets the number of digits displayed after the decimal point. |
+| [getDimaltf](#getdimaltf)() | Returns the multiplier for the alternate units. If Dimalt is turned on, this value sets the factor of multiplying linear dimensions. Represents the number of millimeters in an inch. |
+| [getDimaltrnd](#getdimaltrnd)() | Returns the rounding value for the alternate units, e.g., 0.0000. |
+| [getDimalttd](#getdimalttd)() | Returns the number of decimal places for the tolerance values in the alternate units of a dimension. |
+| [getDimalttz](#getdimalttz)() | Returns the mode for alternate tolerance zero suppression. |
+| [getDimaltu](#getdimaltu)() | Returns the format for alternate units of all dimension styles (except angular). |
+| [getDimaltz](#getdimaltz)() | Returns the suppression of zeros for alternate unit dimension values. |
+| [getDimapost](#getdimapost)() | Returns a text prefix and/or suffix to the alternate dimension test for all dimensions styles (except angular). |
+| [getDimarcsym](#getdimarcsym)() | Returns the mode to display arc symbols for arc length dimension. Possible values are: 0 (the arc length symbol is before the text of dimension), 1 (the arc length symbol is above the text of dimension), 2 (the arc length symbol is not shown). |
+| [getDimasz](#getdimasz)() | Returns the size of dimension arrowheads. Applicable only when Dimtsz is 0. |
+| [getDimatfit](#getdimatfit)() | Returns the mode for the arranging dimension text and arrows when there is not enough space. Possible values are: 0 (text and arrows will be outside extension lines), 1 (arrows will be moved first), 2 (text will be moved first), 3 (the best move of arrows or text will be applied). |
+| [getDimaunit](#getdimaunit)() | Returns the units for angular dimensions. Possible values are: 0 (decimal degrees), 1 (degrees/minutes/seconds), 2 (gradians), 3 (radians). |
+| [getDimazin](#getdimazin)() | Returns the mode to suppress zeros for angular dimensions. Possible values are: 0 (displays all zeros), 1 (suppresses leading zeros), 2 (suppresses trailing zeros), 3 (suppresses leading and trailing zeros). |
+| [getDimblk](#getdimblk)() | Returns the arrowhead block name used at the ends of dimension lines. Valid standard names are ".", "_DOT", "_DOTSMALL", "_DOTBLANK", "_ORIGIN", "_ORIGIN2", "_OPEN", "_OPEN90", "_OPEN30", "_CLOSED", "_SMALL", "_NONE", "_OBLIQUE", "_BOXFILLED", "_BOXBLANK", "_CLOSEDBLANK","_DATUMFILLED", "_DATUMBLANK", "_INTEGRAL", "_ARCHTICK". |
+| [getDimblk1](#getdimblk1)() | Returns the arrowhead for the first dimension line if Dimsah is 1. |
+| [getDimblk1Handle](#getdimblk1handle)() | Returns the handle for the block referenced by Dimblk1. |
+| [getDimblk2](#getdimblk2)() | Returns the arrowhead for the second dimension line if Dimsah is 1. |
+| [getDimblk2Handle](#getdimblk2handle)() | Returns the handle for the block referenced by Dimblk2. |
+| [getDimblkHandle](#getdimblkhandle)() | Returns the handle for the block referenced by Dimblk. |
+| [getDimcen](#getdimcen)() | Returns the mode of drawing arc/circle center marks and centerlines. If the value is 0 no center marks are drawn, if negative cernterlines are drawn, if positive center marks are drawn. |
+| [getDimclrd](#getdimclrd)() | Returns color to dimension lines, arrowheads, and dimension leader lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+| [getDimclre](#getdimclre)() | Returns color to dimension extension lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+| [getDimclrt](#getdimclrt)() | Returns color to dimension text. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+| [getDimdec](#getdimdec)() | Returns the number of decimal places displayed for the primary units of a dimension. |
+| [getDimdle](#getdimdle)() | Returns the distance the dimension line extends beyond the extension line. Applied when oblique strokes (not arrowheads) are drawn. |
+| [getDimdli](#getdimdli)() | Returns the spacing of the dimension lines in baseline dimensions. Each dimension line is offset from the previous one by this value, if necessary, to avoid drawing over it. |
+| [getDimdsep](#getdimdsep)() | Returns a decimal separator. Decimal point is used be default. |
+| [getDimexe](#getdimexe)() | Returns the distance between extension line and dimension line. |
+| [getDimexo](#getdimexo)() | Returns the distance between extension lines and origin points. |
+| [getDimfit](#getdimfit)() | Returns the combination of Dimatfit and Dimtmove. If this value is in range 0 � 3, then Dimatfit is also set to 0 � 3 and Dumtmove is set to 0. It this value is 4 or 5, then Dimatfit is 3 and Dimtmove is 1 or 2. |
+| [getDimfrac](#getdimfrac)() | Returns the fraction mode for architectural or fractional units (Dimlunit). Possible values are 0 (horizontal stacking), 1 (diagonal stacking), 2 (no stacking). |
+| [getDimfxl](#getdimfxl)() | Error in comments: File: C:\Users\andre\AppData\Local\Temp\a26a1406-9b0f-4fbc-ba7c-be3894041e2f\src\Cad.core\FileFormats\Cad\CadTables\CadDimensionStyleTable.cs NodeType: Metaspec.CsPropertyAccessor LineInfo: Line:1049, Column:13 Exception: System.InvalidOperationException: Операция является недопустимой из-за текущего состояния объекта. в Aspose.CsPorterJava.AstTransformer.DcTransformer.Translators.DcTranslator.ValidateTags(DcTag dcTag, DcEtag dcEtag) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\Translators\DcTranslator.cs:строка 146 в Aspose.CsPorterJava.AstTransformer.DcTransformer.CommentTranslator.TranslateToNetComment(CsNode node, DcData data) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\CommentTranslator.cs:строка 27 в Aspose.CsPorterJava.AstTransformer.DeclarationVisitors.CommentsConverter.TranslateComments(CsNode node, DcData data, CsEntity entity, IJavaCommentProcessor javaCommentProcessor) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DeclarationVisitors\CommentsConverter.cs:строка 172 |
+| [getDimfxlon](#getdimfxlon)() | Returns whether the lengths of the extension are fixed. If the value is true (1), the lengths of the extension lines are set in DIMFXL. |
+| [getDimgap](#getdimgap)() | Returns the distance around the dimension text when the dimension line breaks it. |
+| [getDimjogang](#getdimjogang)() | Returns the angle of the transverse segment of the dimension line in a jogged radius dimension. |
+| [getDimjust](#getdimjust)() | Returns the mode for horizontal positioning of text. Possible values are: 0 (text is above the dimension line and centered between the extension lines), 1 (the text is next to the first extension line), 2 (the text is next to the second extension line), 3 (the text is above and aligned with the first extension line), 4 (the text is above and aligned with the second extension line). |
+| [getDimldrblk](#getdimldrblk)() | Returns the arrow type for leaders. The list of available values is the same as for Dimblk. |
+| [getDimlfac](#getdimlfac)() | Returns a scale factor for linear dimension measurements. |
+| [getDimlim](#getdimlim)() | Returns dimension limits as the default text. Possible values are: 0 (limits are not generated as default text), 1 (limits are generated as default text). If this value is 1 Dimtol value is considered as off. |
+| [getDimlunit](#getdimlunit)() | Returns units mode (not applied to angular dimensions). Possible values are: 1 (scientific), 2 (decimal), 3 (engineering), 4 (architectural stacked), 5 (fractional stacked), 6 (Microsoft Windows Desktop). |
+| [getDimlwd](#getdimlwd)() | Returns the lineweight of dimension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer). |
+| [getDimlwe](#getdimlwe)() | Returns the lineweight of extension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer). |
+| [getDimpost](#getdimpost)() | Returns the text prefix or suffix (or both) for the dimension measurement. The `<>` placeholder positions the dimension value within the text. |
+| [getDimrnd](#getdimrnd)() | Returns rounding precision for dimension distance (except angular dimensions). |
+| [getDimsah](#getdimsah)() | Returns which arrowhead bocks should be used. If the value is 0 the arrowheads set up by Dimblk are used, if the value is 1 the arrwheads from Dimblk1 and Dimblk2 are used. |
+| [getDimscale](#getdimscale)() | Returns the scale of the dimension. Applicable to the sizes, distances, and offsets but not to the measured lengths, coordinates, and angles. |
+| [getDimsd1](#getdimsd1)() | Returns the suppression of the first dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [getDimsd2](#getdimsd2)() | Returns the suppression of the second dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [getDimse1](#getdimse1)() | Returns the suppression of the first extension line. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [getDimse2](#getdimse2)() | Returns the suppression of the second extension line. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [getDimsoxd](#getdimsoxd)() | Returns the suppression of arrowheads if there is not enough space inside the extension lines. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [getDimtad](#getdimtad)() | Returns the mode for vertical position of text in relation to the dimension line. Possible values are: 0 (centered between the extension lines), 1 (above the dimension line), 2 (on the side of the dimension line farthest away from the defining points), 3 (position is according to Japanese Industrial Standards (JIS)), 4 (below the dimension line). |
+| [getDimtdec](#getdimtdec)() | Returns the number of decimal places to display in tolerance values for the primary units in a dimension. Applicable only when Dimtol is on. |
+| [getDimtfac](#getdimtfac)() | Returns a scale factor for the text height of fractions and tolerance values relative to the dimension text height. |
+| [getDimtfill](#getdimtfill)() | Returns the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). |
+| [getDimtfillclr](#getdimtfillclr)() | Returns the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). |
+| [getDimtih](#getdimtih)() | Returns the position of dimension text inside the extension lines (except ordinate dimensions). Possible values are: 0 (aligns text with the dimension line), 1 (horizontal text). |
+| [getDimtix](#getdimtix)() | Returns whether text should be drawn between extension lines. Possible values are: 0 (text is inside the extension lines), 1 (text is between the extension lines even if it would ordinarily be placed outside those lines). |
+| [getDimtm](#getdimtm)() | Returns the minimum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on. |
+| [getDimtmove](#getdimtmove)() | Returns the mode for dimension text movement. Possible values are: 0 (move the dimension line with dimension text), 1 (Add a leader when dimension text is moved), 2 (move text freely). |
+| [getDimtofl](#getdimtofl)() | Returns the mode to draw a dimension line between the extension lines even when the text is placed outside. Possible values are: 0 (do not draw dimension lines between the measured points), 1 (draw dimension lines between the measured points). |
+| [getDimtoh](#getdimtoh)() | Returns the position of dimension text outside the extension lines. Possible values are: 0 (align text with the dimension line), 1 (text is horizontal). |
+| [getDimtol](#getdimtol)() | Returns whether tolerances should be added to dimension text. Possible values are: 0 (off), 1 (on, Dimlim is considered as off). |
+| [getDimtolj](#getdimtolj)() | Returns the vertical justification for tolerance values relative to the text. Possible values are: 0 (bottom), 1 (middle), 2 (top). |
+| [getDimtp](#getdimtp)() | Returns the maximum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on. |
+| [getDimtsz](#getdimtsz)() | Returns mode of drawing strokes and arrowheads for linear, radius, and diameter diensions. If the value is 0 arrowheads will be drawn, positive value defines the size of oblique strokes instead of arrowheads. The value is multiplied by the Dimscale. |
+| [getDimtvp](#getdimtvp)() | Returns the vertical position of dimension text above or below the dimension line. |
+| [getDimtxsty](#getdimtxsty)() | Returns the text style name of the dimension. |
+| [getDimtxt](#getdimtxt)() | Returns the height of dimension text. |
+| [getDimtzin](#getdimtzin)() | Returns the suppression of zeros in tolerance values. Possible values are: 0 (suppresses zero feet and precisely zero inches), 1 (uncludes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (suppresses leading zeros), 8 (suppresses trailing zeros), 12 (suppresses both leading and trailing zeros). |
+| [getDimunit](#getdimunit)() | Returns the value, that was used to set units but now is replaced with Dimlunit and Dimfrac. |
+| [getDimupt](#getdimupt)() | Returns the mode for user-positioned text. Possible values are: 0 (cursor controls only the dimension line location), 1 (cursor controls both the text position and the dimension line location). |
+| [getDimzin](#getdimzin)() | Returns the suppression of zeros in the primary unit value. Possible values arer: 0 (suppresses zero feet and precisely zero inches), 1 (includes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (bit 3, suppresses leading zeros), 8 (bit 4, suppresses trailing zeros), 12 (bit 3 and bit 4, suppresses both leading and trailing zeros). |
+| [getEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getembeddedobjectscontainer)() | Returns the embedded objects container. |
+| [getHandleDimstyle](#gethandledimstyle)() | Returns the handle dimstyle. |
+| [getHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#gethardowner)() | Returns the hard owner. |
+| [getNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getnumreactors)() | The Numreactors. |
+| [getObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getobjecthandle)() | Returns the object handle. |
+| [getReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getreactors)() | Get or sets the reactors handle. |
+| [getSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getsoftowner)() | Returns the soft owner. |
+| [getStandardFlag](#getstandardflag)() | Returns the standard flag bit-coded values. Possible values are: 16 (table entry is externally dependent on an xref), 32 and 16 (the externally dependent xref has been successfully resolved), 64 (the table entry was referenced by at least one entity in the drawing the last time the drawing was edited. |
+| [getStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getstorageflag)() | Returns a value indicating that this entity has associated binary data in the data store. |
+| [getStyleName](#getstylename)() | Returns the dimension style name. |
+| [getUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getuid)() | Identifier to use if object handle doesn't work. Done as method not to disturb FileComparer's property comparer |
+| [getXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getxdatacontainer)() | Returns the xdata container. |
+| [hashCode](#hashcode)() |  |
+| [isSoftOwnerSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#issoftownerset)() | Returns a value indicating whether soft owner is set. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application defined codes container. |
+| [setAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattribute102values)(List&lt;CadCodeValue&gt;) | Sets the attribute102 values. |
+| [setAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattributes)(List&lt;CadObjectAttribute&gt;) | Sets the attributes. |
+| [setDimAltMzf](#setdimaltmzf)(double) | Sets alternate sub-zero factor for dimensions. |
+| [setDimAltMzs](#setdimaltmzs)(String) | Sets alternate sub-zero suffix for dimensions. |
+| [setDimMzf](#setdimmzf)(double) | Sets sub-zero factor for dimensions. |
+| [setDimMzs](#setdimmzs)(String) | Sets sub-zero suffix for dimensions. |
+| [setDimTxtDirection](#setdimtxtdirection)(boolean) | Sets the reading direction of the text in dimension. 0 (false) value corresponds to left-to-right, 1 (true) corresponds to right-to-left. |
+| [setDimadec](#setdimadec)(short) | Sets the number of precision places displayed in angular dimensions. |
+| [setDimalt](#setdimalt)(short) | Sets the mode for displaying alternate units in dimension. If value is 0 alternate units are off, if the value is 1 alternate units are on. |
+| [setDimaltd](#setdimaltd)(short) | Sets the number of decimal places in alternate units. If Dimalt is turned on, this value sets the number of digits displayed after the decimal point. |
+| [setDimaltf](#setdimaltf)(double) | Sets the multiplier for the alternate units. If Dimalt is turned on, this value sets the factor of multiplying linear dimensions. Represents the number of millimeters in an inch. |
+| [setDimaltrnd](#setdimaltrnd)(double) | Sets the rounding value for the alternate units, e.g., 0.0000. |
+| [setDimalttd](#setdimalttd)(short) | Sets the number of decimal places for the tolerance values in the alternate units of a dimension. |
+| [setDimalttz](#setdimalttz)(short) | Sets the mode for alternate tolerance zero suppression. |
+| [setDimaltu](#setdimaltu)(short) | Sets the format for alternate units of all dimension styles (except angular). |
+| [setDimaltz](#setdimaltz)(short) | Sets the suppression of zeros for alternate unit dimension values. |
+| [setDimapost](#setdimapost)(String) | Sets a text prefix and/or suffix to the alternate dimension test for all dimensions styles (except angular). |
+| [setDimarcsym](#setdimarcsym)(int) | Sets the mode to display arc symbols for arc length dimension. Possible values are: 0 (the arc length symbol is before the text of dimension), 1 (the arc length symbol is above the text of dimension), 2 (the arc length symbol is not shown). |
+| [setDimasz](#setdimasz)(double) | Sets the size of dimension arrowheads. Applicable only when Dimtsz is 0. |
+| [setDimatfit](#setdimatfit)(short) | Sets the mode for the arranging dimension text and arrows when there is not enough space. Possible values are: 0 (text and arrows will be outside extension lines), 1 (arrows will be moved first), 2 (text will be moved first), 3 (the best move of arrows or text will be applied). |
+| [setDimaunit](#setdimaunit)(short) | Sets the units for angular dimensions. Possible values are: 0 (decimal degrees), 1 (degrees/minutes/seconds), 2 (gradians), 3 (radians). |
+| [setDimazin](#setdimazin)(short) | Sets the mode to suppress zeros for angular dimensions. Possible values are: 0 (displays all zeros), 1 (suppresses leading zeros), 2 (suppresses trailing zeros), 3 (suppresses leading and trailing zeros). |
+| [setDimblk](#setdimblk)(String) | Sets the arrowhead block name used at the ends of dimension lines. Valid standard names are ".", "_DOT", "_DOTSMALL", "_DOTBLANK", "_ORIGIN", "_ORIGIN2", "_OPEN", "_OPEN90", "_OPEN30", "_CLOSED", "_SMALL", "_NONE", "_OBLIQUE", "_BOXFILLED", "_BOXBLANK", "_CLOSEDBLANK","_DATUMFILLED", "_DATUMBLANK", "_INTEGRAL", "_ARCHTICK". |
+| [setDimblk1](#setdimblk1)(String) | Sets the arrowhead for the first dimension line if Dimsah is 1. |
+| [setDimblk1Handle](#setdimblk1handle)(String) | Sets the handle for the block referenced by Dimblk1. |
+| [setDimblk2](#setdimblk2)(String) | Sets the arrowhead for the second dimension line if Dimsah is 1. |
+| [setDimblk2Handle](#setdimblk2handle)(String) | Sets the handle for the block referenced by Dimblk2. |
+| [setDimblkHandle](#setdimblkhandle)(String) | Sets the handle for the block referenced by Dimblk. |
+| [setDimcen](#setdimcen)(double) | Sets the mode of drawing arc/circle center marks and centerlines. If the value is 0 no center marks are drawn, if negative cernterlines are drawn, if positive center marks are drawn. |
+| [setDimclrd](#setdimclrd)(short) | Sets color to dimension lines, arrowheads, and dimension leader lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+| [setDimclre](#setdimclre)(short) | Sets color to dimension extension lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+| [setDimclrt](#setdimclrt)(short) | Sets color to dimension text. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+| [setDimdec](#setdimdec)(short) | Sets the number of decimal places displayed for the primary units of a dimension. |
+| [setDimdle](#setdimdle)(double) | Sets the distance the dimension line extends beyond the extension line. Applied when oblique strokes (not arrowheads) are drawn. |
+| [setDimdli](#setdimdli)(double) | Sets the spacing of the dimension lines in baseline dimensions. Each dimension line is offset from the previous one by this value, if necessary, to avoid drawing over it. |
+| [setDimdsep](#setdimdsep)(short) | Sets a decimal separator. Decimal point is used be default. |
+| [setDimexe](#setdimexe)(double) | Sets the distance between extension line and dimension line. |
+| [setDimexo](#setdimexo)(double) | Sets the distance between extension lines and origin points. |
+| [setDimfit](#setdimfit)(short) | Sets the combination of Dimatfit and Dimtmove. If this value is in range 0 � 3, then Dimatfit is also set to 0 � 3 and Dumtmove is set to 0. It this value is 4 or 5, then Dimatfit is 3 and Dimtmove is 1 or 2. |
+| [setDimfrac](#setdimfrac)(short) | Sets the fraction mode for architectural or fractional units (Dimlunit). Possible values are 0 (horizontal stacking), 1 (diagonal stacking), 2 (no stacking). |
+| [setDimfxl](#setdimfxl)(double) | Error in comments: File: C:\Users\andre\AppData\Local\Temp\a26a1406-9b0f-4fbc-ba7c-be3894041e2f\src\Cad.core\FileFormats\Cad\CadTables\CadDimensionStyleTable.cs NodeType: Metaspec.CsPropertyAccessor LineInfo: Line:1059, Column:13 Exception: System.InvalidOperationException: Операция является недопустимой из-за текущего состояния объекта. в Aspose.CsPorterJava.AstTransformer.DcTransformer.Translators.DcTranslator.ValidateTags(DcTag dcTag, DcEtag dcEtag) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\Translators\DcTranslator.cs:строка 146 в Aspose.CsPorterJava.AstTransformer.DcTransformer.CommentTranslator.TranslateToNetComment(CsNode node, DcData data) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\CommentTranslator.cs:строка 27 в Aspose.CsPorterJava.AstTransformer.DeclarationVisitors.CommentsConverter.TranslateComments(CsNode node, DcData data, CsEntity entity, IJavaCommentProcessor javaCommentProcessor) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DeclarationVisitors\CommentsConverter.cs:строка 172 |
+| [setDimfxlon](#setdimfxlon)(boolean) | Sets whether the lengths of the extension are fixed. If the value is true (1), the lengths of the extension lines are set in DIMFXL. |
+| [setDimgap](#setdimgap)(double) | Sets the distance around the dimension text when the dimension line breaks it. |
+| [setDimjogang](#setdimjogang)(double) | Sets the angle of the transverse segment of the dimension line in a jogged radius dimension. |
+| [setDimjust](#setdimjust)(short) | Sets the mode for horizontal positioning of text. Possible values are: 0 (text is above the dimension line and centered between the extension lines), 1 (the text is next to the first extension line), 2 (the text is next to the second extension line), 3 (the text is above and aligned with the first extension line), 4 (the text is above and aligned with the second extension line). |
+| [setDimldrblk](#setdimldrblk)(String) | Sets the arrow type for leaders. The list of available values is the same as for Dimblk. |
+| [setDimlfac](#setdimlfac)(double) | Sets a scale factor for linear dimension measurements. |
+| [setDimlim](#setdimlim)(short) | Sets dimension limits as the default text. Possible values are: 0 (limits are not generated as default text), 1 (limits are generated as default text). If this value is 1 Dimtol value is considered as off. |
+| [setDimlunit](#setdimlunit)(short) | Sets units mode (not applied to angular dimensions). Possible values are: 1 (scientific), 2 (decimal), 3 (engineering), 4 (architectural stacked), 5 (fractional stacked), 6 (Microsoft Windows Desktop). |
+| [setDimlwd](#setdimlwd)(short) | Sets the lineweight of dimension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer). |
+| [setDimlwe](#setdimlwe)(short) | Sets the lineweight of extension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer). |
+| [setDimpost](#setdimpost)(String) | Sets the text prefix or suffix (or both) for the dimension measurement. The `<>` placeholder positions the dimension value within the text. |
+| [setDimrnd](#setdimrnd)(double) | Sets rounding precision for dimension distance (except angular dimensions). |
+| [setDimsah](#setdimsah)(short) | Sets which arrowhead bocks should be used. If the value is 0 the arrowheads set up by Dimblk are used, if the value is 1 the arrwheads from Dimblk1 and Dimblk2 are used. |
+| [setDimscale](#setdimscale)(double) | Sets the scale of the dimension. Applicable to the sizes, distances, and offsets but not to the measured lengths, coordinates, and angles. |
+| [setDimsd1](#setdimsd1)(short) | Sets the suppression of the first dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [setDimsd2](#setdimsd2)(short) | Sets the suppression of the second dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [setDimse1](#setdimse1)(short) | Sets the suppression of the first extension line. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [setDimse2](#setdimse2)(short) | Sets the suppression of the second extension line. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [setDimsoxd](#setdimsoxd)(short) | Sets the suppression of arrowheads if there is not enough space inside the extension lines. Possible values are: 0 (not suppressed), 1 (suppressed). |
+| [setDimtad](#setdimtad)(short) | Sets the mode for vertical position of text in relation to the dimension line. Possible values are: 0 (centered between the extension lines), 1 (above the dimension line), 2 (on the side of the dimension line farthest away from the defining points), 3 (position is according to Japanese Industrial Standards (JIS)), 4 (below the dimension line). |
+| [setDimtdec](#setdimtdec)(short) | Sets the number of decimal places to display in tolerance values for the primary units in a dimension. Applicable only when Dimtol is on. |
+| [setDimtfac](#setdimtfac)(double) | Sets a scale factor for the text height of fractions and tolerance values relative to the dimension text height. |
+| [setDimtfill](#setdimtfill)(short) | Sets the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). |
+| [setDimtfillclr](#setdimtfillclr)(short) | Sets the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). |
+| [setDimtih](#setdimtih)(Short) | Sets the position of dimension text inside the extension lines (except ordinate dimensions). Possible values are: 0 (aligns text with the dimension line), 1 (horizontal text). |
+| [setDimtix](#setdimtix)(short) | Sets whether text should be drawn between extension lines. Possible values are: 0 (text is inside the extension lines), 1 (text is between the extension lines even if it would ordinarily be placed outside those lines). |
+| [setDimtm](#setdimtm)(double) | Sets the minimum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on. |
+| [setDimtmove](#setdimtmove)(short) | Sets the mode for dimension text movement. Possible values are: 0 (move the dimension line with dimension text), 1 (Add a leader when dimension text is moved), 2 (move text freely). |
+| [setDimtofl](#setdimtofl)(short) | Sets the mode to draw a dimension line between the extension lines even when the text is placed outside. Possible values are: 0 (do not draw dimension lines between the measured points), 1 (draw dimension lines between the measured points). |
+| [setDimtoh](#setdimtoh)(Short) | Sets the position of dimension text outside the extension lines. Possible values are: 0 (align text with the dimension line), 1 (text is horizontal). |
+| [setDimtol](#setdimtol)(short) | Sets whether tolerances should be added to dimension text. Possible values are: 0 (off), 1 (on, Dimlim is considered as off). |
+| [setDimtolj](#setdimtolj)(short) | Sets the vertical justification for tolerance values relative to the text. Possible values are: 0 (bottom), 1 (middle), 2 (top). |
+| [setDimtp](#setdimtp)(double) | Sets the maximum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on. |
+| [setDimtsz](#setdimtsz)(double) | Sets mode of drawing strokes and arrowheads for linear, radius, and diameter diensions. If the value is 0 arrowheads will be drawn, positive value defines the size of oblique strokes instead of arrowheads. The value is multiplied by the Dimscale. |
+| [setDimtvp](#setdimtvp)(double) | Sets the vertical position of dimension text above or below the dimension line. |
+| [setDimtxsty](#setdimtxsty)(String) | Sets the text style name of the dimension. |
+| [setDimtxt](#setdimtxt)(double) | Sets the height of dimension text. |
+| [setDimtzin](#setdimtzin)(short) | Sets the suppression of zeros in tolerance values. Possible values are: 0 (suppresses zero feet and precisely zero inches), 1 (uncludes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (suppresses leading zeros), 8 (suppresses trailing zeros), 12 (suppresses both leading and trailing zeros). |
+| [setDimunit](#setdimunit)(short) | Sets the value, that was used to set units but now is replaced with Dimlunit and Dimfrac. |
+| [setDimupt](#setdimupt)(short) | Sets the mode for user-positioned text. Possible values are: 0 (cursor controls only the dimension line location), 1 (cursor controls both the text position and the dimension line location). |
+| [setDimzin](#setdimzin)(short) | Sets the suppression of zeros in the primary unit value. Possible values arer: 0 (suppresses zero feet and precisely zero inches), 1 (includes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (bit 3, suppresses leading zeros), 8 (bit 4, suppresses trailing zeros), 12 (bit 3 and bit 4, suppresses both leading and trailing zeros). |
+| [setEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setembeddedobjectscontainer)(CadEmbeddedObjectContainer) | Sets the embedded objects container. |
+| [setHandleDimstyle](#sethandledimstyle)(String) | Sets the handle dimstyle. |
+| [setHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#sethardowner)(String) | Sets the hard owner. |
+| [setNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setnumreactors)(int) | The Numreactors |
+| [setObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setobjecthandle)(String) | Sets the object handle. |
+| [setReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setreactors)(List&lt;String&gt;) | Get or sets the reactors handle |
+| [setSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setsoftowner)(String) | Sets the soft owner. |
+| [setStandardFlag](#setstandardflag)(short) | Sets the standard flag bit-coded values. Possible values are: 16 (table entry is externally dependent on an xref), 32 and 16 (the externally dependent xref has been successfully resolved), 64 (the table entry was referenced by at least one entity in the drawing the last time the drawing was edited. |
+| [setStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setstorageflag)(boolean) | Sets a value indicating that this entity has associated binary data in the data store. |
+| [setStyleName](#setstylename)(String) | Sets the dimension style name. |
+| [setUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setuid)(String) | Sets |
+| [setXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setxdatacontainer)(CadXdataContainer) | Sets the xdata container. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadDimensionStyleTable() {#CadDimensionStyleTable}
+### CadDimensionStyleTable() {#constructor}
+
+Initializes a new instance of the CadDimensionStyleTable class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadDimensionStyleTable()
+public boolean equals(Object arg0)
 ```
-
-### getHandleDimstyle() {#getHandleDimstyle}
-```java
-public final String getHandleDimstyle()
-```
-
-Gets or sets the handle dimstyle.
-
-**Returns:** String - The handle dimstyle.
-
-### setHandleDimstyle(String value) {#setHandleDimstyle-java.lang.String}
-```java
-public final void setHandleDimstyle(String value)
-```
-
-Gets or sets the handle dimstyle.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The handle dimstyle. |
+| arg0 | Object |  |
 
-### getDimTxtDirection() {#getDimTxtDirection}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDimAltMzf() {#getdimaltmzf}
+
+Returns alternate sub-zero factor for dimensions.
+
+```java
+public final double getDimAltMzf()
+```
+
+**Returns:** alternate sub-zero factor for dimensions.
+
+### getDimAltMzs() {#getdimaltmzs}
+
+Returns alternate sub-zero suffix for dimensions.
+
+```java
+public final String getDimAltMzs()
+```
+
+**Returns:** alternate sub-zero suffix for dimensions.
+
+### getDimMzf() {#getdimmzf}
+
+Returns sub-zero factor for dimensions.
+
+```java
+public final double getDimMzf()
+```
+
+**Returns:** sub-zero factor for dimensions.
+
+### getDimMzs() {#getdimmzs}
+
+Returns sub-zero suffix for dimensions.
+
+```java
+public final String getDimMzs()
+```
+
+**Returns:** sub-zero suffix for dimensions.
+
+### getDimTxtDirection() {#getdimtxtdirection}
+
+Returns the reading direction of the text in dimension.
+0 (false) value corresponds to left-to-right, 1 (true) corresponds to right-to-left.
+
+The direction of the text in dimension.
+
 ```java
 public final boolean getDimTxtDirection()
 ```
 
-Gets or sets the DimTxtDirection.
+**Returns:** the reading direction of the text in dimension. 0 (false) value corresponds to left-to-right, 1 (true) corresponds to right-to-left. The direction of the text in dimension.
 
-**Returns:** boolean - The DimTxtDirection.
+### getDimadec() {#getdimadec}
 
-### setDimTxtDirection(boolean value) {#setDimTxtDirection-boolean}
-```java
-public final void setDimTxtDirection(boolean value)
-```
+Returns the number of precision places displayed in angular dimensions.
 
-Gets or sets the DimTxtDirection.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | boolean | The DimTxtDirection. |
-
-### getDimfxlon() {#getDimfxlon}
-```java
-public final boolean getDimfxlon()
-```
-
-Gets or sets the DIMFXLON.
-
-**Returns:** boolean - The DIMFXLON.
-
-### setDimfxlon(boolean value) {#setDimfxlon-boolean}
-```java
-public final void setDimfxlon(boolean value)
-```
-
-Gets or sets the DIMFXLON.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | boolean | The DIMFXLON. |
-
-### getDimblk() {#getDimblk}
-```java
-public final String getDimblk()
-```
-
-Gets or sets the dimblk.
-
-**Returns:** String - The dimblk.
-
-### setDimblk(String value) {#setDimblk-java.lang.String}
-```java
-public final void setDimblk(String value)
-```
-
-Gets or sets the dimblk.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The dimblk. |
-
-### getDimblk1() {#getDimblk1}
-```java
-public final String getDimblk1()
-```
-
-Gets or sets the dimblk1.
-
-**Returns:** String - The dimblk1.
-
-### setDimblk1(String value) {#setDimblk1-java.lang.String}
-```java
-public final void setDimblk1(String value)
-```
-
-Gets or sets the dimblk1.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The dimblk1. |
-
-### getDimblk2() {#getDimblk2}
-```java
-public final String getDimblk2()
-```
-
-Gets or sets the dimblk2.
-
-**Returns:** String - The dimblk2.
-
-### setDimblk2(String value) {#setDimblk2-java.lang.String}
-```java
-public final void setDimblk2(String value)
-```
-
-Gets or sets the dimblk2.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The dimblk2. |
-
-### getDimarcsym() {#getDimarcsym}
-```java
-public final int getDimarcsym()
-```
-
-Gets or sets the attribute 90.
-
-**Returns:** int - The attribute 90.
-
-### setDimarcsym(int value) {#setDimarcsym-int}
-```java
-public final void setDimarcsym(int value)
-```
-
-Gets or sets the attribute 90.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The attribute 90. |
-
-### getDimadec() {#getDimadec}
 ```java
 public final short getDimadec()
 ```
 
-Gets or sets The dimadec - 179
+**Returns:** the number of precision places displayed in angular dimensions.
 
-**Returns:** short
+### getDimalt() {#getdimalt}
 
-### setDimadec(short value) {#setDimadec-short}
-```java
-public final void setDimadec(short value)
-```
+Returns the mode for displaying alternate units in dimension.
+If value is 0 alternate units are off, if the value is 1 alternate units are on.
 
-Gets or sets The dimadec - 179
-
-### getDimalt() {#getDimalt}
 ```java
 public final short getDimalt()
 ```
 
-Gets or sets The dimalt - 170
+**Returns:** the mode for displaying alternate units in dimension. If value is 0 alternate units are off, if the value is 1 alternate units are on.
 
-**Returns:** short
+### getDimaltd() {#getdimaltd}
 
-### setDimalt(short value) {#setDimalt-short}
-```java
-public final void setDimalt(short value)
-```
+Returns the number of decimal places in alternate units.
+If Dimalt is turned on, this value sets the number of digits displayed after the decimal point.
 
-Gets or sets The dimalt - 170
-
-### getDimaltd() {#getDimaltd}
 ```java
 public final short getDimaltd()
 ```
 
-Gets or sets The dimaltd - 171
+**Returns:** the number of decimal places in alternate units. If Dimalt is turned on, this value sets the number of digits displayed after the decimal point.
 
-**Returns:** short
+### getDimaltf() {#getdimaltf}
 
-### setDimaltd(short value) {#setDimaltd-short}
-```java
-public final void setDimaltd(short value)
-```
+Returns the multiplier for the alternate units.
+If Dimalt is turned on, this value sets the factor of multiplying linear dimensions.
+Represents the number of millimeters in an inch.
 
-Gets or sets The dimaltd - 171
-
-### getDimaltf() {#getDimaltf}
 ```java
 public final double getDimaltf()
 ```
 
-Gets or sets The dimaltf -143
+**Returns:** the multiplier for the alternate units. If Dimalt is turned on, this value sets the factor of multiplying linear dimensions. Represents the number of millimeters in an inch.
 
-**Returns:** double
+### getDimaltrnd() {#getdimaltrnd}
 
-### setDimaltf(double value) {#setDimaltf-double}
-```java
-public final void setDimaltf(double value)
-```
+Returns the rounding value for the alternate units, e.g., 0.0000.
 
-Gets or sets The dimaltf -143
-
-### getDimaltrnd() {#getDimaltrnd}
 ```java
 public final double getDimaltrnd()
 ```
 
-Gets or sets The dimaltrnd - 148
+**Returns:** the rounding value for the alternate units, e.g., 0.0000.
 
-**Returns:** double
+### getDimalttd() {#getdimalttd}
 
-### setDimaltrnd(double value) {#setDimaltrnd-double}
-```java
-public final void setDimaltrnd(double value)
-```
+Returns the number of decimal places for the tolerance values in the alternate units of a dimension.
 
-Gets or sets The dimaltrnd - 148
-
-### getDimalttd() {#getDimalttd}
 ```java
 public final short getDimalttd()
 ```
 
-Gets or sets The dimalttd - 274
+**Returns:** the number of decimal places for the tolerance values in the alternate units of a dimension.
 
-**Returns:** short
+### getDimalttz() {#getdimalttz}
 
-### setDimalttd(short value) {#setDimalttd-short}
-```java
-public final void setDimalttd(short value)
-```
+Returns the mode for alternate tolerance zero suppression.
 
-Gets or sets The dimalttd - 274
-
-### getDimalttz() {#getDimalttz}
 ```java
 public final short getDimalttz()
 ```
 
-Gets or sets The dimalttz - 286
+**Returns:** the mode for alternate tolerance zero suppression.
 
-**Returns:** short
+### getDimaltu() {#getdimaltu}
 
-### setDimalttz(short value) {#setDimalttz-short}
-```java
-public final void setDimalttz(short value)
-```
+Returns the format for alternate units of all dimension styles (except angular).
 
-Gets or sets The dimalttz - 286
-
-### getDimaltu() {#getDimaltu}
 ```java
 public final short getDimaltu()
 ```
 
-Gets or sets The dimaltu - 273
+**Returns:** the format for alternate units of all dimension styles (except angular).
 
-**Returns:** short
+### getDimaltz() {#getdimaltz}
 
-### setDimaltu(short value) {#setDimaltu-short}
-```java
-public final void setDimaltu(short value)
-```
+Returns the suppression of zeros for alternate unit dimension values.
 
-Gets or sets The dimaltu - 273
-
-### getDimaltz() {#getDimaltz}
 ```java
 public final short getDimaltz()
 ```
 
-Gets or sets The dimaltz - 285
+**Returns:** the suppression of zeros for alternate unit dimension values.
 
-**Returns:** short
+### getDimapost() {#getdimapost}
 
-### setDimaltz(short value) {#setDimaltz-short}
-```java
-public final void setDimaltz(short value)
-```
+Returns a text prefix and/or suffix to the alternate dimension test for all dimensions styles (except angular).
 
-Gets or sets The dimaltz - 285
-
-### getDimapost() {#getDimapost}
 ```java
 public final String getDimapost()
 ```
 
-Gets or sets The dimapost - 004
+**Returns:** a text prefix and/or suffix to the alternate dimension test for all dimensions styles (except angular).
 
-**Returns:** String
+### getDimarcsym() {#getdimarcsym}
 
-### setDimapost(String value) {#setDimapost-java.lang.String}
+Returns the mode to display arc symbols for arc length dimension.
+Possible values are: 0 (the arc length symbol is before the text of dimension), 1 (the arc length symbol is above
+the text of dimension), 2 (the arc length symbol is not shown).
+
+The mode to display arc symbols for arc length dimension.
+
 ```java
-public final void setDimapost(String value)
+public final int getDimarcsym()
 ```
 
-Gets or sets The dimapost - 004
+**Returns:** the mode to display arc symbols for arc length dimension. Possible values are: 0 (the arc length symbol is before the text of dimension), 1 (the arc length symbol is above the text of dimension), 2 (the arc length symbol is not shown).
 
-### getDimasz() {#getDimasz}
+### getDimasz() {#getdimasz}
+
+Returns the size of dimension arrowheads.
+Applicable only when Dimtsz is 0.
+
 ```java
 public final double getDimasz()
 ```
 
-Gets or sets The dimasz - 041
+**Returns:** the size of dimension arrowheads. Applicable only when Dimtsz is 0.
 
-**Returns:** double
+### getDimatfit() {#getdimatfit}
 
-### setDimasz(double value) {#setDimasz-double}
-```java
-public final void setDimasz(double value)
-```
+Returns the mode for the arranging dimension text and arrows when there is not enough space.
+Possible values are: 0 (text and arrows will be outside extension lines), 1 (arrows will be moved first),
+2 (text will be moved first), 3 (the best move of arrows or text will be applied).
 
-Gets or sets The dimasz - 041
-
-### getDimatfit() {#getDimatfit}
 ```java
 public final short getDimatfit()
 ```
 
-Gets or sets The dimatfit - 289
+**Returns:** the mode for the arranging dimension text and arrows when there is not enough space. Possible values are: 0 (text and arrows will be outside extension lines), 1 (arrows will be moved first), 2 (text will be moved first), 3 (the best move of arrows or text will be applied).
 
-**Returns:** short
+### getDimaunit() {#getdimaunit}
 
-### setDimatfit(short value) {#setDimatfit-short}
-```java
-public final void setDimatfit(short value)
-```
+Returns the units for angular dimensions.
+Possible values are: 0 (decimal degrees), 1 (degrees/minutes/seconds), 2 (gradians), 3 (radians).
 
-Gets or sets The dimatfit - 289
-
-### getDimaunit() {#getDimaunit}
 ```java
 public final short getDimaunit()
 ```
 
-Gets or sets The dimaunit -275
+**Returns:** the units for angular dimensions. Possible values are: 0 (decimal degrees), 1 (degrees/minutes/seconds), 2 (gradians), 3 (radians).
 
-**Returns:** short
+### getDimazin() {#getdimazin}
 
-### setDimaunit(short value) {#setDimaunit-short}
-```java
-public final void setDimaunit(short value)
-```
+Returns the mode to suppress zeros for angular dimensions.
+Possible values are: 0 (displays all zeros), 1 (suppresses leading zeros), 2 (suppresses trailing zeros),
+3 (suppresses leading and trailing zeros).
 
-Gets or sets The dimaunit -275
-
-### getDimazin() {#getDimazin}
 ```java
 public final short getDimazin()
 ```
 
-Gets or sets The dimazin 079
+**Returns:** the mode to suppress zeros for angular dimensions. Possible values are: 0 (displays all zeros), 1 (suppresses leading zeros), 2 (suppresses trailing zeros), 3 (suppresses leading and trailing zeros).
 
-**Returns:** short
+### getDimblk() {#getdimblk}
 
-### setDimazin(short value) {#setDimazin-short}
+Returns the arrowhead block name used at the ends of dimension lines.
+Valid standard names are ".", "_DOT", "_DOTSMALL", "_DOTBLANK",
+"_ORIGIN", "_ORIGIN2", "_OPEN", "_OPEN90", "_OPEN30", "_CLOSED", "_SMALL",
+"_NONE", "_OBLIQUE", "_BOXFILLED", "_BOXBLANK", "_CLOSEDBLANK","_DATUMFILLED",
+"_DATUMBLANK", "_INTEGRAL", "_ARCHTICK".
+
+The arrowhead block name.
+
 ```java
-public final void setDimazin(short value)
+public final String getDimblk()
 ```
 
-Gets or sets The dimazin 079
+**Returns:** the arrowhead block name used at the ends of dimension lines. Valid standard names are ".", "_DOT", "_DOTSMALL", "_DOTBLANK", "_ORIGIN", "_ORIGIN2", "_OPEN", "_OPEN90", "_OPEN30", "_CLOSED", "_SMALL", "_NONE", "_OBLIQUE", "_BOXFILLED", "_BOXBLANK", "_CLOSEDBLANK","_DATUMFILLED", "_DATUMBLANK", "_INTEGRAL", "_ARCHTICK". The arrowhead block name.
 
-### getDimblkHandle() {#getDimblkHandle}
+### getDimblk1() {#getdimblk1}
+
+Returns the arrowhead for the first dimension line if Dimsah is 1.
+
+The arrowhead for the first dimension line if Dimsah is 1.
+
 ```java
-public final String getDimblkHandle()
+public final String getDimblk1()
 ```
 
-Gets or sets The dimblk - 342
+**Returns:** the arrowhead for the first dimension line if Dimsah is 1.
 
-**Returns:** String
+### getDimblk1Handle() {#getdimblk1handle}
 
-### setDimblkHandle(String value) {#setDimblkHandle-java.lang.String}
-```java
-public final void setDimblkHandle(String value)
-```
+Returns the handle for the block referenced by Dimblk1.
 
-Gets or sets The dimblk - 342
-
-### getDimblk1Handle() {#getDimblk1Handle}
 ```java
 public final String getDimblk1Handle()
 ```
 
-Gets or sets The dimblk1 - 343
+**Returns:** the handle for the block referenced by Dimblk1.
 
-**Returns:** String
+### getDimblk2() {#getdimblk2}
 
-### setDimblk1Handle(String value) {#setDimblk1Handle-java.lang.String}
+Returns the arrowhead for the second dimension line if Dimsah is 1.
+
+The arrowhead for the second dimension line if Dimsah is 1.
+
 ```java
-public final void setDimblk1Handle(String value)
+public final String getDimblk2()
 ```
 
-Gets or sets The dimblk1 - 343
+**Returns:** the arrowhead for the second dimension line if Dimsah is 1.
 
-### getDimblk2Handle() {#getDimblk2Handle}
+### getDimblk2Handle() {#getdimblk2handle}
+
+Returns the handle for the block referenced by Dimblk2.
+
 ```java
 public final String getDimblk2Handle()
 ```
 
-Gets or sets The dimblk2
+**Returns:** the handle for the block referenced by Dimblk2.
 
-**Returns:** String
+### getDimblkHandle() {#getdimblkhandle}
 
-### setDimblk2Handle(String value) {#setDimblk2Handle-java.lang.String}
+Returns the handle for the block referenced by Dimblk.
+
 ```java
-public final void setDimblk2Handle(String value)
+public final String getDimblkHandle()
 ```
 
-Gets or sets The dimblk2
+**Returns:** the handle for the block referenced by Dimblk.
 
-### getDimcen() {#getDimcen}
+### getDimcen() {#getdimcen}
+
+Returns the mode of drawing arc/circle center marks and centerlines.
+If the value is 0 no center marks are drawn, if negative cernterlines are drawn, if positive center marks are drawn.
+
 ```java
 public final double getDimcen()
 ```
 
-Gets or sets The dimcen - 141
+**Returns:** the mode of drawing arc/circle center marks and centerlines. If the value is 0 no center marks are drawn, if negative cernterlines are drawn, if positive center marks are drawn.
 
-**Returns:** double
+### getDimclrd() {#getdimclrd}
 
-### setDimcen(double value) {#setDimcen-double}
-```java
-public final void setDimcen(double value)
-```
+Returns color to dimension lines, arrowheads, and dimension leader lines.
+Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
 
-Gets or sets The dimcen - 141
-
-### getDimclrd() {#getDimclrd}
 ```java
 public final short getDimclrd()
 ```
 
-Gets or sets The dimclrd - 176
+**Returns:** color to dimension lines, arrowheads, and dimension leader lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
 
-**Returns:** short
+### getDimclre() {#getdimclre}
 
-### setDimclrd(short value) {#setDimclrd-short}
-```java
-public final void setDimclrd(short value)
-```
+Returns color to dimension extension lines.
+Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
 
-Gets or sets The dimclrd - 176
-
-### getDimclre() {#getDimclre}
 ```java
 public final short getDimclre()
 ```
 
-Gets or sets The dimclre - 177
+**Returns:** color to dimension extension lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
 
-**Returns:** short
+### getDimclrt() {#getdimclrt}
 
-### setDimclre(short value) {#setDimclre-short}
-```java
-public final void setDimclre(short value)
-```
+Returns color to dimension text.
+Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
 
-Gets or sets The dimclre - 177
-
-### getDimclrt() {#getDimclrt}
 ```java
 public final short getDimclrt()
 ```
 
-Gets or sets The dimclrt - 178
+**Returns:** color to dimension text. Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
 
-**Returns:** short
+### getDimdec() {#getdimdec}
 
-### setDimclrt(short value) {#setDimclrt-short}
-```java
-public final void setDimclrt(short value)
-```
+Returns the number of decimal places displayed for the primary units of a dimension.
 
-Gets or sets The dimclrt - 178
-
-### getDimdec() {#getDimdec}
 ```java
 public final short getDimdec()
 ```
 
-Gets or sets The dimdec 271
+**Returns:** the number of decimal places displayed for the primary units of a dimension.
 
-**Returns:** short
+### getDimdle() {#getdimdle}
 
-### setDimdec(short value) {#setDimdec-short}
-```java
-public final void setDimdec(short value)
-```
+Returns the distance the dimension line extends beyond the extension line.
+Applied when oblique strokes (not arrowheads) are drawn.
 
-Gets or sets The dimdec 271
-
-### getDimdle() {#getDimdle}
 ```java
 public final double getDimdle()
 ```
 
-Gets or sets The dimdle - 046
+**Returns:** the distance the dimension line extends beyond the extension line. Applied when oblique strokes (not arrowheads) are drawn.
 
-**Returns:** double
+### getDimdli() {#getdimdli}
 
-### setDimdle(double value) {#setDimdle-double}
-```java
-public final void setDimdle(double value)
-```
+Returns the spacing of the dimension lines in baseline dimensions.
+Each dimension line is offset from the previous one by this value, if necessary, to avoid drawing over it.
 
-Gets or sets The dimdle - 046
-
-### getDimdli() {#getDimdli}
 ```java
 public final double getDimdli()
 ```
 
-Gets or sets The dimdli - 043
+**Returns:** the spacing of the dimension lines in baseline dimensions. Each dimension line is offset from the previous one by this value, if necessary, to avoid drawing over it.
 
-**Returns:** double
+### getDimdsep() {#getdimdsep}
 
-### setDimdli(double value) {#setDimdli-double}
-```java
-public final void setDimdli(double value)
-```
+Returns a decimal separator.
+Decimal point is used be default.
 
-Gets or sets The dimdli - 043
-
-### getDimdsep() {#getDimdsep}
 ```java
 public final short getDimdsep()
 ```
 
-Gets or sets The dimdsep - 278
+**Returns:** a decimal separator. Decimal point is used be default.
 
-**Returns:** short
+### getDimexe() {#getdimexe}
 
-### setDimdsep(short value) {#setDimdsep-short}
-```java
-public final void setDimdsep(short value)
-```
+Returns the distance between extension line and dimension line.
 
-Gets or sets The dimdsep - 278
-
-### getDimexe() {#getDimexe}
 ```java
 public final double getDimexe()
 ```
 
-Gets or sets The dimexe - 044
+**Returns:** the distance between extension line and dimension line.
 
-**Returns:** double
+### getDimexo() {#getdimexo}
 
-### setDimexe(double value) {#setDimexe-double}
-```java
-public final void setDimexe(double value)
-```
+Returns the distance between extension lines and origin points.
 
-Gets or sets The dimexe - 044
-
-### getDimexo() {#getDimexo}
 ```java
 public final double getDimexo()
 ```
 
-Gets or sets The dimexo - 042
+**Returns:** the distance between extension lines and origin points.
 
-**Returns:** double
+### getDimfit() {#getdimfit}
 
-### setDimexo(double value) {#setDimexo-double}
-```java
-public final void setDimexo(double value)
-```
+Returns the combination of Dimatfit and Dimtmove.
+If this value is in range 0 � 3, then Dimatfit is also set to 0 � 3 and Dumtmove is set to 0.
+It this value is 4 or 5, then Dimatfit is 3 and Dimtmove is 1 or 2.
 
-Gets or sets The dimexo - 042
-
-### getDimfit() {#getDimfit}
 ```java
 public final short getDimfit()
 ```
 
-Gets or sets The dimfit - 287
+**Returns:** the combination of Dimatfit and Dimtmove. If this value is in range 0 � 3, then Dimatfit is also set to 0 � 3 and Dumtmove is set to 0. It this value is 4 or 5, then Dimatfit is 3 and Dimtmove is 1 or 2.
 
-**Returns:** short
+### getDimfrac() {#getdimfrac}
 
-### setDimfit(short value) {#setDimfit-short}
-```java
-public final void setDimfit(short value)
-```
+Returns the fraction mode for architectural or fractional units (Dimlunit).
+Possible values are 0 (horizontal stacking), 1 (diagonal stacking), 2 (no stacking).
 
-Gets or sets The dimfit - 287
-
-### getDimfrac() {#getDimfrac}
 ```java
 public final short getDimfrac()
 ```
 
-Gets or sets The dimfrac - 276
+**Returns:** the fraction mode for architectural or fractional units (Dimlunit). Possible values are 0 (horizontal stacking), 1 (diagonal stacking), 2 (no stacking).
+
+### getDimfxl() {#getdimfxl}
+
+Error in comments:
+File: C:\Users\andre\AppData\Local\Temp\a26a1406-9b0f-4fbc-ba7c-be3894041e2f\src\Cad.core\FileFormats\Cad\CadTables\CadDimensionStyleTable.cs
+NodeType: Metaspec.CsPropertyAccessor
+LineInfo: Line:1049, Column:13
+Exception: System.InvalidOperationException: Операция является недопустимой из-за текущего состояния объекта.
+в Aspose.CsPorterJava.AstTransformer.DcTransformer.Translators.DcTranslator.ValidateTags(DcTag dcTag, DcEtag dcEtag) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\Translators\DcTranslator.cs:строка 146
+в Aspose.CsPorterJava.AstTransformer.DcTransformer.CommentTranslator.TranslateToNetComment(CsNode node, DcData data) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\CommentTranslator.cs:строка 27
+в Aspose.CsPorterJava.AstTransformer.DeclarationVisitors.CommentsConverter.TranslateComments(CsNode node, DcData data, CsEntity entity, IJavaCommentProcessor javaCommentProcessor) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DeclarationVisitors\CommentsConverter.cs:строка 172
 
-**Returns:** short
-
-### setDimfrac(short value) {#setDimfrac-short}
-```java
-public final void setDimfrac(short value)
-```
-
-Gets or sets The dimfrac - 276
-
-### getDimgap() {#getDimgap}
-```java
-public final double getDimgap()
-```
-
-Gets or sets The dimgap - 147
-
-**Returns:** double
-
-### setDimgap(double value) {#setDimgap-double}
-```java
-public final void setDimgap(double value)
-```
-
-Gets or sets The dimgap - 147
-
-### getDimjust() {#getDimjust}
-```java
-public final short getDimjust()
-```
-
-Gets or sets The dimjust - 280
-
-**Returns:** short
-
-### setDimjust(short value) {#setDimjust-short}
-```java
-public final void setDimjust(short value)
-```
-
-Gets or sets The dimjust - 280
-
-### getDimldrblk() {#getDimldrblk}
-```java
-public final String getDimldrblk()
-```
-
-Gets or sets The dimldrblk - 341
-
-**Returns:** String
-
-### setDimldrblk(String value) {#setDimldrblk-java.lang.String}
-```java
-public final void setDimldrblk(String value)
-```
-
-Gets or sets The dimldrblk - 341
-
-### getDimlfac() {#getDimlfac}
-```java
-public final double getDimlfac()
-```
-
-Gets or sets The dimlfac - 144
-
-**Returns:** double
-
-### setDimlfac(double value) {#setDimlfac-double}
-```java
-public final void setDimlfac(double value)
-```
-
-Gets or sets The dimlfac - 144
-
-### getDimlim() {#getDimlim}
-```java
-public final short getDimlim()
-```
-
-Gets or sets The dimlim - 072
-
-**Returns:** short
-
-### setDimlim(short value) {#setDimlim-short}
-```java
-public final void setDimlim(short value)
-```
-
-Gets or sets The dimlim - 072
-
-### getDimlunit() {#getDimlunit}
-```java
-public final short getDimlunit()
-```
-
-Gets or sets The dimlunit - 277
-
-**Returns:** short
-
-### setDimlunit(short value) {#setDimlunit-short}
-```java
-public final void setDimlunit(short value)
-```
-
-Gets or sets The dimlunit - 277
-
-### getDimlwd() {#getDimlwd}
-```java
-public final short getDimlwd()
-```
-
-Gets or sets The dimlwd - 371
-
-**Returns:** short
-
-### setDimlwd(short value) {#setDimlwd-short}
-```java
-public final void setDimlwd(short value)
-```
-
-Gets or sets The dimlwd - 371
-
-### getDimlwe() {#getDimlwe}
-```java
-public final short getDimlwe()
-```
-
-Gets or sets The dimlwe - 372
-
-**Returns:** short
-
-### setDimlwe(short value) {#setDimlwe-short}
-```java
-public final void setDimlwe(short value)
-```
-
-Gets or sets The dimlwe - 372
-
-### getDimpost() {#getDimpost}
-```java
-public final String getDimpost()
-```
-
-Gets or sets The dimpost - 003
-
-**Returns:** String
-
-### setDimpost(String value) {#setDimpost-java.lang.String}
-```java
-public final void setDimpost(String value)
-```
-
-Gets or sets The dimpost - 003
-
-### getDimrnd() {#getDimrnd}
-```java
-public final double getDimrnd()
-```
-
-Gets or sets The dimrnd - 045
-
-**Returns:** double
-
-### setDimrnd(double value) {#setDimrnd-double}
-```java
-public final void setDimrnd(double value)
-```
-
-Gets or sets The dimrnd - 045
-
-### getDimsah() {#getDimsah}
-```java
-public final short getDimsah()
-```
-
-Gets or sets The dimsah - 173
-
-**Returns:** short
-
-### setDimsah(short value) {#setDimsah-short}
-```java
-public final void setDimsah(short value)
-```
-
-Gets or sets The dimsah - 173
-
-### getDimscale() {#getDimscale}
-```java
-public final double getDimscale()
-```
-
-Gets or sets The dimscale - 040
-
-**Returns:** double
-
-### setDimscale(double value) {#setDimscale-double}
-```java
-public final void setDimscale(double value)
-```
-
-Gets or sets The dimscale - 040
-
-### getDimsd1() {#getDimsd1}
-```java
-public final short getDimsd1()
-```
-
-Gets or sets The dimsd1 - 281
-
-**Returns:** short
-
-### setDimsd1(short value) {#setDimsd1-short}
-```java
-public final void setDimsd1(short value)
-```
-
-Gets or sets The dimsd1 - 281
-
-### getDimsd2() {#getDimsd2}
-```java
-public final short getDimsd2()
-```
-
-Gets or sets The dimsd2 - 282
-
-**Returns:** short
-
-### setDimsd2(short value) {#setDimsd2-short}
-```java
-public final void setDimsd2(short value)
-```
-
-Gets or sets The dimsd2 - 282
-
-### getDimse1() {#getDimse1}
-```java
-public final short getDimse1()
-```
-
-Gets or sets The dimse1 - 075
-
-**Returns:** short
-
-### setDimse1(short value) {#setDimse1-short}
-```java
-public final void setDimse1(short value)
-```
-
-Gets or sets The dimse1 - 075
-
-### getDimse2() {#getDimse2}
-```java
-public final short getDimse2()
-```
-
-Gets or sets The dimse2 - 076
-
-**Returns:** short
-
-### setDimse2(short value) {#setDimse2-short}
-```java
-public final void setDimse2(short value)
-```
-
-Gets or sets The dimse2 - 076
-
-### getDimsoxd() {#getDimsoxd}
-```java
-public final short getDimsoxd()
-```
-
-Gets or sets The dimsoxd - 175
-
-**Returns:** short
-
-### setDimsoxd(short value) {#setDimsoxd-short}
-```java
-public final void setDimsoxd(short value)
-```
-
-Gets or sets The dimsoxd - 175
-
-### getDimtad() {#getDimtad}
-```java
-public final short getDimtad()
-```
-
-Gets or sets The dimtad - 077
-
-**Returns:** short
-
-### setDimtad(short value) {#setDimtad-short}
-```java
-public final void setDimtad(short value)
-```
-
-Gets or sets The dimtad - 077
-
-### getDimtdec() {#getDimtdec}
-```java
-public final short getDimtdec()
-```
-
-Gets or sets The dimtdec - 272
-
-**Returns:** short
-
-### setDimtdec(short value) {#setDimtdec-short}
-```java
-public final void setDimtdec(short value)
-```
-
-Gets or sets The dimtdec - 272
-
-### getDimtfac() {#getDimtfac}
-```java
-public final double getDimtfac()
-```
-
-Gets or sets The dimtfac - 146
-
-**Returns:** double
-
-### setDimtfac(double value) {#setDimtfac-double}
-```java
-public final void setDimtfac(double value)
-```
-
-Gets or sets The dimtfac - 146
-
-### getDimtih() {#getDimtih}
-```java
-public final Short getDimtih()
-```
-
-Gets or sets The dimtih - 073
-
-**Returns:** Short
-
-### setDimtih(Short value) {#setDimtih-java.lang.Short}
-```java
-public final void setDimtih(Short value)
-```
-
-Gets or sets The dimtih - 073
-
-### getDimtix() {#getDimtix}
-```java
-public final short getDimtix()
-```
-
-Gets or sets The dimtix - 174
-
-**Returns:** short
-
-### setDimtix(short value) {#setDimtix-short}
-```java
-public final void setDimtix(short value)
-```
-
-Gets or sets The dimtix - 174
-
-### getDimtm() {#getDimtm}
-```java
-public final double getDimtm()
-```
-
-Gets or sets The dimtm - 048
-
-**Returns:** double
-
-### setDimtm(double value) {#setDimtm-double}
-```java
-public final void setDimtm(double value)
-```
-
-Gets or sets The dimtm - 048
-
-### getDimfxl() {#getDimfxl}
 ```java
 public final double getDimfxl()
 ```
 
-Gets or sets the dimfxl - 049
+**Returns:** error in comments: File: C:\Users\andre\AppData\Local\Temp\a26a1406-9b0f-4fbc-ba7c-be3894041e2f\src\Cad.core\FileFormats\Cad\CadTables\CadDimensionStyleTable.cs NodeType: Metaspec.CsPropertyAccessor LineInfo: Line:1049, Column:13 Exception: System.InvalidOperationException: Операция является недопустимой из-за текущего состояния объекта. в Aspose.CsPorterJava.AstTransformer.DcTransformer.Translators.DcTranslator.ValidateTags(DcTag dcTag, DcEtag dcEtag) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\Translators\DcTranslator.cs:строка 146 в Aspose.CsPorterJava.AstTransformer.DcTransformer.CommentTranslator.TranslateToNetComment(CsNode node, DcData data) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\CommentTranslator.cs:строка 27 в Aspose.CsPorterJava.AstTransformer.DeclarationVisitors.CommentsConverter.TranslateComments(CsNode node, DcData data, CsEntity entity, IJavaCommentProcessor javaCommentProcessor) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DeclarationVisitors\CommentsConverter.cs:строка 172.
 
-**Returns:** double
+### getDimfxlon() {#getdimfxlon}
 
-### setDimfxl(double value) {#setDimfxl-double}
+Returns whether the lengths of the extension are fixed.
+If the value is true (1), the lengths of the extension lines are set in DIMFXL.
+
+The value indicating whether the lengths of the extension are fixed.
+
 ```java
-public final void setDimfxl(double value)
+public final boolean getDimfxlon()
 ```
 
-Gets or sets the dimfxl - 049
+**Returns:** whether the lengths of the extension are fixed. If the value is true (1), the lengths of the extension lines are set in DIMFXL. The value indicating whether the lengths of the extension are fixed.
 
-### getDimjogang() {#getDimjogang}
+### getDimgap() {#getdimgap}
+
+Returns the distance around the dimension text when the dimension line breaks it.
+
+```java
+public final double getDimgap()
+```
+
+**Returns:** the distance around the dimension text when the dimension line breaks it.
+
+### getDimjogang() {#getdimjogang}
+
+Returns the angle of the transverse segment of the dimension line in a jogged radius dimension.
+
 ```java
 public final double getDimjogang()
 ```
 
-Gets or sets the dimtm - 050
+**Returns:** the angle of the transverse segment of the dimension line in a jogged radius dimension.
 
-**Returns:** double
+### getDimjust() {#getdimjust}
 
-### setDimjogang(double value) {#setDimjogang-double}
+Returns the mode for horizontal positioning of text.
+Possible values are: 0 (text is above the dimension line and centered between the extension lines),
+1 (the text is next to the first extension line), 2 (the text is next to the second extension line),
+3 (the text is above and aligned with the first extension line), 4 (the text is above and aligned with the second extension line).
+
 ```java
-public final void setDimjogang(double value)
+public final short getDimjust()
 ```
 
-Gets or sets the dimtm - 050
+**Returns:** the mode for horizontal positioning of text. Possible values are: 0 (text is above the dimension line and centered between the extension lines), 1 (the text is next to the first extension line), 2 (the text is next to the second extension line), 3 (the text is above and aligned with the first extension line), 4 (the text is above and aligned with the second extension line).
 
-### getDimtfill() {#getDimtfill}
+### getDimldrblk() {#getdimldrblk}
+
+Returns the arrow type for leaders.
+The list of available values is the same as for Dimblk.
+
+```java
+public final String getDimldrblk()
+```
+
+**Returns:** the arrow type for leaders. The list of available values is the same as for Dimblk.
+
+### getDimlfac() {#getdimlfac}
+
+Returns a scale factor for linear dimension measurements.
+
+```java
+public final double getDimlfac()
+```
+
+**Returns:** a scale factor for linear dimension measurements.
+
+### getDimlim() {#getdimlim}
+
+Returns dimension limits as the default text.
+Possible values are: 0 (limits are not generated as default text), 1 (limits are generated as default text).
+If this value is 1 Dimtol value is considered as off.
+
+```java
+public final short getDimlim()
+```
+
+**Returns:** dimension limits as the default text. Possible values are: 0 (limits are not generated as default text), 1 (limits are generated as default text). If this value is 1 Dimtol value is considered as off.
+
+### getDimlunit() {#getdimlunit}
+
+Returns units mode (not applied to angular dimensions).
+Possible values are: 1 (scientific), 2 (decimal), 3 (engineering), 4 (architectural stacked),
+5 (fractional stacked), 6 (Microsoft Windows Desktop).
+
+```java
+public final short getDimlunit()
+```
+
+**Returns:** units mode (not applied to angular dimensions). Possible values are: 1 (scientific), 2 (decimal), 3 (engineering), 4 (architectural stacked), 5 (fractional stacked), 6 (Microsoft Windows Desktop).
+
+### getDimlwd() {#getdimlwd}
+
+Returns the lineweight of dimension lines.
+Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer).
+
+```java
+public final short getDimlwd()
+```
+
+**Returns:** the lineweight of dimension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer).
+
+### getDimlwe() {#getdimlwe}
+
+Returns the lineweight of extension lines.
+Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer).
+
+```java
+public final short getDimlwe()
+```
+
+**Returns:** the lineweight of extension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer).
+
+### getDimpost() {#getdimpost}
+
+Returns the text prefix or suffix (or both) for the dimension measurement.
+The `<>` placeholder positions the dimension value within the text.
+
+```java
+public final String getDimpost()
+```
+
+**Returns:** the dimension measurement prefix or suffix
+
+### getDimrnd() {#getdimrnd}
+
+Returns rounding precision for dimension distance (except angular dimensions).
+
+```java
+public final double getDimrnd()
+```
+
+**Returns:** rounding precision for dimension distance (except angular dimensions).
+
+### getDimsah() {#getdimsah}
+
+Returns which arrowhead bocks should be used.
+If the value is 0 the arrowheads set up by Dimblk are used, if the value is 1 the arrwheads from Dimblk1 and Dimblk2 are used.
+
+```java
+public final short getDimsah()
+```
+
+**Returns:** which arrowhead bocks should be used. If the value is 0 the arrowheads set up by Dimblk are used, if the value is 1 the arrwheads from Dimblk1 and Dimblk2 are used.
+
+### getDimscale() {#getdimscale}
+
+Returns the scale of the dimension.
+Applicable to the sizes, distances, and offsets but not to the measured lengths, coordinates, and angles.
+
+```java
+public final double getDimscale()
+```
+
+**Returns:** the scale of the dimension. Applicable to the sizes, distances, and offsets but not to the measured lengths, coordinates, and angles.
+
+### getDimsd1() {#getdimsd1}
+
+Returns the suppression of the first dimension line and arrowhead.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final short getDimsd1()
+```
+
+**Returns:** the suppression of the first dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed).
+
+### getDimsd2() {#getdimsd2}
+
+Returns the suppression of the second dimension line and arrowhead.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final short getDimsd2()
+```
+
+**Returns:** the suppression of the second dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed).
+
+### getDimse1() {#getdimse1}
+
+Returns the suppression of the first extension line.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final short getDimse1()
+```
+
+**Returns:** the suppression of the first extension line. Possible values are: 0 (not suppressed), 1 (suppressed).
+
+### getDimse2() {#getdimse2}
+
+Returns the suppression of the second extension line.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final short getDimse2()
+```
+
+**Returns:** the suppression of the second extension line. Possible values are: 0 (not suppressed), 1 (suppressed).
+
+### getDimsoxd() {#getdimsoxd}
+
+Returns the suppression of arrowheads if there is not enough space inside the extension lines.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final short getDimsoxd()
+```
+
+**Returns:** the suppression of arrowheads if there is not enough space inside the extension lines. Possible values are: 0 (not suppressed), 1 (suppressed).
+
+### getDimtad() {#getdimtad}
+
+Returns the mode for vertical position of text in relation to the dimension line.
+Possible values are: 0 (centered between the extension lines), 1 (above the dimension line),
+2 (on the side of the dimension line farthest away from the defining points), 3 (position is according to Japanese Industrial Standards (JIS)),
+4 (below the dimension line).
+
+```java
+public final short getDimtad()
+```
+
+**Returns:** the mode for vertical position of text in relation to the dimension line. Possible values are: 0 (centered between the extension lines), 1 (above the dimension line), 2 (on the side of the dimension line farthest away from the defining points), 3 (position is according to Japanese Industrial Standards (JIS)), 4 (below the dimension line).
+
+### getDimtdec() {#getdimtdec}
+
+Returns the number of decimal places to display in tolerance values for the primary units in a dimension.
+Applicable only when Dimtol is on.
+
+```java
+public final short getDimtdec()
+```
+
+**Returns:** the number of decimal places to display in tolerance values for the primary units in a dimension. Applicable only when Dimtol is on.
+
+### getDimtfac() {#getdimtfac}
+
+Returns a scale factor for the text height of fractions and tolerance values relative to the dimension text height.
+
+```java
+public final double getDimtfac()
+```
+
+**Returns:** a scale factor for the text height of fractions and tolerance values relative to the dimension text height.
+
+### getDimtfill() {#getdimtfill}
+
+Returns the fill background of dimension text.
+Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr).
+
+The the fill background of dimension text.
+
 ```java
 public final short getDimtfill()
 ```
 
-Gets or sets the dimtfill.
+**Returns:** the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). The the fill background of dimension text.
 
-**Returns:** short - The dimtfill.
+### getDimtfillclr() {#getdimtfillclr}
 
-### setDimtfill(short value) {#setDimtfill-short}
+Returns the fill background of dimension text.
+Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr).
+
+The the fill background of dimension text.
+
 ```java
-public final void setDimtfill(short value)
+public final short getDimtfillclr()
 ```
 
-Gets or sets the dimtfill.
+**Returns:** the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). The the fill background of dimension text.
 
-**Parameters:**
+### getDimtih() {#getdimtih}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The dimtfill. |
+Returns the position of dimension text inside the extension lines (except ordinate dimensions).
+Possible values are: 0 (aligns text with the dimension line), 1 (horizontal text).
 
-### getDimtmove() {#getDimtmove}
+```java
+public final Short getDimtih()
+```
+
+**Returns:** the position of dimension text inside the extension lines (except ordinate dimensions). Possible values are: 0 (aligns text with the dimension line), 1 (horizontal text).
+
+### getDimtix() {#getdimtix}
+
+Returns whether text should be drawn between extension lines.
+Possible values are: 0 (text is inside the extension lines), 1 (text is between the extension lines even if it would ordinarily be placed outside those lines).
+
+```java
+public final short getDimtix()
+```
+
+**Returns:** whether text should be drawn between extension lines. Possible values are: 0 (text is inside the extension lines), 1 (text is between the extension lines even if it would ordinarily be placed outside those lines).
+
+### getDimtm() {#getdimtm}
+
+Returns the minimum tolerance limit for dimension text.
+Applied when Dimtol or Dimlim is on.
+
+```java
+public final double getDimtm()
+```
+
+**Returns:** the minimum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on.
+
+### getDimtmove() {#getdimtmove}
+
+Returns the mode for dimension text movement.
+Possible values are: 0 (move the dimension line with dimension text), 1 (Add a leader when dimension text is moved),
+2 (move text freely).
+
 ```java
 public final short getDimtmove()
 ```
 
-Gets or sets The dimtmove - 279
+**Returns:** the mode for dimension text movement. Possible values are: 0 (move the dimension line with dimension text), 1 (Add a leader when dimension text is moved), 2 (move text freely).
 
-**Returns:** short
+### getDimtofl() {#getdimtofl}
 
-### setDimtmove(short value) {#setDimtmove-short}
-```java
-public final void setDimtmove(short value)
-```
+Returns the mode to draw a dimension line between the extension lines even when the text is placed outside.
+Possible values are: 0 (do not draw dimension lines between the measured points),
+1 (draw dimension lines between the measured points).
 
-Gets or sets The dimtmove - 279
-
-### getDimtofl() {#getDimtofl}
 ```java
 public final short getDimtofl()
 ```
 
-Gets or sets The dimtofl - 172
+**Returns:** the mode to draw a dimension line between the extension lines even when the text is placed outside. Possible values are: 0 (do not draw dimension lines between the measured points), 1 (draw dimension lines between the measured points).
 
-**Returns:** short
+### getDimtoh() {#getdimtoh}
 
-### setDimtofl(short value) {#setDimtofl-short}
-```java
-public final void setDimtofl(short value)
-```
+Returns the position of dimension text outside the extension lines.
+Possible values are: 0 (align text with the dimension line), 1 (text is horizontal).
 
-Gets or sets The dimtofl - 172
-
-### getDimtoh() {#getDimtoh}
 ```java
 public final Short getDimtoh()
 ```
 
-Gets or sets The dimtoh - 074
+**Returns:** the position of dimension text outside the extension lines. Possible values are: 0 (align text with the dimension line), 1 (text is horizontal).
 
-**Returns:** Short
+### getDimtol() {#getdimtol}
 
-### setDimtoh(Short value) {#setDimtoh-java.lang.Short}
-```java
-public final void setDimtoh(Short value)
-```
+Returns whether tolerances should be added to dimension text.
+Possible values are: 0 (off), 1 (on, Dimlim is considered as off).
 
-Gets or sets The dimtoh - 074
-
-### getDimtol() {#getDimtol}
 ```java
 public final short getDimtol()
 ```
 
-Gets or sets The dimtol - 071
+**Returns:** whether tolerances should be added to dimension text. Possible values are: 0 (off), 1 (on, Dimlim is considered as off).
 
-**Returns:** short
+### getDimtolj() {#getdimtolj}
 
-### setDimtol(short value) {#setDimtol-short}
-```java
-public final void setDimtol(short value)
-```
+Returns the vertical justification for tolerance values relative to the text.
+Possible values are: 0 (bottom), 1 (middle), 2 (top).
 
-Gets or sets The dimtol - 071
-
-### getDimtolj() {#getDimtolj}
 ```java
 public final short getDimtolj()
 ```
 
-Gets or sets The dimtolj - 283
+**Returns:** the vertical justification for tolerance values relative to the text. Possible values are: 0 (bottom), 1 (middle), 2 (top).
 
-**Returns:** short
+### getDimtp() {#getdimtp}
 
-### setDimtolj(short value) {#setDimtolj-short}
-```java
-public final void setDimtolj(short value)
-```
+Returns the maximum tolerance limit for dimension text.
+Applied when Dimtol or Dimlim is on.
 
-Gets or sets The dimtolj - 283
-
-### getDimtp() {#getDimtp}
 ```java
 public final double getDimtp()
 ```
 
-Gets or sets The dimtp - 047
+**Returns:** the maximum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on.
 
-**Returns:** double
+### getDimtsz() {#getdimtsz}
 
-### setDimtp(double value) {#setDimtp-double}
-```java
-public final void setDimtp(double value)
-```
+Returns mode of drawing strokes and arrowheads for linear, radius, and diameter diensions.
+If the value is 0 arrowheads will be drawn, positive value defines the size of oblique strokes instead of arrowheads.
+The value is multiplied by the Dimscale.
 
-Gets or sets The dimtp - 047
-
-### getDimtsz() {#getDimtsz}
 ```java
 public final double getDimtsz()
 ```
 
-Gets or sets The dimtsz -142
+**Returns:** mode of drawing strokes and arrowheads for linear, radius, and diameter diensions. If the value is 0 arrowheads will be drawn, positive value defines the size of oblique strokes instead of arrowheads. The value is multiplied by the Dimscale.
 
-**Returns:** double
+### getDimtvp() {#getdimtvp}
 
-### setDimtsz(double value) {#setDimtsz-double}
-```java
-public final void setDimtsz(double value)
-```
+Returns the vertical position of dimension text above or below the dimension line.
 
-Gets or sets The dimtsz -142
-
-### getDimtvp() {#getDimtvp}
 ```java
 public final double getDimtvp()
 ```
 
-Gets or sets The dimtvp - 145
+**Returns:** the vertical position of dimension text above or below the dimension line.
 
-**Returns:** double
+### getDimtxsty() {#getdimtxsty}
 
-### setDimtvp(double value) {#setDimtvp-double}
-```java
-public final void setDimtvp(double value)
-```
+Returns the text style name of the dimension.
 
-Gets or sets The dimtvp - 145
-
-### getDimtxsty() {#getDimtxsty}
 ```java
 public final String getDimtxsty()
 ```
 
-Gets or sets The DIMTXSTY - 340
+**Returns:** the text style name of the dimension.
 
-**Returns:** String
+### getDimtxt() {#getdimtxt}
 
-### setDimtxsty(String value) {#setDimtxsty-java.lang.String}
-```java
-public final void setDimtxsty(String value)
-```
+Returns the height of dimension text.
 
-Gets or sets The DIMTXSTY - 340
-
-### getDimtxt() {#getDimtxt}
 ```java
 public final double getDimtxt()
 ```
 
-Gets or sets The dimtxt - 140
+**Returns:** the height of dimension text.
 
-**Returns:** double
+### getDimtzin() {#getdimtzin}
 
-### setDimtxt(double value) {#setDimtxt-double}
-```java
-public final void setDimtxt(double value)
-```
+Returns the suppression of zeros in tolerance values.
+Possible values are: 0 (suppresses zero feet and precisely zero inches), 1 (uncludes zero feet and precisely zero inches),
+2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet),
+4 (suppresses leading zeros), 8 (suppresses trailing zeros), 12 (suppresses both leading and trailing zeros).
 
-Gets or sets The dimtxt - 140
-
-### getDimtzin() {#getDimtzin}
 ```java
 public final short getDimtzin()
 ```
 
-Gets or sets The dimtzin - 284
+**Returns:** the suppression of zeros in tolerance values. Possible values are: 0 (suppresses zero feet and precisely zero inches), 1 (uncludes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (suppresses leading zeros), 8 (suppresses trailing zeros), 12 (suppresses both leading and trailing zeros).
 
-**Returns:** short
+### getDimunit() {#getdimunit}
 
-### setDimtzin(short value) {#setDimtzin-short}
-```java
-public final void setDimtzin(short value)
-```
+Returns the value, that was used to set units but now is replaced with Dimlunit and Dimfrac.
 
-Gets or sets The dimtzin - 284
-
-### getDimunit() {#getDimunit}
 ```java
 public final short getDimunit()
 ```
 
-Gets or sets The dimunit 270
+**Returns:** the value, that was used to set units but now is replaced with Dimlunit and Dimfrac.
 
-**Returns:** short
+### getDimupt() {#getdimupt}
 
-### setDimunit(short value) {#setDimunit-short}
-```java
-public final void setDimunit(short value)
-```
+Returns the mode for user-positioned text.
+Possible values are: 0 (cursor controls only the dimension line location),
+1 (cursor controls both the text position and the dimension line location).
 
-Gets or sets The dimunit 270
-
-### getDimupt() {#getDimupt}
 ```java
 public final short getDimupt()
 ```
 
-Gets or sets The dimupt - 288
+**Returns:** the mode for user-positioned text. Possible values are: 0 (cursor controls only the dimension line location), 1 (cursor controls both the text position and the dimension line location).
 
-**Returns:** short
+### getDimzin() {#getdimzin}
 
-### setDimupt(short value) {#setDimupt-short}
-```java
-public final void setDimupt(short value)
-```
+Returns the suppression of zeros in the primary unit value.
+Possible values arer: 0 (suppresses zero feet and precisely zero inches), 1 (includes zero feet and precisely zero inches),
+2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet),
+4 (bit 3, suppresses leading zeros), 8 (bit 4, suppresses trailing zeros), 12 (bit 3 and bit 4, suppresses both leading and trailing zeros).
 
-Gets or sets The dimupt - 288
-
-### getDimzin() {#getDimzin}
 ```java
 public final short getDimzin()
 ```
 
-Gets or sets The dimzin - 078
+**Returns:** the suppression of zeros in the primary unit value. Possible values arer: 0 (suppresses zero feet and precisely zero inches), 1 (includes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (bit 3, suppresses leading zeros), 8 (bit 4, suppresses trailing zeros), 12 (bit 3 and bit 4, suppresses both leading and trailing zeros).
 
-**Returns:** short
+### getHandleDimstyle() {#gethandledimstyle}
 
-### setDimzin(short value) {#setDimzin-short}
+Returns the handle dimstyle.
+
+The handle dimstyle.
+
 ```java
-public final void setDimzin(short value)
+public final String getHandleDimstyle()
 ```
 
-Gets or sets The dimzin - 078
+**Returns:** the handle dimstyle.
 
-### getStandardFlag() {#getStandardFlag}
+### getStandardFlag() {#getstandardflag}
+
+Returns the standard flag bit-coded values.
+Possible values are: 16 (table entry is externally dependent on an xref),
+32 and 16 (the externally dependent xref has been successfully resolved),
+64 (the table entry was referenced by at least one entity in the drawing the last time the drawing was edited.
+
 ```java
 public final short getStandardFlag()
 ```
 
-Gets or sets The standard flag - 070
+**Returns:** the standard flag bit-coded values. Possible values are: 16 (table entry is externally dependent on an xref), 32 and 16 (the externally dependent xref has been successfully resolved), 64 (the table entry was referenced by at least one entity in the drawing the last time the drawing was edited.
 
-**Returns:** short
+### getStyleName() {#getstylename}
 
-### setStandardFlag(short value) {#setStandardFlag-short}
-```java
-public final void setStandardFlag(short value)
-```
+Returns the dimension style name.
 
-Gets or sets The standard flag - 070
-
-### getStyleName() {#getStyleName}
 ```java
 public final String getStyleName()
 ```
 
-Gets or sets The style name - 002
+**Returns:** the dimension style name.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setStyleName(String value) {#setStyleName-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDimAltMzf(double) {#setdimaltmzf}
+
+Sets alternate sub-zero factor for dimensions.
+
+```java
+public final void setDimAltMzf(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | alternate sub-zero factor for dimensions. |
+
+### setDimAltMzs(String) {#setdimaltmzs}
+
+Sets alternate sub-zero suffix for dimensions.
+
+```java
+public final void setDimAltMzs(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | alternate sub-zero suffix for dimensions. |
+
+### setDimMzf(double) {#setdimmzf}
+
+Sets sub-zero factor for dimensions.
+
+```java
+public final void setDimMzf(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | sub-zero factor for dimensions. |
+
+### setDimMzs(String) {#setdimmzs}
+
+Sets sub-zero suffix for dimensions.
+
+```java
+public final void setDimMzs(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | sub-zero suffix for dimensions. |
+
+### setDimTxtDirection(boolean) {#setdimtxtdirection}
+
+Sets the reading direction of the text in dimension.
+0 (false) value corresponds to left-to-right, 1 (true) corresponds to right-to-left.
+
+The direction of the text in dimension.
+
+```java
+public final void setDimTxtDirection(boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | the reading direction of the text in dimension. 0 (false) value corresponds to left-to-right, 1 (true) corresponds to right-to-left. The direction of the text in dimension. |
+
+### setDimadec(short) {#setdimadec}
+
+Sets the number of precision places displayed in angular dimensions.
+
+```java
+public final void setDimadec(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the number of precision places displayed in angular dimensions. |
+
+### setDimalt(short) {#setdimalt}
+
+Sets the mode for displaying alternate units in dimension.
+If value is 0 alternate units are off, if the value is 1 alternate units are on.
+
+```java
+public final void setDimalt(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode for displaying alternate units in dimension. If value is 0 alternate units are off, if the value is 1 alternate units are on. |
+
+### setDimaltd(short) {#setdimaltd}
+
+Sets the number of decimal places in alternate units.
+If Dimalt is turned on, this value sets the number of digits displayed after the decimal point.
+
+```java
+public final void setDimaltd(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the number of decimal places in alternate units. If Dimalt is turned on, this value sets the number of digits displayed after the decimal point. |
+
+### setDimaltf(double) {#setdimaltf}
+
+Sets the multiplier for the alternate units.
+If Dimalt is turned on, this value sets the factor of multiplying linear dimensions.
+Represents the number of millimeters in an inch.
+
+```java
+public final void setDimaltf(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the multiplier for the alternate units. If Dimalt is turned on, this value sets the factor of multiplying linear dimensions. Represents the number of millimeters in an inch. |
+
+### setDimaltrnd(double) {#setdimaltrnd}
+
+Sets the rounding value for the alternate units, e.g., 0.0000.
+
+```java
+public final void setDimaltrnd(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the rounding value for the alternate units, e.g., 0.0000. |
+
+### setDimalttd(short) {#setdimalttd}
+
+Sets the number of decimal places for the tolerance values in the alternate units of a dimension.
+
+```java
+public final void setDimalttd(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the number of decimal places for the tolerance values in the alternate units of a dimension. |
+
+### setDimalttz(short) {#setdimalttz}
+
+Sets the mode for alternate tolerance zero suppression.
+
+```java
+public final void setDimalttz(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode for alternate tolerance zero suppression. |
+
+### setDimaltu(short) {#setdimaltu}
+
+Sets the format for alternate units of all dimension styles (except angular).
+
+```java
+public final void setDimaltu(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the format for alternate units of all dimension styles (except angular). |
+
+### setDimaltz(short) {#setdimaltz}
+
+Sets the suppression of zeros for alternate unit dimension values.
+
+```java
+public final void setDimaltz(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of zeros for alternate unit dimension values. |
+
+### setDimapost(String) {#setdimapost}
+
+Sets a text prefix and/or suffix to the alternate dimension test for all dimensions styles (except angular).
+
+```java
+public final void setDimapost(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | a text prefix and/or suffix to the alternate dimension test for all dimensions styles (except angular). |
+
+### setDimarcsym(int) {#setdimarcsym}
+
+Sets the mode to display arc symbols for arc length dimension.
+Possible values are: 0 (the arc length symbol is before the text of dimension), 1 (the arc length symbol is above
+the text of dimension), 2 (the arc length symbol is not shown).
+
+The mode to display arc symbols for arc length dimension.
+
+```java
+public final void setDimarcsym(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | the mode to display arc symbols for arc length dimension. Possible values are: 0 (the arc length symbol is before the text of dimension), 1 (the arc length symbol is above the text of dimension), 2 (the arc length symbol is not shown). |
+
+### setDimasz(double) {#setdimasz}
+
+Sets the size of dimension arrowheads.
+Applicable only when Dimtsz is 0.
+
+```java
+public final void setDimasz(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the size of dimension arrowheads. Applicable only when Dimtsz is 0. |
+
+### setDimatfit(short) {#setdimatfit}
+
+Sets the mode for the arranging dimension text and arrows when there is not enough space.
+Possible values are: 0 (text and arrows will be outside extension lines), 1 (arrows will be moved first),
+2 (text will be moved first), 3 (the best move of arrows or text will be applied).
+
+```java
+public final void setDimatfit(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode for the arranging dimension text and arrows when there is not enough space. Possible values are: 0 (text and arrows will be outside extension lines), 1 (arrows will be moved first), 2 (text will be moved first), 3 (the best move of arrows or text will be applied). |
+
+### setDimaunit(short) {#setdimaunit}
+
+Sets the units for angular dimensions.
+Possible values are: 0 (decimal degrees), 1 (degrees/minutes/seconds), 2 (gradians), 3 (radians).
+
+```java
+public final void setDimaunit(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the units for angular dimensions. Possible values are: 0 (decimal degrees), 1 (degrees/minutes/seconds), 2 (gradians), 3 (radians). |
+
+### setDimazin(short) {#setdimazin}
+
+Sets the mode to suppress zeros for angular dimensions.
+Possible values are: 0 (displays all zeros), 1 (suppresses leading zeros), 2 (suppresses trailing zeros),
+3 (suppresses leading and trailing zeros).
+
+```java
+public final void setDimazin(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode to suppress zeros for angular dimensions. Possible values are: 0 (displays all zeros), 1 (suppresses leading zeros), 2 (suppresses trailing zeros), 3 (suppresses leading and trailing zeros). |
+
+### setDimblk(String) {#setdimblk}
+
+Sets the arrowhead block name used at the ends of dimension lines.
+Valid standard names are ".", "_DOT", "_DOTSMALL", "_DOTBLANK",
+"_ORIGIN", "_ORIGIN2", "_OPEN", "_OPEN90", "_OPEN30", "_CLOSED", "_SMALL",
+"_NONE", "_OBLIQUE", "_BOXFILLED", "_BOXBLANK", "_CLOSEDBLANK","_DATUMFILLED",
+"_DATUMBLANK", "_INTEGRAL", "_ARCHTICK".
+
+The arrowhead block name.
+
+```java
+public final void setDimblk(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the arrowhead block name used at the ends of dimension lines. Valid standard names are ".", "_DOT", "_DOTSMALL", "_DOTBLANK", "_ORIGIN", "_ORIGIN2", "_OPEN", "_OPEN90", "_OPEN30", "_CLOSED", "_SMALL", "_NONE", "_OBLIQUE", "_BOXFILLED", "_BOXBLANK", "_CLOSEDBLANK","_DATUMFILLED", "_DATUMBLANK", "_INTEGRAL", "_ARCHTICK". The arrowhead block name. |
+
+### setDimblk1(String) {#setdimblk1}
+
+Sets the arrowhead for the first dimension line if Dimsah is 1.
+
+The arrowhead for the first dimension line if Dimsah is 1.
+
+```java
+public final void setDimblk1(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the arrowhead for the first dimension line if Dimsah is 1. |
+
+### setDimblk1Handle(String) {#setdimblk1handle}
+
+Sets the handle for the block referenced by Dimblk1.
+
+```java
+public final void setDimblk1Handle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the handle for the block referenced by Dimblk1. |
+
+### setDimblk2(String) {#setdimblk2}
+
+Sets the arrowhead for the second dimension line if Dimsah is 1.
+
+The arrowhead for the second dimension line if Dimsah is 1.
+
+```java
+public final void setDimblk2(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the arrowhead for the second dimension line if Dimsah is 1. |
+
+### setDimblk2Handle(String) {#setdimblk2handle}
+
+Sets the handle for the block referenced by Dimblk2.
+
+```java
+public final void setDimblk2Handle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the handle for the block referenced by Dimblk2. |
+
+### setDimblkHandle(String) {#setdimblkhandle}
+
+Sets the handle for the block referenced by Dimblk.
+
+```java
+public final void setDimblkHandle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the handle for the block referenced by Dimblk. |
+
+### setDimcen(double) {#setdimcen}
+
+Sets the mode of drawing arc/circle center marks and centerlines.
+If the value is 0 no center marks are drawn, if negative cernterlines are drawn, if positive center marks are drawn.
+
+```java
+public final void setDimcen(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the mode of drawing arc/circle center marks and centerlines. If the value is 0 no center marks are drawn, if negative cernterlines are drawn, if positive center marks are drawn. |
+
+### setDimclrd(short) {#setdimclrd}
+
+Sets color to dimension lines, arrowheads, and dimension leader lines.
+Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
+
+```java
+public final void setDimclrd(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | color to dimension lines, arrowheads, and dimension leader lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+
+### setDimclre(short) {#setdimclre}
+
+Sets color to dimension extension lines.
+Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
+
+```java
+public final void setDimclre(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | color to dimension extension lines. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+
+### setDimclrt(short) {#setdimclrt}
+
+Sets color to dimension text.
+Possible values are 1-225 (color index), 0 - by block, 256 - by layer.
+
+```java
+public final void setDimclrt(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | color to dimension text. Possible values are 1-225 (color index), 0 - by block, 256 - by layer. |
+
+### setDimdec(short) {#setdimdec}
+
+Sets the number of decimal places displayed for the primary units of a dimension.
+
+```java
+public final void setDimdec(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the number of decimal places displayed for the primary units of a dimension. |
+
+### setDimdle(double) {#setdimdle}
+
+Sets the distance the dimension line extends beyond the extension line.
+Applied when oblique strokes (not arrowheads) are drawn.
+
+```java
+public final void setDimdle(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the distance the dimension line extends beyond the extension line. Applied when oblique strokes (not arrowheads) are drawn. |
+
+### setDimdli(double) {#setdimdli}
+
+Sets the spacing of the dimension lines in baseline dimensions.
+Each dimension line is offset from the previous one by this value, if necessary, to avoid drawing over it.
+
+```java
+public final void setDimdli(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the spacing of the dimension lines in baseline dimensions. Each dimension line is offset from the previous one by this value, if necessary, to avoid drawing over it. |
+
+### setDimdsep(short) {#setdimdsep}
+
+Sets a decimal separator.
+Decimal point is used be default.
+
+```java
+public final void setDimdsep(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | a decimal separator. Decimal point is used be default. |
+
+### setDimexe(double) {#setdimexe}
+
+Sets the distance between extension line and dimension line.
+
+```java
+public final void setDimexe(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the distance between extension line and dimension line. |
+
+### setDimexo(double) {#setdimexo}
+
+Sets the distance between extension lines and origin points.
+
+```java
+public final void setDimexo(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the distance between extension lines and origin points. |
+
+### setDimfit(short) {#setdimfit}
+
+Sets the combination of Dimatfit and Dimtmove.
+If this value is in range 0 � 3, then Dimatfit is also set to 0 � 3 and Dumtmove is set to 0.
+It this value is 4 or 5, then Dimatfit is 3 and Dimtmove is 1 or 2.
+
+```java
+public final void setDimfit(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the combination of Dimatfit and Dimtmove. If this value is in range 0 � 3, then Dimatfit is also set to 0 � 3 and Dumtmove is set to 0. It this value is 4 or 5, then Dimatfit is 3 and Dimtmove is 1 or 2. |
+
+### setDimfrac(short) {#setdimfrac}
+
+Sets the fraction mode for architectural or fractional units (Dimlunit).
+Possible values are 0 (horizontal stacking), 1 (diagonal stacking), 2 (no stacking).
+
+```java
+public final void setDimfrac(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the fraction mode for architectural or fractional units (Dimlunit). Possible values are 0 (horizontal stacking), 1 (diagonal stacking), 2 (no stacking). |
+
+### setDimfxl(double) {#setdimfxl}
+
+Error in comments:
+File: C:\Users\andre\AppData\Local\Temp\a26a1406-9b0f-4fbc-ba7c-be3894041e2f\src\Cad.core\FileFormats\Cad\CadTables\CadDimensionStyleTable.cs
+NodeType: Metaspec.CsPropertyAccessor
+LineInfo: Line:1059, Column:13
+Exception: System.InvalidOperationException: Операция является недопустимой из-за текущего состояния объекта.
+в Aspose.CsPorterJava.AstTransformer.DcTransformer.Translators.DcTranslator.ValidateTags(DcTag dcTag, DcEtag dcEtag) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\Translators\DcTranslator.cs:строка 146
+в Aspose.CsPorterJava.AstTransformer.DcTransformer.CommentTranslator.TranslateToNetComment(CsNode node, DcData data) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\CommentTranslator.cs:строка 27
+в Aspose.CsPorterJava.AstTransformer.DeclarationVisitors.CommentsConverter.TranslateComments(CsNode node, DcData data, CsEntity entity, IJavaCommentProcessor javaCommentProcessor) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DeclarationVisitors\CommentsConverter.cs:строка 172
+
+```java
+public final void setDimfxl(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | error in comments: File: C:\Users\andre\AppData\Local\Temp\a26a1406-9b0f-4fbc-ba7c-be3894041e2f\src\Cad.core\FileFormats\Cad\CadTables\CadDimensionStyleTable.cs NodeType: Metaspec.CsPropertyAccessor LineInfo: Line:1059, Column:13 Exception: System.InvalidOperationException: Операция является недопустимой из-за текущего состояния объекта. в Aspose.CsPorterJava.AstTransformer.DcTransformer.Translators.DcTranslator.ValidateTags(DcTag dcTag, DcEtag dcEtag) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\Translators\DcTranslator.cs:строка 146 в Aspose.CsPorterJava.AstTransformer.DcTransformer.CommentTranslator.TranslateToNetComment(CsNode node, DcData data) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DcTransformer\CommentTranslator.cs:строка 27 в Aspose.CsPorterJava.AstTransformer.DeclarationVisitors.CommentsConverter.TranslateComments(CsNode node, DcData data, CsEntity entity, IJavaCommentProcessor javaCommentProcessor) в C:\Dev\Aspose\Tools\.NET\CsPorter\ImagingPorter\odessa-csporter\CsPorter.Core\AstTransformer\DeclarationVisitors\CommentsConverter.cs:строка 172. |
+
+### setDimfxlon(boolean) {#setdimfxlon}
+
+Sets whether the lengths of the extension are fixed.
+If the value is true (1), the lengths of the extension lines are set in DIMFXL.
+
+The value indicating whether the lengths of the extension are fixed.
+
+```java
+public final void setDimfxlon(boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | whether the lengths of the extension are fixed. If the value is true (1), the lengths of the extension lines are set in DIMFXL. The value indicating whether the lengths of the extension are fixed. |
+
+### setDimgap(double) {#setdimgap}
+
+Sets the distance around the dimension text when the dimension line breaks it.
+
+```java
+public final void setDimgap(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the distance around the dimension text when the dimension line breaks it. |
+
+### setDimjogang(double) {#setdimjogang}
+
+Sets the angle of the transverse segment of the dimension line in a jogged radius dimension.
+
+```java
+public final void setDimjogang(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the angle of the transverse segment of the dimension line in a jogged radius dimension. |
+
+### setDimjust(short) {#setdimjust}
+
+Sets the mode for horizontal positioning of text.
+Possible values are: 0 (text is above the dimension line and centered between the extension lines),
+1 (the text is next to the first extension line), 2 (the text is next to the second extension line),
+3 (the text is above and aligned with the first extension line), 4 (the text is above and aligned with the second extension line).
+
+```java
+public final void setDimjust(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode for horizontal positioning of text. Possible values are: 0 (text is above the dimension line and centered between the extension lines), 1 (the text is next to the first extension line), 2 (the text is next to the second extension line), 3 (the text is above and aligned with the first extension line), 4 (the text is above and aligned with the second extension line). |
+
+### setDimldrblk(String) {#setdimldrblk}
+
+Sets the arrow type for leaders.
+The list of available values is the same as for Dimblk.
+
+```java
+public final void setDimldrblk(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the arrow type for leaders. The list of available values is the same as for Dimblk. |
+
+### setDimlfac(double) {#setdimlfac}
+
+Sets a scale factor for linear dimension measurements.
+
+```java
+public final void setDimlfac(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | a scale factor for linear dimension measurements. |
+
+### setDimlim(short) {#setdimlim}
+
+Sets dimension limits as the default text.
+Possible values are: 0 (limits are not generated as default text), 1 (limits are generated as default text).
+If this value is 1 Dimtol value is considered as off.
+
+```java
+public final void setDimlim(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | dimension limits as the default text. Possible values are: 0 (limits are not generated as default text), 1 (limits are generated as default text). If this value is 1 Dimtol value is considered as off. |
+
+### setDimlunit(short) {#setdimlunit}
+
+Sets units mode (not applied to angular dimensions).
+Possible values are: 1 (scientific), 2 (decimal), 3 (engineering), 4 (architectural stacked),
+5 (fractional stacked), 6 (Microsoft Windows Desktop).
+
+```java
+public final void setDimlunit(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | units mode (not applied to angular dimensions). Possible values are: 1 (scientific), 2 (decimal), 3 (engineering), 4 (architectural stacked), 5 (fractional stacked), 6 (Microsoft Windows Desktop). |
+
+### setDimlwd(short) {#setdimlwd}
+
+Sets the lineweight of dimension lines.
+Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer).
+
+```java
+public final void setDimlwd(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the lineweight of dimension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer). |
+
+### setDimlwe(short) {#setdimlwe}
+
+Sets the lineweight of extension lines.
+Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer).
+
+```java
+public final void setDimlwe(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the lineweight of extension lines. Possible values are: -3 (default LWDEFAULT value), -2 (by block), -1 (by layer). |
+
+### setDimpost(String) {#setdimpost}
+
+Sets the text prefix or suffix (or both) for the dimension measurement.
+The `<>` placeholder positions the dimension value within the text.
+
+```java
+public final void setDimpost(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the dimension measurement prefix or suffix |
+
+### setDimrnd(double) {#setdimrnd}
+
+Sets rounding precision for dimension distance (except angular dimensions).
+
+```java
+public final void setDimrnd(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | rounding precision for dimension distance (except angular dimensions). |
+
+### setDimsah(short) {#setdimsah}
+
+Sets which arrowhead bocks should be used.
+If the value is 0 the arrowheads set up by Dimblk are used, if the value is 1 the arrwheads from Dimblk1 and Dimblk2 are used.
+
+```java
+public final void setDimsah(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | which arrowhead bocks should be used. If the value is 0 the arrowheads set up by Dimblk are used, if the value is 1 the arrwheads from Dimblk1 and Dimblk2 are used. |
+
+### setDimscale(double) {#setdimscale}
+
+Sets the scale of the dimension.
+Applicable to the sizes, distances, and offsets but not to the measured lengths, coordinates, and angles.
+
+```java
+public final void setDimscale(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the scale of the dimension. Applicable to the sizes, distances, and offsets but not to the measured lengths, coordinates, and angles. |
+
+### setDimsd1(short) {#setdimsd1}
+
+Sets the suppression of the first dimension line and arrowhead.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final void setDimsd1(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of the first dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed). |
+
+### setDimsd2(short) {#setdimsd2}
+
+Sets the suppression of the second dimension line and arrowhead.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final void setDimsd2(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of the second dimension line and arrowhead. Possible values are: 0 (not suppressed), 1 (suppressed). |
+
+### setDimse1(short) {#setdimse1}
+
+Sets the suppression of the first extension line.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final void setDimse1(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of the first extension line. Possible values are: 0 (not suppressed), 1 (suppressed). |
+
+### setDimse2(short) {#setdimse2}
+
+Sets the suppression of the second extension line.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final void setDimse2(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of the second extension line. Possible values are: 0 (not suppressed), 1 (suppressed). |
+
+### setDimsoxd(short) {#setdimsoxd}
+
+Sets the suppression of arrowheads if there is not enough space inside the extension lines.
+Possible values are: 0 (not suppressed), 1 (suppressed).
+
+```java
+public final void setDimsoxd(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of arrowheads if there is not enough space inside the extension lines. Possible values are: 0 (not suppressed), 1 (suppressed). |
+
+### setDimtad(short) {#setdimtad}
+
+Sets the mode for vertical position of text in relation to the dimension line.
+Possible values are: 0 (centered between the extension lines), 1 (above the dimension line),
+2 (on the side of the dimension line farthest away from the defining points), 3 (position is according to Japanese Industrial Standards (JIS)),
+4 (below the dimension line).
+
+```java
+public final void setDimtad(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode for vertical position of text in relation to the dimension line. Possible values are: 0 (centered between the extension lines), 1 (above the dimension line), 2 (on the side of the dimension line farthest away from the defining points), 3 (position is according to Japanese Industrial Standards (JIS)), 4 (below the dimension line). |
+
+### setDimtdec(short) {#setdimtdec}
+
+Sets the number of decimal places to display in tolerance values for the primary units in a dimension.
+Applicable only when Dimtol is on.
+
+```java
+public final void setDimtdec(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the number of decimal places to display in tolerance values for the primary units in a dimension. Applicable only when Dimtol is on. |
+
+### setDimtfac(double) {#setdimtfac}
+
+Sets a scale factor for the text height of fractions and tolerance values relative to the dimension text height.
+
+```java
+public final void setDimtfac(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | a scale factor for the text height of fractions and tolerance values relative to the dimension text height. |
+
+### setDimtfill(short) {#setdimtfill}
+
+Sets the fill background of dimension text.
+Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr).
+
+The the fill background of dimension text.
+
+```java
+public final void setDimtfill(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). The the fill background of dimension text. |
+
+### setDimtfillclr(short) {#setdimtfillclr}
+
+Sets the fill background of dimension text.
+Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr).
+
+The the fill background of dimension text.
+
+```java
+public final void setDimtfillclr(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the fill background of dimension text. Possible values are: 0 (no background), 1 (the background color of the drawing), 2 (the color specified by Dimtfillclr). The the fill background of dimension text. |
+
+### setDimtih(Short) {#setdimtih}
+
+Sets the position of dimension text inside the extension lines (except ordinate dimensions).
+Possible values are: 0 (aligns text with the dimension line), 1 (horizontal text).
+
+```java
+public final void setDimtih(Short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | the position of dimension text inside the extension lines (except ordinate dimensions). Possible values are: 0 (aligns text with the dimension line), 1 (horizontal text). |
+
+### setDimtix(short) {#setdimtix}
+
+Sets whether text should be drawn between extension lines.
+Possible values are: 0 (text is inside the extension lines), 1 (text is between the extension lines even if it would ordinarily be placed outside those lines).
+
+```java
+public final void setDimtix(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | whether text should be drawn between extension lines. Possible values are: 0 (text is inside the extension lines), 1 (text is between the extension lines even if it would ordinarily be placed outside those lines). |
+
+### setDimtm(double) {#setdimtm}
+
+Sets the minimum tolerance limit for dimension text.
+Applied when Dimtol or Dimlim is on.
+
+```java
+public final void setDimtm(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the minimum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on. |
+
+### setDimtmove(short) {#setdimtmove}
+
+Sets the mode for dimension text movement.
+Possible values are: 0 (move the dimension line with dimension text), 1 (Add a leader when dimension text is moved),
+2 (move text freely).
+
+```java
+public final void setDimtmove(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode for dimension text movement. Possible values are: 0 (move the dimension line with dimension text), 1 (Add a leader when dimension text is moved), 2 (move text freely). |
+
+### setDimtofl(short) {#setdimtofl}
+
+Sets the mode to draw a dimension line between the extension lines even when the text is placed outside.
+Possible values are: 0 (do not draw dimension lines between the measured points),
+1 (draw dimension lines between the measured points).
+
+```java
+public final void setDimtofl(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode to draw a dimension line between the extension lines even when the text is placed outside. Possible values are: 0 (do not draw dimension lines between the measured points), 1 (draw dimension lines between the measured points). |
+
+### setDimtoh(Short) {#setdimtoh}
+
+Sets the position of dimension text outside the extension lines.
+Possible values are: 0 (align text with the dimension line), 1 (text is horizontal).
+
+```java
+public final void setDimtoh(Short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | the position of dimension text outside the extension lines. Possible values are: 0 (align text with the dimension line), 1 (text is horizontal). |
+
+### setDimtol(short) {#setdimtol}
+
+Sets whether tolerances should be added to dimension text.
+Possible values are: 0 (off), 1 (on, Dimlim is considered as off).
+
+```java
+public final void setDimtol(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | whether tolerances should be added to dimension text. Possible values are: 0 (off), 1 (on, Dimlim is considered as off). |
+
+### setDimtolj(short) {#setdimtolj}
+
+Sets the vertical justification for tolerance values relative to the text.
+Possible values are: 0 (bottom), 1 (middle), 2 (top).
+
+```java
+public final void setDimtolj(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the vertical justification for tolerance values relative to the text. Possible values are: 0 (bottom), 1 (middle), 2 (top). |
+
+### setDimtp(double) {#setdimtp}
+
+Sets the maximum tolerance limit for dimension text.
+Applied when Dimtol or Dimlim is on.
+
+```java
+public final void setDimtp(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the maximum tolerance limit for dimension text. Applied when Dimtol or Dimlim is on. |
+
+### setDimtsz(double) {#setdimtsz}
+
+Sets mode of drawing strokes and arrowheads for linear, radius, and diameter diensions.
+If the value is 0 arrowheads will be drawn, positive value defines the size of oblique strokes instead of arrowheads.
+The value is multiplied by the Dimscale.
+
+```java
+public final void setDimtsz(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | mode of drawing strokes and arrowheads for linear, radius, and diameter diensions. If the value is 0 arrowheads will be drawn, positive value defines the size of oblique strokes instead of arrowheads. The value is multiplied by the Dimscale. |
+
+### setDimtvp(double) {#setdimtvp}
+
+Sets the vertical position of dimension text above or below the dimension line.
+
+```java
+public final void setDimtvp(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the vertical position of dimension text above or below the dimension line. |
+
+### setDimtxsty(String) {#setdimtxsty}
+
+Sets the text style name of the dimension.
+
+```java
+public final void setDimtxsty(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the text style name of the dimension. |
+
+### setDimtxt(double) {#setdimtxt}
+
+Sets the height of dimension text.
+
+```java
+public final void setDimtxt(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the height of dimension text. |
+
+### setDimtzin(short) {#setdimtzin}
+
+Sets the suppression of zeros in tolerance values.
+Possible values are: 0 (suppresses zero feet and precisely zero inches), 1 (uncludes zero feet and precisely zero inches),
+2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet),
+4 (suppresses leading zeros), 8 (suppresses trailing zeros), 12 (suppresses both leading and trailing zeros).
+
+```java
+public final void setDimtzin(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of zeros in tolerance values. Possible values are: 0 (suppresses zero feet and precisely zero inches), 1 (uncludes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (suppresses leading zeros), 8 (suppresses trailing zeros), 12 (suppresses both leading and trailing zeros). |
+
+### setDimunit(short) {#setdimunit}
+
+Sets the value, that was used to set units but now is replaced with Dimlunit and Dimfrac.
+
+```java
+public final void setDimunit(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the value, that was used to set units but now is replaced with Dimlunit and Dimfrac. |
+
+### setDimupt(short) {#setdimupt}
+
+Sets the mode for user-positioned text.
+Possible values are: 0 (cursor controls only the dimension line location),
+1 (cursor controls both the text position and the dimension line location).
+
+```java
+public final void setDimupt(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the mode for user-positioned text. Possible values are: 0 (cursor controls only the dimension line location), 1 (cursor controls both the text position and the dimension line location). |
+
+### setDimzin(short) {#setdimzin}
+
+Sets the suppression of zeros in the primary unit value.
+Possible values arer: 0 (suppresses zero feet and precisely zero inches), 1 (includes zero feet and precisely zero inches),
+2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet),
+4 (bit 3, suppresses leading zeros), 8 (bit 4, suppresses trailing zeros), 12 (bit 3 and bit 4, suppresses both leading and trailing zeros).
+
+```java
+public final void setDimzin(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the suppression of zeros in the primary unit value. Possible values arer: 0 (suppresses zero feet and precisely zero inches), 1 (includes zero feet and precisely zero inches), 2 (includes zero feet and suppresses zero inches), 3 (includes zero inches and suppresses zero feet), 4 (bit 3, suppresses leading zeros), 8 (bit 4, suppresses trailing zeros), 12 (bit 3 and bit 4, suppresses both leading and trailing zeros). |
+
+### setHandleDimstyle(String) {#sethandledimstyle}
+
+Sets the handle dimstyle.
+
+The handle dimstyle.
+
+```java
+public final void setHandleDimstyle(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the handle dimstyle. |
+
+### setStandardFlag(short) {#setstandardflag}
+
+Sets the standard flag bit-coded values.
+Possible values are: 16 (table entry is externally dependent on an xref),
+32 and 16 (the externally dependent xref has been successfully resolved),
+64 (the table entry was referenced by at least one entity in the drawing the last time the drawing was edited.
+
+```java
+public final void setStandardFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | the standard flag bit-coded values. Possible values are: 16 (table entry is externally dependent on an xref), 32 and 16 (the externally dependent xref has been successfully resolved), 64 (the table entry was referenced by at least one entity in the drawing the last time the drawing was edited. |
+
+### setStyleName(String) {#setstylename}
+
+Sets the dimension style name.
+
 ```java
 public final void setStyleName(String value)
 ```
 
-Gets or sets The style name - 002
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the dimension style name. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadOwnedObjectBase](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/)
+* namespace [com.aspose.cad.fileformats.cad.cadtables](../../com.aspose.cad.fileformats.cad.cadtables/)
+* assembly [Aspose.CAD](../../)
 

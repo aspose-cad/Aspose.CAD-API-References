@@ -1,49 +1,157 @@
-﻿---
-title: "PdfCompliance"
-linktitle: "PdfCompliance"
-second_title: "Aspose.CAD for Java"
-description: "Specifies the PDF compliance level to output file."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/pdfcompliance/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "PdfCompliance Enum"
+linktitle: "PdfCompliance"
+articleTitle: "PdfCompliance"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.PdfCompliance enum. Specifies the PDF compliance level to output file."
+type: docs
+weight: 350
+url: "/java/com.aspose.cad.imageoptions/pdfcompliance/"
+product_version: "26.10"
+---
+## PdfCompliance enumeration
 
 Specifies the PDF compliance level to output file.
 
-## Enum Values
+```java
+public enum PdfCompliance extends Enum<PdfCompliance>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Pdf15 |  | The output file will be PDF 1.5 compliant. |
+| PdfA1a |  | The output file will be PDF/A-1a compliant. |
+| PdfA1b |  | The output file will be PDF/A-1b compliant. |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Pdf15](#Pdf15) | The output file will be PDF 1.5 compliant. |
-| [PdfA1a](#PdfA1a) | The output file will be PDF/A-1a compliant. |
-| [PdfA1b](#PdfA1b) | The output file will be PDF/A-1b compliant. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Pdf15 {#Pdf15}
+### equals(Object) {#equals}
+
 ```java
-public static final int Pdf15
+public boolean equals(Object arg0)
 ```
 
-The output file will be PDF 1.5 compliant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### PdfA1a {#PdfA1a}
+### notify() {#notify}
+
 ```java
-public static final int PdfA1a
+public final void notify()
 ```
 
-The output file will be PDF/A-1a compliant.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### PdfA1b {#PdfA1b}
 ```java
-public static final int PdfA1b
+public final void notifyAll()
 ```
 
-The output file will be PDF/A-1b compliant.
+### toString() {#tostring}
 
-**Returns:** int
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static PdfCompliance valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static PdfCompliance[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

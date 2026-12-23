@@ -1,34 +1,127 @@
-﻿---
-title: "DgnArcElement"
-linktitle: "DgnArcElement"
-second_title: "Aspose.CAD for Java"
-description: "Represents arc element"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgnarcelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnArcBasedElement
+title: "DgnArcElement Class"
+linktitle: "DgnArcElement"
+articleTitle: "DgnArcElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnArcElement class. Represents arc element"
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgnarcelement/"
+keywords: "DgnArcElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnArcElement class
 
 Represents arc element
 
-## Constructors
-
-| Constructor | Description |
-| --- | --- |
-| [DgnArcElement(byte[] rawData, boolean is3DElementExpected)](#DgnArcElement-byte:A-boolean) | Initializes a new instance of the DgnArcElement class from raw data Initializes a new instance of the DgnArcElement class |
-
-### DgnArcElement(byte[] rawData, boolean is3DElementExpected) {#DgnArcElement-byte:A-boolean}
 ```java
-public DgnArcElement(byte[] rawData, boolean is3DElementExpected)
+public class DgnArcElement extends DgnArcBasedElement
 ```
 
-Initializes a new instance of the DgnArcElement class from raw data Initializes a new instance of the DgnArcElement class
+## Methods
 
-**Parameters:**
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getId](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getMaxPoint](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getmaxpoint)() | Returns the max point of object. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getMinPoint](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getminpoint)() | Returns the min point of object. |
+| [getOrigin](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getorigin)() | Returns Origin of ellipse |
+| [getPrimaryAxis](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getprimaryaxis)() | Returns Primary axis length |
+| [getQuaternionRotations](../../com.aspose.cad.fileformats.dgn.dgnelements/dgndrawingelementbasequaternion/#getquaternionrotations)() | Returns |
+| [getRotation](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getrotation)() | Returns Counterclockwise rotation in degrees |
+| [getSecondaryAxis](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getsecondaryaxis)() | Returns Secondary axis length |
+| [getStartAngle](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getstartangle)() | Returns Start angle (degrees counterclockwise of primary axis) |
+| [getSweepAngle](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnarcbasedelement/#getsweepangle)() | Returns Sweep angle (degrees) |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| rawData | byte[] | raw data |
-| is3DElementExpected | boolean | is 3D object expected |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnArcBasedElement](../dgnarcbasedelement/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

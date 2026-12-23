@@ -1,109 +1,129 @@
-﻿---
-title: "FbxVersion"
-linktitle: "FbxVersion"
-second_title: "Aspose.CAD for Java"
-description: "FBX versions"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.fbx/fbxversion/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "FbxVersion Class"
+linktitle: "FbxVersion"
+articleTitle: "FbxVersion"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.fbx.FbxVersion class. FBX versions"
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.fbx/fbxversion/"
+keywords: "FbxVersion, com.aspose.cad.fileformats.fbx, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## FbxVersion class
 
 FBX versions
 
-## Enum Values
+```java
+public final class FbxVersion extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Unknown](#Unknown) | Uknown version |
-| [v6_0](#v6_0) | FBX version 6.0 |
-| [v6_1](#v6_1) | FBX version 6.1 |
-| [v7_0](#v7_0) | FBX version 7.0 |
-| [v7_1](#v7_1) | FBX 2011 version |
-| [v7_2](#v7_2) | FBX 2012 version |
-| [v7_3](#v7_3) | FBX 2013 version |
-| [v7_4](#v7_4) | FBX 2014-15 version |
-| [v7_5](#v7_5) | FBX 2016-19 version |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Unknown {#Unknown}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Unknown | Uknown version |
+| static v6_0 | FBX version 6.0 |
+| static v6_1 | FBX version 6.1 |
+| static v7_0 | FBX version 7.0 |
+| static v7_1 | FBX 2011 version |
+| static v7_2 | FBX 2012 version |
+| static v7_3 | FBX 2013 version |
+| static v7_4 | FBX 2014-15 version |
+| static v7_5 | FBX 2016-19 version |
+| static v7_7 | FBX 2019-2020 version |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int Unknown
+public boolean equals(Object arg0)
 ```
 
-Uknown version
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### v6_0 {#v6_0}
+### notify() {#notify}
+
 ```java
-public static final int v6_0
+public final void notify()
 ```
 
-FBX version 6.0
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### v6_1 {#v6_1}
 ```java
-public static final int v6_1
+public final void notifyAll()
 ```
 
-FBX version 6.1
+### toString() {#tostring}
 
-**Returns:** int
-
-### v7_0 {#v7_0}
 ```java
-public static final int v7_0
+public String toString()
 ```
 
-FBX version 7.0
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### v7_1 {#v7_1}
 ```java
-public static final int v7_1
+public final void wait()
 ```
 
-FBX 2011 version
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### v7_2 {#v7_2}
 ```java
-public static final int v7_2
+public final void wait(long arg0)
 ```
 
-FBX 2012 version
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### v7_3 {#v7_3}
 ```java
-public static final int v7_3
+public final void wait(long arg0, int arg1)
 ```
 
-FBX 2013 version
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### v7_4 {#v7_4}
-```java
-public static final int v7_4
-```
-
-FBX 2014-15 version
-
-**Returns:** int
-
-### v7_5 {#v7_5}
-```java
-public static final int v7_5
-```
-
-FBX 2016-19 version
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.fbx](../../com.aspose.cad.fileformats.fbx/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,350 +1,176 @@
-﻿---
-title: "CadCommon"
-linktitle: "CadCommon"
-second_title: "Aspose.CAD for Java"
-description: "General constant values for Cad file format."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadcommon/
 ---
+title: "CadCommon Class"
+linktitle: "CadCommon"
+articleTitle: "CadCommon"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadCommon class. General constant values for Cad file format."
+type: docs
+weight: 80
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadcommon/"
+keywords: "CadCommon, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadCommon class
 
 General constant values for Cad file format.
 
+```java
+public class CadCommon
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadCommon()](#CadCommon) |  |
-
-## Fields
-
-| Field | Description |
-| --- | --- |
-| [DIVIDER](#DIVIDER) | Begin section marker |
-| [END_SECTION](#END_SECTION) | End Section string marker |
-| [END_TABLE](#END_TABLE) | The end table marker |
-| [END_BLOCK](#END_BLOCK) | The end block |
-| [BLOCK_NAME](#BLOCK_NAME) | The block name |
-| [EOF](#EOF) | Variable namning for EOF |
-| [HELPER_SYMBOL](#HELPER_SYMBOL) | Variable namning prefix for parse_internalized |
-| [SECTION_TITLE](#SECTION_TITLE) | Begin Entity marker |
-| [START_SECTION](#START_SECTION) | Start section string marker |
-| [THUMBNAIL_IMAGE](#THUMBNAIL_IMAGE) | The thumbnail image |
-| [START_HEADER](#START_HEADER) | Start header string marker |
-| [START_TABLES](#START_TABLES) | Start tables string marker |
-| [START_TABLE](#START_TABLE) | Start table string marker |
-| [SUBCLASS_MARKER](#SUBCLASS_MARKER) | Variable namning prefix for parse_internalized |
-| [VAR_NAME_MARKER](#VAR_NAME_MARKER) | Begin header variable description |
-| [VAR_PREFIX](#VAR_PREFIX) | Header variable prefix |
-| [DICTIONARY](#DICTIONARY) | The dictionary |
-| [DEFAULT_TEXT_STYLE](#DEFAULT_TEXT_STYLE) | The DEFAULT TEXT STYLE const |
-| [FACE_3_D_ENTITY_NAME](#FACE_3_D_ENTITY_NAME) | The face 3d entity name |
-| [COORDINATION_MODEL_NAME](#COORDINATION_MODEL_NAME) | The coordination model |
-| [SOLID_3_D_ENTITY_NAME](#SOLID_3_D_ENTITY_NAME) | The solid 3d entity name |
-| [MLEADER_ENTITY_NAME](#MLEADER_ENTITY_NAME) | The mleader entity name |
-| [WFPREC_3_DD_HEADER_VARIABLE](#WFPREC_3_DD_HEADER_VARIABLE) | The WFPREC3DD header variable |
-| [REVERSE_WFPREC_3_DD_HEADER_VARIABLE](#REVERSE_WFPREC_3_DD_HEADER_VARIABLE) | The reverse WFPREC3DD header variable |
-| [DWGCODEPAGE](#DWGCODEPAGE) | Codepage used for strings in the file |
-| [ACADVER](#ACADVER) | Version of file format |
-| [STANDARD_STYLE](#STANDARD_STYLE) | The standard style. |
-| [BY_LAYER](#BY_LAYER) | Gets the by layer. Value: The by layer. |
-| [CUSTOM_PROPERTY_TAG](#CUSTOM_PROPERTY_TAG) | The custom property tag |
-| [CUSTOM_PROPERTY](#CUSTOM_PROPERTY) | The custom property. |
+| [CadCommon](#constructor)() | Initializes a new instance of the CadCommon class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTypeName(Class<? extends com.aspose.ms.System.Enum> classz, Object enumObject, String frontAdditive)](#getTypeName-java.lang.Class-java.lang.Object-java.lang.String) | Gets the name of the enum variable type. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| static [getTypeName](#gettypename)(Enum&gt;, Object, String) | Returns the name of the enum variable type. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadCommon() {#CadCommon}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static ACADVER | Version of file format |
+| static BLOCK_NAME | The block name |
+| static BY_LAYER | Gets the by layer. |
+| static COORDINATION_MODEL_NAME | The coordination model |
+| static CUSTOM_PROPERTY | The custom property. |
+| static CUSTOM_PROPERTY_TAG | The custom property tag |
+| static DEFAULT_TEXT_STYLE | The DEFAULT TEXT STYLE const |
+| static DICTIONARY | The dictionary |
+| static DIVIDER | Begin section marker |
+| static DWGCODEPAGE | Codepage used for strings in the file |
+| static END_BLOCK | The end block |
+| static END_SECTION | End Section string marker |
+| static END_TABLE | The end table marker |
+| static EOF | Variable namning for EOF |
+| static FACE_3_D_ENTITY_NAME | The face 3d entity name |
+| static HELPER_SYMBOL | Variable namning prefix for parse_internalized |
+| static MLEADER_ENTITY_NAME | The mleader entity name |
+| static REVERSE_WFPREC_3_DD_HEADER_VARIABLE | The reverse WFPREC3DD header variable |
+| static SECTION_TITLE | Begin Entity marker |
+| static SOLID_3_D_ENTITY_NAME | The solid 3d entity name |
+| static STANDARD_STYLE | The standard style. |
+| static START_HEADER | Start header string marker |
+| static START_SECTION | Start section string marker |
+| static START_TABLE | Start table string marker |
+| static START_TABLES | Start tables string marker |
+| static SUBCLASS_MARKER | Variable namning prefix for parse_internalized |
+| static THUMBNAIL_IMAGE | The thumbnail image |
+| static VAR_NAME_MARKER | Begin header variable description |
+| static VAR_PREFIX | Header variable prefix |
+| static WFPREC_3_DD_HEADER_VARIABLE | The WFPREC3DD header variable |
+
+### CadCommon() {#constructor}
+
+Initializes a new instance of the CadCommon class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadCommon()
+public boolean equals(Object arg0)
 ```
 
-### DIVIDER {#DIVIDER}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public static final String DIVIDER
+public final Class getClass()
 ```
 
-Begin section marker
+**Returns:** Class
 
-**Returns:** String
+### getTypeName(Enum&gt;, Object, String) {#gettypename}
 
-### END_SECTION {#END_SECTION}
-```java
-public static final String END_SECTION
-```
+Returns the name of the enum variable type.
 
-End Section string marker
-
-**Returns:** String
-
-### END_TABLE {#END_TABLE}
-```java
-public static final String END_TABLE
-```
-
-The end table marker
-
-**Returns:** String
-
-### END_BLOCK {#END_BLOCK}
-```java
-public static final String END_BLOCK
-```
-
-The end block
-
-**Returns:** String
-
-### BLOCK_NAME {#BLOCK_NAME}
-```java
-public static final String BLOCK_NAME
-```
-
-The block name
-
-**Returns:** String
-
-### EOF {#EOF}
-```java
-public static final String EOF
-```
-
-Variable namning for EOF
-
-**Returns:** String
-
-### HELPER_SYMBOL {#HELPER_SYMBOL}
-```java
-public static final String HELPER_SYMBOL
-```
-
-Variable namning prefix for parse_internalized
-
-**Returns:** String
-
-### SECTION_TITLE {#SECTION_TITLE}
-```java
-public static final String SECTION_TITLE
-```
-
-Begin Entity marker
-
-**Returns:** String
-
-### START_SECTION {#START_SECTION}
-```java
-public static final String START_SECTION
-```
-
-Start section string marker
-
-**Returns:** String
-
-### THUMBNAIL_IMAGE {#THUMBNAIL_IMAGE}
-```java
-public static final String THUMBNAIL_IMAGE
-```
-
-The thumbnail image
-
-**Returns:** String
-
-### START_HEADER {#START_HEADER}
-```java
-public static final String START_HEADER
-```
-
-Start header string marker
-
-**Returns:** String
-
-### START_TABLES {#START_TABLES}
-```java
-public static final String START_TABLES
-```
-
-Start tables string marker
-
-**Returns:** String
-
-### START_TABLE {#START_TABLE}
-```java
-public static final String START_TABLE
-```
-
-Start table string marker
-
-**Returns:** String
-
-### SUBCLASS_MARKER {#SUBCLASS_MARKER}
-```java
-public static final String SUBCLASS_MARKER
-```
-
-Variable namning prefix for parse_internalized
-
-**Returns:** String
-
-### VAR_NAME_MARKER {#VAR_NAME_MARKER}
-```java
-public static final String VAR_NAME_MARKER
-```
-
-Begin header variable description
-
-**Returns:** String
-
-### VAR_PREFIX {#VAR_PREFIX}
-```java
-public static final String VAR_PREFIX
-```
-
-Header variable prefix
-
-**Returns:** String
-
-### DICTIONARY {#DICTIONARY}
-```java
-public static final String DICTIONARY
-```
-
-The dictionary
-
-**Returns:** String
-
-### DEFAULT_TEXT_STYLE {#DEFAULT_TEXT_STYLE}
-```java
-public static final String DEFAULT_TEXT_STYLE
-```
-
-The DEFAULT TEXT STYLE const
-
-**Returns:** String
-
-### FACE_3_D_ENTITY_NAME {#FACE_3_D_ENTITY_NAME}
-```java
-public static final String FACE_3_D_ENTITY_NAME
-```
-
-The face 3d entity name
-
-**Returns:** String
-
-### COORDINATION_MODEL_NAME {#COORDINATION_MODEL_NAME}
-```java
-public static final String COORDINATION_MODEL_NAME
-```
-
-The coordination model
-
-**Returns:** String
-
-### SOLID_3_D_ENTITY_NAME {#SOLID_3_D_ENTITY_NAME}
-```java
-public static final String SOLID_3_D_ENTITY_NAME
-```
-
-The solid 3d entity name
-
-**Returns:** String
-
-### MLEADER_ENTITY_NAME {#MLEADER_ENTITY_NAME}
-```java
-public static final String MLEADER_ENTITY_NAME
-```
-
-The mleader entity name
-
-**Returns:** String
-
-### WFPREC_3_DD_HEADER_VARIABLE {#WFPREC_3_DD_HEADER_VARIABLE}
-```java
-public static final String WFPREC_3_DD_HEADER_VARIABLE
-```
-
-The WFPREC3DD header variable
-
-**Returns:** String
-
-### REVERSE_WFPREC_3_DD_HEADER_VARIABLE {#REVERSE_WFPREC_3_DD_HEADER_VARIABLE}
-```java
-public static final String REVERSE_WFPREC_3_DD_HEADER_VARIABLE
-```
-
-The reverse WFPREC3DD header variable
-
-**Returns:** String
-
-### DWGCODEPAGE {#DWGCODEPAGE}
-```java
-public static final String DWGCODEPAGE
-```
-
-Codepage used for strings in the file
-
-**Returns:** String
-
-### ACADVER {#ACADVER}
-```java
-public static final String ACADVER
-```
-
-Version of file format
-
-**Returns:** String
-
-### STANDARD_STYLE {#STANDARD_STYLE}
-```java
-public static String STANDARD_STYLE
-```
-
-The standard style.
-
-**Returns:** String
-
-### BY_LAYER {#BY_LAYER}
-```java
-public static final String BY_LAYER
-```
-
-Gets the by layer. Value: The by layer.
-
-**Returns:** String
-
-### CUSTOM_PROPERTY_TAG {#CUSTOM_PROPERTY_TAG}
-```java
-public static final String CUSTOM_PROPERTY_TAG
-```
-
-The custom property tag
-
-**Returns:** String
-
-### CUSTOM_PROPERTY {#CUSTOM_PROPERTY}
-```java
-public static final String CUSTOM_PROPERTY
-```
-
-The custom property.
-
-**Returns:** String
-
-### getTypeName(Class<? extends com.aspose.ms.System.Enum> classz, Object enumObject, String frontAdditive) {#getTypeName-java.lang.Class-java.lang.Object-java.lang.String}
 ```java
 public static String getTypeName(Class<? extends com.aspose.ms.System.Enum> classz, Object enumObject, String frontAdditive)
 ```
 
-Gets the name of the enum variable type.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| classz | Enum> | Name of the enum object. |
+| enumObject | Object | string added to the front. |
+| frontAdditive | String |  |
 
-**Parameters:**
+**Returns:** string name of the enum variable type.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| enumObject | Class<? extends com.aspose.ms.System.Enum> | Name of the enum object. |
-| frontAdditive | Object | string added to the front. |
+| arg0 | long |  |
 
-**Returns:** String - string name of the enum variable type
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

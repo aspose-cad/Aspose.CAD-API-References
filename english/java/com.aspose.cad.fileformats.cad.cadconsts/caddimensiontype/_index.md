@@ -1,99 +1,127 @@
-﻿---
-title: "CadDimensionType"
-linktitle: "CadDimensionType"
-second_title: "Aspose.CAD for Java"
-description: "Cad Dimension type enum"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/caddimensiontype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadDimensionType Class"
+linktitle: "CadDimensionType"
+articleTitle: "CadDimensionType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadDimensionType class. Cad Dimension type enum"
+type: docs
+weight: 90
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/caddimensiontype/"
+keywords: "CadDimensionType, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadDimensionType class
 
 Cad Dimension type enum
 
-## Enum Values
+```java
+public final class CadDimensionType extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Rotated](#Rotated) | The rotated dimension type |
-| [Aligned](#Aligned) | The aligned dimension type |
-| [Angular](#Angular) | The angular dimension type |
-| [Diameter](#Diameter) | The diameter dimension type |
-| [Radius](#Radius) | The radius dimension type |
-| [Angular3Point](#Angular3Point) | The angular3 point dimension type |
-| [Ordinate](#Ordinate) | The ordinate dimension type |
-| [Block](#Block) | The block dimension type |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Rotated {#Rotated}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Aligned | The aligned dimension type |
+| static Angular | The angular dimension type |
+| static Angular3Point | The angular3 point dimension type |
+| static Block | The block dimension type |
+| static Diameter | The diameter dimension type |
+| static Ordinate | The ordinate dimension type |
+| static Radius | The radius dimension type |
+| static Rotated | The rotated dimension type |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int Rotated
+public boolean equals(Object arg0)
 ```
 
-The rotated dimension type
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Aligned {#Aligned}
+### notify() {#notify}
+
 ```java
-public static final int Aligned
+public final void notify()
 ```
 
-The aligned dimension type
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Angular {#Angular}
 ```java
-public static final int Angular
+public final void notifyAll()
 ```
 
-The angular dimension type
+### toString() {#tostring}
 
-**Returns:** int
-
-### Diameter {#Diameter}
 ```java
-public static final int Diameter
+public String toString()
 ```
 
-The diameter dimension type
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### Radius {#Radius}
 ```java
-public static final int Radius
+public final void wait()
 ```
 
-The radius dimension type
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Angular3Point {#Angular3Point}
 ```java
-public static final int Angular3Point
+public final void wait(long arg0)
 ```
 
-The angular3 point dimension type
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### Ordinate {#Ordinate}
 ```java
-public static final int Ordinate
+public final void wait(long arg0, int arg1)
 ```
 
-The ordinate dimension type
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### Block {#Block}
-```java
-public static final int Block
-```
-
-The block dimension type
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

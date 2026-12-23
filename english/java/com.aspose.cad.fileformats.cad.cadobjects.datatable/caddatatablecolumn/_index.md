@@ -1,222 +1,316 @@
-﻿---
-title: "CadDataTableColumn"
-linktitle: "CadDataTableColumn"
-second_title: "Aspose.CAD for Java"
-description: "The DataTableColumn data"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.datatable/caddatatablecolumn/
 ---
+title: "CadDataTableColumn Class"
+linktitle: "CadDataTableColumn"
+articleTitle: "CadDataTableColumn"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.datatable.CadDataTableColumn class. The DataTableColumn data"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.datatable/caddatatablecolumn/"
+keywords: "CadDataTableColumn, com.aspose.cad.fileformats.cad.cadobjects.datatable, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadDataTableColumn class
 
 The DataTableColumn data
 
+```java
+public class CadDataTableColumn
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadDataTableColumn()](#CadDataTableColumn) | Initializes a new instance of the CadDataTableColumn class. |
+| [CadDataTableColumn](#constructor)() | Initializes a new instance of the `CadDataTableColumn` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getColumnType()](#getColumnType) | Gets or sets the type of the column. |
-| [setColumnType(int value)](#setColumnType-int) | Gets or sets the type of the column. |
-| [getName()](#getName) | Gets or sets the name. |
-| [setName(String value)](#setName-java.lang.String) | Gets or sets the name. |
-| [getBooleanValue()](#getBooleanValue) | Gets or sets the boolean value. |
-| [setBooleanValue(Short value)](#setBooleanValue-java.lang.Short) | Gets or sets the boolean value. |
-| [getIntValue()](#getIntValue) | Gets or sets the int value. |
-| [setIntValue(Integer value)](#setIntValue-java.lang.Integer) | Gets or sets the int value. |
-| [getDoubleValue()](#getDoubleValue) | Gets or sets the double value. |
-| [setDoubleValue(Double value)](#setDoubleValue-java.lang.Double) | Gets or sets the double value. |
-| [getStringValue()](#getStringValue) | Gets or sets the string value. |
-| [setStringValue(String value)](#setStringValue-java.lang.String) | Gets or sets the string value. |
-| [getPoint2D()](#getPoint2D) | Gets or sets the point 2d. |
-| [setPoint2D(Cad2DPoint value)](#setPoint2D-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint) | Gets or sets the point 2d. |
-| [getPoint3D()](#getPoint3D) | Gets or sets the point 3d. |
-| [setPoint3D(Cad3DPoint value)](#setPoint3D-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the point 3d. |
+| [equals](#equals)(Object) |  |
+| [getBooleanValue](#getbooleanvalue)() | Returns the boolean value. |
+| [getClass](#getclass)() |  |
+| [getColumnType](#getcolumntype)() | Returns the type of the column. |
+| [getDoubleValue](#getdoublevalue)() | Returns the double value. |
+| [getIntValue](#getintvalue)() | Returns the int value. |
+| [getName](#getname)() | Returns the name. |
+| [getPoint2D](#getpoint2d)() | Returns the point 2d. |
+| [getPoint3D](#getpoint3d)() | Returns the point 3d. |
+| [getStringValue](#getstringvalue)() | Returns the string value. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setBooleanValue](#setbooleanvalue)(Short) | Sets the boolean value. |
+| [setColumnType](#setcolumntype)(int) | Sets the type of the column. |
+| [setDoubleValue](#setdoublevalue)(Double) | Sets the double value. |
+| [setIntValue](#setintvalue)(Integer) | Sets the int value. |
+| [setName](#setname)(String) | Sets the name. |
+| [setPoint2D](#setpoint2d)(Cad2DPoint) | Sets the point 2d. |
+| [setPoint3D](#setpoint3d)(Cad3DPoint) | Sets the point 3d. |
+| [setStringValue](#setstringvalue)(String) | Sets the string value. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadDataTableColumn() {#CadDataTableColumn}
+### CadDataTableColumn() {#constructor}
+
+Initializes a new instance of the [`CadDataTableColumn`](../caddatatablecolumn/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadDataTableColumn()
+public boolean equals(Object arg0)
 ```
-
-Initializes a new instance of the CadDataTableColumn class.
-
-### getColumnType() {#getColumnType}
-```java
-public final int getColumnType()
-```
-
-Gets or sets the type of the column.
-
-**Returns:** int - The type of the column.
-
-### setColumnType(int value) {#setColumnType-int}
-```java
-public final void setColumnType(int value)
-```
-
-Gets or sets the type of the column.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The type of the column. |
+| arg0 | Object |  |
 
-### getName() {#getName}
-```java
-public final String getName()
-```
+**Returns:** boolean
 
-Gets or sets the name.
+### getBooleanValue() {#getbooleanvalue}
 
-**Returns:** String - The name.
+Returns the boolean value.
 
-### setName(String value) {#setName-java.lang.String}
-```java
-public final void setName(String value)
-```
-
-Gets or sets the name.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name. |
-
-### getBooleanValue() {#getBooleanValue}
 ```java
 public final Short getBooleanValue()
 ```
 
-Gets or sets the boolean value.
+**Returns:** The boolean value.
 
-**Returns:** Short - The boolean value.
+### getClass() {#getclass}
 
-### setBooleanValue(Short value) {#setBooleanValue-java.lang.Short}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getColumnType() {#getcolumntype}
+
+Returns the type of the column.
+
+```java
+public final int getColumnType()
+```
+
+**Returns:** The type of the column.
+
+### getDoubleValue() {#getdoublevalue}
+
+Returns the double value.
+
+```java
+public final Double getDoubleValue()
+```
+
+**Returns:** The double value.
+
+### getIntValue() {#getintvalue}
+
+Returns the int value.
+
+```java
+public final Integer getIntValue()
+```
+
+**Returns:** The int value.
+
+### getName() {#getname}
+
+Returns the name.
+
+```java
+public final String getName()
+```
+
+**Returns:** The name.
+
+### getPoint2D() {#getpoint2d}
+
+Returns the point 2d.
+
+```java
+public final Cad2DPoint getPoint2D()
+```
+
+**Returns:** The point 2d.
+
+### getPoint3D() {#getpoint3d}
+
+Returns the point 3d.
+
+```java
+public final Cad3DPoint getPoint3D()
+```
+
+**Returns:** The point 3d.
+
+### getStringValue() {#getstringvalue}
+
+Returns the string value.
+
+```java
+public final String getStringValue()
+```
+
+**Returns:** The string value.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBooleanValue(Short) {#setbooleanvalue}
+
+Sets the boolean value.
+
 ```java
 public final void setBooleanValue(Short value)
 ```
-
-Gets or sets the boolean value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Short | The boolean value. |
 
-### getIntValue() {#getIntValue}
+### setColumnType(int) {#setcolumntype}
+
+Sets the type of the column.
+
 ```java
-public final Integer getIntValue()
+public final void setColumnType(int value)
 ```
-
-Gets or sets the int value.
-
-**Returns:** Integer - The int value.
-
-### setIntValue(Integer value) {#setIntValue-java.lang.Integer}
-```java
-public final void setIntValue(Integer value)
-```
-
-Gets or sets the int value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Integer | The int value. |
+| value | int | The type of the column. |
 
-### getDoubleValue() {#getDoubleValue}
-```java
-public final Double getDoubleValue()
-```
+### setDoubleValue(Double) {#setdoublevalue}
 
-Gets or sets the double value.
+Sets the double value.
 
-**Returns:** Double - The double value.
-
-### setDoubleValue(Double value) {#setDoubleValue-java.lang.Double}
 ```java
 public final void setDoubleValue(Double value)
 ```
-
-Gets or sets the double value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Double | The double value. |
 
-### getStringValue() {#getStringValue}
+### setIntValue(Integer) {#setintvalue}
+
+Sets the int value.
+
 ```java
-public final String getStringValue()
+public final void setIntValue(Integer value)
 ```
-
-Gets or sets the string value.
-
-**Returns:** String - The string value.
-
-### setStringValue(String value) {#setStringValue-java.lang.String}
-```java
-public final void setStringValue(String value)
-```
-
-Gets or sets the string value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The string value. |
+| value | Integer | The int value. |
 
-### getPoint2D() {#getPoint2D}
+### setName(String) {#setname}
+
+Sets the name.
+
 ```java
-public final Cad2DPoint getPoint2D()
+public final void setName(String value)
 ```
 
-Gets or sets the point 2d.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The name. |
 
-**Returns:** Cad2DPoint - The point 2d.
+### setPoint2D(Cad2DPoint) {#setpoint2d}
 
-### setPoint2D(Cad2DPoint value) {#setPoint2D-com.aspose.cad.fileformats.cad.cadobjects.Cad2DPoint}
+Sets the point 2d.
+
 ```java
 public final void setPoint2D(Cad2DPoint value)
 ```
-
-Gets or sets the point 2d.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Cad2DPoint | The point 2d. |
 
-### getPoint3D() {#getPoint3D}
-```java
-public final Cad3DPoint getPoint3D()
-```
+### setPoint3D(Cad3DPoint) {#setpoint3d}
 
-Gets or sets the point 3d.
+Sets the point 3d.
 
-**Returns:** Cad3DPoint - The point 3d.
-
-### setPoint3D(Cad3DPoint value) {#setPoint3D-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
 ```java
 public final void setPoint3D(Cad3DPoint value)
 ```
 
-Gets or sets the point 3d.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Cad3DPoint | The point 3d. |
+
+### setStringValue(String) {#setstringvalue}
+
+Sets the string value.
+
+```java
+public final void setStringValue(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The string value. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.datatable](../../com.aspose.cad.fileformats.cad.cadobjects.datatable/)
+* assembly [Aspose.CAD](../../)
 

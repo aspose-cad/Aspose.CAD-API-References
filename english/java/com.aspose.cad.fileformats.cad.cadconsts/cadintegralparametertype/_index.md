@@ -1,99 +1,162 @@
-﻿---
-title: "CadIntegralParameterType"
-linktitle: "CadIntegralParameterType"
-second_title: "Aspose.CAD for Java"
-description: "The Cad integral parameter type."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadintegralparametertype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadIntegralParameterType Enum"
+linktitle: "CadIntegralParameterType"
+articleTitle: "CadIntegralParameterType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadIntegralParameterType enum. The Cad integral parameter type."
+type: docs
+weight: 220
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadintegralparametertype/"
+product_version: "26.10"
+---
+## CadIntegralParameterType enumeration
 
 The Cad integral parameter type.
 
-## Enum Values
+```java
+public enum CadIntegralParameterType extends Enum<CadIntegralParameterType>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Unknown |  | The unknown parameter. |
+| Boolean |  | The boolean parameter. |
+| Double |  | The double parameter. |
+| Integer |  | The integer parameter. |
+| Short |  | The short parameter. |
+| String |  | The string parameter. |
+| Long |  | The long parameter |
+| Binary |  | The binary parameter |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Unknown](#Unknown) | The unknown parameter. |
-| [Boolean](#Boolean) | The boolean parameter. |
-| [Double](#Double) | The double parameter. |
-| [Integer](#Integer) | The integer parameter. |
-| [Short](#Short) | The short parameter. |
-| [String](#String) | The string parameter. |
-| [Long](#Long) | The long parameter |
-| [Binary](#Binary) | The binary parameter |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Unknown {#Unknown}
+### equals(Object) {#equals}
+
 ```java
-public static final int Unknown
+public boolean equals(Object arg0)
 ```
 
-The unknown parameter.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Boolean {#Boolean}
+### notify() {#notify}
+
 ```java
-public static final int Boolean
+public final void notify()
 ```
 
-The boolean parameter.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Double {#Double}
 ```java
-public static final int Double
+public final void notifyAll()
 ```
 
-The double parameter.
+### toString() {#tostring}
 
-**Returns:** int
-
-### Integer {#Integer}
 ```java
-public static final int Integer
+public String toString()
 ```
 
-The integer parameter.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### Short {#Short}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int Short
+public static CadIntegralParameterType valueOf(String name)
 ```
 
-The short parameter.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### String {#String}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int String
+public static CadIntegralParameterType[] values()
 ```
 
-The string parameter.
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### Long {#Long}
 ```java
-public static final int Long
+public final void wait()
 ```
 
-The long parameter
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Binary {#Binary}
 ```java
-public static final int Binary
+public final void wait(long arg0)
 ```
 
-The binary parameter
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,144 +1,242 @@
-﻿---
-title: "FontStoringArgs"
-linktitle: "FontStoringArgs"
-second_title: "Aspose.CAD for Java"
-description: "Parameters for font storage in SVG"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions.svgoptionsparameters/fontstoringargs/
 ---
+title: "FontStoringArgs Class"
+linktitle: "FontStoringArgs"
+articleTitle: "FontStoringArgs"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.svgoptionsparameters.FontStoringArgs class. Parameters for font storage in SVG"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.imageoptions.svgoptionsparameters/fontstoringargs/"
+keywords: "FontStoringArgs, com.aspose.cad.imageoptions.svgoptionsparameters, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## FontStoringArgs class
 
 Parameters for font storage in SVG
 
+```java
+public class FontStoringArgs
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [FontStoringArgs()](#FontStoringArgs) |  |
+| [FontStoringArgs](#constructor)() | Initializes a new instance of the FontStoringArgs class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSourceFontFileName()](#getSourceFontFileName) | Gets the source font file name. |
-| [getSourceFontStream()](#getSourceFontStream) | Gets the source font stream, where font data will be read from. |
-| [getDestFontStream()](#getDestFontStream) | Gets or sets the destination stream where font data will be written to if FontStoreType is set to Stream. |
-| [setDestFontStream(InputStream value)](#setDestFontStream-java.io.InputStream) | Gets or sets the destination stream where font data will be written to if FontStoreType is set to Stream. |
-| [getFontFileUri()](#getFontFileUri) | Gets or sets the font file URI. |
-| [setFontFileUri(String value)](#setFontFileUri-java.lang.String) | Gets or sets the font file URI. |
-| [getDisposeStream()](#getDisposeStream) | Gets or sets a value indicating whether destionation stream should be disposed. |
-| [setDisposeStream(boolean value)](#setDisposeStream-boolean) | Gets or sets a value indicating whether destionation stream should be disposed. |
-| [getFontStoreType()](#getFontStoreType) | Gets or sets a value indicating how to store font. |
-| [setFontStoreType(int value)](#setFontStoreType-int) | Gets or sets a value indicating how to store font. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getDestFontStream](#getdestfontstream)() | Returns the destination stream where font data will be written to if FontStoreType is set to Stream. |
+| [getDisposeStream](#getdisposestream)() | Returns a value indicating whether destination stream should be disposed. |
+| [getFontFileUri](#getfontfileuri)() | Returns the font file URI. |
+| [getFontStoreType](#getfontstoretype)() | Returns a value indicating how to store font. |
+| [getSourceFontFileName](#getsourcefontfilename)() | Returns the source font file name. |
+| [getSourceFontStream](#getsourcefontstream)() | Returns the source font stream, where font data will be read from. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setDestFontStream](#setdestfontstream)(InputStream) | Sets the destination stream where font data will be written to if FontStoreType is set to Stream. |
+| [setDisposeStream](#setdisposestream)(boolean) | Sets a value indicating whether destination stream should be disposed. |
+| [setFontFileUri](#setfontfileuri)(String) | Sets the font file URI. |
+| [setFontStoreType](#setfontstoretype)(FontStoreType) | Sets a value indicating how to store font. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### FontStoringArgs() {#FontStoringArgs}
+### FontStoringArgs() {#constructor}
+
+Initializes a new instance of the FontStoringArgs class.
+
+### equals(Object) {#equals}
+
 ```java
-public FontStoringArgs()
+public boolean equals(Object arg0)
 ```
 
-### getSourceFontFileName() {#getSourceFontFileName}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final String getSourceFontFileName()
+public final Class getClass()
 ```
 
-Gets the source font file name.
+**Returns:** Class
 
-**Returns:** String - The source font file.
+### getDestFontStream() {#getdestfontstream}
 
-### getSourceFontStream() {#getSourceFontStream}
-```java
-public final InputStream getSourceFontStream()
-```
+Returns the destination stream where font data will be written to if FontStoreType is set to Stream.
 
-Gets the source font stream, where font data will be read from.
-
-**Returns:** InputStream - The source font stream.
-
-### getDestFontStream() {#getDestFontStream}
 ```java
 public final InputStream getDestFontStream()
 ```
 
-Gets or sets the destination stream where font data will be written to if FontStoreType is set to Stream.
+**Returns:** The destination font stream.
 
-**Returns:** InputStream - The destination font stream.
+### getDisposeStream() {#getdisposestream}
 
-### setDestFontStream(InputStream value) {#setDestFontStream-java.io.InputStream}
-```java
-public final void setDestFontStream(InputStream value)
-```
+Returns a value indicating whether destination stream should be disposed.
 
-Gets or sets the destination stream where font data will be written to if FontStoreType is set to Stream.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | InputStream | The destination font stream. |
-
-### getFontFileUri() {#getFontFileUri}
-```java
-public final String getFontFileUri()
-```
-
-Gets or sets the font file URI.
-
-**Returns:** String - The font file URI.
-
-### setFontFileUri(String value) {#setFontFileUri-java.lang.String}
-```java
-public final void setFontFileUri(String value)
-```
-
-Gets or sets the font file URI.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The font file URI. |
-
-### getDisposeStream() {#getDisposeStream}
 ```java
 public final boolean getDisposeStream()
 ```
 
-Gets or sets a value indicating whether destionation stream should be disposed.
+**Returns:** `true` if [dispose stream]; otherwise, `false`.
 
-**Returns:** boolean - true if [dispose stream]; otherwise, false .
+### getFontFileUri() {#getfontfileuri}
 
-### setDisposeStream(boolean value) {#setDisposeStream-boolean}
+Returns the font file URI.
+
+```java
+public final String getFontFileUri()
+```
+
+**Returns:** The font file URI.
+
+### getFontStoreType() {#getfontstoretype}
+
+Returns a value indicating how to store font.
+
+```java
+public final FontStoreType getFontStoreType()
+```
+
+**Returns:** Do not store font, store embedded in SVG file, or store in provided destination stream.
+
+### getSourceFontFileName() {#getsourcefontfilename}
+
+Returns the source font file name.
+
+```java
+public final String getSourceFontFileName()
+```
+
+**Returns:** The source font file.
+
+### getSourceFontStream() {#getsourcefontstream}
+
+Returns the source font stream, where font data will be read from.
+
+```java
+public final InputStream getSourceFontStream()
+```
+
+**Returns:** The source font stream.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDestFontStream(InputStream) {#setdestfontstream}
+
+Sets the destination stream where font data will be written to if FontStoreType is set to Stream.
+
+```java
+public final void setDestFontStream(InputStream value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | InputStream | the destination stream where font data will be written to if FontStoreType is set to Stream. |
+
+### setDisposeStream(boolean) {#setdisposestream}
+
+Sets a value indicating whether destination stream should be disposed.
+
 ```java
 public final void setDisposeStream(boolean value)
 ```
 
-Gets or sets a value indicating whether destionation stream should be disposed.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | a value indicating whether destination stream should be disposed. |
 
-**Parameters:**
+### setFontFileUri(String) {#setfontfileuri}
+
+Sets the font file URI.
+
+```java
+public final void setFontFileUri(String value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | boolean | true if [dispose stream]; otherwise, false . |
+| value | String | the font file URI. |
 
-### getFontStoreType() {#getFontStoreType}
+### setFontStoreType(FontStoreType) {#setfontstoretype}
+
+Sets a value indicating how to store font.
+
 ```java
-public final int getFontStoreType()
+public final void setFontStoreType(FontStoreType value)
 ```
-
-Gets or sets a value indicating how to store font.
-
-**Returns:** int - Do not store font, store embedded in SVG file, or store in provided destination stream.
-
-### setFontStoreType(int value) {#setFontStoreType-int}
-```java
-public final void setFontStoreType(int value)
-```
-
-Gets or sets a value indicating how to store font.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | Do not store font, store embedded in SVG file, or store in provided destination stream. |
+| value | FontStoreType | a value indicating how to store font. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions.svgoptionsparameters](../../com.aspose.cad.imageoptions.svgoptionsparameters/)
+* assembly [Aspose.CAD](../../)
 

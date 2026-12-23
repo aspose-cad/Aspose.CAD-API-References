@@ -1,35 +1,156 @@
-﻿---
-title: "TextOrientation"
-linktitle: "TextOrientation"
-second_title: "Aspose.CAD for Java"
-description: "Defines orientation of text"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.iges.drawables/textorientation/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "TextOrientation Enum"
+linktitle: "TextOrientation"
+articleTitle: "TextOrientation"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.iges.drawables.TextOrientation enum. Defines orientation of text"
+type: docs
+weight: 160
+url: "/java/com.aspose.cad.fileformats.iges.drawables/textorientation/"
+product_version: "26.10"
+---
+## TextOrientation enumeration
 
 Defines orientation of text
 
-## Enum Values
+```java
+public enum TextOrientation extends Enum<TextOrientation>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Horizontal |  | Horizontal |
+| Vertical |  | Vertical |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Horizontal](#Horizontal) |  |
-| [Vertical](#Vertical) |  |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Horizontal {#Horizontal}
+### equals(Object) {#equals}
+
 ```java
-public static final int Horizontal
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
 ```
 
 **Returns:** int
 
-### Vertical {#Vertical}
+### notify() {#notify}
+
 ```java
-public static final int Vertical
+public final void notify()
 ```
 
-**Returns:** int
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static TextOrientation valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static TextOrientation[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.iges.drawables](../../com.aspose.cad.fileformats.iges.drawables/)
+* assembly [Aspose.CAD](../../)
 

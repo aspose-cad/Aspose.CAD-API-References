@@ -1,142 +1,244 @@
-﻿---
-title: "RevHistoryData"
-linktitle: "RevHistoryData"
-second_title: "Aspose.CAD for Java"
-description: "Revisions history data"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.dwg.revhistory/revhistorydata/
 ---
+title: "RevHistoryData Class"
+linktitle: "RevHistoryData"
+articleTitle: "RevHistoryData"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.dwg.revhistory.RevHistoryData class. Revisions history data"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.cad.dwg.revhistory/revhistorydata/"
+keywords: "RevHistoryData, com.aspose.cad.fileformats.cad.dwg.revhistory, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## RevHistoryData class
 
 Revisions history data
 
+```java
+public class RevHistoryData
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [RevHistoryData()](#RevHistoryData) |  |
+| [RevHistoryData](#constructor)() | Initializes a new instance of the RevHistoryData class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getVal1()](#getVal1) | Gets or sets the val1. |
-| [setVal1(long value)](#setVal1-long) | Gets or sets the val1. |
-| [getVal2()](#getVal2) | Gets or sets the val2. |
-| [setVal2(long value)](#setVal2-long) | Gets or sets the val2. |
-| [getVal3()](#getVal3) | Gets or sets the val3. |
-| [setVal3(long value)](#setVal3-long) | Gets or sets the val3. |
-| [getVal4()](#getVal4) | Gets or sets the val4. |
-| [setVal4(long value)](#setVal4-long) | Gets or sets the val4. |
-| [getCadVersion()](#getCadVersion) | The cad version |
-| [setCadVersion(int value)](#setCadVersion-int) | The cad version |
+| [equals](#equals)(Object) |  |
+| [getCadVersion](#getcadversion)() | The cad version |
+| [getClass](#getclass)() |  |
+| [getVal1](#getval1)() | Returns the val1. |
+| [getVal2](#getval2)() | Returns the val2. |
+| [getVal3](#getval3)() | Returns the val3. |
+| [getVal4](#getval4)() | Returns the val4. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCadVersion](#setcadversion)(CadAcadVersion) | The cad version |
+| [setVal1](#setval1)(long) | Sets the val1. |
+| [setVal2](#setval2)(long) | Sets the val2. |
+| [setVal3](#setval3)(long) | Sets the val3. |
+| [setVal4](#setval4)(long) | Sets the val4. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### RevHistoryData() {#RevHistoryData}
+### RevHistoryData() {#constructor}
+
+Initializes a new instance of the RevHistoryData class.
+
+### equals(Object) {#equals}
+
 ```java
-public RevHistoryData()
+public boolean equals(Object arg0)
 ```
 
-### getVal1() {#getVal1}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getCadVersion() {#getcadversion}
+
+The cad version
+
+```java
+public final CadAcadVersion getCadVersion()
+```
+
+**Returns:** the cad version.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getVal1() {#getval1}
+
+Returns the val1.
+
 ```java
 public final long getVal1()
 ```
 
-Gets or sets the val1.
+**Returns:** The val1.
 
-**Returns:** long - The val1.
+### getVal2() {#getval2}
 
-### setVal1(long value) {#setVal1-long}
+Returns the val2.
+
+```java
+public final long getVal2()
+```
+
+**Returns:** The val2.
+
+### getVal3() {#getval3}
+
+Returns the val3.
+
+```java
+public final long getVal3()
+```
+
+**Returns:** The val3.
+
+### getVal4() {#getval4}
+
+Returns the val4.
+
+```java
+public final long getVal4()
+```
+
+**Returns:** The val4.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCadVersion(CadAcadVersion) {#setcadversion}
+
+The cad version
+
+```java
+public final void setCadVersion(CadAcadVersion value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadAcadVersion | the cad version. |
+
+### setVal1(long) {#setval1}
+
+Sets the val1.
+
 ```java
 public final void setVal1(long value)
 ```
-
-Gets or sets the val1.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | long | The val1. |
 
-### getVal2() {#getVal2}
-```java
-public final long getVal2()
-```
+### setVal2(long) {#setval2}
 
-Gets or sets the val2.
+Sets the val2.
 
-**Returns:** long - The val2.
-
-### setVal2(long value) {#setVal2-long}
 ```java
 public final void setVal2(long value)
 ```
-
-Gets or sets the val2.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | long | The val2. |
 
-### getVal3() {#getVal3}
-```java
-public final long getVal3()
-```
+### setVal3(long) {#setval3}
 
-Gets or sets the val3.
+Sets the val3.
 
-**Returns:** long - The val3.
-
-### setVal3(long value) {#setVal3-long}
 ```java
 public final void setVal3(long value)
 ```
-
-Gets or sets the val3.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | long | The val3. |
 
-### getVal4() {#getVal4}
-```java
-public final long getVal4()
-```
+### setVal4(long) {#setval4}
 
-Gets or sets the val4.
+Sets the val4.
 
-**Returns:** long - The val4.
-
-### setVal4(long value) {#setVal4-long}
 ```java
 public final void setVal4(long value)
 ```
-
-Gets or sets the val4.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | long | The val4. |
 
-### getCadVersion() {#getCadVersion}
+### toString() {#tostring}
+
 ```java
-public final int getCadVersion()
+public String toString()
 ```
 
-The cad version
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### setCadVersion(int value) {#setCadVersion-int}
 ```java
-public final void setCadVersion(int value)
+public final void wait()
 ```
 
-The cad version
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.dwg.revhistory](../../com.aspose.cad.fileformats.cad.dwg.revhistory/)
+* assembly [Aspose.CAD](../../)
 

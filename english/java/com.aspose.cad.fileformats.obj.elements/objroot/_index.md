@@ -1,102 +1,211 @@
-﻿---
-title: "ObjRoot"
-linktitle: "ObjRoot"
-second_title: "Aspose.CAD for Java"
-description: "ObjRoot class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.obj.elements/objroot/
 ---
+title: "ObjRoot Class"
+linktitle: "ObjRoot"
+articleTitle: "ObjRoot"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.obj.elements.ObjRoot class. ObjRoot class"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.obj.elements/objroot/"
+keywords: "ObjRoot, com.aspose.cad.fileformats.obj.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ObjRoot class
 
 ObjRoot class
 
+```java
+public class ObjRoot
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ObjRoot()](#ObjRoot) | Initializes a new instance of the class. |
+| [ObjRoot](#constructor)() | Initializes a new instance of the class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getVertices()](#getVertices) | Gets or sets the vertices. |
-| [setVertices(List<ObjVertex> value)](#setVertices-java.util.List) | Gets or sets the vertices. |
-| [getMaterials()](#getMaterials) | Gets or sets the materials. |
-| [setMaterials(List<ObjMaterial> value)](#setMaterials-java.util.List) | Gets or sets the materials. |
-| [getShapes()](#getShapes) | Gets or sets the shapes. |
-| [setShapes(List<ObjShape> value)](#setShapes-java.util.List) | Gets or sets the shapes. |
+| [addVertex](#addvertex)(ObjVertex) | Add vertex. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getMaterials](#getmaterials)() | Returns the materials. |
+| [getShapes](#getshapes)() | Returns the shapes. |
+| [getVertices](#getvertices)() | Returns the vertices. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setMaterials](#setmaterials)(List&lt;ObjMaterial&gt;) | Sets the materials. |
+| [setShapes](#setshapes)(List&lt;ObjShape&gt;) | Sets the shapes. |
+| [setVertices](#setvertices)(List&lt;ObjVertex&gt;) | Sets the vertices. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ObjRoot() {#ObjRoot}
-```java
-public ObjRoot()
-```
+### ObjRoot() {#constructor}
 
 Initializes a new instance of the class.
 
-### getVertices() {#getVertices}
+### addVertex(ObjVertex) {#addvertex}
+
+Add vertex.
+
 ```java
-public final List<ObjVertex> getVertices()
+public final int addVertex(ObjVertex objVertex)
 ```
-
-Gets or sets the vertices.
-
-**Returns:** List<ObjVertex> - The vertices.
-
-### setVertices(List<ObjVertex> value) {#setVertices-java.util.List}
-```java
-public final void setVertices(List<ObjVertex> value)
-```
-
-Gets or sets the vertices.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | List<ObjVertex> | The vertices. |
+| objVertex | ObjVertex | The vertex. |
 
-### getMaterials() {#getMaterials}
+**Returns:** The index of added vertex in collection.
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getMaterials() {#getmaterials}
+
+Returns the materials.
+
 ```java
 public final List<ObjMaterial> getMaterials()
 ```
 
-Gets or sets the materials.
+**Returns:** The materials.
 
-**Returns:** List<ObjMaterial> - The materials.
+### getShapes() {#getshapes}
 
-### setMaterials(List<ObjMaterial> value) {#setMaterials-java.util.List}
+Returns the shapes.
+
+```java
+public final List<ObjShape> getShapes()
+```
+
+**Returns:** The shapes.
+
+### getVertices() {#getvertices}
+
+Returns the vertices.
+
+```java
+public final List<ObjVertex> getVertices()
+```
+
+**Returns:** The vertices.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setMaterials(List&lt;ObjMaterial&gt;) {#setmaterials}
+
+Sets the materials.
+
 ```java
 public final void setMaterials(List<ObjMaterial> value)
 ```
-
-Gets or sets the materials.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | List<ObjMaterial> | The materials. |
 
-### getShapes() {#getShapes}
-```java
-public final List<ObjShape> getShapes()
-```
+### setShapes(List&lt;ObjShape&gt;) {#setshapes}
 
-Gets or sets the shapes.
+Sets the shapes.
 
-**Returns:** List<ObjShape> - The shapes.
-
-### setShapes(List<ObjShape> value) {#setShapes-java.util.List}
 ```java
 public final void setShapes(List<ObjShape> value)
 ```
 
-Gets or sets the shapes.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | List<ObjShape> | The shapes. |
+
+### setVertices(List&lt;ObjVertex&gt;) {#setvertices}
+
+Sets the vertices.
+
+```java
+public final void setVertices(List<ObjVertex> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<ObjVertex> | The vertices. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.obj.elements](../../com.aspose.cad.fileformats.obj.elements/)
+* assembly [Aspose.CAD](../../)
 

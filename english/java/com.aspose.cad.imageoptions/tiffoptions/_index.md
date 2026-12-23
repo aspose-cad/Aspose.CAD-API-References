@@ -1,1389 +1,1525 @@
-﻿---
-title: "TiffOptions"
-linktitle: "TiffOptions"
-second_title: "Aspose.CAD for Java"
-description: "The tiff file format options."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/tiffoptions/
 ---
+title: "TiffOptions Class"
+linktitle: "TiffOptions"
+articleTitle: "TiffOptions"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.TiffOptions class. The tiff file format options. Note that width and height tags will get overwritten on image creation by width ..."
+type: docs
+weight: 540
+url: "/java/com.aspose.cad.imageoptions/tiffoptions/"
+keywords: "TiffOptions, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## TiffOptions class
 
-**Inheritance:** java.lang.Object, ImageOptionsBase
+The tiff file format options. Note that width and height tags will get overwritten on image creation by width and height parameters so there is no need to specify them directly. Note that many options return a default value but that does not mean that this option is set explicitly as a tag value. To verify the tag is present use Tags property or the corresponding IsTagPresent method.
 
-The tiff file format options. Note that width and height tags will get overwritten on image creation by width and height parameters so there is no need to specify them directly. Note that many options return a default value but that does not mean that this option is set explicitly as a tag value. To verify the tag is present use Tags property or the corresponding IsTagPresent method. <developer_tip> WARNING! never modify tiff options during save since this may cause side effects and hard to find bugs. The following line was specially left commented since it caused incorrect determination of data beginning. The passed options did not contain spp (although the options are not correct in such case but still this scenario causes errors) and the next line caused +spp tag +bpp tag added and when options were written after data completely written they have overwritten the data beginning for uncompressed codec!!! See TiffUncompressedCodec.Encode. this.Options.SamplesPerPixel = 3; </developer_tip>
+```java
+public class TiffOptions extends ImageOptionsBase
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [TiffOptions(int expectedFormat, int byteOrder)](#TiffOptions-int-int) | Initializes a new instance of the TiffOptions class. |
-| [TiffOptions(int expectedFormat)](#TiffOptions-int) | Initializes a new instance of the TiffOptions class. By default little endian convention is used. |
-| [TiffOptions(TiffOptions options)](#TiffOptions-com.aspose.cad.imageoptions.TiffOptions) | Initializes a new instance of the TiffOptions class. |
-| [TiffOptions(com.aspose.cad.fileformats.tiff.TiffDataType[] tags)](#TiffOptions-com.aspose.cad.fileformats.tiff.TiffDataType:A) | Initializes a new instance of the TiffOptions class. |
+| [TiffOptions](#constructor)(TiffExpectedFormat, int) | Initializes a new instance of the `TiffOptions` class. |
+| [TiffOptions](#constructor_1)(TiffExpectedFormat) | Initializes a new instance of the `TiffOptions` class. By default little endian convention is used. |
+| [TiffOptions](#constructor_2)() | Initializes a new instance of the `TiffOptions` class. By default little endian convention is used. No compression. Rgb profile |
+| [TiffOptions](#constructor_3)(TiffOptions) | Initializes a new instance of the `TiffOptions` class. |
+| [TiffOptions](#constructor_4)(TiffDataType[]) | Initializes a new instance of the `TiffOptions` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTargetFormat()](#getTargetFormat) |  |
-| [getXmpData()](#getXmpData) | Gets or sets the XMP metadata container. |
-| [setXmpData(com.aspose.cad.xmp.XmpPacketWrapper value)](#setXmpData-com.aspose.cad.xmp.XmpPacketWrapper) | Gets or sets the XMP metadata container. |
-| [isValid()](#isValid) | Gets a value indicating whether the TiffOptions have been properly configured. Use Validate method as to find the failure reason. |
-| [getArtist()](#getArtist) | Gets or sets the artist. |
-| [setArtist(String value)](#setArtist-java.lang.String) | Gets or sets the artist. |
-| [isTagPresent(int tag)](#isTagPresent-int) | Determines whether tag is present in the options or not. |
-| [getByteOrder()](#getByteOrder) | Gets or sets a value indicating the tiff byte order. |
-| [setByteOrder(int value)](#setByteOrder-int) | Gets or sets a value indicating the tiff byte order. |
-| [getIccProfile()](#getIccProfile) | Gets the icc profile stream. |
-| [getBitsPerSample()](#getBitsPerSample) | Gets or sets the bits per sample. |
-| [setBitsPerSample(int[] value)](#setBitsPerSample-int:A) | Gets or sets the bits per sample. |
-| [getCompression()](#getCompression) | Gets or sets the compression. |
-| [setCompression(int value)](#setCompression-int) | Gets or sets the compression. |
-| [getCopyright()](#getCopyright) | Gets or sets the copyright. |
-| [setCopyright(String value)](#setCopyright-java.lang.String) | Gets or sets the copyright. |
-| [getColorMap()](#getColorMap) | Gets or sets the color map. |
-| [setColorMap(int[] value)](#setColorMap-int:A) | Gets or sets the color map. |
-| [getPalette()](#getPalette) | Gets or sets the color palette. |
-| [setPalette(com.aspose.cad.IColorPalette value)](#setPalette-com.aspose.cad.IColorPalette) | Gets or sets the color palette. |
-| [getDateTime()](#getDateTime) | Gets or sets the date and time. |
-| [setDateTime(String value)](#setDateTime-java.lang.String) | Gets or sets the date and time. |
-| [getDocumentName()](#getDocumentName) | Gets or sets the name of the document. |
-| [setDocumentName(String value)](#setDocumentName-java.lang.String) | Gets or sets the name of the document. |
-| [getAlphaStorage()](#getAlphaStorage) | Gets or sets the alpha storage option. Options other than TiffAlphaStorage.Unspecified are used when there are more than 3 SamplesPerPixel defined. |
-| [setAlphaStorage(int value)](#setAlphaStorage-int) | Gets or sets the alpha storage option. Options other than TiffAlphaStorage.Unspecified are used when there are more than 3 SamplesPerPixel defined. |
-| [isExtraSamplesPresent()](#isExtraSamplesPresent) | Gets a value indicating whether the extra samples is present. |
-| [getFillOrder()](#getFillOrder) | Gets or sets the byte bits fill order. |
-| [setFillOrder(int value)](#setFillOrder-int) | Gets or sets the byte bits fill order. |
-| [getHalfToneHints()](#getHalfToneHints) | Gets or sets the halftone hints. |
-| [setHalfToneHints(int[] value)](#setHalfToneHints-int:A) | Gets or sets the halftone hints. |
-| [getImageDescription()](#getImageDescription) | Gets or sets the image description. |
-| [setImageDescription(String value)](#setImageDescription-java.lang.String) | Gets or sets the image description. |
-| [getInkNames()](#getInkNames) | Gets or sets the ink names. |
-| [setInkNames(String value)](#setInkNames-java.lang.String) | Gets or sets the ink names. |
-| [getScannerManufacturer()](#getScannerManufacturer) | Gets or sets the scanner manufacturer. |
-| [setScannerManufacturer(String value)](#setScannerManufacturer-java.lang.String) | Gets or sets the scanner manufacturer. |
-| [getMaxSampleValue()](#getMaxSampleValue) | Gets or sets the max sample value. |
-| [setMaxSampleValue(int[] value)](#setMaxSampleValue-int:A) | Gets or sets the max sample value. |
-| [getMinSampleValue()](#getMinSampleValue) | Gets or sets the min sample value. |
-| [setMinSampleValue(int[] value)](#setMinSampleValue-int:A) | Gets or sets the min sample value. |
-| [getScannerModel()](#getScannerModel) | Gets or sets the scanner model. |
-| [setScannerModel(String value)](#setScannerModel-java.lang.String) | Gets or sets the scanner model. |
-| [getOrientation()](#getOrientation) | Gets or sets the orientation. |
-| [setOrientation(int value)](#setOrientation-int) | Gets or sets the orientation. |
-| [getPageName()](#getPageName) | Gets or sets the page name. |
-| [setPageName(String value)](#setPageName-java.lang.String) | Gets or sets the page name. |
-| [getPageNumber()](#getPageNumber) | Gets or sets the page number tag. |
-| [setPageNumber(int[] value)](#setPageNumber-int:A) | Gets or sets the page number tag. |
-| [getPhotometric()](#getPhotometric) | Gets or sets the photometric. |
-| [setPhotometric(int value)](#setPhotometric-int) | Gets or sets the photometric. |
-| [getPlanarConfiguration()](#getPlanarConfiguration) | Gets or sets the planar configuration. |
-| [setPlanarConfiguration(int value)](#setPlanarConfiguration-int) | Gets or sets the planar configuration. |
-| [getResolutionUnit()](#getResolutionUnit) | Gets or sets the resolution unit. |
-| [setResolutionUnit(int value)](#setResolutionUnit-int) | Gets or sets the resolution unit. |
-| [getRowsPerStrip()](#getRowsPerStrip) | Gets or sets the rows per strip. |
-| [setRowsPerStrip(long value)](#setRowsPerStrip-long) | Gets or sets the rows per strip. |
-| [getSampleFormat()](#getSampleFormat) | Gets or sets the sample format. |
-| [setSampleFormat(int[] value)](#setSampleFormat-int:A) | Gets or sets the sample format. |
-| [getSamplesPerPixel()](#getSamplesPerPixel) | Gets the samples per pixel. To change this property value use the BitsPerSample property setter. |
-| [getSmaxSampleValue()](#getSmaxSampleValue) | Gets or sets the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
-| [setSmaxSampleValue(long[] value)](#setSmaxSampleValue-long:A) | Gets or sets the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
-| [getSminSampleValue()](#getSminSampleValue) | Gets or sets the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
-| [setSminSampleValue(long[] value)](#setSminSampleValue-long:A) | Gets or sets the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
-| [getSoftwareType()](#getSoftwareType) | Gets or sets the software type. |
-| [setSoftwareType(String value)](#setSoftwareType-java.lang.String) | Gets or sets the software type. |
-| [getStripByteCounts()](#getStripByteCounts) | Gets or sets the strip byte counts. |
-| [setStripByteCounts(long[] value)](#setStripByteCounts-long:A) | Gets or sets the strip byte counts. |
-| [getStripOffsets()](#getStripOffsets) | Gets or sets the strip offsets. |
-| [setStripOffsets(long[] value)](#setStripOffsets-long:A) | Gets or sets the strip offsets. |
-| [getSubFileType()](#getSubFileType) | Gets or sets a general indication of the kind of data contained in this subfile. |
-| [setSubFileType(long value)](#setSubFileType-long) | Gets or sets a general indication of the kind of data contained in this subfile. |
-| [getTargetPrinter()](#getTargetPrinter) | Gets or sets the target printer. |
-| [setTargetPrinter(String value)](#setTargetPrinter-java.lang.String) | Gets or sets the target printer. |
-| [getThreshholding()](#getThreshholding) | Gets or sets the threshholding. |
-| [setThreshholding(int value)](#setThreshholding-int) | Gets or sets the threshholding. |
-| [getTotalPages()](#getTotalPages) | Gets the total pages. |
-| [getXposition()](#getXposition) | Gets or sets the x position. |
-| [setXposition(com.aspose.cad.fileformats.tiff.TiffRational value)](#setXposition-com.aspose.cad.fileformats.tiff.TiffRational) | Gets or sets the x position. |
-| [getResolutionSettings()](#getResolutionSettings) | Gets or sets the resolution settings. |
-| [setResolutionSettings(com.aspose.cad.ResolutionSetting value)](#setResolutionSettings-com.aspose.cad.ResolutionSetting) | Gets or sets the resolution settings. |
-| [getXresolution()](#getXresolution) | Gets or sets the x resolution. |
-| [setXresolution(com.aspose.cad.fileformats.tiff.TiffRational value)](#setXresolution-com.aspose.cad.fileformats.tiff.TiffRational) | Gets or sets the x resolution. |
-| [getYposition()](#getYposition) | Gets or sets the y position. |
-| [setYposition(com.aspose.cad.fileformats.tiff.TiffRational value)](#setYposition-com.aspose.cad.fileformats.tiff.TiffRational) | Gets or sets the y position. |
-| [getYresolution()](#getYresolution) | Gets or sets the y resolution. |
-| [setYresolution(com.aspose.cad.fileformats.tiff.TiffRational value)](#setYresolution-com.aspose.cad.fileformats.tiff.TiffRational) | Gets or sets the y resolution. |
-| [getFaxT4Options()](#getFaxT4Options) | Gets or sets the fax t4 options. |
-| [setFaxT4Options(long value)](#setFaxT4Options-long) | Gets or sets the fax t4 options. |
-| [getPredictor()](#getPredictor) | Gets or sets the predictor for LZW compression. |
-| [setPredictor(int value)](#setPredictor-int) | Gets or sets the predictor for LZW compression. |
-| [getImageLength()](#getImageLength) | Gets or sets the image length. |
-| [setImageLength(long value)](#setImageLength-long) | Gets or sets the image length. |
-| [getImageWidth()](#getImageWidth) | Gets or sets the image width. |
-| [setImageWidth(long value)](#setImageWidth-long) | Gets or sets the image width. |
-| [getTags()](#getTags) | Gets or sets the tags. |
-| [setTags(com.aspose.cad.fileformats.tiff.TiffDataType[] value)](#setTags-com.aspose.cad.fileformats.tiff.TiffDataType:A) | Gets or sets the tags. |
-| [getValidTagCount()](#getValidTagCount) | Gets the valid tag count. This is not the total tags count but the number of tags which may be preserved. |
-| [getBitsPerPixel()](#getBitsPerPixel) | Gets the bits per pixel. |
-| [getValidTagsCount(com.aspose.cad.fileformats.tiff.TiffDataType[] tags)](#getValidTagsCount-com.aspose.cad.fileformats.tiff.TiffDataType:A) | Gets the valid tags count. |
-| [removeTag(int tag)](#removeTag-int) | Removes the tag. |
-| [validate()](#validate) | Validates if options have valid combination of tags |
-| [addTags(com.aspose.cad.fileformats.tiff.TiffDataType[] tagsToAdd)](#addTags-com.aspose.cad.fileformats.tiff.TiffDataType:A) | Adds the tags. |
-| [addTag(com.aspose.cad.fileformats.tiff.TiffDataType tagToAdd)](#addTag-com.aspose.cad.fileformats.tiff.TiffDataType) | Adds a new tag. |
-| [getTagByType(int tagKey)](#getTagByType-int) | Gets the instance of the tag by type. |
+| [addTag](#addtag)(TiffDataType) | Adds a new tag. |
+| [addTags](#addtags)(TiffDataType[]) | Adds the tags. |
+| [equals](#equals)(Object) |  |
+| [getAlphaStorage](#getalphastorage)() | Returns the alpha storage option. Values other than `TiffAlphaStorage.Unspecified` are used when more than three samples per pixel are defined. |
+| [getArtist](#getartist)() | Returns the artist. |
+| [getBitsPerPixel](#getbitsperpixel)() | Returns the bits per pixel. |
+| [getBitsPerSample](#getbitspersample)() | Returns the bits per sample. |
+| [getByteOrder](#getbyteorder)() | Returns a value indicating the tiff byte order. |
+| [getClass](#getclass)() |  |
+| [getColorMap](#getcolormap)() | Returns the color map. |
+| [getCompression](#getcompression)() | Returns the compression. |
+| [getCopyright](#getcopyright)() | Returns the copyright. |
+| [getDateTime](#getdatetime)() | Returns the date and time. |
+| [getDocumentName](#getdocumentname)() | Returns the name of the document. |
+| [getFaxT4Options](#getfaxt4options)() | Returns the fax t4 options. |
+| [getFillOrder](#getfillorder)() | Returns the byte bits fill order. |
+| [getHalfToneHints](#gethalftonehints)() | Returns the halftone hints. |
+| [getIccProfile](#geticcprofile)() | Returns the icc profile stream. |
+| [getImageDescription](#getimagedescription)() | Returns the image description. |
+| [getImageLength](#getimagelength)() | Returns the image length. |
+| [getImageWidth](#getimagewidth)() | Returns the image width. |
+| [getInkNames](#getinknames)() | Returns the ink names. |
+| [getInterruptionToken](../../com.aspose.cad.imageoptions/imageoptionsbase/#getinterruptiontoken)() | Token that can be used to interrupt export operation |
+| [getLayers](../../com.aspose.cad.imageoptions/imageoptionsbase/#getlayers)() | Returns a of layer names must be exported. All data will be exported without layers if names is not sets. |
+| [getMaxSampleValue](#getmaxsamplevalue)() | Returns the max sample value. |
+| [getMinSampleValue](#getminsamplevalue)() | Returns the min sample value. |
+| [getOrientation](#getorientation)() | Returns the orientation. |
+| [getOutputMode](../../com.aspose.cad.imageoptions/imageoptionsbase/#getoutputmode)() | Whether to convert contents to target format as is, or render to lines and then save. Convert mode is availible for DWG\DXF, DWF source formats. |
+| [getPageName](#getpagename)() | Returns the page name. |
+| [getPageNumber](#getpagenumber)() | Returns the page number tag. |
+| [getPalette](#getpalette)() | Returns the color palette. |
+| [getPc3File](../../com.aspose.cad.imageoptions/imageoptionsbase/#getpc3file)() | Returns the PC3 file full name. |
+| [getPhotometric](#getphotometric)() | Returns the photometric. |
+| [getPlanarConfiguration](#getplanarconfiguration)() | Returns the planar configuration. |
+| [getPredictor](#getpredictor)() | Returns the predictor for LZW compression. |
+| [getRenderToGraphicsBound](../../com.aspose.cad.imageoptions/imageoptionsbase/#getrendertographicsbound)() | Returns a value indicating which image sizes to use when rendering: graphic sizes (true, default) or set in metadata (false). |
+| [getResolutionSettings](#getresolutionsettings)() | Returns the resolution settings. |
+| [getResolutionUnit](#getresolutionunit)() | Returns the resolution unit. |
+| [getRotation](../../com.aspose.cad.imageoptions/imageoptionsbase/#getrotation)() | Returns the parameter for rotate, flip, or rotate and flip the image.. |
+| [getRowsPerStrip](#getrowsperstrip)() | Returns the rows per strip. |
+| [getSampleFormat](#getsampleformat)() | Returns the sample format. |
+| [getSamplesPerPixel](#getsamplesperpixel)() | Returns the samples per pixel. To change this value, use `setBitsPerSample(int[])`. |
+| [getScannerManufacturer](#getscannermanufacturer)() | Returns the scanner manufacturer. |
+| [getScannerModel](#getscannermodel)() | Returns the scanner model. |
+| [getSmaxSampleValue](#getsmaxsamplevalue)() | Returns the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
+| [getSminSampleValue](#getsminsamplevalue)() | Returns the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
+| [getSoftwareType](#getsoftwaretype)() | Returns the software type. |
+| [getSource](../../com.aspose.cad.imageoptions/imageoptionsbase/#getsource)() | Returns the source to create image in. |
+| [getStripByteCounts](#getstripbytecounts)() | Returns the strip byte counts. |
+| [getStripOffsets](#getstripoffsets)() | Returns the strip offsets. |
+| [getSubFileType](#getsubfiletype)() | Returns a general indication of the kind of data contained in this subfile. |
+| [getTagByType](#gettagbytype)(int) | Returns the instance of the tag by type. |
+| [getTags](#gettags)() | Returns the tags. |
+| [getTargetFormat](#gettargetformat)() |  |
+| [getTargetPrinter](#gettargetprinter)() | Returns the target printer. |
+| [getThreshholding](#getthreshholding)() | Returns the threshholding. |
+| [getTimeout](../../com.aspose.cad.imageoptions/imageoptionsbase/#gettimeout)() | Timeout value for export operation (in milliseconds). |
+| [getTotalPages](#gettotalpages)() | Returns the total pages. |
+| [getUserWatermarkColor](../../com.aspose.cad.imageoptions/imageoptionsbase/#getuserwatermarkcolor)() | Color for user-generated watermark. |
+| [getUserWatermarkText](../../com.aspose.cad.imageoptions/imageoptionsbase/#getuserwatermarktext)() | Text for user-generated watermark. |
+| [getValidTagCount](#getvalidtagcount)() | Returns the valid tag count. This is not the total tags count but the number of tags which may be preserved. |
+| static [getValidTagsCount](#getvalidtagscount)(TiffDataType[]) | Returns the valid tags count. |
+| [getVectorRasterizationOptions](../../com.aspose.cad.imageoptions/imageoptionsbase/#getvectorrasterizationoptions)() | Returns the vector rasterization options. |
+| [getXmpData](#getxmpdata)() | Returns the XMP metadata container. |
+| [getXposition](#getxposition)() | Returns the x position. |
+| [getXresolution](#getxresolution)() | Returns the x resolution. |
+| [getYposition](#getyposition)() | Returns the y position. |
+| [getYresolution](#getyresolution)() | Returns the y resolution. |
+| [hashCode](#hashcode)() |  |
+| [isExtraSamplesPresent](#isextrasamplespresent)() | Returns a value indicating whether the extra samples is present. |
+| [isTagPresent](#istagpresent)(int) | Determines whether tag is present in the options or not. |
+| [isValid](#isvalid)() | Returns a value indicating whether the `TiffOptions` have been properly configured. Use Validate method as to find the failure reason. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [removeTag](#removetag)(int) | Removes the tag. |
+| [setAlphaStorage](#setalphastorage)(int) | Sets the alpha storage option. Values other than `TiffAlphaStorage.Unspecified` are used when more than three samples per pixel are defined. |
+| [setArtist](#setartist)(String) | Sets the artist. |
+| [setBitsPerSample](#setbitspersample)(int[]) | Sets the bits per sample. |
+| [setByteOrder](#setbyteorder)(int) | Sets a value indicating the tiff byte order. |
+| [setColorMap](#setcolormap)(int[]) | Sets the color map. |
+| [setCompression](#setcompression)(int) | Sets the compression. |
+| [setCopyright](#setcopyright)(String) | Sets the copyright. |
+| [setDateTime](#setdatetime)(String) | Sets the date and time. |
+| [setDocumentName](#setdocumentname)(String) | Sets the name of the document. |
+| [setFaxT4Options](#setfaxt4options)(long) | Sets the fax t4 options. |
+| [setFillOrder](#setfillorder)(int) | Sets the byte bits fill order. |
+| [setHalfToneHints](#sethalftonehints)(int[]) | Sets the halftone hints. |
+| [setImageDescription](#setimagedescription)(String) | Sets the image description. |
+| [setImageLength](#setimagelength)(long) | Sets the image length. |
+| [setImageWidth](#setimagewidth)(long) | Sets the image width. |
+| [setInkNames](#setinknames)(String) | Sets the ink names. |
+| [setInterruptionToken](../../com.aspose.cad.imageoptions/imageoptionsbase/#setinterruptiontoken)(InterruptionToken) | Token that can be used to interrupt export operation |
+| [setLayers](../../com.aspose.cad.imageoptions/imageoptionsbase/#setlayers)(String[]) | Sets a of layer names must be exported. All data will be exported without layers if names is not sets. |
+| [setMaxSampleValue](#setmaxsamplevalue)(int[]) | Sets the max sample value. |
+| [setMinSampleValue](#setminsamplevalue)(int[]) | Sets the min sample value. |
+| [setOrientation](#setorientation)(int) | Sets the orientation. |
+| [setOutputMode](../../com.aspose.cad.imageoptions/imageoptionsbase/#setoutputmode)(CadOutputMode) | Whether to convert contents to target format as is, or render to lines and then save. Convert mode is availible for DWG\DXF, DWF source formats. |
+| [setPageName](#setpagename)(String) | Sets the page name. |
+| [setPageNumber](#setpagenumber)(int[]) | Sets the page number tag. |
+| [setPalette](#setpalette)(IColorPalette) | Sets the color palette. |
+| [setPc3File](../../com.aspose.cad.imageoptions/imageoptionsbase/#setpc3file)(String) | Sets the PC3 file full name. |
+| [setPhotometric](#setphotometric)(int) | Sets the photometric. |
+| [setPlanarConfiguration](#setplanarconfiguration)(int) | Sets the planar configuration. |
+| [setPredictor](#setpredictor)(int) | Sets the predictor for LZW compression. |
+| [setRenderToGraphicsBound](../../com.aspose.cad.imageoptions/imageoptionsbase/#setrendertographicsbound)(boolean) | Sets a value indicating which image sizes to use when rendering: graphic sizes (true, default) or set in metadata (false). |
+| [setResolutionSettings](#setresolutionsettings)(ResolutionSetting) | Sets the resolution settings. |
+| [setResolutionUnit](#setresolutionunit)(int) | Sets the resolution unit. |
+| [setRotation](../../com.aspose.cad.imageoptions/imageoptionsbase/#setrotation)(int) | Sets the parameter for rotate, flip, or rotate and flip the image.. |
+| [setRowsPerStrip](#setrowsperstrip)(long) | Sets the rows per strip. |
+| [setSampleFormat](#setsampleformat)(int[]) | Sets the sample format. |
+| [setScannerManufacturer](#setscannermanufacturer)(String) | Sets the scanner manufacturer. |
+| [setScannerModel](#setscannermodel)(String) | Sets the scanner model. |
+| [setSmaxSampleValue](#setsmaxsamplevalue)(long[]) | Sets the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
+| [setSminSampleValue](#setsminsamplevalue)(long[]) | Sets the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type). |
+| [setSoftwareType](#setsoftwaretype)(String) | Sets the software type. |
+| [setSource](../../com.aspose.cad.imageoptions/imageoptionsbase/#setsource)(Source) | Sets the source to create image in. |
+| [setStripByteCounts](#setstripbytecounts)(long[]) | Sets the strip byte counts. |
+| [setStripOffsets](#setstripoffsets)(long[]) | Sets the strip offsets. |
+| [setSubFileType](#setsubfiletype)(long) | Sets a general indication of the kind of data contained in this subfile. |
+| [setTags](#settags)(TiffDataType[]) | Sets the tags. |
+| [setTargetPrinter](#settargetprinter)(String) | Sets the target printer. |
+| [setThreshholding](#setthreshholding)(int) | Sets the threshholding. |
+| [setTimeout](../../com.aspose.cad.imageoptions/imageoptionsbase/#settimeout)(int) | Timeout value for export operation (in milliseconds) |
+| [setUserWatermarkColor](../../com.aspose.cad.imageoptions/imageoptionsbase/#setuserwatermarkcolor)(Color) | Color for user-generated watermark. |
+| [setUserWatermarkText](../../com.aspose.cad.imageoptions/imageoptionsbase/#setuserwatermarktext)(String) | Text for user-generated watermark. |
+| [setVectorRasterizationOptions](../../com.aspose.cad.imageoptions/imageoptionsbase/#setvectorrasterizationoptions)(VectorRasterizationOptions) | Sets the vector rasterization options. |
+| [setXmpData](#setxmpdata)(XmpPacketWrapper) | Sets the XMP metadata container. |
+| [setXposition](#setxposition)(TiffRational) | Sets the x position. |
+| [setXresolution](#setxresolution)(TiffRational) | Sets the x resolution. |
+| [setYposition](#setyposition)(TiffRational) | Sets the y position. |
+| [setYresolution](#setyresolution)(TiffRational) | Sets the y resolution. |
+| [toString](#tostring)() |  |
+| [validate](#validate)() | Validates if options have valid combination of tags |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### TiffOptions(int expectedFormat, int byteOrder) {#TiffOptions-int-int}
-```java
-public TiffOptions(int expectedFormat, int byteOrder)
-```
+### TiffOptions(TiffExpectedFormat, int) {#constructor}
 
-Initializes a new instance of the TiffOptions class.
-
-**Parameters:**
+Initializes a new instance of the `TiffOptions` class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| expectedFormat | int | The expected tiff file format. |
+| expectedFormat | TiffExpectedFormat | The expected tiff file format. |
 | byteOrder | int | The tiff file format byte order to use. |
 
-### TiffOptions(int expectedFormat) {#TiffOptions-int}
-```java
-public TiffOptions(int expectedFormat)
-```
+### TiffOptions(TiffExpectedFormat) {#constructor_1}
 
-Initializes a new instance of the TiffOptions class. By default little endian convention is used.
-
-**Parameters:**
+Initializes a new instance of the `TiffOptions` class. By default little endian convention is used.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| expectedFormat | int | The expected tiff file format. |
+| expectedFormat | TiffExpectedFormat | The expected tiff file format. |
 
-### TiffOptions(TiffOptions options) {#TiffOptions-com.aspose.cad.imageoptions.TiffOptions}
-```java
-public TiffOptions(TiffOptions options)
-```
+### TiffOptions() {#constructor_2}
 
-Initializes a new instance of the TiffOptions class.
+Initializes a new instance of the [`TiffOptions`](../tiffoptions/) class.
+By default little endian convention is used. No compression. Rgb profile
 
-**Parameters:**
+### TiffOptions(TiffOptions) {#constructor_3}
+
+Initializes a new instance of the `TiffOptions` class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | options | TiffOptions | The options to copy from. |
 
-### TiffOptions(com.aspose.cad.fileformats.tiff.TiffDataType[] tags) {#TiffOptions-com.aspose.cad.fileformats.tiff.TiffDataType:A}
-```java
-public TiffOptions(com.aspose.cad.fileformats.tiff.TiffDataType[] tags)
-```
+### TiffOptions(TiffDataType[]) {#constructor_4}
 
-Initializes a new instance of the TiffOptions class.
-
-**Parameters:**
+Initializes a new instance of the `TiffOptions` class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| tags | com.aspose.cad.fileformats.tiff.TiffDataType[] | The tags to initialize options with. |
+| tags | TiffDataType[] | The tags to initialize options with. |
 
-### getTargetFormat() {#getTargetFormat}
+### addTag(TiffDataType) {#addtag}
+
+Adds a new tag.
+
 ```java
-public long getTargetFormat()
+public void addTag(TiffDataType tagToAdd)
 ```
-
-**Returns:** long
-
-### getXmpData() {#getXmpData}
-```java
-public com.aspose.cad.xmp.XmpPacketWrapper getXmpData()
-```
-
-Gets or sets the XMP metadata container.
-
-**Returns:** com.aspose.cad.xmp.XmpPacketWrapper - The XMP data container.
-
-### setXmpData(com.aspose.cad.xmp.XmpPacketWrapper value) {#setXmpData-com.aspose.cad.xmp.XmpPacketWrapper}
-```java
-public void setXmpData(com.aspose.cad.xmp.XmpPacketWrapper value)
-```
-
-Gets or sets the XMP metadata container.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | com.aspose.cad.xmp.XmpPacketWrapper | The XMP data container. |
+| tagToAdd | TiffDataType | The tag to add. |
 
-### isValid() {#isValid}
+### addTags(TiffDataType[]) {#addtags}
+
+Adds the tags.
+
 ```java
-public boolean isValid()
+public void addTags(TiffDataType[] tagsToAdd)
 ```
-
-Gets a value indicating whether the TiffOptions have been properly configured. Use Validate method as to find the failure reason.
-
-**Returns:** boolean - true if TiffOptions are properly configured; otherwise, false .
-
-### getArtist() {#getArtist}
-```java
-public String getArtist()
-```
-
-Gets or sets the artist.
-
-**Returns:** String - The artist.
-
-### setArtist(String value) {#setArtist-java.lang.String}
-```java
-public void setArtist(String value)
-```
-
-Gets or sets the artist.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The artist. |
+| tagsToAdd | TiffDataType[] | The tags to add. |
 
-### isTagPresent(int tag) {#isTagPresent-int}
+### equals(Object) {#equals}
+
 ```java
-public boolean isTagPresent(int tag)
+public boolean equals(Object arg0)
 ```
-
-Determines whether tag is present in the options or not.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| tag | int | The tag id to check. |
+| arg0 | Object |  |
 
-**Returns:** boolean - true if tag is present; otherwise, false .
+**Returns:** boolean
 
-### getByteOrder() {#getByteOrder}
-```java
-public int getByteOrder()
-```
+### getAlphaStorage() {#getalphastorage}
 
-Gets or sets a value indicating the tiff byte order.
+Returns the alpha storage option. Values other than `TiffAlphaStorage.Unspecified` are used when more than three samples per pixel are defined.
 
-**Returns:** int
-
-### setByteOrder(int value) {#setByteOrder-int}
-```java
-public void setByteOrder(int value)
-```
-
-Gets or sets a value indicating the tiff byte order.
-
-### getIccProfile() {#getIccProfile}
-```java
-public byte[] getIccProfile()
-```
-
-Gets the icc profile stream.
-
-**Returns:** byte[] - The icc profile.
-
-### getBitsPerSample() {#getBitsPerSample}
-```java
-public int[] getBitsPerSample()
-```
-
-Gets or sets the bits per sample.
-
-**Returns:** int[] - The bits per sample value. When setting this value keep in mind that it will also set SamplesPerPixel value to array length. These 2 properties are very tightly coupled so may be set alltogether only.
-
-### setBitsPerSample(int[] value) {#setBitsPerSample-int:A}
-```java
-public void setBitsPerSample(int[] value)
-```
-
-Gets or sets the bits per sample.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int[] | The bits per sample value. When setting this value keep in mind that it will also set SamplesPerPixel value to array length. These 2 properties are very tightly coupled so may be set alltogether only. |
-
-### getCompression() {#getCompression}
-```java
-public int getCompression()
-```
-
-Gets or sets the compression.
-
-**Returns:** int - The compression.
-
-### setCompression(int value) {#setCompression-int}
-```java
-public void setCompression(int value)
-```
-
-Gets or sets the compression.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The compression. |
-
-### getCopyright() {#getCopyright}
-```java
-public String getCopyright()
-```
-
-Gets or sets the copyright.
-
-**Returns:** String - The copyright.
-
-### setCopyright(String value) {#setCopyright-java.lang.String}
-```java
-public void setCopyright(String value)
-```
-
-Gets or sets the copyright.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The copyright. |
-
-### getColorMap() {#getColorMap}
-```java
-public int[] getColorMap()
-```
-
-Gets or sets the color map.
-
-**Returns:** int[] - The color map.
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.cad.cadexceptions.imageformats.TiffImageException` - The color map may be defined for samples per pixel equal to 1 only. or The bits per sample are not defined.
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the followign formula: 3 * (2**BitsPerSample).
-
-### setColorMap(int[] value) {#setColorMap-int:A}
-```java
-public void setColorMap(int[] value)
-```
-
-Gets or sets the color map.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int[] | The color map. |
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.cad.cadexceptions.imageformats.TiffImageException` - The color map may be defined for samples per pixel equal to 1 only. or The bits per sample are not defined.
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the followign formula: 3 * (2**BitsPerSample).
-
-### getPalette() {#getPalette}
-```java
-public com.aspose.cad.IColorPalette getPalette()
-```
-
-Gets or sets the color palette.
-
-**Returns:** com.aspose.cad.IColorPalette - The color palette.
-
-### setPalette(com.aspose.cad.IColorPalette value) {#setPalette-com.aspose.cad.IColorPalette}
-```java
-public void setPalette(com.aspose.cad.IColorPalette value)
-```
-
-Gets or sets the color palette.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.IColorPalette | The color palette. |
-
-### getDateTime() {#getDateTime}
-```java
-public String getDateTime()
-```
-
-Gets or sets the date and time.
-
-**Returns:** String - The date and time.
-
-### setDateTime(String value) {#setDateTime-java.lang.String}
-```java
-public void setDateTime(String value)
-```
-
-Gets or sets the date and time.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The date and time. |
-
-### getDocumentName() {#getDocumentName}
-```java
-public String getDocumentName()
-```
-
-Gets or sets the name of the document.
-
-**Returns:** String - The name of the document.
-
-### setDocumentName(String value) {#setDocumentName-java.lang.String}
-```java
-public void setDocumentName(String value)
-```
-
-Gets or sets the name of the document.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the document. |
-
-### getAlphaStorage() {#getAlphaStorage}
 ```java
 public int getAlphaStorage()
 ```
 
-Gets or sets the alpha storage option. Options other than TiffAlphaStorage.Unspecified are used when there are more than 3 SamplesPerPixel defined.
+**Returns:** The alpha storage option.
 
-**Returns:** int - The alpha storage option.
+### getArtist() {#getartist}
 
-### setAlphaStorage(int value) {#setAlphaStorage-int}
-```java
-public void setAlphaStorage(int value)
-```
-
-Gets or sets the alpha storage option. Options other than TiffAlphaStorage.Unspecified are used when there are more than 3 SamplesPerPixel defined.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The alpha storage option. |
-
-### isExtraSamplesPresent() {#isExtraSamplesPresent}
-```java
-public boolean isExtraSamplesPresent()
-```
-
-Gets a value indicating whether the extra samples is present.
-
-**Returns:** boolean - true if the extra samples is present; otherwise, false .
-
-### getFillOrder() {#getFillOrder}
-```java
-public int getFillOrder()
-```
-
-Gets or sets the byte bits fill order.
-
-**Returns:** int - The byte bits fill order.
-
-### setFillOrder(int value) {#setFillOrder-int}
-```java
-public void setFillOrder(int value)
-```
-
-Gets or sets the byte bits fill order.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The byte bits fill order. |
-
-### getHalfToneHints() {#getHalfToneHints}
-```java
-public int[] getHalfToneHints()
-```
-
-Gets or sets the halftone hints.
-
-**Returns:** int[] - The halftone hints.
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;Halftone hints array length must be equal to 2.
-
-### setHalfToneHints(int[] value) {#setHalfToneHints-int:A}
-```java
-public void setHalfToneHints(int[] value)
-```
-
-Gets or sets the halftone hints.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int[] | The halftone hints. |
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;Halftone hints array length must be equal to 2.
-
-### getImageDescription() {#getImageDescription}
-```java
-public String getImageDescription()
-```
-
-Gets or sets the image description.
-
-**Returns:** String - The image description.
-
-### setImageDescription(String value) {#setImageDescription-java.lang.String}
-```java
-public void setImageDescription(String value)
-```
-
-Gets or sets the image description.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The image description. |
-
-### getInkNames() {#getInkNames}
-```java
-public String getInkNames()
-```
-
-Gets or sets the ink names.
-
-**Returns:** String - The ink names.
-
-### setInkNames(String value) {#setInkNames-java.lang.String}
-```java
-public void setInkNames(String value)
-```
-
-Gets or sets the ink names.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The ink names. |
-
-### getScannerManufacturer() {#getScannerManufacturer}
-```java
-public String getScannerManufacturer()
-```
-
-Gets or sets the scanner manufacturer.
-
-**Returns:** String - The scanner manufacturer.
-
-### setScannerManufacturer(String value) {#setScannerManufacturer-java.lang.String}
-```java
-public void setScannerManufacturer(String value)
-```
-
-Gets or sets the scanner manufacturer.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The scanner manufacturer. |
-
-### getMaxSampleValue() {#getMaxSampleValue}
-```java
-public int[] getMaxSampleValue()
-```
-
-Gets or sets the max sample value.
-
-**Returns:** int[] - The max sample value.
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the samples per pixel count.
-
-### setMaxSampleValue(int[] value) {#setMaxSampleValue-int:A}
-```java
-public void setMaxSampleValue(int[] value)
-```
-
-Gets or sets the max sample value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int[] | The max sample value. |
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the samples per pixel count.
-
-### getMinSampleValue() {#getMinSampleValue}
-```java
-public int[] getMinSampleValue()
-```
-
-Gets or sets the min sample value.
-
-**Returns:** int[] - The min sample value.
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the samples per pixel count.
-
-### setMinSampleValue(int[] value) {#setMinSampleValue-int:A}
-```java
-public void setMinSampleValue(int[] value)
-```
-
-Gets or sets the min sample value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int[] | The min sample value. |
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the samples per pixel count.
-
-### getScannerModel() {#getScannerModel}
-```java
-public String getScannerModel()
-```
-
-Gets or sets the scanner model.
-
-**Returns:** String - The scanner model.
-
-### setScannerModel(String value) {#setScannerModel-java.lang.String}
-```java
-public void setScannerModel(String value)
-```
-
-Gets or sets the scanner model.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The scanner model. |
-
-### getOrientation() {#getOrientation}
-```java
-public int getOrientation()
-```
-
-Gets or sets the orientation.
-
-**Returns:** int - The orientation.
-
-### setOrientation(int value) {#setOrientation-int}
-```java
-public void setOrientation(int value)
-```
-
-Gets or sets the orientation.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The orientation. |
-
-### getPageName() {#getPageName}
-```java
-public String getPageName()
-```
-
-Gets or sets the page name.
-
-**Returns:** String - The page name.
-
-### setPageName(String value) {#setPageName-java.lang.String}
-```java
-public void setPageName(String value)
-```
-
-Gets or sets the page name.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The page name. |
-
-### getPageNumber() {#getPageNumber}
-```java
-public int[] getPageNumber()
-```
-
-Gets or sets the page number tag.
-
-**Returns:** int[] - The page number tag.
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;Expected 2 values in the array: PageNumber[0] is the page number and PageNumber[1] is the total number of pages in the document.
-
-### setPageNumber(int[] value) {#setPageNumber-int:A}
-```java
-public void setPageNumber(int[] value)
-```
-
-Gets or sets the page number tag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int[] | The page number tag. |
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;Expected 2 values in the array: PageNumber[0] is the page number and PageNumber[1] is the total number of pages in the document.
-
-### getPhotometric() {#getPhotometric}
-```java
-public int getPhotometric()
-```
-
-Gets or sets the photometric.
-
-**Returns:** int - The photometric.
-
-### setPhotometric(int value) {#setPhotometric-int}
-```java
-public void setPhotometric(int value)
-```
-
-Gets or sets the photometric.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The photometric. |
-
-### getPlanarConfiguration() {#getPlanarConfiguration}
-```java
-public int getPlanarConfiguration()
-```
-
-Gets or sets the planar configuration.
-
-**Returns:** int - The planar configuration.
-
-### setPlanarConfiguration(int value) {#setPlanarConfiguration-int}
-```java
-public void setPlanarConfiguration(int value)
-```
-
-Gets or sets the planar configuration.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The planar configuration. |
-
-### getResolutionUnit() {#getResolutionUnit}
-```java
-public int getResolutionUnit()
-```
-
-Gets or sets the resolution unit.
-
-**Returns:** int - The resolution unit.
-
-### setResolutionUnit(int value) {#setResolutionUnit-int}
-```java
-public void setResolutionUnit(int value)
-```
-
-Gets or sets the resolution unit.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The resolution unit. |
-
-### getRowsPerStrip() {#getRowsPerStrip}
-```java
-public long getRowsPerStrip()
-```
-
-Gets or sets the rows per strip.
-
-**Returns:** long - The rows per strip.
-
-### setRowsPerStrip(long value) {#setRowsPerStrip-long}
-```java
-public void setRowsPerStrip(long value)
-```
-
-Gets or sets the rows per strip.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long | The rows per strip. |
-
-### getSampleFormat() {#getSampleFormat}
-```java
-public int[] getSampleFormat()
-```
-
-Gets or sets the sample format.
-
-**Returns:** int[] - The sample format.
-
-**Throws:**
-
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the samples per pixel count.
-
-### setSampleFormat(int[] value) {#setSampleFormat-int:A}
-```java
-public void setSampleFormat(int[] value)
-```
-
-Gets or sets the sample format.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int[] | The sample format. |
-
-**Throws:**
+Returns the artist.
 
-- `com.aspose.ms.System.ArgumentNullException` - value
-- `com.aspose.ms.System.ArgumentOutOfRangeException` - value;The array length must correspond to the samples per pixel count.
-
-### getSamplesPerPixel() {#getSamplesPerPixel}
-```java
-public int getSamplesPerPixel()
-```
-
-Gets the samples per pixel. To change this property value use the BitsPerSample property setter.
-
-**Returns:** int - The samples per pixel.
-
-### getSmaxSampleValue() {#getSmaxSampleValue}
-```java
-public long[] getSmaxSampleValue()
-```
-
-Gets or sets the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
-
-**Returns:** long[] - The max sample value.
-
-### setSmaxSampleValue(long[] value) {#setSmaxSampleValue-long:A}
-```java
-public void setSmaxSampleValue(long[] value)
-```
-
-Gets or sets the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long[] | The max sample value. |
-
-### getSminSampleValue() {#getSminSampleValue}
-```java
-public long[] getSminSampleValue()
-```
-
-Gets or sets the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
-
-**Returns:** long[] - The min sample value.
-
-### setSminSampleValue(long[] value) {#setSminSampleValue-long:A}
-```java
-public void setSminSampleValue(long[] value)
-```
-
-Gets or sets the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long[] | The min sample value. |
-
-### getSoftwareType() {#getSoftwareType}
-```java
-public String getSoftwareType()
-```
-
-Gets or sets the software type.
-
-**Returns:** String - The software type.
-
-### setSoftwareType(String value) {#setSoftwareType-java.lang.String}
-```java
-public void setSoftwareType(String value)
-```
-
-Gets or sets the software type.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The software type. |
-
-### getStripByteCounts() {#getStripByteCounts}
-```java
-public long[] getStripByteCounts()
-```
-
-Gets or sets the strip byte counts.
-
-**Returns:** long[] - The strip byte counts.
-
-### setStripByteCounts(long[] value) {#setStripByteCounts-long:A}
-```java
-public void setStripByteCounts(long[] value)
-```
-
-Gets or sets the strip byte counts.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long[] | The strip byte counts. |
-
-### getStripOffsets() {#getStripOffsets}
-```java
-public long[] getStripOffsets()
-```
-
-Gets or sets the strip offsets.
-
-**Returns:** long[] - The strip offsets.
-
-### setStripOffsets(long[] value) {#setStripOffsets-long:A}
-```java
-public void setStripOffsets(long[] value)
-```
-
-Gets or sets the strip offsets.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long[] | The strip offsets. |
-
-### getSubFileType() {#getSubFileType}
-```java
-public long getSubFileType()
-```
-
-Gets or sets a general indication of the kind of data contained in this subfile.
-
-**Returns:** long - The general indication of the kind of data contained in this subfile.
-
-### setSubFileType(long value) {#setSubFileType-long}
-```java
-public void setSubFileType(long value)
-```
-
-Gets or sets a general indication of the kind of data contained in this subfile.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long | The general indication of the kind of data contained in this subfile. |
-
-### getTargetPrinter() {#getTargetPrinter}
-```java
-public String getTargetPrinter()
-```
-
-Gets or sets the target printer.
-
-**Returns:** String - The target printer.
-
-### setTargetPrinter(String value) {#setTargetPrinter-java.lang.String}
-```java
-public void setTargetPrinter(String value)
-```
-
-Gets or sets the target printer.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The target printer. |
-
-### getThreshholding() {#getThreshholding}
-```java
-public int getThreshholding()
-```
-
-Gets or sets the threshholding.
-
-**Returns:** int - The threshholding.
-
-### setThreshholding(int value) {#setThreshholding-int}
-```java
-public void setThreshholding(int value)
-```
-
-Gets or sets the threshholding.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The threshholding. |
-
-### getTotalPages() {#getTotalPages}
-```java
-public int getTotalPages()
-```
-
-Gets the total pages.
-
-**Returns:** int - The total pages.
-
-### getXposition() {#getXposition}
-```java
-public com.aspose.cad.fileformats.tiff.TiffRational getXposition()
-```
-
-Gets or sets the x position.
-
-**Returns:** com.aspose.cad.fileformats.tiff.TiffRational - The x position.
-
-### setXposition(com.aspose.cad.fileformats.tiff.TiffRational value) {#setXposition-com.aspose.cad.fileformats.tiff.TiffRational}
-```java
-public void setXposition(com.aspose.cad.fileformats.tiff.TiffRational value)
-```
-
-Gets or sets the x position.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.fileformats.tiff.TiffRational | The x position. |
-
-### getResolutionSettings() {#getResolutionSettings}
-```java
-public com.aspose.cad.ResolutionSetting getResolutionSettings()
-```
-
-Gets or sets the resolution settings.
-
-**Returns:** com.aspose.cad.ResolutionSetting
-
-### setResolutionSettings(com.aspose.cad.ResolutionSetting value) {#setResolutionSettings-com.aspose.cad.ResolutionSetting}
-```java
-public void setResolutionSettings(com.aspose.cad.ResolutionSetting value)
-```
-
-Gets or sets the resolution settings.
-
-### getXresolution() {#getXresolution}
-```java
-public com.aspose.cad.fileformats.tiff.TiffRational getXresolution()
-```
-
-Gets or sets the x resolution.
-
-**Returns:** com.aspose.cad.fileformats.tiff.TiffRational - The x resolution.
-
-### setXresolution(com.aspose.cad.fileformats.tiff.TiffRational value) {#setXresolution-com.aspose.cad.fileformats.tiff.TiffRational}
-```java
-public void setXresolution(com.aspose.cad.fileformats.tiff.TiffRational value)
-```
-
-Gets or sets the x resolution.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.fileformats.tiff.TiffRational | The x resolution. |
-
-### getYposition() {#getYposition}
-```java
-public com.aspose.cad.fileformats.tiff.TiffRational getYposition()
-```
-
-Gets or sets the y position.
-
-**Returns:** com.aspose.cad.fileformats.tiff.TiffRational - The y position.
-
-### setYposition(com.aspose.cad.fileformats.tiff.TiffRational value) {#setYposition-com.aspose.cad.fileformats.tiff.TiffRational}
-```java
-public void setYposition(com.aspose.cad.fileformats.tiff.TiffRational value)
-```
-
-Gets or sets the y position.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.fileformats.tiff.TiffRational | The y position. |
-
-### getYresolution() {#getYresolution}
-```java
-public com.aspose.cad.fileformats.tiff.TiffRational getYresolution()
-```
-
-Gets or sets the y resolution.
-
-**Returns:** com.aspose.cad.fileformats.tiff.TiffRational - The y resolution.
-
-### setYresolution(com.aspose.cad.fileformats.tiff.TiffRational value) {#setYresolution-com.aspose.cad.fileformats.tiff.TiffRational}
-```java
-public void setYresolution(com.aspose.cad.fileformats.tiff.TiffRational value)
-```
-
-Gets or sets the y resolution.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.fileformats.tiff.TiffRational | The y resolution. |
-
-### getFaxT4Options() {#getFaxT4Options}
-```java
-public long getFaxT4Options()
-```
-
-Gets or sets the fax t4 options.
-
-**Returns:** long - The fax t4 options.
-
-### setFaxT4Options(long value) {#setFaxT4Options-long}
-```java
-public void setFaxT4Options(long value)
-```
-
-Gets or sets the fax t4 options.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long | The fax t4 options. |
-
-### getPredictor() {#getPredictor}
-```java
-public int getPredictor()
-```
-
-Gets or sets the predictor for LZW compression.
-
-**Returns:** int - The predictor type.
-
-### setPredictor(int value) {#setPredictor-int}
-```java
-public void setPredictor(int value)
-```
-
-Gets or sets the predictor for LZW compression.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The predictor type. |
-
-### getImageLength() {#getImageLength}
-```java
-public long getImageLength()
-```
-
-Gets or sets the image length.
-
-**Returns:** long - The image length.
-
-### setImageLength(long value) {#setImageLength-long}
-```java
-public void setImageLength(long value)
-```
-
-Gets or sets the image length.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long | The image length. |
-
-### getImageWidth() {#getImageWidth}
-```java
-public long getImageWidth()
-```
-
-Gets or sets the image width.
-
-**Returns:** long - The image width.
-
-### setImageWidth(long value) {#setImageWidth-long}
-```java
-public void setImageWidth(long value)
-```
-
-Gets or sets the image width.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | long | The image width. |
-
-### getTags() {#getTags}
-```java
-public com.aspose.cad.fileformats.tiff.TiffDataType[] getTags()
-```
-
-Gets or sets the tags.
-
-**Returns:** com.aspose.cad.fileformats.tiff.TiffDataType[] - The tags.
-
-### setTags(com.aspose.cad.fileformats.tiff.TiffDataType[] value) {#setTags-com.aspose.cad.fileformats.tiff.TiffDataType:A}
 ```java
-public void setTags(com.aspose.cad.fileformats.tiff.TiffDataType[] value)
+public String getArtist()
 ```
-
-Gets or sets the tags.
 
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.fileformats.tiff.TiffDataType[] | The tags. |
-
-### getValidTagCount() {#getValidTagCount}
-```java
-public int getValidTagCount()
-```
+**Returns:** The artist.
 
-Gets the valid tag count. This is not the total tags count but the number of tags which may be preserved.
+### getBitsPerPixel() {#getbitsperpixel}
 
-**Returns:** int - The valid tag count.
+Returns the bits per pixel.
 
-### getBitsPerPixel() {#getBitsPerPixel}
 ```java
 public int getBitsPerPixel()
 ```
 
-Gets the bits per pixel.
+**Returns:** The bits per pixel.
 
-**Returns:** int - The bits per pixel.
+### getBitsPerSample() {#getbitspersample}
 
-### getValidTagsCount(com.aspose.cad.fileformats.tiff.TiffDataType[] tags) {#getValidTagsCount-com.aspose.cad.fileformats.tiff.TiffDataType:A}
+Returns the bits per sample.
+
+When setting this value keep in mind that it will also set SamplesPerPixel value to array length. These 2 properties are very tightly coupled so may be set alltogether only.
+
 ```java
-public static int getValidTagsCount(com.aspose.cad.fileformats.tiff.TiffDataType[] tags)
+public int[] getBitsPerSample()
 ```
 
-Gets the valid tags count.
+**Returns:** The bits per sample value.
 
-**Parameters:**
+### getByteOrder() {#getbyteorder}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| tags | com.aspose.cad.fileformats.tiff.TiffDataType[] | The tags to validate_internalized. |
+Returns a value indicating the tiff byte order.
 
-**Returns:** int - The valid tags count.
-
-### removeTag(int tag) {#removeTag-int}
 ```java
-public boolean removeTag(int tag)
+public int getByteOrder()
 ```
 
-Removes the tag.
+**Returns:** a value indicating the tiff byte order.
 
-**Parameters:**
+### getClass() {#getclass}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| tag | int | The tag to remove. |
-
-**Returns:** boolean - true if successfully removed
-
-### validate() {#validate}
 ```java
-public void validate()
+public final Class getClass()
 ```
 
-Validates if options have valid combination of tags
+**Returns:** Class
 
-### addTags(com.aspose.cad.fileformats.tiff.TiffDataType[] tagsToAdd) {#addTags-com.aspose.cad.fileformats.tiff.TiffDataType:A}
+### getColorMap() {#getcolormap}
+
+Returns the color map.
+
 ```java
-public void addTags(com.aspose.cad.fileformats.tiff.TiffDataType[] tagsToAdd)
+public int[] getColorMap()
 ```
 
-Adds the tags.
+**Returns:** The color map.
 
-**Parameters:**
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value. |
+| [TiffImageException](../../com.aspose.cad.cadexceptions.imageformats/tiffimageexception/) | The color map may be defined for samples per pixel equal to 1 only. or The bits per sample are not defined. |
+| ArgumentOutOfRangeException | value;The array length must correspond to the followign formula: 3 * (2**BitsPerSample). |
+| ArgumentNullException | value |
+| [TiffImageException](../../com.aspose.cad.cadexceptions.imageformats/tiffimageexception/) |  |
+| ArgumentOutOfRangeException | value;The array length must correspond to the followign formula: 3 * (2**BitsPerSample). |
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| tagsToAdd | com.aspose.cad.fileformats.tiff.TiffDataType[] | The tags to add. |
+### getCompression() {#getcompression}
 
-### addTag(com.aspose.cad.fileformats.tiff.TiffDataType tagToAdd) {#addTag-com.aspose.cad.fileformats.tiff.TiffDataType}
+Returns the compression.
+
 ```java
-public void addTag(com.aspose.cad.fileformats.tiff.TiffDataType tagToAdd)
+public int getCompression()
 ```
 
-Adds a new tag.
+**Returns:** The compression.
 
-**Parameters:**
+### getCopyright() {#getcopyright}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| tagToAdd | com.aspose.cad.fileformats.tiff.TiffDataType | The tag to add. |
+Returns the copyright.
 
-### getTagByType(int tagKey) {#getTagByType-int}
 ```java
-public com.aspose.cad.fileformats.tiff.TiffDataType getTagByType(int tagKey)
+public String getCopyright()
 ```
 
-Gets the instance of the tag by type.
+**Returns:** The copyright.
 
-**Parameters:**
+### getDateTime() {#getdatetime}
+
+Returns the date and time.
+
+```java
+public String getDateTime()
+```
+
+**Returns:** The date and time.
+
+### getDocumentName() {#getdocumentname}
+
+Returns the name of the document.
+
+```java
+public String getDocumentName()
+```
+
+**Returns:** The name of the document.
+
+### getFaxT4Options() {#getfaxt4options}
+
+Returns the fax t4 options.
+
+```java
+public long getFaxT4Options()
+```
+
+**Returns:** The fax t4 options.
+
+### getFillOrder() {#getfillorder}
+
+Returns the byte bits fill order.
+
+```java
+public int getFillOrder()
+```
+
+**Returns:** The byte bits fill order.
+
+### getHalfToneHints() {#gethalftonehints}
+
+Returns the halftone hints.
+
+```java
+public int[] getHalfToneHints()
+```
+
+**Returns:** The halftone hints.
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value. |
+| ArgumentOutOfRangeException | value;Halftone hints array length must be equal to 2. |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;Halftone hints array length must be equal to 2. |
+
+### getIccProfile() {#geticcprofile}
+
+Returns the icc profile stream.
+
+```java
+public byte[] getIccProfile()
+```
+
+**Returns:** The icc profile.
+
+### getImageDescription() {#getimagedescription}
+
+Returns the image description.
+
+```java
+public String getImageDescription()
+```
+
+**Returns:** The image description.
+
+### getImageLength() {#getimagelength}
+
+Returns the image length.
+
+```java
+public long getImageLength()
+```
+
+**Returns:** The image length.
+
+### getImageWidth() {#getimagewidth}
+
+Returns the image width.
+
+```java
+public long getImageWidth()
+```
+
+**Returns:** The image width.
+
+### getInkNames() {#getinknames}
+
+Returns the ink names.
+
+```java
+public String getInkNames()
+```
+
+**Returns:** The ink names.
+
+### getMaxSampleValue() {#getmaxsamplevalue}
+
+Returns the max sample value.
+
+```java
+public int[] getMaxSampleValue()
+```
+
+**Returns:** The max sample value.
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value. |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+
+### getMinSampleValue() {#getminsamplevalue}
+
+Returns the min sample value.
+
+```java
+public int[] getMinSampleValue()
+```
+
+**Returns:** The min sample value.
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value. |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+
+### getOrientation() {#getorientation}
+
+Returns the orientation.
+
+```java
+public int getOrientation()
+```
+
+**Returns:** The orientation.
+
+### getPageName() {#getpagename}
+
+Returns the page name.
+
+```java
+public String getPageName()
+```
+
+**Returns:** The page name.
+
+### getPageNumber() {#getpagenumber}
+
+Returns the page number tag.
+
+```java
+public int[] getPageNumber()
+```
+
+**Returns:** The page number tag.
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value. |
+| ArgumentOutOfRangeException | value;Expected 2 values in the array: PageNumber[0] is the page number and PageNumber[1] is the total number of pages in the document. |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;Expected 2 values in the array: PageNumber[0] is the page number and PageNumber[1] is the total number of pages in the document. |
+
+### getPalette() {#getpalette}
+
+Returns the color palette.
+
+```java
+public IColorPalette getPalette()
+```
+
+**Returns:** The color palette.
+
+### getPhotometric() {#getphotometric}
+
+Returns the photometric.
+
+```java
+public int getPhotometric()
+```
+
+**Returns:** The photometric.
+
+### getPlanarConfiguration() {#getplanarconfiguration}
+
+Returns the planar configuration.
+
+```java
+public int getPlanarConfiguration()
+```
+
+**Returns:** The planar configuration.
+
+### getPredictor() {#getpredictor}
+
+Returns the predictor for LZW compression.
+
+```java
+public int getPredictor()
+```
+
+**Returns:** The predictor type.
+
+### getResolutionSettings() {#getresolutionsettings}
+
+Returns the resolution settings.
+
+```java
+public ResolutionSetting getResolutionSettings()
+```
+
+**Returns:** the resolution settings.
+
+### getResolutionUnit() {#getresolutionunit}
+
+Returns the resolution unit.
+
+```java
+public int getResolutionUnit()
+```
+
+**Returns:** The resolution unit.
+
+### getRowsPerStrip() {#getrowsperstrip}
+
+Returns the rows per strip.
+
+```java
+public long getRowsPerStrip()
+```
+
+**Returns:** The rows per strip.
+
+### getSampleFormat() {#getsampleformat}
+
+Returns the sample format.
+
+```java
+public int[] getSampleFormat()
+```
+
+**Returns:** The sample format.
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value. |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+
+### getSamplesPerPixel() {#getsamplesperpixel}
+
+Returns the samples per pixel. To change this value, use `setBitsPerSample(int[])`.
+
+```java
+public int getSamplesPerPixel()
+```
+
+**Returns:** The samples per pixel.
+
+### getScannerManufacturer() {#getscannermanufacturer}
+
+Returns the scanner manufacturer.
+
+```java
+public String getScannerManufacturer()
+```
+
+**Returns:** The scanner manufacturer.
+
+### getScannerModel() {#getscannermodel}
+
+Returns the scanner model.
+
+```java
+public String getScannerModel()
+```
+
+**Returns:** The scanner model.
+
+### getSmaxSampleValue() {#getsmaxsamplevalue}
+
+Returns the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
+
+```java
+public long[] getSmaxSampleValue()
+```
+
+**Returns:** The max sample value.
+
+### getSminSampleValue() {#getsminsamplevalue}
+
+Returns the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
+
+```java
+public long[] getSminSampleValue()
+```
+
+**Returns:** The min sample value.
+
+### getSoftwareType() {#getsoftwaretype}
+
+Returns the software type.
+
+```java
+public String getSoftwareType()
+```
+
+**Returns:** The software type.
+
+### getStripByteCounts() {#getstripbytecounts}
+
+Returns the strip byte counts.
+
+```java
+public long[] getStripByteCounts()
+```
+
+**Returns:** The strip byte counts.
+
+### getStripOffsets() {#getstripoffsets}
+
+Returns the strip offsets.
+
+```java
+public long[] getStripOffsets()
+```
+
+**Returns:** The strip offsets.
+
+### getSubFileType() {#getsubfiletype}
+
+Returns a general indication of the kind of data contained in this subfile.
+
+```java
+public long getSubFileType()
+```
+
+**Returns:** The general indication of the kind of data contained in this subfile.
+
+### getTagByType(int) {#gettagbytype}
+
+Returns the instance of the tag by type.
+
+```java
+public TiffDataType getTagByType(int tagKey)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | tagKey | int | The tag key. |
 
-**Returns:** com.aspose.cad.fileformats.tiff.TiffDataType - Instance of the tag if exists_internalized or null otherwise.
+**Returns:** Instance of the tag if exists or null otherwise.
+
+### getTags() {#gettags}
+
+Returns the tags.
+
+```java
+public TiffDataType[] getTags()
+```
+
+**Returns:** The tags.
+
+### getTargetFormat() {#gettargetformat}
+
+```java
+public FileFormat getTargetFormat()
+```
+
+**Returns:** [FileFormat](../../com.aspose.cad/fileformat/)
+
+### getTargetPrinter() {#gettargetprinter}
+
+Returns the target printer.
+
+```java
+public String getTargetPrinter()
+```
+
+**Returns:** The target printer.
+
+### getThreshholding() {#getthreshholding}
+
+Returns the threshholding.
+
+```java
+public int getThreshholding()
+```
+
+**Returns:** The threshholding.
+
+### getTotalPages() {#gettotalpages}
+
+Returns the total pages.
+
+```java
+public int getTotalPages()
+```
+
+**Returns:** The total pages.
+
+### getValidTagCount() {#getvalidtagcount}
+
+Returns the valid tag count. This is not the total tags count but the number of tags which may be preserved.
+
+```java
+public int getValidTagCount()
+```
+
+**Returns:** The valid tag count.
+
+### getValidTagsCount(TiffDataType[]) {#getvalidtagscount}
+
+Returns the valid tags count.
+
+```java
+public static int getValidTagsCount(TiffDataType[] tags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| tags | TiffDataType[] | The tags to validate. |
+
+**Returns:** The valid tags count.
+
+### getXmpData() {#getxmpdata}
+
+Returns the XMP metadata container.
+
+```java
+public XmpPacketWrapper getXmpData()
+```
+
+**Returns:** The XMP data container.
+
+### getXposition() {#getxposition}
+
+Returns the x position.
+
+```java
+public TiffRational getXposition()
+```
+
+**Returns:** The x position.
+
+### getXresolution() {#getxresolution}
+
+Returns the x resolution.
+
+```java
+public TiffRational getXresolution()
+```
+
+**Returns:** The x resolution.
+
+### getYposition() {#getyposition}
+
+Returns the y position.
+
+```java
+public TiffRational getYposition()
+```
+
+**Returns:** The y position.
+
+### getYresolution() {#getyresolution}
+
+Returns the y resolution.
+
+```java
+public TiffRational getYresolution()
+```
+
+**Returns:** The y resolution.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isExtraSamplesPresent() {#isextrasamplespresent}
+
+Returns a value indicating whether the extra samples is present.
+
+```java
+public boolean isExtraSamplesPresent()
+```
+
+**Returns:** `true` if the extra samples is present; otherwise, `false`.
+
+### isTagPresent(int) {#istagpresent}
+
+Determines whether tag is present in the options or not.
+
+```java
+public boolean isTagPresent(int tag)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| tag | int | The tag id to check. |
+
+**Returns:** `true` if tag is present; otherwise, `false`.
+
+### isValid() {#isvalid}
+
+Returns a value indicating whether the `TiffOptions` have been properly configured. Use Validate method as to find the failure reason.
+
+```java
+public boolean isValid()
+```
+
+**Returns:** `true` if TiffOptions are properly configured; otherwise, `false`.
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### removeTag(int) {#removetag}
+
+Removes the tag.
+
+```java
+public boolean removeTag(int tag)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| tag | int | The tag to remove. |
+
+**Returns:** true if successfully removed
+
+### setAlphaStorage(int) {#setalphastorage}
+
+Sets the alpha storage option. Values other than `TiffAlphaStorage.Unspecified` are used when more than three samples per pixel are defined.
+
+```java
+public void setAlphaStorage(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The alpha storage option. |
+
+### setArtist(String) {#setartist}
+
+Sets the artist.
+
+```java
+public void setArtist(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The artist. |
+
+### setBitsPerSample(int[]) {#setbitspersample}
+
+Sets the bits per sample.
+
+When setting this value keep in mind that it will also set SamplesPerPixel value to array length. These 2 properties are very tightly coupled so may be set alltogether only.
+
+```java
+public void setBitsPerSample(int[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int[] | The bits per sample value. |
+
+### setByteOrder(int) {#setbyteorder}
+
+Sets a value indicating the tiff byte order.
+
+```java
+public void setByteOrder(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setColorMap(int[]) {#setcolormap}
+
+Sets the color map.
+
+```java
+public void setColorMap(int[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int[] | The color map. |
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value |
+| [TiffImageException](../../com.aspose.cad.cadexceptions.imageformats/tiffimageexception/) | The color map may be defined for samples per pixel equal to 1 only. or The bits per sample are not defined. |
+| ArgumentOutOfRangeException | value;The array length must correspond to the followign formula: 3 * (2**BitsPerSample). |
+
+### setCompression(int) {#setcompression}
+
+Sets the compression.
+
+```java
+public void setCompression(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The compression. |
+
+### setCopyright(String) {#setcopyright}
+
+Sets the copyright.
+
+```java
+public void setCopyright(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The copyright. |
+
+### setDateTime(String) {#setdatetime}
+
+Sets the date and time.
+
+```java
+public void setDateTime(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The date and time. |
+
+### setDocumentName(String) {#setdocumentname}
+
+Sets the name of the document.
+
+```java
+public void setDocumentName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The name of the document. |
+
+### setFaxT4Options(long) {#setfaxt4options}
+
+Sets the fax t4 options.
+
+```java
+public void setFaxT4Options(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The fax t4 options. |
+
+### setFillOrder(int) {#setfillorder}
+
+Sets the byte bits fill order.
+
+```java
+public void setFillOrder(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The byte bits fill order. |
+
+### setHalfToneHints(int[]) {#sethalftonehints}
+
+Sets the halftone hints.
+
+```java
+public void setHalfToneHints(int[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int[] | The halftone hints. |
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;Halftone hints array length must be equal to 2. |
+
+### setImageDescription(String) {#setimagedescription}
+
+Sets the image description.
+
+```java
+public void setImageDescription(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The image description. |
+
+### setImageLength(long) {#setimagelength}
+
+Sets the image length.
+
+```java
+public void setImageLength(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The image length. |
+
+### setImageWidth(long) {#setimagewidth}
+
+Sets the image width.
+
+```java
+public void setImageWidth(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The image width. |
+
+### setInkNames(String) {#setinknames}
+
+Sets the ink names.
+
+```java
+public void setInkNames(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The ink names. |
+
+### setMaxSampleValue(int[]) {#setmaxsamplevalue}
+
+Sets the max sample value.
+
+```java
+public void setMaxSampleValue(int[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int[] | The max sample value. |
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+
+### setMinSampleValue(int[]) {#setminsamplevalue}
+
+Sets the min sample value.
+
+```java
+public void setMinSampleValue(int[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int[] | The min sample value. |
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+
+### setOrientation(int) {#setorientation}
+
+Sets the orientation.
+
+```java
+public void setOrientation(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The orientation. |
+
+### setPageName(String) {#setpagename}
+
+Sets the page name.
+
+```java
+public void setPageName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The page name. |
+
+### setPageNumber(int[]) {#setpagenumber}
+
+Sets the page number tag.
+
+```java
+public void setPageNumber(int[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int[] | The page number tag. |
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;Expected 2 values in the array: PageNumber[0] is the page number and PageNumber[1] is the total number of pages in the document. |
+
+### setPalette(IColorPalette) {#setpalette}
+
+Sets the color palette.
+
+```java
+public void setPalette(IColorPalette value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IColorPalette | The color palette. |
+
+### setPhotometric(int) {#setphotometric}
+
+Sets the photometric.
+
+```java
+public void setPhotometric(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The photometric. |
+
+### setPlanarConfiguration(int) {#setplanarconfiguration}
+
+Sets the planar configuration.
+
+```java
+public void setPlanarConfiguration(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The planar configuration. |
+
+### setPredictor(int) {#setpredictor}
+
+Sets the predictor for LZW compression.
+
+```java
+public void setPredictor(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The predictor type. |
+
+### setResolutionSettings(ResolutionSetting) {#setresolutionsettings}
+
+Sets the resolution settings.
+
+```java
+public void setResolutionSettings(ResolutionSetting value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ResolutionSetting | The value to set. |
+
+### setResolutionUnit(int) {#setresolutionunit}
+
+Sets the resolution unit.
+
+```java
+public void setResolutionUnit(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The resolution unit. |
+
+### setRowsPerStrip(long) {#setrowsperstrip}
+
+Sets the rows per strip.
+
+```java
+public void setRowsPerStrip(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The rows per strip. |
+
+### setSampleFormat(int[]) {#setsampleformat}
+
+Sets the sample format.
+
+```java
+public void setSampleFormat(int[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int[] | The sample format. |
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | value |
+| ArgumentOutOfRangeException | value;The array length must correspond to the samples per pixel count. |
+
+### setScannerManufacturer(String) {#setscannermanufacturer}
+
+Sets the scanner manufacturer.
+
+```java
+public void setScannerManufacturer(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The scanner manufacturer. |
+
+### setScannerModel(String) {#setscannermodel}
+
+Sets the scanner model.
+
+```java
+public void setScannerModel(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The scanner model. |
+
+### setSmaxSampleValue(long[]) {#setsmaxsamplevalue}
+
+Sets the max sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
+
+```java
+public void setSmaxSampleValue(long[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long[] | The max sample value. |
+
+### setSminSampleValue(long[]) {#setsminsamplevalue}
+
+Sets the min sample value. The value has a field type which best matches the sample data (Byte, Short or Long type).
+
+```java
+public void setSminSampleValue(long[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long[] | The min sample value. |
+
+### setSoftwareType(String) {#setsoftwaretype}
+
+Sets the software type.
+
+```java
+public void setSoftwareType(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The software type. |
+
+### setStripByteCounts(long[]) {#setstripbytecounts}
+
+Sets the strip byte counts.
+
+```java
+public void setStripByteCounts(long[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long[] | The strip byte counts. |
+
+### setStripOffsets(long[]) {#setstripoffsets}
+
+Sets the strip offsets.
+
+```java
+public void setStripOffsets(long[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long[] | The strip offsets. |
+
+### setSubFileType(long) {#setsubfiletype}
+
+Sets a general indication of the kind of data contained in this subfile.
+
+```java
+public void setSubFileType(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | The general indication of the kind of data contained in this subfile. |
+
+### setTags(TiffDataType[]) {#settags}
+
+Sets the tags.
+
+```java
+public void setTags(TiffDataType[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TiffDataType[] | The tags. |
+
+### setTargetPrinter(String) {#settargetprinter}
+
+Sets the target printer.
+
+```java
+public void setTargetPrinter(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The target printer. |
+
+### setThreshholding(int) {#setthreshholding}
+
+Sets the threshholding.
+
+```java
+public void setThreshholding(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The threshholding. |
+
+### setXmpData(XmpPacketWrapper) {#setxmpdata}
+
+Sets the XMP metadata container.
+
+```java
+public void setXmpData(XmpPacketWrapper value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | XmpPacketWrapper | The XMP data container. |
+
+### setXposition(TiffRational) {#setxposition}
+
+Sets the x position.
+
+```java
+public void setXposition(TiffRational value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TiffRational | The x position. |
+
+### setXresolution(TiffRational) {#setxresolution}
+
+Sets the x resolution.
+
+```java
+public void setXresolution(TiffRational value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TiffRational | The x resolution. |
+
+### setYposition(TiffRational) {#setyposition}
+
+Sets the y position.
+
+```java
+public void setYposition(TiffRational value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TiffRational | The y position. |
+
+### setYresolution(TiffRational) {#setyresolution}
+
+Sets the y resolution.
+
+```java
+public void setYresolution(TiffRational value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TiffRational | The y resolution. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### validate() {#validate}
+
+Validates if options have valid combination of tags
+
+```java
+public void validate()
+```
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ImageOptionsBase](../imageoptionsbase/)
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

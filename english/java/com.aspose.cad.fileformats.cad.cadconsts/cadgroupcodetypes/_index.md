@@ -1,189 +1,171 @@
-﻿---
-title: "CadGroupCodeTypes"
-linktitle: "CadGroupCodeTypes"
-second_title: "Aspose.CAD for Java"
-description: "Cad group code value types"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadgroupcodetypes/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadGroupCodeTypes Enum"
+linktitle: "CadGroupCodeTypes"
+articleTitle: "CadGroupCodeTypes"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadGroupCodeTypes enum. Cad group code value types"
+type: docs
+weight: 170
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadgroupcodetypes/"
+product_version: "26.10"
+---
+## CadGroupCodeTypes enumeration
 
 Cad group code value types
 
-## Enum Values
+```java
+public enum CadGroupCodeTypes extends Enum<CadGroupCodeTypes>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Unknown |  | Unknown group |
+| StringEx |  | String (with the introduction of extended symbol names in AutoCAD 2000, the 255-character limit has been increased to 2049 single-byte characters not including the newline at the end of the line) |
+| String255 |  | String (255-character maximum; less for Unicode strings) |
+| StringHexHandle |  | String representing hexadecimal (hex) handle value |
+| ArbitraryText |  | Arbitrary text string |
+| StringHexBinaryChunk |  | String representing hex value of binary chunk |
+| String |  | String value |
+| Comment |  | Comment (string) |
+| StringHexIds |  | String representing hex object IDs |
+| DoublePrecision3DPoint |  | Double precision 3D point value |
+| DoublePrecisionFloat |  | Double precision floating-point value |
+| DoublePrecisionScalarFloat |  | Double precision scalar floating-point value |
+| Int16 |  | 16-bit integer value |
+| Int32 |  | 32-bit integer value |
+| Int64 |  | 64-bit integer value |
+| Long |  | Long value (32 bit) |
+| BooleanFlag |  | Boolean flag value |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Unknown](#Unknown) | Unknown group |
-| [StringEx](#StringEx) | String (with the introduction of extended symbol names in AutoCAD 2000, the 255-character limit has been increased to 2049 single-byte characters not including the newline at the end of the line) |
-| [String255](#String255) | String (255-character maximum; less for Unicode strings) |
-| [StringHexHandle](#StringHexHandle) | String representing hexadecimal (hex) handle value |
-| [ArbitraryText](#ArbitraryText) | Arbitrary text string |
-| [StringHexBinaryChunk](#StringHexBinaryChunk) | String representing hex value of binary chunk |
-| [String](#String) | String value |
-| [Comment](#Comment) | Comment (string) |
-| [StringHexIds](#StringHexIds) | String representing hex object IDs |
-| [DoublePrecision3DPoint](#DoublePrecision3DPoint) | Double precision 3D point value |
-| [DoublePrecisionFloat](#DoublePrecisionFloat) | Double precision floating-point value |
-| [DoublePrecisionScalarFloat](#DoublePrecisionScalarFloat) | Double precision scalar floating-point value |
-| [Int16](#Int16) | 16-bit integer value |
-| [Int32](#Int32) | 32-bit integer value |
-| [Int64](#Int64) | 64-bit integer value |
-| [Long](#Long) | Long value (32 bit) |
-| [BooleanFlag](#BooleanFlag) | Boolean flag value |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Unknown {#Unknown}
+### equals(Object) {#equals}
+
 ```java
-public static final int Unknown
+public boolean equals(Object arg0)
 ```
 
-Unknown group
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### StringEx {#StringEx}
+### notify() {#notify}
+
 ```java
-public static final int StringEx
+public final void notify()
 ```
 
-String (with the introduction of extended symbol names in AutoCAD 2000, the 255-character limit has been increased to 2049 single-byte characters not including the newline at the end of the line)
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### String255 {#String255}
 ```java
-public static final int String255
+public final void notifyAll()
 ```
 
-String (255-character maximum; less for Unicode strings)
+### toString() {#tostring}
 
-**Returns:** int
-
-### StringHexHandle {#StringHexHandle}
 ```java
-public static final int StringHexHandle
+public String toString()
 ```
 
-String representing hexadecimal (hex) handle value
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### ArbitraryText {#ArbitraryText}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int ArbitraryText
+public static CadGroupCodeTypes valueOf(String name)
 ```
 
-Arbitrary text string
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### StringHexBinaryChunk {#StringHexBinaryChunk}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int StringHexBinaryChunk
+public static CadGroupCodeTypes[] values()
 ```
 
-String representing hex value of binary chunk
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### String {#String}
 ```java
-public static final int String
+public final void wait()
 ```
 
-String value
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Comment {#Comment}
 ```java
-public static final int Comment
+public final void wait(long arg0)
 ```
 
-Comment (string)
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### StringHexIds {#StringHexIds}
 ```java
-public static final int StringHexIds
+public final void wait(long arg0, int arg1)
 ```
 
-String representing hex object IDs
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### DoublePrecision3DPoint {#DoublePrecision3DPoint}
-```java
-public static final int DoublePrecision3DPoint
-```
-
-Double precision 3D point value
-
-**Returns:** int
-
-### DoublePrecisionFloat {#DoublePrecisionFloat}
-```java
-public static final int DoublePrecisionFloat
-```
-
-Double precision floating-point value
-
-**Returns:** int
-
-### DoublePrecisionScalarFloat {#DoublePrecisionScalarFloat}
-```java
-public static final int DoublePrecisionScalarFloat
-```
-
-Double precision scalar floating-point value
-
-**Returns:** int
-
-### Int16 {#Int16}
-```java
-public static final int Int16
-```
-
-16-bit integer value
-
-**Returns:** int
-
-### Int32 {#Int32}
-```java
-public static final int Int32
-```
-
-32-bit integer value
-
-**Returns:** int
-
-### Int64 {#Int64}
-```java
-public static final int Int64
-```
-
-64-bit integer value
-
-**Returns:** int
-
-### Long {#Long}
-```java
-public static final int Long
-```
-
-Long value (32 bit)
-
-**Returns:** int
-
-### BooleanFlag {#BooleanFlag}
-```java
-public static final int BooleanFlag
-```
-
-Boolean flag value
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

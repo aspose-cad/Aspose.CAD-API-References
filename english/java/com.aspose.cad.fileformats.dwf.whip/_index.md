@@ -1,24 +1,32 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.dwf.whip"
 linktitle: "com.aspose.cad.fileformats.dwf.whip"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.dwf.whip namespace provides classes and enums for WHIP image formatting and DWF materialization."
+articleTitle: "com.aspose.cad.fileformats.dwf.whip"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.dwf.whip namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.dwf.whip/
+url: "/java/com.aspose.cad.fileformats.dwf.whip/"
+keywords: "com.aspose.cad.fileformats.dwf.whip, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.dwf.whip package
+The **com.aspose.cad.fileformats.dwf.whip** namespace provides classes.
 
-It includes DwfResult for operation outcomes, DwfWhipImageFormat and DwfWhipPNGGroup4ImageFormat for specifying image output, and MaterializeStage for controlling the materialization process. These types enable developers to generate WHIP‑compliant images from DWF drawings and manage the conversion workflow.
+Part of the [Aspose.CAD for Java](../) API reference.
 
+## Classes
 
-## Enums
-
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [DwfResult](./dwfresult/) | Represents operations result |
 | [DwfWhipImageFormat](./dwfwhipimageformat/) | Represents image format |
 | [DwfWhipPNGGroup4ImageFormat](./dwfwhippnggroup4imageformat/) | Represents PNG group image format |
+
+## Enumeration
+
+| Enumeration | Description |
+| --- | --- |
 | [MaterializeStage](./materializestage/) | Represents materialization stage |
 

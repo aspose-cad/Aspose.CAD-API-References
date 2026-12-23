@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects.hatch"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects.hatch"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes and enums for representing hatch objects and their boundary paths in CAD files."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects.hatch"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects.hatch namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.hatch/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.hatch/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects.hatch, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects.hatch package
+The **com.aspose.cad.fileformats.cad.cadobjects.hatch** namespace provides classes.
 
-The com.aspose.cad.fileformats.cad.cadobjects.hatch namespace defines the API for creating, modifying, and querying hatch entities, including their patterns and boundary definitions. It includes classes for various boundary path types such as lines, circular arcs, ellipses, and splines, as well as containers for hatch data.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [CadBoundaryPathCircularArc](./cadboundarypathcirculararc/) | The Cad boundary path circular arc. |
 | [CadBoundaryPathCircularEllipse](./cadboundarypathcircularellipse/) | The Cad boundary path circular ellipse. |
@@ -27,11 +30,10 @@ The com.aspose.cad.fileformats.cad.cadobjects.hatch namespace defines the API fo
 | [CadHatchPatternData](./cadhatchpatterndata/) | Cad hatch pattern class |
 | [CadPolylineBoundaryPath](./cadpolylineboundarypath/) | The Cad polyline boundary path. |
 | [CadReservedForFutureValues](./cadreservedforfuturevalues/) | The reserved for future values |
-| [Point2D](./point2d/) | The 2D point. |
 
 ## Interfaces
 
-| Name | Description |
+| Interface | Description |
 | --- | --- |
 | [ICadBoundaryPath](./icadboundarypath/) | The Cad boundary path. |
 | [ICadBoundaryPathEntity](./icadboundarypathentity/) | The Cad boundary path entity interface. |

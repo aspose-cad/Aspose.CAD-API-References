@@ -1,104 +1,222 @@
-﻿---
-title: "Spline"
-linktitle: "Spline"
-second_title: "Aspose.CAD for Java"
-description: "The spline."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/spline/
 ---
+title: "Spline Class"
+linktitle: "Spline"
+articleTitle: "Spline"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Spline class. The spline. The spline element contains control vertex information sufficient to describ..."
+type: docs
+weight: 1100
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/spline/"
+keywords: "Spline, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Spline class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The spline.
+The spline element contains control vertex information sufficient to describe basic splines.
 
-The spline. The spline element contains control vertex information sufficient to describe basic splines.
+```java
+public class Spline extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Spline()](#Spline) | Initializes a new instance of the Spline class. |
+| [Spline](#constructor)() | Initializes a new instance of the `Spline` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSource()](#getSource) | Gets or sets the source. Provides the values for the CVs and segments of the spline. |
-| [setSource(Source[] value)](#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A) | Gets or sets the source. Provides the values for the CVs and segments of the spline. |
-| [getControlVertices()](#getControlVertices) | Gets or sets the control vertices. Describes the CVs of the spline. |
-| [setControlVertices(ControlVertices value)](#setControlVertices-com.aspose.cad.fileformats.collada.fileparser.elements.ControlVertices) | Gets or sets the control vertices. Describes the CVs of the spline. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
-| [getClosed()](#getClosed) | Gets or sets a value indicating whether there is a segment connecting the first and last control vertices. |
-| [setClosed(boolean value)](#setClosed-boolean) | Gets or sets a value indicating whether there is a segment connecting the first and last control vertices. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getClosed](#getclosed)() | Returns a value indicating whether there is a segment connecting the first and last control vertices. |
+| [getControlVertices](#getcontrolvertices)() | Returns the control vertices. Describes the CVs of the spline. |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getSource](#getsource)() | Returns the source. Provides the values for the CVs and segments of the spline. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setClosed](#setclosed)(boolean) | Sets a value indicating whether there is a segment connecting the first and last control vertices. |
+| [setControlVertices](#setcontrolvertices)(ControlVertices) | Sets the control vertices. Describes the CVs of the spline. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setSource](#setsource)(Source[]) | Sets the source. Provides the values for the CVs and segments of the spline. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Spline() {#Spline}
+### Spline() {#constructor}
+
+Initializes a new instance of the [`Spline`](../spline/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public Spline()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the Spline class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getSource() {#getSource}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final Source[] getSource()
+public final Class getClass()
 ```
 
-Gets or sets the source. Provides the values for the CVs and segments of the spline.
+**Returns:** Class
 
-**Returns:** Source[]
+### getClosed() {#getclosed}
 
-### setSource(Source[] value) {#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A}
-```java
-public final void setSource(Source[] value)
-```
+Returns a value indicating whether there is a segment connecting the first and last control vertices.
 
-Gets or sets the source. Provides the values for the CVs and segments of the spline.
-
-### getControlVertices() {#getControlVertices}
-```java
-public final ControlVertices getControlVertices()
-```
-
-Gets or sets the control vertices. Describes the CVs of the spline.
-
-**Returns:** ControlVertices
-
-### setControlVertices(ControlVertices value) {#setControlVertices-com.aspose.cad.fileformats.collada.fileparser.elements.ControlVertices}
-```java
-public final void setControlVertices(ControlVertices value)
-```
-
-Gets or sets the control vertices. Describes the CVs of the spline.
-
-### getExtra() {#getExtra}
-```java
-public final Extra[] getExtra()
-```
-
-Gets or sets the extra.
-
-**Returns:** Extra[]
-
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
-
-Gets or sets the extra.
-
-### getClosed() {#getClosed}
 ```java
 public final boolean getClosed()
 ```
 
-Gets or sets a value indicating whether there is a segment connecting the first and last control vertices.
+**Returns:** a value indicating whether there is a segment connecting the first and last control vertices.
 
-**Returns:** boolean
+### getControlVertices() {#getcontrolvertices}
 
-### setClosed(boolean value) {#setClosed-boolean}
+Returns the control vertices. Describes the CVs of the spline.
+
+```java
+public final ControlVertices getControlVertices()
+```
+
+**Returns:** the control vertices. Describes the CVs of the spline.
+
+### getExtra() {#getextra}
+
+Returns the extra.
+
+```java
+public final Extra[] getExtra()
+```
+
+**Returns:** the extra.
+
+### getSource() {#getsource}
+
+Returns the source. Provides the values for the CVs and segments of the spline.
+
+```java
+public final Source[] getSource()
+```
+
+**Returns:** the source. Provides the values for the CVs and segments of the spline.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setClosed(boolean) {#setclosed}
+
+Sets a value indicating whether there is a segment connecting the first and last control vertices.
+
 ```java
 public final void setClosed(boolean value)
 ```
 
-Gets or sets a value indicating whether there is a segment connecting the first and last control vertices.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+### setControlVertices(ControlVertices) {#setcontrolvertices}
+
+Sets the control vertices. Describes the CVs of the spline.
+
+```java
+public final void setControlVertices(ControlVertices value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ControlVertices | The value to set. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setSource(Source[]) {#setsource}
+
+Sets the source. Provides the values for the CVs and segments of the spline.
+
+```java
+public final void setSource(Source[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Source[] | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

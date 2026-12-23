@@ -1,49 +1,157 @@
-﻿---
-title: "ImageFilterType"
-linktitle: "ImageFilterType"
-second_title: "Aspose.CAD for Java"
-description: "Image filters to use"
-type: docs
-weight: 10
-url: /java/com.aspose.cad/imagefiltertype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "ImageFilterType Enum"
+linktitle: "ImageFilterType"
+articleTitle: "ImageFilterType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.ImageFilterType enum. Image filters to use"
+type: docs
+weight: 530
+url: "/java/com.aspose.cad/imagefiltertype/"
+product_version: "26.10"
+---
+## ImageFilterType enumeration
 
 Image filters to use
 
-## Enum Values
+```java
+public enum ImageFilterType extends Enum<ImageFilterType>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| None |  | Nothing filter used |
+| BigRectangular |  | The big rectangular filter |
+| SmallRectangular |  | The small rectangular filter |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [None](#None) | Nothing filter used |
-| [BigRectangular](#BigRectangular) | The big rectangular filter |
-| [SmallRectangular](#SmallRectangular) | The small rectangular filter |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### None {#None}
+### equals(Object) {#equals}
+
 ```java
-public static final int None
+public boolean equals(Object arg0)
 ```
 
-Nothing filter used
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### BigRectangular {#BigRectangular}
+### notify() {#notify}
+
 ```java
-public static final int BigRectangular
+public final void notify()
 ```
 
-The big rectangular filter
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### SmallRectangular {#SmallRectangular}
 ```java
-public static final int SmallRectangular
+public final void notifyAll()
 ```
 
-The small rectangular filter
+### toString() {#tostring}
 
-**Returns:** int
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### valueOf(String) {#valueof}
+
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
+```java
+public static ImageFilterType valueOf(String name)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
+
+**Returns:** the enum constant with the specified name
+
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
+```java
+public static ImageFilterType[] values()
+```
+
+**Returns:** an array containing the constants of this enum type, in the order they are declared
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

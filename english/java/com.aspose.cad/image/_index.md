@@ -1,385 +1,570 @@
-﻿---
-title: "Image"
-linktitle: "Image"
-second_title: "Aspose.CAD for Java"
-description: "The image is the base class for all type of drawings."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/image/
 ---
+title: "Image Class"
+linktitle: "Image"
+articleTitle: "Image"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.Image class. Base class for drawings loaded by Aspose.CAD. Use one of the `load` factory methods to open a drawing and DisposableObject.close(..."
+type: docs
+weight: 520
+url: "/java/com.aspose.cad/image/"
+keywords: "Image, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Image class
 
-**Inheritance:** java.lang.Object, com.aspose.cad.DataStreamSupporter
+Base class for drawings loaded by Aspose.CAD.
 
-**All Implemented Interfaces:** IObjectWithBounds
+Use one of the `load` factory methods to open a drawing and [`DisposableObject.close()`](../disposableobject/#close)
+(or try-with-resources) to release its streams and other native resources. Export settings
+are supplied through an [`ImageOptionsBase`](../../com.aspose.cad.imageoptions/imageoptionsbase/) implementation.
 
-The image is the base class for all type of drawings.
+The following example renders a drawing to PNG at a fixed page size:
+
+```java
+public abstract class Image extends DataStreamSupporter implements IObjectWithBounds
+```
+
+## Examples
+
+```java
+CadRasterizationOptions rasterization = new CadRasterizationOptions();
+rasterization.setPageWidth(1200);
+rasterization.setPageHeight(800);
+
+PngOptions png = new PngOptions();
+png.setVectorRasterizationOptions(rasterization);
+
+try (Image drawing = Image.load("drawing.dwg")) {
+    drawing.save("drawing.png", png);
+}
+```
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getBounds()](#getBounds) | Gets the image bounds. Custom processing of a drawing depending on its bounds var fileName = @"C:\path\drawing.dwg"; using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { if (drawing.Bounds.Width > 500) { // ... } } |
-| [getContainer()](#getContainer) | Gets the Image container. Gets root (top-level) drawing where current drawing is nested in Image drawing = ... while (drawing.Container != null) { drawing = drawing.Container; } |
-| [getHeight()](#getHeight) | Gets the image height. Prints drawing's height Image drawing = ... System.Console.WriteLine("Drawing's height: " + drawing.Height); |
-| [getPalette()](#getPalette) | Gets or sets the color palette. Asserts DGN drawing contains palette var fileName = @"C:\path\drawing.dgn"; using (DgnImage drawing = (DgnImage)Image.Load(fileName)) { Assert.IsNotNull(drawing.Palette); } |
-| [setPalette(com.aspose.cad.IColorPalette value)](#setPalette-com.aspose.cad.IColorPalette) | Gets or sets the color palette. Asserts DGN drawing contains palette var fileName = @"C:\path\drawing.dgn"; using (DgnImage drawing = (DgnImage)Image.Load(fileName)) { Assert.IsNotNull(drawing.Palette); } |
-| [getSize()](#getSize) | Gets the image size. Processes a drawing if it is not empty var fileName = @"C:\path\drawing.dwg"; using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { if (!drawing.Size.IsEmpty) { // ... } } |
-| [getWidth()](#getWidth) | Gets the image width. Prints drawing's width Image drawing = ... System.Console.WriteLine("Drawing's width: " + drawing.Width); |
-| [hasBackgroundColor()](#hasBackgroundColor) | Deprecated. |
-| [setBackgroundColor(boolean value)](#setBackgroundColor-boolean) | Deprecated. |
-| [getBackgroundColor()](#getBackgroundColor) | Deprecated. |
-| [setBackgroundColor(com.aspose.cad.Color value)](#setBackgroundColor-com.aspose.cad.Color) | Deprecated. |
-| [getUnitType()](#getUnitType) | Gets current unit type. Normalize export page size despite of unit type defined on drawing public static void ExportPageSizeNormalizationExample() { using (CadImage cadImage = (CadImage)Image.Load("fileName.dwg")) { CadVportList viewPorts = cadImage.ViewPorts; CadVportTableObject table = (CadVportTableObject)viewPorts[0]; Console.WriteLine(table.ViewTwistAngle.Value); bool currentUnitIsMetric = false; double currentUnitCoefficient = 1.0; var values = DefineUnitSystem(cadImage.UnitType); currentUnitIsMetric = values.Item1; currentUnitCoefficient = values.Item2; PngOptions pngOptions = new PngOptions(); var rasterizationOptions = new CadRasterizationOptions(); rasterizationOptions.Layouts = new string[] { "Model" }; if (currentUnitIsMetric) { double metersCoeff = 1 / 1000.0; double scaleFactor = metersCoeff / currentUnitCoefficient; rasterizationOptions.PageWidth = (float)(210 * scaleFactor); rasterizationOptions.PageHeight = (float)(297 * scaleFactor); rasterizationOptions.UnitType = UnitType.Millimeter; } else { rasterizationOptions.PageWidth = (float)(8.27f / currentUnitCoefficient); rasterizationOptions.PageHeight = (float)(11.69f / currentUnitCoefficient); rasterizationOptions.UnitType = UnitType.Inch; } pngOptions.VectorRasterizationOptions = rasterizationOptions; cadImage.Save("fileName.png", pngOptions); } } protected static Tuple<bool, double> DefineUnitSystem(UnitType unitType) { var isMetric = false; var coefficient = 1.0; switch (unitType) { case UnitType.Parsec: coefficient = 3.0857 * 10000000000000000.0; isMetric = true; break; case UnitType.LightYear: coefficient = 9.4607 * 1000000000000000.0; isMetric = true; break; case UnitType.AstronomicalUnit: coefficient = 1.4960 * 100000000000.0; isMetric = true; break; case UnitType.Gigameter: coefficient = 1000000000.0; isMetric = true; break; case UnitType.Kilometer: coefficient = 1000.0; isMetric = true; break; case UnitType.Decameter: isMetric = true; coefficient = 10.0; break; case UnitType.Hectometer: isMetric = true; coefficient = 100.0; break; case UnitType.Meter: isMetric = true; coefficient = 1.0; break; case UnitType.Centimenter: isMetric = true; coefficient = 0.01; break; case UnitType.Decimeter: isMetric = true; coefficient = 0.1; break; case UnitType.Millimeter: isMetric = true; coefficient = 0.001; break; case UnitType.Micrometer: isMetric = true; coefficient = 0.000001; break; case UnitType.Nanometer: isMetric = true; coefficient = 0.000000001; break; case UnitType.Angstrom: isMetric = true; coefficient = 0.0000000001; break; case UnitType.Inch: coefficient = 1.0; break; case UnitType.MicroInch: coefficient = 0.000001; break; case UnitType.Mil: coefficient = 0.001; break; case UnitType.Foot: coefficient = 12.0; break; case UnitType.Yard: coefficient = 36.0; break; case UnitType.Mile: coefficient = 63360.0; break; } return new Tuple<bool, double>(isMetric, coefficient); } |
-| [getUnitlessDefaultUnitType()](#getUnitlessDefaultUnitType) | Assumed unit type when UnitType is set to Unitless |
-| [canLoad(String filePath)](#canLoad-java.lang.String) | Determines whether image can be loaded from the specified file path. Checks whether loading of a drawing is possible var fileName = @"C:\path\drawing.dwg"; if (Aspose.CAD.Image.CanLoad(fileName)) { using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { // process the drawing } } |
-| [canLoad(String filePath, LoadOptions loadOptions)](#canLoad-java.lang.String-com.aspose.cad.LoadOptions) | Determines whether an image can be loaded from the specified file path and optionally using the specified open options Checks whether loading of a drawing is possible with specified encoding var fileName = @"C:\path\drawing.dwg"; if (Aspose.CAD.Image.CanLoad(fileName, new LoadOptions { SpecifiedEncoding = CodePages.Japanese })) { using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { // process the drawing } } |
-| [canLoad(InputStream stream)](#canLoad-java.io.InputStream) | Determines whether image can be loaded from the specified stream. Checks whether loading of a drawing is possible from the stream specified using (var f = File.OpenRead("file.dxf")) { var currentPosition = f.Position; if (Image.CanLoad(f)) { Assert.AreEqual(currentPosition, f.Position); // process the drawing... } } |
-| [canLoad(InputStream stream, LoadOptions loadOptions)](#canLoad-java.io.InputStream-com.aspose.cad.LoadOptions) | Determines whether image can be loaded from the specified stream and optionally using the specified loadOptions . Checks whether loading of a drawing is possible from the stream specified with a corresponding encoding using (var f = File.OpenRead("file.dwg", new LoadOptions { SpecifiedEncoding = CodePages.Japanese })) { var currentPosition = f.Position; if (Image.CanLoad(f)) { Assert.AreEqual(currentPosition, f.Position); // process the drawing... } } |
-| [getFileFormat(String filePath)](#getFileFormat-java.lang.String) | Gets the file format. Determines whether file is a DWG drawing var fileFormat = Image.GetFileFormat("file.dwg"); if (fileFormat >= FileFormat.CadR010 && fileFormat <= FileFormat.CadR2010) { Console.WriteLine("This is a DWG drawing"); } |
-| [getStrings()](#getStrings) | Gets all string values from image. |
-| [getFileFormat(InputStream stream)](#getFileFormat-java.io.InputStream) | Gets the file format. Determines whether a stream contains a DXF drawing using (var f = File.OpenRead("file.dxf")) { var fileFormat = Image.GetFileFormat(f); if (fileFormat >= FileFormat.DXFCadR010 && fileFormat <= FileFormat.DXFCadR2010) { Console.WriteLine("This is a DXF drawing"); } } |
-| [load(String filePath, LoadOptions loadOptions)](#load-java.lang.String-com.aspose.cad.LoadOptions) | Loads a new image from the specified file. Loads a drawing to process and unloads all related resources when dispose is called using (var image = Aspose.CAD.Image.Load("fileName.dwg", new LoadOptions { UnloadOnDispose = true })) { // process the drawing } |
-| [load(String filePath)](#load-java.lang.String) | Loads a new image from the specified file. Loads a drawing to process using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { // process the drawing } |
-| [load(InputStream stream, LoadOptions loadOptions)](#load-java.io.InputStream-com.aspose.cad.LoadOptions) | Loads a new image from the specified stream. Loads a drawing to process from corresponding stream and unloads all related resources when dispose is called using (var image = Aspose.CAD.Image.Load(File.OpenRead("fileName.dwg"), new LoadOptions { UnloadOnDispose = true })) { // process the drawing } |
-| [load(InputStream stream)](#load-java.io.InputStream) | Loads a new image from the specified stream. Loads a drawing to process from corresponding stream using (var image = Aspose.CAD.Image.Load(File.OpenRead("fileName.dwg")) { // process the drawing } |
-| [canSave(ImageOptionsBase options)](#canSave-com.aspose.cad.ImageOptionsBase) | Determines whether image can be saved to the specified file format represented by the passed save options. Checks whether export is possible to BMP with default options using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { if (image.CanSave(new BmpOptions())) { // export to BMP format is possible with this options } } |
-| [save()](#save) | Saves the image data to the underlying stream. Saves all changes made to drawing. Note: Only DXF is currently supported using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { image.Save(); } |
-| [save(String filePath, ImageOptionsBase options)](#save-java.lang.String-com.aspose.cad.ImageOptionsBase) | Saves the object's data to the specified file location in the specified file format according to save options. Exports drawing to BMP with specified size using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { image.Save("targetFile.bmp", new BmpOptions() { VectorRasterizationOptions = new CadRasterizationOptions() { PageWidth = 640, PageHeight = 480 } }); } |
-| [save(OutputStream stream, ImageOptionsBase optionsBase)](#save-java.io.OutputStream-com.aspose.cad.ImageOptionsBase) | Saves the image's data to the specified stream in the specified file format according to save options. |
+| abstract [cacheData](../../com.aspose.cad/datastreamsupporter/#cachedata)() | Caches the data and ensures no additional data loading will be performed from the underlying `DataStreamSupporter.DataStreamContainer`. |
+| static [canLoad](#canload)(String) | Determines whether image can be loaded from the specified file path. |
+| static [canLoad](#canload_1)(String, LoadOptions) | Determines whether an image can be loaded from the specified file path and optionally using the specified open options |
+| static [canLoad](#canload_2)(InputStream) | Determines whether image can be loaded from the specified stream. |
+| static [canLoad](#canload_3)(InputStream, LoadOptions) | Determines whether image can be loaded from the specified stream and optionally using the specified `loadOptions`. |
+| [canSave](#cansave)(ImageOptionsBase) | Determines whether this drawing can be exported with the supplied save options. |
+| [close](../../com.aspose.cad/disposableobject/#close)() | Implements the Closable interface and can be used in the try-with-resources statement since JDK 1.7. This method simply call dispose method. |
+| [dispose](../../com.aspose.cad/disposableobject/#dispose)() | Disposes the current instance. |
+| [equals](#equals)(Object) |  |
+| [getAnnotationService](#getannotationservice)() | Returns the annotation service. |
+| [getBounds](#getbounds)() | Returns the bounds of this drawing. The returned rectangle starts at the origin and uses the current [`image size`](#getsize); calling this method also verifies that the image has not been disposed. |
+| [getClass](#getclass)() |  |
+| [getContainer](#getcontainer)() | Returns the parent image that contains this image. A `null` value identifies a top-level drawing. Follow the container chain when an operation must be applied to the owning drawing: |
+| [getCustomProperties](#getcustomproperties)() | Returns format-specific custom properties exposed by an overriding image implementation. The base class does not provide custom properties. |
+| [getDataStreamContainer](../../com.aspose.cad/datastreamsupporter/#getdatastreamcontainer)() | Returns the object's data stream. |
+| [getDepth](#getdepth)() | Returns the drawing depth reported by this image implementation. The base implementation returns `0`; format-specific subclasses may override it when depth is meaningful. |
+| [getDisposed](../../com.aspose.cad/disposableobject/#getdisposed)() | Returns a value indicating whether this instance is disposed. |
+| static [getFileFormat](#getfileformat)(String) | Returns the file format. |
+| static [getFileFormat](#getfileformat_1)(InputStream) | Returns the file format. |
+| abstract [getHeight](#getheight)() | Returns the current drawing height. |
+| [getPalette](#getpalette)() | Returns the color palette associated with this image. |
+| [getSize](#getsize)() | Returns the current drawing dimensions as a new `Size` value. |
+| [getStrings](#getstrings)() | Returns all string values from image. |
+| [getUnitType](#getunittype)() | Returns current unit type. |
+| [getUnitlessDefaultUnitType](#getunitlessdefaultunittype)() | Assumed unit type when UnitType is set to Unitless |
+| [getWatermarkGuardService](#getwatermarkguardservice)() | Returns the watermark service associated with this drawing. |
+| abstract [getWidth](#getwidth)() | Returns the current drawing width. |
+| [hashCode](#hashcode)() |  |
+| abstract [isCached](../../com.aspose.cad/datastreamsupporter/#iscached)() | Returns a value indicating whether object's data is cached currently and no data reading is required. |
+| static [load](#load)(String, LoadOptions) | Loads a drawing from a file using the specified options. |
+| static [load](#load_1)(String) | Loads a drawing from a file using default `LoadOptions`. |
+| static [load](#load_2)(InputStream, LoadOptions) | Loads a drawing from an input stream using the specified options. |
+| static [load](#load_3)(InputStream, String, LoadOptions) | Loads a drawing from a stream and uses `fileName` as the format hint. This overload is useful when the stream itself has no file-system name. |
+| static [load](#load_4)(InputStream) | Loads a drawing from an input stream using default `LoadOptions`. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [save](#save)() | Saves the image data to the underlying stream. |
+| [save](#save_1)(String, ImageOptionsBase) | Exports this drawing to a file using the specified format options. The concrete [`ImageOptionsBase`](../../com.aspose.cad.imageoptions/imageoptionsbase/) implementation selects the target format. |
+| [save](#save_2)(OutputStream, ImageOptionsBase) | Exports this drawing to an output stream using the specified format options. The method writes synchronously and does not close the caller-owned stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(OutputStream) | Saves the object's data to the specified stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(RandomAccessFile) | Saves the object's data to the specified stream. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(String) | Saves the object's data to the specified file location. |
+| [save](../../com.aspose.cad/datastreamsupporter/#save)(String, boolean) | Saves the object's data to the specified file location. |
+| [setPalette](#setpalette)(IColorPalette) | Replaces the color palette associated with this image. Palette change notifications are raised before and after the value is replaced; assigning the current instance has no effect. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### getBounds() {#getBounds}
-```java
-public com.aspose.cad.Rectangle getBounds()
-```
+### canLoad(String) {#canload}
 
-Gets the image bounds. Custom processing of a drawing depending on its bounds var fileName = @"C:\path\drawing.dwg"; using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { if (drawing.Bounds.Width > 500) { // ... } }
+Determines whether image can be loaded from the specified file path.
 
-**Returns:** com.aspose.cad.Rectangle - The image bounds.
-
-### getContainer() {#getContainer}
-```java
-public Image getContainer()
-```
-
-Gets the Image container. Gets root (top-level) drawing where current drawing is nested in Image drawing = ... while (drawing.Container != null) { drawing = drawing.Container; }
-
-**Returns:** Image - The Image container. If this property is not null it indicates the image is contained whithin another image.
-
-### getHeight() {#getHeight}
-```java
-public abstract int getHeight()
-```
-
-Gets the image height. Prints drawing's height Image drawing = ... System.Console.WriteLine("Drawing's height: " + drawing.Height);
-
-**Returns:** int - The image height.
-
-### getPalette() {#getPalette}
-```java
-public com.aspose.cad.IColorPalette getPalette()
-```
-
-Gets or sets the color palette. Asserts DGN drawing contains palette var fileName = @"C:\path\drawing.dgn"; using (DgnImage drawing = (DgnImage)Image.Load(fileName)) { Assert.IsNotNull(drawing.Palette); }
-
-**Returns:** com.aspose.cad.IColorPalette - The color palette.
-
-### setPalette(com.aspose.cad.IColorPalette value) {#setPalette-com.aspose.cad.IColorPalette}
-```java
-public void setPalette(com.aspose.cad.IColorPalette value)
-```
-
-Gets or sets the color palette. Asserts DGN drawing contains palette var fileName = @"C:\path\drawing.dgn"; using (DgnImage drawing = (DgnImage)Image.Load(fileName)) { Assert.IsNotNull(drawing.Palette); }
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.IColorPalette | The color palette. |
-
-### getSize() {#getSize}
-```java
-public com.aspose.cad.Size getSize()
-```
-
-Gets the image size. Processes a drawing if it is not empty var fileName = @"C:\path\drawing.dwg"; using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { if (!drawing.Size.IsEmpty) { // ... } }
-
-**Returns:** com.aspose.cad.Size - The image size.
-
-### getWidth() {#getWidth}
-```java
-public abstract int getWidth()
-```
-
-Gets the image width. Prints drawing's width Image drawing = ... System.Console.WriteLine("Drawing's width: " + drawing.Width);
-
-**Returns:** int - The image width.
-
-### hasBackgroundColor() {#hasBackgroundColor}
-```java
-@Deprecated public boolean hasBackgroundColor()
-```
-
-Deprecated.
-
-**Returns:** boolean
-
-### setBackgroundColor(boolean value) {#setBackgroundColor-boolean}
-```java
-@Deprecated public void setBackgroundColor(boolean value)
-```
-
-Deprecated.
-
-### getBackgroundColor() {#getBackgroundColor}
-```java
-@Deprecated public com.aspose.cad.Color getBackgroundColor()
-```
-
-Deprecated.
-
-**Returns:** com.aspose.cad.Color
-
-### setBackgroundColor(com.aspose.cad.Color value) {#setBackgroundColor-com.aspose.cad.Color}
-```java
-@Deprecated public void setBackgroundColor(com.aspose.cad.Color value)
-```
-
-Deprecated.
-
-### getUnitType() {#getUnitType}
-```java
-public int getUnitType()
-```
-
-Gets current unit type. Normalize export page size despite of unit type defined on drawing public static void ExportPageSizeNormalizationExample() { using (CadImage cadImage = (CadImage)Image.Load("fileName.dwg")) { CadVportList viewPorts = cadImage.ViewPorts; CadVportTableObject table = (CadVportTableObject)viewPorts[0]; Console.WriteLine(table.ViewTwistAngle.Value); bool currentUnitIsMetric = false; double currentUnitCoefficient = 1.0; var values = DefineUnitSystem(cadImage.UnitType); currentUnitIsMetric = values.Item1; currentUnitCoefficient = values.Item2; PngOptions pngOptions = new PngOptions(); var rasterizationOptions = new CadRasterizationOptions(); rasterizationOptions.Layouts = new string[] { "Model" }; if (currentUnitIsMetric) { double metersCoeff = 1 / 1000.0; double scaleFactor = metersCoeff / currentUnitCoefficient; rasterizationOptions.PageWidth = (float)(210 * scaleFactor); rasterizationOptions.PageHeight = (float)(297 * scaleFactor); rasterizationOptions.UnitType = UnitType.Millimeter; } else { rasterizationOptions.PageWidth = (float)(8.27f / currentUnitCoefficient); rasterizationOptions.PageHeight = (float)(11.69f / currentUnitCoefficient); rasterizationOptions.UnitType = UnitType.Inch; } pngOptions.VectorRasterizationOptions = rasterizationOptions; cadImage.Save("fileName.png", pngOptions); } } protected static Tuple<bool, double> DefineUnitSystem(UnitType unitType) { var isMetric = false; var coefficient = 1.0; switch (unitType) { case UnitType.Parsec: coefficient = 3.0857 * 10000000000000000.0; isMetric = true; break; case UnitType.LightYear: coefficient = 9.4607 * 1000000000000000.0; isMetric = true; break; case UnitType.AstronomicalUnit: coefficient = 1.4960 * 100000000000.0; isMetric = true; break; case UnitType.Gigameter: coefficient = 1000000000.0; isMetric = true; break; case UnitType.Kilometer: coefficient = 1000.0; isMetric = true; break; case UnitType.Decameter: isMetric = true; coefficient = 10.0; break; case UnitType.Hectometer: isMetric = true; coefficient = 100.0; break; case UnitType.Meter: isMetric = true; coefficient = 1.0; break; case UnitType.Centimenter: isMetric = true; coefficient = 0.01; break; case UnitType.Decimeter: isMetric = true; coefficient = 0.1; break; case UnitType.Millimeter: isMetric = true; coefficient = 0.001; break; case UnitType.Micrometer: isMetric = true; coefficient = 0.000001; break; case UnitType.Nanometer: isMetric = true; coefficient = 0.000000001; break; case UnitType.Angstrom: isMetric = true; coefficient = 0.0000000001; break; case UnitType.Inch: coefficient = 1.0; break; case UnitType.MicroInch: coefficient = 0.000001; break; case UnitType.Mil: coefficient = 0.001; break; case UnitType.Foot: coefficient = 12.0; break; case UnitType.Yard: coefficient = 36.0; break; case UnitType.Mile: coefficient = 63360.0; break; } return new Tuple<bool, double>(isMetric, coefficient); }
-
-**Returns:** int
-
-### getUnitlessDefaultUnitType() {#getUnitlessDefaultUnitType}
-```java
-public int getUnitlessDefaultUnitType()
-```
-
-Assumed unit type when UnitType is set to Unitless
-
-**Returns:** int
-
-### canLoad(String filePath) {#canLoad-java.lang.String}
 ```java
 public static boolean canLoad(String filePath)
 ```
 
-Determines whether image can be loaded from the specified file path. Checks whether loading of a drawing is possible var fileName = @"C:\path\drawing.dwg"; if (Aspose.CAD.Image.CanLoad(fileName)) { using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { // process the drawing } }
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | filePath | String | The file path. |
 
-**Returns:** boolean - true if image can be loaded from the specified file; otherwise, false .
+**Returns:** `true` if image can be loaded from the specified file; otherwise, `false`.
 
-### canLoad(String filePath, LoadOptions loadOptions) {#canLoad-java.lang.String-com.aspose.cad.LoadOptions}
+### canLoad(String, LoadOptions) {#canload_1}
+
+Determines whether an image can be loaded from the specified file path and optionally using the specified open options
+
 ```java
 public static boolean canLoad(String filePath, LoadOptions loadOptions)
 ```
 
-Determines whether an image can be loaded from the specified file path and optionally using the specified open options Checks whether loading of a drawing is possible with specified encoding var fileName = @"C:\path\drawing.dwg"; if (Aspose.CAD.Image.CanLoad(fileName, new LoadOptions { SpecifiedEncoding = CodePages.Japanese })) { using (Aspose.CAD.Image drawing = Aspose.CAD.Image.Load(fileName)) { // process the drawing } }
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | filePath | String | The file path. |
 | loadOptions | LoadOptions | The load options. |
 
-**Returns:** boolean - true if an image can be loaded from the specified file; otherwise, false .
+**Returns:** `true` if an image can be loaded from the specified file; otherwise, `false`.
 
-### canLoad(InputStream stream) {#canLoad-java.io.InputStream}
+### canLoad(InputStream) {#canload_2}
+
+Determines whether image can be loaded from the specified stream.
+
 ```java
 public static boolean canLoad(InputStream stream)
 ```
 
-Determines whether image can be loaded from the specified stream. Checks whether loading of a drawing is possible from the stream specified using (var f = File.OpenRead("file.dxf")) { var currentPosition = f.Position; if (Image.CanLoad(f)) { Assert.AreEqual(currentPosition, f.Position); // process the drawing... } }
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | stream | InputStream | The stream to load from. |
 
-**Returns:** boolean - true if image can be loaded from the specified stream; otherwise, false .
+**Returns:** `true` if image can be loaded from the specified stream; otherwise, `false`.
 
-### canLoad(InputStream stream, LoadOptions loadOptions) {#canLoad-java.io.InputStream-com.aspose.cad.LoadOptions}
+### canLoad(InputStream, LoadOptions) {#canload_3}
+
+Determines whether image can be loaded from the specified stream and optionally using the specified `loadOptions`.
+
 ```java
 public static boolean canLoad(InputStream stream, LoadOptions loadOptions)
 ```
 
-Determines whether image can be loaded from the specified stream and optionally using the specified loadOptions . Checks whether loading of a drawing is possible from the stream specified with a corresponding encoding using (var f = File.OpenRead("file.dwg", new LoadOptions { SpecifiedEncoding = CodePages.Japanese })) { var currentPosition = f.Position; if (Image.CanLoad(f)) { Assert.AreEqual(currentPosition, f.Position); // process the drawing... } }
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | stream | InputStream | The stream to load from. |
 | loadOptions | LoadOptions | The load options. |
 
-**Returns:** boolean - true if image can be loaded from the specified stream; otherwise, false .
+**Returns:** `true` if image can be loaded from the specified stream; otherwise, `false`.
 
-### getFileFormat(String filePath) {#getFileFormat-java.lang.String}
+### canSave(ImageOptionsBase) {#cansave}
+
+Determines whether this drawing can be exported with the supplied save options.
+
 ```java
-public static long getFileFormat(String filePath)
+public final boolean canSave(ImageOptionsBase options)
 ```
-
-Gets the file format. Determines whether file is a DWG drawing var fileFormat = Image.GetFileFormat("file.dwg"); if (fileFormat >= FileFormat.CadR010 && fileFormat <= FileFormat.CadR2010) { Console.WriteLine("This is a DWG drawing"); }
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | The file path. The file format determined does not mean that the specified image may be loaded. Use one of the CanLoad method overloads to determine whether file may be loaded. |
+| options | ImageOptionsBase | save options that identify the target format |
 
-**Returns:** long - The determined file format.
+**Returns:** `true` when the target format is supported for this drawing
 
-### getStrings() {#getStrings}
+### equals(Object) {#equals}
+
 ```java
-public String[] getStrings()
+public boolean equals(Object arg0)
 ```
-
-Gets all string values from image.
-
-**Returns:** String[] - The array with string values.
-
-### getFileFormat(InputStream stream) {#getFileFormat-java.io.InputStream}
-```java
-public static long getFileFormat(InputStream stream)
-```
-
-Gets the file format. Determines whether a stream contains a DXF drawing using (var f = File.OpenRead("file.dxf")) { var fileFormat = Image.GetFileFormat(f); if (fileFormat >= FileFormat.DXFCadR010 && fileFormat <= FileFormat.DXFCadR2010) { Console.WriteLine("This is a DXF drawing"); } }
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | InputStream | The stream. The file format determined does not mean that the specified image may be loaded. Use one of the CanLoad method overloads to determine whether stream may be loaded. |
+| arg0 | Object |  |
 
-**Returns:** long - The determined file format.
+**Returns:** boolean
 
-### load(String filePath, LoadOptions loadOptions) {#load-java.lang.String-com.aspose.cad.LoadOptions}
+### getAnnotationService() {#getannotationservice}
+
+Returns the annotation service.
+
+The annotation service.
+
 ```java
-public static Image load(String filePath, LoadOptions loadOptions)
+public IAnnotationService getAnnotationService()
 ```
 
-Loads a new image from the specified file. Loads a drawing to process and unloads all related resources when dispose is called using (var image = Aspose.CAD.Image.Load("fileName.dwg", new LoadOptions { UnloadOnDispose = true })) { // process the drawing }
+**Returns:** the annotation service.
 
-**Parameters:**
+### getBounds() {#getbounds}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| filePath | String | The file path to load image from. |
-| loadOptions | LoadOptions | The load options. |
+Returns the bounds of this drawing.
+The returned rectangle starts at the origin and uses the current
+[`image size`](#getsize); calling this method also verifies
+that the image has not been disposed.
 
-**Returns:** Image - The loaded drawing.
-
-### load(String filePath) {#load-java.lang.String}
 ```java
-public static Image load(String filePath)
+public final Rectangle getBounds()
 ```
 
-Loads a new image from the specified file. Loads a drawing to process using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { // process the drawing }
+**Returns:** a new rectangle describing the drawing bounds
 
-**Parameters:**
+| Exception | Condition |
+| --- | --- |
+| ObjectDisposedException | if this image has already been disposed |
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| filePath | String | The file path to load image from. |
+### getClass() {#getclass}
 
-**Returns:** Image - The loaded drawing.
-
-### load(InputStream stream, LoadOptions loadOptions) {#load-java.io.InputStream-com.aspose.cad.LoadOptions}
 ```java
-public static Image load(InputStream stream, LoadOptions loadOptions)
+public final Class getClass()
 ```
 
-Loads a new image from the specified stream. Loads a drawing to process from corresponding stream and unloads all related resources when dispose is called using (var image = Aspose.CAD.Image.Load(File.OpenRead("fileName.dwg"), new LoadOptions { UnloadOnDispose = true })) { // process the drawing }
+**Returns:** Class
 
-**Parameters:**
+### getContainer() {#getcontainer}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stream | InputStream | The stream to load image from. |
-| loadOptions | LoadOptions | The load options. |
+Returns the parent image that contains this image.
+A `null` value identifies a top-level drawing. Follow the container
+chain when an operation must be applied to the owning drawing:
 
-**Returns:** Image - The loaded drawing.
-
-### load(InputStream stream) {#load-java.io.InputStream}
 ```java
-public static Image load(InputStream stream)
+public final Image getContainer()
 ```
 
-Loads a new image from the specified stream. Loads a drawing to process from corresponding stream using (var image = Aspose.CAD.Image.Load(File.OpenRead("fileName.dwg")) { // process the drawing }
+**Returns:** the parent image, or `null` for a top-level drawing
 
-**Parameters:**
+### getCustomProperties() {#getcustomproperties}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stream | InputStream | The stream to load image from. |
+Returns format-specific custom properties exposed by an overriding image
+implementation. The base class does not provide custom properties.
 
-**Returns:** Image - The loaded drawing.
-
-### canSave(ImageOptionsBase options) {#canSave-com.aspose.cad.ImageOptionsBase}
 ```java
-public boolean canSave(ImageOptionsBase options)
+public Map<String,String> getCustomProperties()
 ```
 
-Determines whether image can be saved to the specified file format represented by the passed save options. Checks whether export is possible to BMP with default options using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { if (image.CanSave(new BmpOptions())) { // export to BMP format is possible with this options } }
+**Returns:** the custom property map in an overriding implementation
 
-**Parameters:**
+| Exception | Condition |
+| --- | --- |
+| NotImplementedException | always in the base implementation |
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| options | ImageOptionsBase | The save options to use. |
+### getDepth() {#getdepth}
 
-**Returns:** boolean - true if image can be saved to the specified file format represented by the passed save options; otherwise, false .
+Returns the drawing depth reported by this image implementation.
+The base implementation returns `0`; format-specific subclasses
+may override it when depth is meaningful.
 
-### save() {#save}
 ```java
-public final void save()
+public int getDepth()
 ```
 
-Saves the image data to the underlying stream. Saves all changes made to drawing. Note: Only DXF is currently supported using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { image.Save(); }
+**Returns:** the drawing depth, or `0` when it is not defined
 
-### save(String filePath, ImageOptionsBase options) {#save-java.lang.String-com.aspose.cad.ImageOptionsBase}
+### getFileFormat(String) {#getfileformat}
+
+Returns the file format.
+
 ```java
-public void save(String filePath, ImageOptionsBase options)
+public static FileFormat getFileFormat(String filePath)
 ```
-
-Saves the object's data to the specified file location in the specified file format according to save options. Exports drawing to BMP with specified size using (var image = Aspose.CAD.Image.Load("fileName.dwg")) { image.Save("targetFile.bmp", new BmpOptions() { VectorRasterizationOptions = new CadRasterizationOptions() { PageWidth = 640, PageHeight = 480 } }); }
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | filePath | String | The file path. |
-| options | ImageOptionsBase | The options. |
 
-### save(OutputStream stream, ImageOptionsBase optionsBase) {#save-java.io.OutputStream-com.aspose.cad.ImageOptionsBase}
+**Returns:** The determined file format.
+
+### getFileFormat(InputStream) {#getfileformat_1}
+
+Returns the file format.
+
+```java
+public static FileFormat getFileFormat(InputStream stream)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | The stream. |
+
+**Returns:** The determined file format.
+
+### getHeight() {#getheight}
+
+Returns the current drawing height.
+
+```java
+public abstract int getHeight()
+```
+
+**Returns:** the drawing height
+
+### getPalette() {#getpalette}
+
+Returns the color palette associated with this image.
+
+```java
+public final IColorPalette getPalette()
+```
+
+**Returns:** the current palette, which may be `null`
+
+### getSize() {#getsize}
+
+Returns the current drawing dimensions as a new `Size` value.
+
+```java
+public final Size getSize()
+```
+
+**Returns:** a size composed from [`Image.getWidth()`](#getwidth) and [`Image.getHeight()`](#getheight)
+
+| Exception | Condition |
+| --- | --- |
+| ObjectDisposedException | if this image has already been disposed |
+
+### getStrings() {#getstrings}
+
+Returns all string values from image.
+
+```java
+public String[] getStrings()
+```
+
+**Returns:** The array with string values.
+
+### getUnitType() {#getunittype}
+
+Returns current unit type.
+
+```java
+public UnitType getUnitType()
+```
+
+**Returns:** current unit type.
+
+### getUnitlessDefaultUnitType() {#getunitlessdefaultunittype}
+
+Assumed unit type when UnitType is set to Unitless
+
+```java
+public UnitType getUnitlessDefaultUnitType()
+```
+
+**Returns:** assumed unit type when UnitType is set to Unitless.
+
+### getWatermarkGuardService() {#getwatermarkguardservice}
+
+Returns the watermark service associated with this drawing.
+
+The service is created lazily and reused for the lifetime of this drawing. The
+returned implementation also implements [`IWatermarkGuardService`](../../com.aspose.cad.watermarkguard/iwatermarkguardservice/); cast it to
+that public interface to configure text or image watermark operations.
+
+```java
+public com.aspose.cad_internal.watermarkguard.IWatermarkGuardInternal getWatermarkGuardService()
+```
+
+**Returns:** the drawing's watermark service implementation
+
+### getWidth() {#getwidth}
+
+Returns the current drawing width.
+
+```java
+public abstract int getWidth()
+```
+
+**Returns:** the drawing width
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### load(String, LoadOptions) {#load}
+
+Loads a drawing from a file using the specified options.
+
+The returned image owns resources associated with the drawing and should be closed:
+
+```java
+public static Image load(String filePath, LoadOptions loadOptions)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filePath | String | path of the drawing to load |
+| loadOptions | LoadOptions | loading options; must not be `null` |
+
+**Returns:** the loaded drawing
+
+### load(String) {#load_1}
+
+Loads a drawing from a file using default `LoadOptions`.
+
+```java
+public static Image load(String filePath)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filePath | String | path of the drawing to load |
+
+**Returns:** the loaded drawing
+
+### load(InputStream, LoadOptions) {#load_2}
+
+Loads a drawing from an input stream using the specified options.
+
+```java
+public static Image load(InputStream stream, LoadOptions loadOptions)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | stream containing the drawing data |
+| loadOptions | LoadOptions | loading options; must not be `null` |
+
+**Returns:** the loaded drawing
+
+### load(InputStream, String, LoadOptions) {#load_3}
+
+Loads a drawing from a stream and uses `fileName` as the format hint.
+This overload is useful when the stream itself has no file-system name.
+
+```java
+public static Image load(InputStream stream, String fileName, LoadOptions loadOptions)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | stream containing the drawing data |
+| fileName | String | file name, including its extension, used as a format hint |
+| loadOptions | LoadOptions | loading options, or `null` to use defaults |
+
+**Returns:** the loaded drawing
+
+### load(InputStream) {#load_4}
+
+Loads a drawing from an input stream using default `LoadOptions`.
+
+```java
+public static Image load(InputStream stream)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | stream containing the drawing data |
+
+**Returns:** the loaded drawing
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### save() {#save}
+
+Saves the image data to the underlying stream.
+
+```java
+public final void save()
+```
+
+### save(String, ImageOptionsBase) {#save_1}
+
+Exports this drawing to a file using the specified format options.
+The concrete [`ImageOptionsBase`](../../com.aspose.cad.imageoptions/imageoptionsbase/) implementation selects the target format.
+
+```java
+public void save(String filePath, ImageOptionsBase options)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filePath | String | destination file path |
+| options | ImageOptionsBase | options for the target format; must not be `null` |
+
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | if `options` is `null` |
+| [ImageSaveException](../../com.aspose.cad.cadexceptions/imagesaveexception/) | if the drawing cannot be exported |
+
+### save(OutputStream, ImageOptionsBase) {#save_2}
+
+Exports this drawing to an output stream using the specified format options.
+The method writes synchronously and does not close the caller-owned stream.
+
 ```java
 public void save(OutputStream stream, ImageOptionsBase optionsBase)
 ```
 
-Saves the image's data to the specified stream in the specified file format according to save options.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | OutputStream | destination stream; it remains open after this method returns |
+| optionsBase | ImageOptionsBase | options for the target format; must not be `null` |
 
-**Parameters:**
+| Exception | Condition |
+| --- | --- |
+| ArgumentNullException | if `optionsBase` is `null` |
+| ArgumentException | if the requested target format is not supported |
+| [ImageSaveException](../../com.aspose.cad.cadexceptions/imagesaveexception/) | if the drawing cannot be exported |
+
+### setPalette(IColorPalette) {#setpalette}
+
+Replaces the color palette associated with this image.
+Palette change notifications are raised before and after the value is
+replaced; assigning the current instance has no effect.
+
+```java
+public final void setPalette(IColorPalette value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | OutputStream | The stream to save the image's data to. |
-| optionsBase | ImageOptionsBase | The save options. |
+| value | IColorPalette | the new palette, or `null` to remove the palette |
 
-**Throws:**
+### toString() {#tostring}
 
-- `com.aspose.ms.System.ArgumentNullException` - optionsBase
-- `com.aspose.ms.System.ArgumentException` - Cannot save to the specified format as it is not supported at the moment.;optionsBase
-- `com.aspose.cad.cadexceptions.ImageSaveException` - Image export failed.
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DataStreamSupporter](../datastreamsupporter/)
+* interface [IObjectWithBounds](../iobjectwithbounds/)
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

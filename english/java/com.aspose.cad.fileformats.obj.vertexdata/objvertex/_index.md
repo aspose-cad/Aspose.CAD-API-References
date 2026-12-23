@@ -1,44 +1,52 @@
-﻿---
-title: "ObjVertex"
-linktitle: "ObjVertex"
-second_title: "Aspose.CAD for Java"
-description: "The OBJ vertex."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.obj.vertexdata/objvertex/
 ---
-
-**All Implemented Interfaces:** com.aspose.ms.System.IEquatable
+title: "ObjVertex Class"
+linktitle: "ObjVertex"
+articleTitle: "ObjVertex"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.obj.vertexdata.ObjVertex class. The OBJ vertex."
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.obj.vertexdata/objvertex/"
+keywords: "ObjVertex, com.aspose.cad.fileformats.obj.vertexdata, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ObjVertex class
 
 The OBJ vertex.
 
+```java
+public class ObjVertex implements com.aspose.ms.System.IEquatable<ObjVertex>
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ObjVertex(float x, float y, float z)](#ObjVertex-float-float-float) | Initializes a new instance of the ObjVertex class. |
+| [ObjVertex](#constructor)(float, float, float) | Initializes a new instance of the `ObjVertex` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getX()](#getX) | Gets the x coordinate. |
-| [getY()](#getY) | Gets the y coordinate. |
-| [getZ()](#getZ) | Gets the z coordinate. |
-| [op_Equality(ObjVertex a, ObjVertex b)](#op_Equality-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex) | Overloading the equality operator. |
-| [op_Inequality(ObjVertex a, ObjVertex b)](#op_Inequality-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex) | Overloading the inequality operator. |
-| [equals(Object obj)](#equals-java.lang.Object) | Indicates whether the current object is equal to another object. |
-| [equals(ObjVertex other)](#equals-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex) | Indicates whether the current object is equal to another object of the same type. |
-| [hashCode()](#hashCode) | Gets hash code. |
+| [equals](#equals)(Object) | Indicates whether the current object is equal to another object. |
+| [equals](#equals_1)(ObjVertex) | Indicates whether the current object is equal to another object of the same type. |
+| [getClass](#getclass)() |  |
+| [getX](#getx)() | Returns the x coordinate. |
+| [getY](#gety)() | Returns the y coordinate. |
+| [getZ](#getz)() | Returns the z coordinate. |
+| [hashCode](#hashcode)() | Gets hash code. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| static [op_Equality](#op_equality)(ObjVertex, ObjVertex) | Overloading the equality operator. |
+| static [op_Inequality](#op_inequality)(ObjVertex, ObjVertex) | Overloading the inequality operator. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ObjVertex(float x, float y, float z) {#ObjVertex-float-float-float}
-```java
-public ObjVertex(float x, float y, float z)
-```
+### ObjVertex(float, float, float) {#constructor}
 
-Initializes a new instance of the ObjVertex class.
-
-**Parameters:**
+Initializes a new instance of the [`ObjVertex`](../objvertex/) class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -46,101 +54,161 @@ Initializes a new instance of the ObjVertex class.
 | y | float | The y coordinate. |
 | z | float | The z coordinate. |
 
-### getX() {#getX}
-```java
-public final float getX()
-```
-
-Gets the x coordinate.
-
-**Returns:** float
-
-### getY() {#getY}
-```java
-public final float getY()
-```
-
-Gets the y coordinate.
-
-**Returns:** float
-
-### getZ() {#getZ}
-```java
-public final float getZ()
-```
-
-Gets the z coordinate.
-
-**Returns:** float
-
-### op_Equality(ObjVertex a, ObjVertex b) {#op_Equality-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex}
-```java
-public static boolean op_Equality(ObjVertex a, ObjVertex b)
-```
-
-Overloading the equality operator.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| a | ObjVertex | The first instance. |
-| b | ObjVertex | The second instance. |
-
-**Returns:** boolean - The value indicating whether instances are equal.
-
-### op_Inequality(ObjVertex a, ObjVertex b) {#op_Inequality-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex}
-```java
-public static boolean op_Inequality(ObjVertex a, ObjVertex b)
-```
-
-Overloading the inequality operator.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| a | ObjVertex | The first instance. |
-| b | ObjVertex | The second instance. |
-
-**Returns:** boolean - The value indicating whether instances are not equal.
-
-### equals(Object obj) {#equals-java.lang.Object}
-```java
-public boolean equals(Object obj)
-```
+### equals(Object) {#equals}
 
 Indicates whether the current object is equal to another object.
 
-**Parameters:**
+```java
+public boolean equals(Object obj)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | obj | Object | An object to compare with this object. |
 
-**Returns:** boolean - true if the current object is equal to the obj parameter; otherwise, false.
+**Returns:** true if the current object is equal to the `obj` parameter; otherwise, false.
 
-### equals(ObjVertex other) {#equals-com.aspose.cad.fileformats.obj.vertexdata.ObjVertex}
-```java
-public final boolean equals(ObjVertex other)
-```
+### equals(ObjVertex) {#equals_1}
 
 Indicates whether the current object is equal to another object of the same type.
 
-**Parameters:**
+```java
+public final boolean equals(ObjVertex other)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | other | ObjVertex | An object to compare with this object. |
 
-**Returns:** boolean - true if the current object is equal to the other parameter; otherwise, false.
+**Returns:** true if the current object is equal to the `other` parameter; otherwise, false.
 
-### hashCode() {#hashCode}
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getX() {#getx}
+
+Returns the x coordinate.
+
+```java
+public final float getX()
+```
+
+**Returns:** the x coordinate.
+
+### getY() {#gety}
+
+Returns the y coordinate.
+
+```java
+public final float getY()
+```
+
+**Returns:** the y coordinate.
+
+### getZ() {#getz}
+
+Returns the z coordinate.
+
+```java
+public final float getZ()
+```
+
+**Returns:** the z coordinate.
+
+### hashCode() {#hashcode}
+
+Gets hash code.
+
 ```java
 public int hashCode()
 ```
 
-Gets hash code.
+**Returns:** The `int`.
 
-**Returns:** int - The int .
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### op_Equality(ObjVertex, ObjVertex) {#op_equality}
+
+Overloading the equality operator.
+
+```java
+public static boolean op_Equality(ObjVertex a, ObjVertex b)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| a | ObjVertex | The first instance. |
+| b | ObjVertex | The second instance. |
+
+**Returns:** The value indicating whether instances are equal.
+
+### op_Inequality(ObjVertex, ObjVertex) {#op_inequality}
+
+Overloading the inequality operator.
+
+```java
+public static boolean op_Inequality(ObjVertex a, ObjVertex b)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| a | ObjVertex | The first instance. |
+| b | ObjVertex | The second instance. |
+
+**Returns:** The value indicating whether instances are not equal.
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.obj.vertexdata](../../com.aspose.cad.fileformats.obj.vertexdata/)
+* assembly [Aspose.CAD](../../)
 

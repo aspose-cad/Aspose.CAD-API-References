@@ -1,49 +1,122 @@
-﻿---
-title: "CadLwPolylineFlag"
-linktitle: "CadLwPolylineFlag"
-second_title: "Aspose.CAD for Java"
-description: "The Cad LWPOLYLINE flags."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadlwpolylineflag/
 ---
+title: "CadLwPolylineFlag Class"
+linktitle: "CadLwPolylineFlag"
+articleTitle: "CadLwPolylineFlag"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadLwPolylineFlag class. The Cad LWPOLYLINE flags."
+type: docs
+weight: 290
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadlwpolylineflag/"
+keywords: "CadLwPolylineFlag, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadLwPolylineFlag class
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+The Cad LWPOLYLINE flags.
 
-The Cad LWPOLYLINE flags. CadLwPolyline.Flag
+```java
+public final class CadLwPolylineFlag extends com.aspose.ms.System.Enum
+```
 
-## Enum Values
+## Methods
 
-| Field | Description |
+| Name | Description |
 | --- | --- |
-| [None](#None) | The none flags. |
-| [Closed](#Closed) | The close polyline. |
-| [Plinegen](#Plinegen) | The Plinegen. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### None {#None}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Closed | The close polyline. |
+| static None | The none flags. |
+| static Plinegen | The Plinegen. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final short None
+public boolean equals(Object arg0)
 ```
 
-The none flags.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** short
+**Returns:** boolean
 
-### Closed {#Closed}
+### getClass() {#getclass}
+
 ```java
-public static final short Closed
+public final Class getClass()
 ```
 
-The close polyline.
+**Returns:** Class
 
-**Returns:** short
+### hashCode() {#hashcode}
 
-### Plinegen {#Plinegen}
 ```java
-public static final short Plinegen
+public int hashCode()
 ```
 
-The Plinegen.
+**Returns:** int
 
-**Returns:** short
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

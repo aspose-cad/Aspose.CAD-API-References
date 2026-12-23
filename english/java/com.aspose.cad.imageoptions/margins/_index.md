@@ -1,100 +1,220 @@
-﻿---
-title: "Margins"
-linktitle: "Margins"
-second_title: "Aspose.CAD for Java"
-description: "Margins class."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/margins/
 ---
+title: "Margins Class"
+linktitle: "Margins"
+articleTitle: "Margins"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.Margins class. Margins class."
+type: docs
+weight: 300
+url: "/java/com.aspose.cad.imageoptions/margins/"
+keywords: "Margins, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Margins class
 
 Margins class.
 
+```java
+public class Margins
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Margins()](#Margins) |  |
+| [Margins](#constructor)() | Initializes a new instance of the Margins class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getLeft()](#getLeft) | Gets or sets left margin. |
-| [setLeft(int value)](#setLeft-int) | Gets or sets left margin. |
-| [getRight()](#getRight) | Gets or sets right margin. |
-| [setRight(int value)](#setRight-int) | Gets or sets right margin. |
-| [getTop()](#getTop) | Gets or sets top margin. |
-| [setTop(int value)](#setTop-int) | Gets or sets top margin. |
-| [getBottom()](#getBottom) | Gets or sets bottom margin. |
-| [setBottom(int value)](#setBottom-int) | Gets or sets bottom margin. |
+| [equals](#equals)(Object) |  |
+| [getBottom](#getbottom)() | Returns bottom margin. |
+| [getClass](#getclass)() |  |
+| [getLeft](#getleft)() | Returns left margin. |
+| [getRight](#getright)() | Returns right margin. |
+| [getTop](#gettop)() | Returns top margin. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setBottom](#setbottom)(int) | Sets bottom margin. |
+| [setLeft](#setleft)(int) | Sets left margin. |
+| [setRight](#setright)(int) | Sets right margin. |
+| [setTop](#settop)(int) | Sets top margin. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Margins() {#Margins}
+### Margins() {#constructor}
+
+Initializes a new instance of the Margins class.
+
+### equals(Object) {#equals}
+
 ```java
-public Margins()
+public boolean equals(Object arg0)
 ```
 
-### getLeft() {#getLeft}
-```java
-public final int getLeft()
-```
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-Gets or sets left margin.
+**Returns:** boolean
 
-**Returns:** int
+### getBottom() {#getbottom}
 
-### setLeft(int value) {#setLeft-int}
-```java
-public final void setLeft(int value)
-```
+Returns bottom margin.
 
-Gets or sets left margin.
-
-### getRight() {#getRight}
-```java
-public final int getRight()
-```
-
-Gets or sets right margin.
-
-**Returns:** int
-
-### setRight(int value) {#setRight-int}
-```java
-public final void setRight(int value)
-```
-
-Gets or sets right margin.
-
-### getTop() {#getTop}
-```java
-public final int getTop()
-```
-
-Gets or sets top margin.
-
-**Returns:** int
-
-### setTop(int value) {#setTop-int}
-```java
-public final void setTop(int value)
-```
-
-Gets or sets top margin.
-
-### getBottom() {#getBottom}
 ```java
 public final int getBottom()
 ```
 
-Gets or sets bottom margin.
+**Returns:** bottom margin.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getLeft() {#getleft}
+
+Returns left margin.
+
+```java
+public final int getLeft()
+```
+
+**Returns:** left margin.
+
+### getRight() {#getright}
+
+Returns right margin.
+
+```java
+public final int getRight()
+```
+
+**Returns:** right margin.
+
+### getTop() {#gettop}
+
+Returns top margin.
+
+```java
+public final int getTop()
+```
+
+**Returns:** top margin.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### setBottom(int value) {#setBottom-int}
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBottom(int) {#setbottom}
+
+Sets bottom margin.
+
 ```java
 public final void setBottom(int value)
 ```
 
-Gets or sets bottom margin.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setLeft(int) {#setleft}
+
+Sets left margin.
+
+```java
+public final void setLeft(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setRight(int) {#setright}
+
+Sets right margin.
+
+```java
+public final void setRight(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setTop(int) {#settop}
+
+Sets top margin.
+
+```java
+public final void setTop(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

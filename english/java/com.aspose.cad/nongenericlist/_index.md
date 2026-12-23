@@ -1,242 +1,331 @@
-﻿---
-title: "NonGenericList"
-linktitle: "NonGenericList"
-second_title: "Aspose.CAD for Java"
-description: "Non generic list of objects"
-type: docs
-weight: 10
-url: /java/com.aspose.cad/nongenericlist/
 ---
-
-**All Implemented Interfaces:** com.aspose.ms.System.Collections.IList
+title: "NonGenericList Class"
+linktitle: "NonGenericList"
+articleTitle: "NonGenericList"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.NonGenericList class. Non generic list of objects"
+type: docs
+weight: 690
+url: "/java/com.aspose.cad/nongenericlist/"
+keywords: "NonGenericList, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## NonGenericList class
 
 Non generic list of objects
 
+```java
+public class NonGenericList implements com.aspose.ms.System.Collections.IList
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [NonGenericList(com.aspose.ms.System.Collections.Generic.List list)](#NonGenericList-com.aspose.ms.System.Collections.Generic.List) | Initializes a new instance of the NonGenericList class. |
+| [NonGenericList](#constructor)(List) | Initializes a new instance of the `NonGenericList` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [addItem(Object value)](#addItem-java.lang.Object) | Adds an item to the T:System.Collections.IList . |
-| [clear()](#clear) | Removes all items from the T:System.Collections.IList . |
-| [contains(Object value)](#contains-java.lang.Object) | Determines whether the T:System.Collections.IList contains a specific value. |
-| [indexOf(Object value)](#indexOf-java.lang.Object) | Determines the index of a specific item in the T:System.Collections.IList . |
-| [insertItem(int index, Object value)](#insertItem-int-java.lang.Object) | Inserts an item to the T:System.Collections.IList at the specified index. |
-| [isFixedSize()](#isFixedSize) | Gets a value indicating whether the T:System.Collections.IList has a fixed size. |
-| [isReadOnly()](#isReadOnly) | Gets a value indicating whether the T:System.Collections.IList is read-only. |
-| [get_Item(int index)](#get_Item-int) | Gets or sets the element at the specified index. |
-| [set_Item(int index, Object value)](#set_Item-int-java.lang.Object) | Gets or sets the element at the specified index. |
-| [removeItem(Object value)](#removeItem-java.lang.Object) | Removes the first occurrence of a specific object from the T:System.Collections.IList . |
-| [removeAt(int index)](#removeAt-int) | Removes the T:System.Collections.IList item at the specified index. |
-| [copyTo(com.aspose.ms.System.Array array, int index)](#copyTo-com.aspose.ms.System.Array-int) | Copies the elements of the T:System.Collections.ICollection to an T:System.Array , starting at a particular T:System.Array index. |
-| [size()](#size) | Gets the number of elements contained in the T:System.Collections.ICollection . |
-| [isSynchronized()](#isSynchronized) | Gets a value indicating whether access to the T:System.Collections.ICollection is synchronized (thread safe). |
-| [getSyncRoot()](#getSyncRoot) | Gets an object that can be used to synchronize access to the T:System.Collections.ICollection . |
-| [iterator()](#iterator) | Returns an enumerator that iterates through a collection. |
+| [addItem](#additem)(Object) | Adds an item to the `java.util.List`. |
+| [clear](#clear)() | Removes all items from the `IList`. |
+| [contains](#contains)(Object) | Determines whether the `IList` contains a specific value. |
+| [copyTo](#copyto)(Array, int) | Copies the elements of this collection to an `Array`, starting at a particular array index. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getSyncRoot](#getsyncroot)() | Returns an object that can be used to synchronize access to this collection. |
+| [get_Item](#get_item)(int) | Returns the element at the specified index. |
+| [hashCode](#hashcode)() |  |
+| [indexOf](#indexof)(Object) | Determines the index of a specific item in the `IList`. |
+| [insertItem](#insertitem)(int, Object) | Inserts an item to the `java.util.List` at the specified index. |
+| [isFixedSize](#isfixedsize)() | Returns a value indicating whether the `IList` has a fixed size. |
+| [isReadOnly](#isreadonly)() | Returns a value indicating whether the `IList` is read-only. |
+| [isSynchronized](#issynchronized)() | Returns a value indicating whether access to this collection is synchronized (thread safe). |
+| [iterator](#iterator)() | Returns an enumerator that iterates through a collection. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [removeAt](#removeat)(int) | Removes the `IList` item at the specified index. |
+| [removeItem](#removeitem)(Object) | Removes the first occurrence of a specific object from the `java.util.List`. |
+| [set_Item](#set_item)(int, Object) | Sets the element at the specified index. |
+| [size](#size)() | Gets the number of elements contained in the `T:System.Collections.ICollection`. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### NonGenericList(com.aspose.ms.System.Collections.Generic.List list) {#NonGenericList-com.aspose.ms.System.Collections.Generic.List}
-```java
-public NonGenericList(com.aspose.ms.System.Collections.Generic.List list)
-```
+### NonGenericList(List) {#constructor}
 
-Initializes a new instance of the NonGenericList class.
-
-**Parameters:**
+Initializes a new instance of the `NonGenericList` class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| list | com.aspose.ms.System.Collections.Generic.List | The list - container of objects. |
+| list | List | The list - container of objects. |
 
-### addItem(Object value) {#addItem-java.lang.Object}
+### addItem(Object) {#additem}
+
+Adds an item to the `java.util.List`.
+
 ```java
 public int addItem(Object value)
 ```
 
-Adds an item to the T:System.Collections.IList .
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Object | The T:System.Object to add to the T:System.Collections.IList . |
+| value | Object | The `T:java.lang.Object` to add to the `java.util.List`. |
 
-**Returns:** int - The position into which the new element was inserted.
+**Returns:** The position into which the new element was inserted.
 
 ### clear() {#clear}
+
+Removes all items from the `IList`.
+
 ```java
 public void clear()
 ```
 
-Removes all items from the T:System.Collections.IList .
+### contains(Object) {#contains}
 
-### contains(Object value) {#contains-java.lang.Object}
+Determines whether the `IList` contains a specific value.
+
 ```java
 public boolean contains(Object value)
 ```
 
-Determines whether the T:System.Collections.IList contains a specific value.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Object | The Object to locate in the `IList`. |
 
-**Parameters:**
+**Returns:** true if the [Object](http://docs.oracle.com/javase/7/docs/api/java/lang/Object.html?is-external=true) is found in the `IList`; otherwise, false.
+
+### copyTo(Array, int) {#copyto}
+
+Copies the elements of this collection to an `Array`, starting at a particular array index.
+
+```java
+public void copyTo(com.aspose.ms.System.Array array, int index)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Object | The T:System.Object to locate in the T:System.Collections.IList . |
+| array | Array | the one-dimensional destination array; it must use zero-based indexing |
+| index | int | The zero-based index in at which copying begins. |
 
-**Returns:** boolean - true if the T:System.Object is found in the T:System.Collections.IList ; otherwise, false.
+### equals(Object) {#equals}
 
-### indexOf(Object value) {#indexOf-java.lang.Object}
 ```java
-public int indexOf(Object value)
+public boolean equals(Object arg0)
 ```
-
-Determines the index of a specific item in the T:System.Collections.IList .
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Object | The T:System.Object to locate in the T:System.Collections.IList . |
-
-**Returns:** int - The index of value if found in the list; otherwise, -1.
-
-### insertItem(int index, Object value) {#insertItem-int-java.lang.Object}
-```java
-public void insertItem(int index, Object value)
-```
-
-Inserts an item to the T:System.Collections.IList at the specified index.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The zero-based index at which value should be inserted. |
-| value | Object | The T:System.Object to insert into the T:System.Collections.IList . |
-
-### isFixedSize() {#isFixedSize}
-```java
-public boolean isFixedSize()
-```
-
-Gets a value indicating whether the T:System.Collections.IList has a fixed size.
+| arg0 | Object |  |
 
 **Returns:** boolean
 
-### isReadOnly() {#isReadOnly}
+### getClass() {#getclass}
+
 ```java
-public boolean isReadOnly()
+public final Class getClass()
 ```
 
-Gets a value indicating whether the T:System.Collections.IList is read-only.
+**Returns:** Class
 
-**Returns:** boolean
+### getSyncRoot() {#getsyncroot}
 
-### get_Item(int index) {#get_Item-int}
+Returns an object that can be used to synchronize access to this collection.
+
+```java
+public Object getSyncRoot()
+```
+
+**Returns:** the synchronization root for this collection
+
+### get_Item(int) {#get_item}
+
+Returns the element at the specified index.
+
 ```java
 public Object get_Item(int index)
 ```
 
-Gets or sets the element at the specified index.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The index. |
 
-**Returns:** Object - Object.
+**Returns:** Object.
 
-### set_Item(int index, Object value) {#set_Item-int-java.lang.Object}
+### hashCode() {#hashcode}
+
 ```java
-public void set_Item(int index, Object value)
+public int hashCode()
 ```
 
-Gets or sets the element at the specified index.
+**Returns:** int
 
-**Parameters:**
+### indexOf(Object) {#indexof}
+
+Determines the index of a specific item in the `IList`.
+
+```java
+public int indexOf(Object value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The index. |
+| value | Object | The Object to locate in the `IList`. |
 
-### removeItem(Object value) {#removeItem-java.lang.Object}
+**Returns:** The index of if found in the list; otherwise, -1.
+
+### insertItem(int, Object) {#insertitem}
+
+Inserts an item to the `java.util.List` at the specified index.
+
 ```java
-public void removeItem(Object value)
+public void insertItem(int index, Object value)
 ```
-
-Removes the first occurrence of a specific object from the T:System.Collections.IList .
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Object | The T:System.Object to remove from the T:System.Collections.IList . |
+| index | int | The zero-based index at which `value` should be inserted. |
+| value | Object | The `T:java.lang.Object` to insert into the `java.util.List`. |
 
-### removeAt(int index) {#removeAt-int}
+### isFixedSize() {#isfixedsize}
+
+Returns a value indicating whether the `IList` has a fixed size.
+
+```java
+public boolean isFixedSize()
+```
+
+**Returns:** a value indicating whether the `IList` has a fixed size.
+
+### isReadOnly() {#isreadonly}
+
+Returns a value indicating whether the `IList` is read-only.
+
+```java
+public boolean isReadOnly()
+```
+
+**Returns:** a value indicating whether the `IList` is read-only.
+
+### isSynchronized() {#issynchronized}
+
+Returns a value indicating whether access to this collection is synchronized (thread safe).
+
+```java
+public boolean isSynchronized()
+```
+
+**Returns:** `true` if access is synchronized; otherwise, `false`
+
+### iterator() {#iterator}
+
+Returns an enumerator that iterates through a collection.
+
+```java
+public com.aspose.ms.System.Collections.IEnumerator iterator()
+```
+
+**Returns:** An `T:System.Collections.IEnumerator` object that can be used to iterate through the collection.
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### removeAt(int) {#removeat}
+
+Removes the `IList` item at the specified index.
+
 ```java
 public void removeAt(int index)
 ```
-
-Removes the T:System.Collections.IList item at the specified index.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The zero-based index of the item to remove. |
 
-### copyTo(com.aspose.ms.System.Array array, int index) {#copyTo-com.aspose.ms.System.Array-int}
+### removeItem(Object) {#removeitem}
+
+Removes the first occurrence of a specific object from the `java.util.List`.
+
 ```java
-public void copyTo(com.aspose.ms.System.Array array, int index)
+public void removeItem(Object value)
 ```
-
-Copies the elements of the T:System.Collections.ICollection to an T:System.Array , starting at a particular T:System.Array index.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| array | com.aspose.ms.System.Array | The one-dimensional T:System.Array that is the destination of the elements copied from T:System.Collections.ICollection . The T:System.Array must have zero-based indexing. |
-| index | int | The zero-based index in array at which copying begins. |
+| value | Object | The `T:java.lang.Object` to remove from the `java.util.List`. |
+
+### set_Item(int, Object) {#set_item}
+
+Sets the element at the specified index.
+
+```java
+public void set_Item(int index, Object value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+| value | Object | the value value. |
 
 ### size() {#size}
+
+Gets the number of elements contained in the `T:System.Collections.ICollection`.
+
 ```java
 public int size()
 ```
 
-Gets the number of elements contained in the T:System.Collections.ICollection .
-
 **Returns:** int
 
-### isSynchronized() {#isSynchronized}
+### toString() {#tostring}
+
 ```java
-public boolean isSynchronized()
+public String toString()
 ```
 
-Gets a value indicating whether access to the T:System.Collections.ICollection is synchronized (thread safe).
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** boolean
+### wait() {#wait}
 
-### getSyncRoot() {#getSyncRoot}
 ```java
-public Object getSyncRoot()
+public final void wait()
 ```
 
-Gets an object that can be used to synchronize access to the T:System.Collections.ICollection .
+### wait(long) {#wait_1}
 
-**Returns:** Object
-
-### iterator() {#iterator}
 ```java
-public com.aspose.ms.System.Collections.IEnumerator iterator()
+public final void wait(long arg0)
 ```
 
-Returns an enumerator that iterates through a collection.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** com.aspose.ms.System.Collections.IEnumerator - An T:System.Collections.IEnumerator object that can be used to iterate through the collection.
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

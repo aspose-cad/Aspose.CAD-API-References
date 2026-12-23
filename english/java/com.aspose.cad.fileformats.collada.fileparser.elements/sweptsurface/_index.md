@@ -1,120 +1,246 @@
-﻿---
-title: "SweptSurface"
-linktitle: "SweptSurface"
-second_title: "Aspose.CAD for Java"
-description: "The swept surface."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/sweptsurface/
 ---
+title: "SweptSurface Class"
+linktitle: "SweptSurface"
+articleTitle: "SweptSurface"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.SweptSurface class. The swept surface. Describes a surface by extruding or revolving a curve."
+type: docs
+weight: 1140
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/sweptsurface/"
+keywords: "SweptSurface, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## SweptSurface class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The swept surface.
+Describes a surface by extruding or revolving a curve.
 
-The swept surface. Describes a surface by extruding or revolving a curve.
+```java
+public class SweptSurface extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [SweptSurface()](#SweptSurface) |  |
+| [SweptSurface](#constructor)() | Initializes a new instance of the SweptSurface class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCurve()](#getCurve) | Gets or sets the curve. Describes the base curve. |
-| [setCurve(Curve value)](#setCurve-com.aspose.cad.fileformats.collada.fileparser.elements.Curve) | Gets or sets the curve. Describes the base curve. |
-| [getAxis()](#getAxis) | Gets or sets the axis. |
-| [setAxis(double value)](#setAxis-double) | Gets or sets the axis. |
-| [getDirection()](#getDirection) | Gets or sets the direction. |
-| [setDirection(double value)](#setDirection-double) | Gets or sets the direction. |
-| [getOrigin()](#getOrigin) | Gets or sets the items. |
-| [setOrigin(double value)](#setOrigin-double) | Gets or sets the items. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
+| [equals](#equals)(Object) |  |
+| [getAxis](#getaxis)() | Returns the axis. |
+| [getClass](#getclass)() |  |
+| [getCurve](#getcurve)() | Returns the curve. Describes the base curve. |
+| [getDirection](#getdirection)() | Returns the direction. |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getOrigin](#getorigin)() | Returns the items. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAxis](#setaxis)(double) | Sets the axis. |
+| [setCurve](#setcurve)(Curve) | Sets the curve. Describes the base curve. |
+| [setDirection](#setdirection)(double) | Sets the direction. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setOrigin](#setorigin)(double) | Sets the items. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### SweptSurface() {#SweptSurface}
+### SweptSurface() {#constructor}
+
+Initializes a new instance of the SweptSurface class.
+
+### equals(Object) {#equals}
+
 ```java
-public SweptSurface()
+public boolean equals(Object arg0)
 ```
 
-### getCurve() {#getCurve}
-```java
-public final Curve getCurve()
-```
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-Gets or sets the curve. Describes the base curve.
+**Returns:** boolean
 
-**Returns:** Curve
+### getAxis() {#getaxis}
 
-### setCurve(Curve value) {#setCurve-com.aspose.cad.fileformats.collada.fileparser.elements.Curve}
-```java
-public final void setCurve(Curve value)
-```
+Returns the axis.
 
-Gets or sets the curve. Describes the base curve.
-
-### getAxis() {#getAxis}
 ```java
 public final double getAxis()
 ```
 
-Gets or sets the axis.
+**Returns:** the axis.
 
-**Returns:** double
+### getClass() {#getclass}
 
-### setAxis(double value) {#setAxis-double}
 ```java
-public final void setAxis(double value)
+public final Class getClass()
 ```
 
-Gets or sets the axis.
+**Returns:** Class
 
-### getDirection() {#getDirection}
+### getCurve() {#getcurve}
+
+Returns the curve. Describes the base curve.
+
+```java
+public final Curve getCurve()
+```
+
+**Returns:** the curve. Describes the base curve.
+
+### getDirection() {#getdirection}
+
+Returns the direction.
+
 ```java
 public final double getDirection()
 ```
 
-Gets or sets the direction.
+**Returns:** the direction.
 
-**Returns:** double
+### getExtra() {#getextra}
 
-### setDirection(double value) {#setDirection-double}
-```java
-public final void setDirection(double value)
-```
+Returns the extra.
 
-Gets or sets the direction.
-
-### getOrigin() {#getOrigin}
-```java
-public final double getOrigin()
-```
-
-Gets or sets the items.
-
-**Returns:** double
-
-### setOrigin(double value) {#setOrigin-double}
-```java
-public final void setOrigin(double value)
-```
-
-Gets or sets the items.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getOrigin() {#getorigin}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the items.
+
+```java
+public final double getOrigin()
+```
+
+**Returns:** the items.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAxis(double) {#setaxis}
+
+Sets the axis.
+
+```java
+public final void setAxis(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the axis. |
+
+### setCurve(Curve) {#setcurve}
+
+Sets the curve. Describes the base curve.
+
+```java
+public final void setCurve(Curve value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Curve | The value to set. |
+
+### setDirection(double) {#setdirection}
+
+Sets the direction.
+
+```java
+public final void setDirection(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the direction. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setOrigin(double) {#setorigin}
+
+Sets the items.
+
+```java
+public final void setOrigin(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | the items. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

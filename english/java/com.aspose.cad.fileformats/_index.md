@@ -1,21 +1,31 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats"
 linktitle: "com.aspose.cad.fileformats"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats namespace offers classes and enums that represent CAD file format structures and support format‑specific operations."
+articleTitle: "com.aspose.cad.fileformats"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats/
+url: "/java/com.aspose.cad.fileformats/"
+keywords: "com.aspose.cad.fileformats, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats package
+The **com.aspose.cad.fileformats** namespace provides classes.
 
-Use this namespace to access low‑level objects such as ObserverPoint that model geometric and metadata elements within CAD files. It enables developers to manipulate and query format‑specific details when loading, converting, or rendering CAD drawings.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [ObserverPoint](./observerpoint/) | ObserverPoint class |
+| [SimpleMesh](./simplemesh/) | The simplest mesh structure for interoperation. |
+
+## Enumeration
+
+| Enumeration | Description |
+| --- | --- |
+| [FileFormatFamily](./fileformatfamily/) | Represents available image families |
 

@@ -1,178 +1,283 @@
-﻿---
-title: "Cache"
-linktitle: "Cache"
-second_title: "Aspose.CAD for Java"
-description: "Contains cache settings."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/cache/
 ---
+title: "Cache Class"
+linktitle: "Cache"
+articleTitle: "Cache"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.Cache class. Contains cache settings."
+type: docs
+weight: 40
+url: "/java/com.aspose.cad/cache/"
+keywords: "Cache, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Cache class
 
 Contains cache settings.
 
-## Fields
-
-| Field | Description |
-| --- | --- |
-| [Reallocated](#Reallocated) |  |
+```java
+public class Cache
+```
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getExactReallocateOnly()](#getExactReallocateOnly) | Gets or sets a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher. |
-| [setExactReallocateOnly(boolean value)](#setExactReallocateOnly-boolean) | Gets or sets a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher. |
-| [getCacheFolder()](#getCacheFolder) | Gets or sets the cache folder. |
-| [setCacheFolder(String value)](#setCacheFolder-java.lang.String) | Gets or sets the cache folder. |
-| [getAllocatedMemoryBytesCount()](#getAllocatedMemoryBytesCount) | Gets the allocated in-memory bytes count. |
-| [getAllocatedDiskBytesCount()](#getAllocatedDiskBytesCount) | Gets the allocated disk bytes count. |
-| [getMaxMemoryForCache()](#getMaxMemoryForCache) | Gets or sets the maximum available memory for cache in memory. The value specified is megabytes count. |
-| [setMaxMemoryForCache(int value)](#setMaxMemoryForCache-int) | Gets or sets the maximum available memory for cache in memory. The value specified is megabytes count. |
-| [getMaxDiskSpaceForCache()](#getMaxDiskSpaceForCache) | Gets or sets the maximum available disk space for cache. The value specified is megabytes count. |
-| [setMaxDiskSpaceForCache(int value)](#setMaxDiskSpaceForCache-int) | Gets or sets the maximum available disk space for cache. The value specified is megabytes count. |
-| [getCacheType()](#getCacheType) | Gets or sets the cache scheme used. |
-| [setCacheType(int value)](#setCacheType-int) | Gets or sets the cache scheme used. |
-| [setDefaults()](#setDefaults) | Sets the Cache settings to defaults. |
+| [equals](#equals)(Object) |  |
+| static [getAllocatedDiskBytesCount](#getallocateddiskbytescount)() | Returns the allocated disk bytes count. |
+| static [getAllocatedMemoryBytesCount](#getallocatedmemorybytescount)() | Returns the allocated in-memory bytes count. |
+| static [getCacheFolder](#getcachefolder)() | Returns the cache folder. |
+| static [getCacheType](#getcachetype)() | Returns the cache scheme used. |
+| [getClass](#getclass)() |  |
+| static [getExactReallocateOnly](#getexactreallocateonly)() | Returns a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher. |
+| static [getMaxDiskSpaceForCache](#getmaxdiskspaceforcache)() | Returns the maximum available disk space for cache. The value specified is megabytes count. |
+| static [getMaxMemoryForCache](#getmaxmemoryforcache)() | Returns the maximum available memory for cache in memory. The value specified is megabytes count. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| static [setCacheFolder](#setcachefolder)(String) | Sets the cache folder. |
+| static [setCacheType](#setcachetype)(CacheType) | Sets the cache scheme used. |
+| static [setDefaults](#setdefaults)() | Sets the `Cache` settings to defaults. |
+| static [setExactReallocateOnly](#setexactreallocateonly)(boolean) | Sets a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher. |
+| static [setMaxDiskSpaceForCache](#setmaxdiskspaceforcache)(int) | Sets the maximum available disk space for cache. The value specified is megabytes count. |
+| static [setMaxMemoryForCache](#setmaxmemoryforcache)(int) | Sets the maximum available memory for cache in memory. The value specified is megabytes count. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Reallocated {#Reallocated}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Reallocated |  |
+
+### equals(Object) {#equals}
+
 ```java
-public static final com.aspose.ms.lang.Event<com.aspose.ms.System.EventHandler> Reallocated
+public boolean equals(Object arg0)
 ```
-
-**Returns:** com.aspose.ms.lang.Event<com.aspose.ms.System.EventHandler>
-
-### getExactReallocateOnly() {#getExactReallocateOnly}
-```java
-public static boolean getExactReallocateOnly()
-```
-
-Gets or sets a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher.
-
-**Returns:** boolean - true if reallocation is exact; otherwise, false . The exact reallocation will perform reallocation of additional memory only up to the upper limit specified. When passing upper limit for in-memory during reallocation the cached data will be copied to disk if possible. When passing upper limit for disk memory during reallocation the appropriate exception is thrown. The performance should be higher if this option is turned off as no additional copying will be performed if possible, however this may also lead to pass upper limits specified for memory or disk.
-
-### setExactReallocateOnly(boolean value) {#setExactReallocateOnly-boolean}
-```java
-public static void setExactReallocateOnly(boolean value)
-```
-
-Gets or sets a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | boolean | true if reallocation is exact; otherwise, false . The exact reallocation will perform reallocation of additional memory only up to the upper limit specified. When passing upper limit for in-memory during reallocation the cached data will be copied to disk if possible. When passing upper limit for disk memory during reallocation the appropriate exception is thrown. The performance should be higher if this option is turned off as no additional copying will be performed if possible, however this may also lead to pass upper limits specified for memory or disk. |
+| arg0 | Object |  |
 
-### getCacheFolder() {#getCacheFolder}
+**Returns:** boolean
+
+### getAllocatedDiskBytesCount() {#getallocateddiskbytescount}
+
+Returns the allocated disk bytes count.
+
+```java
+public static long getAllocatedDiskBytesCount()
+```
+
+**Returns:** The allocated disk bytes count.
+
+### getAllocatedMemoryBytesCount() {#getallocatedmemorybytescount}
+
+Returns the allocated in-memory bytes count.
+
+```java
+public static long getAllocatedMemoryBytesCount()
+```
+
+**Returns:** The allocated in-memory bytes count.
+
+### getCacheFolder() {#getcachefolder}
+
+Returns the cache folder.
+
 ```java
 public static String getCacheFolder()
 ```
 
-Gets or sets the cache folder.
+**Returns:** The cache folder.
 
-**Returns:** String - The cache folder.
+### getCacheType() {#getcachetype}
 
-### setCacheFolder(String value) {#setCacheFolder-java.lang.String}
+Returns the cache scheme used.
+
+```java
+public static CacheType getCacheType()
+```
+
+**Returns:** The cache scheme used.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getExactReallocateOnly() {#getexactreallocateonly}
+
+Returns a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher.
+
+The exact reallocation will perform reallocation of additional memory only up to the upper limit specified. When passing upper limit for in-memory during reallocation the cached data will be copied to disk if possible. When passing upper limit for disk memory during reallocation the appropriate exception is thrown. The performance should be higher if this option is turned off as no additional copying will be performed if possible, however this may also lead to pass upper limits specified for memory or disk.
+
+```java
+public static boolean getExactReallocateOnly()
+```
+
+**Returns:** `true` if reallocation is exact; otherwise, `false`.
+
+### getMaxDiskSpaceForCache() {#getmaxdiskspaceforcache}
+
+Returns the maximum available disk space for cache. The value specified is megabytes count.
+
+Value of 0 will consume all available memory and serves as no upper limit.
+
+```java
+public static int getMaxDiskSpaceForCache()
+```
+
+**Returns:** The maximum available disk space for cache.
+
+### getMaxMemoryForCache() {#getmaxmemoryforcache}
+
+Returns the maximum available memory for cache in memory. The value specified is megabytes count.
+
+Value of 0 will consume all available memory and serves as no upper limit.
+
+```java
+public static int getMaxMemoryForCache()
+```
+
+**Returns:** The maximum memory for cache.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCacheFolder(String) {#setcachefolder}
+
+Sets the cache folder.
+
 ```java
 public static void setCacheFolder(String value)
 ```
-
-Gets or sets the cache folder.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The cache folder. |
 
-### getAllocatedMemoryBytesCount() {#getAllocatedMemoryBytesCount}
+### setCacheType(CacheType) {#setcachetype}
+
+Sets the cache scheme used.
+
 ```java
-public static long getAllocatedMemoryBytesCount()
+public static void setCacheType(CacheType value)
 ```
-
-Gets the allocated in-memory bytes count.
-
-**Returns:** long - The allocated in-memory bytes count.
-
-### getAllocatedDiskBytesCount() {#getAllocatedDiskBytesCount}
-```java
-public static long getAllocatedDiskBytesCount()
-```
-
-Gets the allocated disk bytes count.
-
-**Returns:** long - The allocated disk bytes count.
-
-### getMaxMemoryForCache() {#getMaxMemoryForCache}
-```java
-public static int getMaxMemoryForCache()
-```
-
-Gets or sets the maximum available memory for cache in memory. The value specified is megabytes count.
-
-**Returns:** int - The maximum memory for cache. Value of 0 will consume all available memory and serves as no upper limit.
-
-### setMaxMemoryForCache(int value) {#setMaxMemoryForCache-int}
-```java
-public static void setMaxMemoryForCache(int value)
-```
-
-Gets or sets the maximum available memory for cache in memory. The value specified is megabytes count.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The maximum memory for cache. Value of 0 will consume all available memory and serves as no upper limit. |
+| value | CacheType | The cache scheme used. |
 
-### getMaxDiskSpaceForCache() {#getMaxDiskSpaceForCache}
-```java
-public static int getMaxDiskSpaceForCache()
-```
+### setDefaults() {#setdefaults}
 
-Gets or sets the maximum available disk space for cache. The value specified is megabytes count.
+Sets the `Cache` settings to defaults.
 
-**Returns:** int - The maximum available disk space for cache. Value of 0 will consume all available memory and serves as no upper limit.
-
-### setMaxDiskSpaceForCache(int value) {#setMaxDiskSpaceForCache-int}
-```java
-public static void setMaxDiskSpaceForCache(int value)
-```
-
-Gets or sets the maximum available disk space for cache. The value specified is megabytes count.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The maximum available disk space for cache. Value of 0 will consume all available memory and serves as no upper limit. |
-
-### getCacheType() {#getCacheType}
-```java
-public static int getCacheType()
-```
-
-Gets or sets the cache scheme used.
-
-**Returns:** int - The cache scheme used.
-
-### setCacheType(int value) {#setCacheType-int}
-```java
-public static void setCacheType(int value)
-```
-
-Gets or sets the cache scheme used.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The cache scheme used. |
-
-### setDefaults() {#setDefaults}
 ```java
 public static void setDefaults()
 ```
 
-Sets the Cache settings to defaults.
+### setExactReallocateOnly(boolean) {#setexactreallocateonly}
+
+Sets a value indicating whether reallocation should be exact or not. If reallocation is non exact the performance should be higher.
+
+The exact reallocation will perform reallocation of additional memory only up to the upper limit specified. When passing upper limit for in-memory during reallocation the cached data will be copied to disk if possible. When passing upper limit for disk memory during reallocation the appropriate exception is thrown. The performance should be higher if this option is turned off as no additional copying will be performed if possible, however this may also lead to pass upper limits specified for memory or disk.
+
+```java
+public static void setExactReallocateOnly(boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | `true` if reallocation is exact; otherwise, `false`. |
+
+### setMaxDiskSpaceForCache(int) {#setmaxdiskspaceforcache}
+
+Sets the maximum available disk space for cache. The value specified is megabytes count.
+
+Value of 0 will consume all available memory and serves as no upper limit.
+
+```java
+public static void setMaxDiskSpaceForCache(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The maximum available disk space for cache. |
+
+### setMaxMemoryForCache(int) {#setmaxmemoryforcache}
+
+Sets the maximum available memory for cache in memory. The value specified is megabytes count.
+
+Value of 0 will consume all available memory and serves as no upper limit.
+
+```java
+public static void setMaxMemoryForCache(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The maximum memory for cache. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

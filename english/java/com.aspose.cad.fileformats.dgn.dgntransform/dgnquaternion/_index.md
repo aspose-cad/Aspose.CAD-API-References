@@ -1,39 +1,51 @@
-﻿---
-title: "DgnQuaternion"
-linktitle: "DgnQuaternion"
-second_title: "Aspose.CAD for Java"
-description: "DgnQuaternion class"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgntransform/dgnquaternion/
 ---
+title: "DgnQuaternion Class"
+linktitle: "DgnQuaternion"
+articleTitle: "DgnQuaternion"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgntransform.DgnQuaternion class. DgnQuaternion class"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.dgn.dgntransform/dgnquaternion/"
+keywords: "DgnQuaternion, com.aspose.cad.fileformats.dgn.dgntransform, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnQuaternion class
 
 DgnQuaternion class
 
+```java
+public class DgnQuaternion
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DgnQuaternion(long x, long y, long z, long w)](#DgnQuaternion-long-long-long-long) | Initializes a new instance of the DgnQuaternion class. |
-| [DgnQuaternion()](#DgnQuaternion) | Initializes a new instance of the DgnQuaternion class. |
+| [DgnQuaternion](#constructor)(long, long, long, long) | Initializes a new instance of the `DgnQuaternion` class. |
+| [DgnQuaternion](#constructor_1)() | Initializes a new instance of the `DgnQuaternion` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getX()](#getX) | Gets the x. |
-| [getY()](#getY) | Gets the y. |
-| [getZ()](#getZ) | Gets the z. |
-| [getW()](#getW) | Gets the w. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getW](#getw)() | Returns the w. |
+| [getX](#getx)() | Returns the x. |
+| [getY](#gety)() | Returns the y. |
+| [getZ](#getz)() | Returns the z. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DgnQuaternion(long x, long y, long z, long w) {#DgnQuaternion-long-long-long-long}
-```java
-public DgnQuaternion(long x, long y, long z, long w)
-```
+### DgnQuaternion(long, long, long, long) {#constructor}
 
-Initializes a new instance of the DgnQuaternion class.
-
-**Parameters:**
+Initializes a new instance of the `DgnQuaternion` class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -42,46 +54,127 @@ Initializes a new instance of the DgnQuaternion class.
 | z | long | The z value. |
 | w | long | The w value. |
 
-### DgnQuaternion() {#DgnQuaternion}
+### DgnQuaternion() {#constructor_1}
+
+Initializes a new instance of the `DgnQuaternion` class.
+
+### equals(Object) {#equals}
+
 ```java
-public DgnQuaternion()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the DgnQuaternion class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getX() {#getX}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public long getX()
+public final Class getClass()
 ```
 
-Gets the x.
+**Returns:** Class
 
-**Returns:** long - The x value.
+### getW() {#getw}
 
-### getY() {#getY}
-```java
-public long getY()
-```
+Returns the w.
 
-Gets the y.
-
-**Returns:** long - The y value.
-
-### getZ() {#getZ}
-```java
-public long getZ()
-```
-
-Gets the z.
-
-**Returns:** long - The z value.
-
-### getW() {#getW}
 ```java
 public long getW()
 ```
 
-Gets the w.
+**Returns:** The w value.
 
-**Returns:** long - The w value.
+### getX() {#getx}
+
+Returns the x.
+
+```java
+public long getX()
+```
+
+**Returns:** The x value.
+
+### getY() {#gety}
+
+Returns the y.
+
+```java
+public long getY()
+```
+
+**Returns:** The y value.
+
+### getZ() {#getz}
+
+Returns the z.
+
+```java
+public long getZ()
+```
+
+**Returns:** The z value.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.dgn.dgntransform](../../com.aspose.cad.fileformats.dgn.dgntransform/)
+* assembly [Aspose.CAD](../../)
 

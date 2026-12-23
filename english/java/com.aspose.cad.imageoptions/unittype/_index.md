@@ -1,239 +1,179 @@
-﻿---
-title: "UnitType"
-linktitle: "UnitType"
-second_title: "Aspose.CAD for Java"
-description: "Represents unit types."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/unittype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "UnitType Enum"
+linktitle: "UnitType"
+articleTitle: "UnitType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.UnitType enum. Represents unit types."
+type: docs
+weight: 560
+url: "/java/com.aspose.cad.imageoptions/unittype/"
+product_version: "26.10"
+---
+## UnitType enumeration
 
 Represents unit types.
 
-## Enum Values
+```java
+public enum UnitType extends Enum<UnitType>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Kilometer |  | Kilometer unit |
+| Meter |  | Meter unit |
+| Centimenter |  | Centimeter unit |
+| Millimeter |  | Millimeter unit |
+| Micrometer |  | Micrometer unit, the same as micron |
+| Nanometer |  | Nanometer unit |
+| Angstrom |  | Angstrom unit |
+| Decimeter |  | Decimeter unit |
+| Decameter |  | Decameter unit |
+| Hectometer |  | Hectometer unit |
+| Gigameter |  | Gigameter unit |
+| AstronomicalUnit |  | Astronomical unit |
+| LightYear |  | Light year unit |
+| Parsec |  | Parsec unit |
+| Mile |  | Mile unit value. |
+| Yard |  | Yard unit value. |
+| Foot |  | Foot unit value. |
+| Inch |  | Inch unit value. |
+| Mil |  | Mil unit (thousandth of an inch). |
+| MicroInch |  | MicroInch unit |
+| Custom |  | Custom unit. |
+| Unitless |  | Unitless unit. |
+| Pixel |  | Pixel unit - 1/96 of an inch by default |
+| Point |  | Typographic point unit - 1/72 of an inch by default |
+| WmfUnit |  | Default unit of WMF format if 1/1440th of an inch |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Kilometer](#Kilometer) | Kilometer unit |
-| [Meter](#Meter) | Meter unit |
-| [Centimenter](#Centimenter) | Centimeter unit |
-| [Millimeter](#Millimeter) | Millimeter unit |
-| [Micrometer](#Micrometer) | Micrometer unit, the same as micron |
-| [Nanometer](#Nanometer) | Nanometer unit |
-| [Angstrom](#Angstrom) | Angstrom unit |
-| [Decimeter](#Decimeter) | Decimeter unit |
-| [Decameter](#Decameter) | Decameter unit |
-| [Hectometer](#Hectometer) | Hectometer unit |
-| [Gigameter](#Gigameter) | Gigameter unit |
-| [AstronomicalUnit](#AstronomicalUnit) | Astronomical unit |
-| [LightYear](#LightYear) | Light year unit |
-| [Parsec](#Parsec) | Parsec unit |
-| [Mile](#Mile) | Mile unit value. |
-| [Yard](#Yard) | Yard unit value. |
-| [Foot](#Foot) | Foot unit value. |
-| [Inch](#Inch) | Inch unit value. |
-| [Mil](#Mil) | Mil unit (thousandth of an inch). |
-| [MicroInch](#MicroInch) | MicroInch unit |
-| [Custom](#Custom) | Custom unit. |
-| [Unitless](#Unitless) | Unitless unit. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Kilometer {#Kilometer}
+### equals(Object) {#equals}
+
 ```java
-public static final int Kilometer
+public boolean equals(Object arg0)
 ```
 
-Kilometer unit
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Meter {#Meter}
+### notify() {#notify}
+
 ```java
-public static final int Meter
+public final void notify()
 ```
 
-Meter unit
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Centimenter {#Centimenter}
 ```java
-public static final int Centimenter
+public final void notifyAll()
 ```
 
-Centimeter unit
+### toString() {#tostring}
 
-**Returns:** int
-
-### Millimeter {#Millimeter}
 ```java
-public static final int Millimeter
+public String toString()
 ```
 
-Millimeter unit
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### Micrometer {#Micrometer}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int Micrometer
+public static UnitType valueOf(String name)
 ```
 
-Micrometer unit, the same as micron
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### Nanometer {#Nanometer}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int Nanometer
+public static UnitType[] values()
 ```
 
-Nanometer unit
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### Angstrom {#Angstrom}
 ```java
-public static final int Angstrom
+public final void wait()
 ```
 
-Angstrom unit
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Decimeter {#Decimeter}
 ```java
-public static final int Decimeter
+public final void wait(long arg0)
 ```
 
-Decimeter unit
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### Decameter {#Decameter}
 ```java
-public static final int Decameter
+public final void wait(long arg0, int arg1)
 ```
 
-Decameter unit
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### Hectometer {#Hectometer}
-```java
-public static final int Hectometer
-```
-
-Hectometer unit
-
-**Returns:** int
-
-### Gigameter {#Gigameter}
-```java
-public static final int Gigameter
-```
-
-Gigameter unit
-
-**Returns:** int
-
-### AstronomicalUnit {#AstronomicalUnit}
-```java
-public static final int AstronomicalUnit
-```
-
-Astronomical unit
-
-**Returns:** int
-
-### LightYear {#LightYear}
-```java
-public static final int LightYear
-```
-
-Light year unit
-
-**Returns:** int
-
-### Parsec {#Parsec}
-```java
-public static final int Parsec
-```
-
-Parsec unit
-
-**Returns:** int
-
-### Mile {#Mile}
-```java
-public static final int Mile
-```
-
-Mile unit value.
-
-**Returns:** int
-
-### Yard {#Yard}
-```java
-public static final int Yard
-```
-
-Yard unit value.
-
-**Returns:** int
-
-### Foot {#Foot}
-```java
-public static final int Foot
-```
-
-Foot unit value.
-
-**Returns:** int
-
-### Inch {#Inch}
-```java
-public static final int Inch
-```
-
-Inch unit value.
-
-**Returns:** int
-
-### Mil {#Mil}
-```java
-public static final int Mil
-```
-
-Mil unit (thousandth of an inch).
-
-**Returns:** int
-
-### MicroInch {#MicroInch}
-```java
-public static final int MicroInch
-```
-
-MicroInch unit
-
-**Returns:** int
-
-### Custom {#Custom}
-```java
-public static final int Custom
-```
-
-Custom unit.
-
-**Returns:** int
-
-### Unitless {#Unitless}
-```java
-public static final int Unitless
-```
-
-Unitless unit.
-
-**Returns:** int
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,102 +1,222 @@
-﻿---
-title: "BindVertexInput"
-linktitle: "BindVertexInput"
-second_title: "Aspose.CAD for Java"
-description: "The bind vertex input."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/bindvertexinput/
 ---
+title: "BindVertexInput Class"
+linktitle: "BindVertexInput"
+articleTitle: "BindVertexInput"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.BindVertexInput class. The bind vertex input. The bind_vertex_input element binds vertex inputs to eff..."
+type: docs
+weight: 80
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/bindvertexinput/"
+keywords: "BindVertexInput, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## BindVertexInput class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The bind vertex input.
+The bind_vertex_input element binds vertex inputs to effect parameters upon instantiation.
 
-The bind vertex input. The bind_vertex_input element binds vertex inputs to effect parameters upon instantiation.
+```java
+public class BindVertexInput extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [BindVertexInput()](#BindVertexInput) |  |
+| [BindVertexInput](#constructor)() | Initializes a new instance of the BindVertexInput class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSemantic()](#getSemantic) | Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind. |
-| [setSemantic(String value)](#setSemantic-java.lang.String) | Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind. |
-| [getInputSemantic()](#getInputSemantic) | Gets or sets the input semantic. The input_semantic attribute specifies which input semantic to bind. |
-| [setInputSemantic(String value)](#setInputSemantic-java.lang.String) | Gets or sets the input semantic. The input_semantic attribute specifies which input semantic to bind. |
-| [getInputSet()](#getInputSet) | Gets or sets the input set. The input_set attribute specifies which input set to bind. |
-| [setInputSet(long value)](#setInputSet-long) | Gets or sets the input set. The input_set attribute specifies which input set to bind. |
-| [getInputSetSpecified()](#getInputSetSpecified) | Gets or sets a value indicating whether input set is specified. |
-| [setInputSetSpecified(boolean value)](#setInputSetSpecified-boolean) | Gets or sets a value indicating whether input set is specified. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getInputSemantic](#getinputsemantic)() | Returns the input semantic. The input_semantic attribute specifies which input semantic to bind. |
+| [getInputSet](#getinputset)() | Returns the input set. The input_set attribute specifies which input set to bind. |
+| [getInputSetSpecified](#getinputsetspecified)() | Returns a value indicating whether input set is specified. |
+| [getSemantic](#getsemantic)() | Returns the semantic. The semantic attribute specifies which effect parameter to bind. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setInputSemantic](#setinputsemantic)(String) | Sets the input semantic. The input_semantic attribute specifies which input semantic to bind. |
+| [setInputSet](#setinputset)(long) | Sets the input set. The input_set attribute specifies which input set to bind. |
+| [setInputSetSpecified](#setinputsetspecified)(boolean) | Sets a value indicating whether input set is specified. |
+| [setSemantic](#setsemantic)(String) | Sets the semantic. The semantic attribute specifies which effect parameter to bind. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### BindVertexInput() {#BindVertexInput}
+### BindVertexInput() {#constructor}
+
+Initializes a new instance of the BindVertexInput class.
+
+### equals(Object) {#equals}
+
 ```java
-public BindVertexInput()
+public boolean equals(Object arg0)
 ```
 
-### getSemantic() {#getSemantic}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final String getSemantic()
+public final Class getClass()
 ```
 
-Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind.
+**Returns:** Class
 
-**Returns:** String
+### getInputSemantic() {#getinputsemantic}
 
-### setSemantic(String value) {#setSemantic-java.lang.String}
-```java
-public final void setSemantic(String value)
-```
+Returns the input semantic. The input_semantic attribute specifies which input semantic to bind.
 
-Gets or sets the semantic. The semantic attribute specifies which effect parameter to bind.
-
-### getInputSemantic() {#getInputSemantic}
 ```java
 public final String getInputSemantic()
 ```
 
-Gets or sets the input semantic. The input_semantic attribute specifies which input semantic to bind.
+**Returns:** the input semantic. The input_semantic attribute specifies which input semantic to bind.
 
-**Returns:** String
+### getInputSet() {#getinputset}
 
-### setInputSemantic(String value) {#setInputSemantic-java.lang.String}
-```java
-public final void setInputSemantic(String value)
-```
+Returns the input set. The input_set attribute specifies which input set to bind.
 
-Gets or sets the input semantic. The input_semantic attribute specifies which input semantic to bind.
-
-### getInputSet() {#getInputSet}
 ```java
 public final long getInputSet()
 ```
 
-Gets or sets the input set. The input_set attribute specifies which input set to bind.
+**Returns:** the input set. The input_set attribute specifies which input set to bind.
 
-**Returns:** long
+### getInputSetSpecified() {#getinputsetspecified}
 
-### setInputSet(long value) {#setInputSet-long}
-```java
-public final void setInputSet(long value)
-```
+Returns a value indicating whether input set is specified.
 
-Gets or sets the input set. The input_set attribute specifies which input set to bind.
-
-### getInputSetSpecified() {#getInputSetSpecified}
 ```java
 public final boolean getInputSetSpecified()
 ```
 
-Gets or sets a value indicating whether input set is specified.
+**Returns:** a value indicating whether input set is specified.
 
-**Returns:** boolean
+### getSemantic() {#getsemantic}
 
-### setInputSetSpecified(boolean value) {#setInputSetSpecified-boolean}
+Returns the semantic. The semantic attribute specifies which effect parameter to bind.
+
+```java
+public final String getSemantic()
+```
+
+**Returns:** the semantic. The semantic attribute specifies which effect parameter to bind.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setInputSemantic(String) {#setinputsemantic}
+
+Sets the input semantic. The input_semantic attribute specifies which input semantic to bind.
+
+```java
+public final void setInputSemantic(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the input semantic. The input_semantic attribute specifies which input semantic to bind. |
+
+### setInputSet(long) {#setinputset}
+
+Sets the input set. The input_set attribute specifies which input set to bind.
+
+```java
+public final void setInputSet(long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | long | the input set. The input_set attribute specifies which input set to bind. |
+
+### setInputSetSpecified(boolean) {#setinputsetspecified}
+
+Sets a value indicating whether input set is specified.
+
 ```java
 public final void setInputSetSpecified(boolean value)
 ```
 
-Gets or sets a value indicating whether input set is specified.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+### setSemantic(String) {#setsemantic}
+
+Sets the semantic. The semantic attribute specifies which effect parameter to bind.
+
+```java
+public final void setSemantic(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the semantic. The semantic attribute specifies which effect parameter to bind. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

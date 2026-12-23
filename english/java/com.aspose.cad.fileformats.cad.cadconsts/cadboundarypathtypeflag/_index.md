@@ -1,79 +1,125 @@
-﻿---
-title: "CadBoundaryPathTypeFlag"
-linktitle: "CadBoundaryPathTypeFlag"
-second_title: "Aspose.CAD for Java"
-description: "The boundary path type flag."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadboundarypathtypeflag/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadBoundaryPathTypeFlag Class"
+linktitle: "CadBoundaryPathTypeFlag"
+articleTitle: "CadBoundaryPathTypeFlag"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadBoundaryPathTypeFlag class. The boundary path type flag."
+type: docs
+weight: 70
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadboundarypathtypeflag/"
+keywords: "CadBoundaryPathTypeFlag, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadBoundaryPathTypeFlag class
 
 The boundary path type flag.
 
-## Enum Values
+```java
+public final class CadBoundaryPathTypeFlag extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Default](#Default) | Default boundary type. |
-| [External](#External) | External boundary type. |
-| [Polyline](#Polyline) | Polyline boundary type. |
-| [Derived](#Derived) | Derived boundary type. |
-| [Textbox](#Textbox) | Textbox boundary type. |
-| [Outermost](#Outermost) | Outermost boundary type. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Default {#Default}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Default | Default boundary type. |
+| static Derived | Derived boundary type. |
+| static External | External boundary type. |
+| static Outermost | Outermost boundary type. |
+| static Polyline | Polyline boundary type. |
+| static Textbox | Textbox boundary type. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int Default
+public boolean equals(Object arg0)
 ```
 
-Default boundary type.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### External {#External}
+### notify() {#notify}
+
 ```java
-public static final int External
+public final void notify()
 ```
 
-External boundary type.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### Polyline {#Polyline}
 ```java
-public static final int Polyline
+public final void notifyAll()
 ```
 
-Polyline boundary type.
+### toString() {#tostring}
 
-**Returns:** int
-
-### Derived {#Derived}
 ```java
-public static final int Derived
+public String toString()
 ```
 
-Derived boundary type.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### Textbox {#Textbox}
 ```java
-public static final int Textbox
+public final void wait()
 ```
 
-Textbox boundary type.
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Outermost {#Outermost}
 ```java
-public static final int Outermost
+public final void wait(long arg0)
 ```
 
-Outermost boundary type.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

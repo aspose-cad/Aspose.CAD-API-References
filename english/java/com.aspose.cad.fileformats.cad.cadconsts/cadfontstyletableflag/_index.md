@@ -1,99 +1,127 @@
-﻿---
-title: "CadFontStyleTableFlag"
-linktitle: "CadFontStyleTableFlag"
-second_title: "Aspose.CAD for Java"
-description: "Font style table flags."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadfontstyletableflag/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadFontStyleTableFlag Class"
+linktitle: "CadFontStyleTableFlag"
+articleTitle: "CadFontStyleTableFlag"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadFontStyleTableFlag class. Font style table flags."
+type: docs
+weight: 160
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadfontstyletableflag/"
+keywords: "CadFontStyleTableFlag, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadFontStyleTableFlag class
 
 Font style table flags.
 
-## Enum Values
+```java
+public final class CadFontStyleTableFlag extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [None](#None) | Empty flag. |
-| [FixedPitch](#FixedPitch) | Fixed pitch (monospace font). |
-| [VariablePitch](#VariablePitch) | Variable pitch. |
-| [Roman](#Roman) | Roman family (serif). |
-| [Swiss](#Swiss) | Swiss family (sans serif). |
-| [Italic](#Italic) | Italic style. |
-| [Bold](#Bold) | Bold style. |
-| [BoldItalic](#BoldItalic) | Bold italic style. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### None {#None}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static Bold | Bold style. |
+| static BoldItalic | Bold italic style. |
+| static FixedPitch | Fixed pitch (monospace font). |
+| static Italic | Italic style. |
+| static None | Empty flag. |
+| static Roman | Roman family (serif). |
+| static Swiss | Swiss family (sans serif). |
+| static VariablePitch | Variable pitch. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int None
+public boolean equals(Object arg0)
 ```
 
-Empty flag.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### FixedPitch {#FixedPitch}
+### notify() {#notify}
+
 ```java
-public static final int FixedPitch
+public final void notify()
 ```
 
-Fixed pitch (monospace font).
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### VariablePitch {#VariablePitch}
 ```java
-public static final int VariablePitch
+public final void notifyAll()
 ```
 
-Variable pitch.
+### toString() {#tostring}
 
-**Returns:** int
-
-### Roman {#Roman}
 ```java
-public static final int Roman
+public String toString()
 ```
 
-Roman family (serif).
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### Swiss {#Swiss}
 ```java
-public static final int Swiss
+public final void wait()
 ```
 
-Swiss family (sans serif).
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### Italic {#Italic}
 ```java
-public static final int Italic
+public final void wait(long arg0)
 ```
 
-Italic style.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### Bold {#Bold}
 ```java
-public static final int Bold
+public final void wait(long arg0, int arg1)
 ```
 
-Bold style.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### BoldItalic {#BoldItalic}
-```java
-public static final int BoldItalic
-```
-
-Bold italic style.
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

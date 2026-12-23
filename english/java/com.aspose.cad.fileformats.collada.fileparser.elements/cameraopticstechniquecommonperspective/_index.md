@@ -1,118 +1,245 @@
-﻿---
-title: "CameraOpticsTechniqueCommonPerspective"
-linktitle: "CameraOpticsTechniqueCommonPerspective"
-second_title: "Aspose.CAD for Java"
-description: "The camera optics technique common perspective."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/cameraopticstechniquecommonperspective/
 ---
+title: "CameraOpticsTechniqueCommonPerspective Class"
+linktitle: "CameraOpticsTechniqueCommonPerspective"
+articleTitle: "CameraOpticsTechniqueCommonPerspective"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.CameraOpticsTechniqueCommonPerspective class. The camera optics technique common perspective. Describe..."
+type: docs
+weight: 150
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/cameraopticstechniquecommonperspective/"
+keywords: "CameraOpticsTechniqueCommonPerspective, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CameraOpticsTechniqueCommonPerspective class
 
-The camera optics technique common perspective. Describes the field of view of a perspective camera.
+The camera optics technique common perspective.
+Describes the field of view of a perspective camera.
+
+```java
+public class CameraOpticsTechniqueCommonPerspective
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CameraOpticsTechniqueCommonPerspective()](#CameraOpticsTechniqueCommonPerspective) |  |
+| [CameraOpticsTechniqueCommonPerspective](#constructor)() | Initializes a new instance of the CameraOpticsTechniqueCommonPerspective class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAspectRatio()](#getAspectRatio) | Gets or sets the items. |
-| [setAspectRatio(TargetableFloat value)](#setAspectRatio-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat) | Gets or sets the items. |
-| [getXfov()](#getXfov) | Gets or sets the items. |
-| [setXfov(TargetableFloat value)](#setXfov-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat) | Gets or sets the items. |
-| [getYfov()](#getYfov) | Gets or sets the items. |
-| [setYfov(TargetableFloat value)](#setYfov-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat) | Gets or sets the items. |
-| [getZnear()](#getZnear) | Gets or sets the z near. Contains a floating-point number that describes the distance to the near clipping plane. |
-| [setZnear(TargetableFloat value)](#setZnear-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat) | Gets or sets the z near. Contains a floating-point number that describes the distance to the near clipping plane. |
-| [getZfar()](#getZfar) | Gets or sets the z far. Contains a floating-point number that describes the distance to the far clipping plane. |
-| [setZfar(TargetableFloat value)](#setZfar-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat) | Gets or sets the z far. Contains a floating-point number that describes the distance to the far clipping plane. |
+| [equals](#equals)(Object) |  |
+| [getAspectRatio](#getaspectratio)() | Returns the items. |
+| [getClass](#getclass)() |  |
+| [getXfov](#getxfov)() | Returns the items. |
+| [getYfov](#getyfov)() | Returns the items. |
+| [getZfar](#getzfar)() | Returns the z far. Contains a floating-point number that describes the distance to the far clipping plane. |
+| [getZnear](#getznear)() | Returns the z near. Contains a floating-point number that describes the distance to the near clipping plane. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAspectRatio](#setaspectratio)(TargetableFloat) | Sets the items. |
+| [setXfov](#setxfov)(TargetableFloat) | Sets the items. |
+| [setYfov](#setyfov)(TargetableFloat) | Sets the items. |
+| [setZfar](#setzfar)(TargetableFloat) | Sets the z far. Contains a floating-point number that describes the distance to the far clipping plane. |
+| [setZnear](#setznear)(TargetableFloat) | Sets the z near. Contains a floating-point number that describes the distance to the near clipping plane. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CameraOpticsTechniqueCommonPerspective() {#CameraOpticsTechniqueCommonPerspective}
+### CameraOpticsTechniqueCommonPerspective() {#constructor}
+
+Initializes a new instance of the CameraOpticsTechniqueCommonPerspective class.
+
+### equals(Object) {#equals}
+
 ```java
-public CameraOpticsTechniqueCommonPerspective()
+public boolean equals(Object arg0)
 ```
 
-### getAspectRatio() {#getAspectRatio}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getAspectRatio() {#getaspectratio}
+
+Returns the items.
+
 ```java
 public final TargetableFloat getAspectRatio()
 ```
 
-Gets or sets the items.
+**Returns:** the items.
 
-**Returns:** TargetableFloat
+### getClass() {#getclass}
 
-### setAspectRatio(TargetableFloat value) {#setAspectRatio-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat}
 ```java
-public final void setAspectRatio(TargetableFloat value)
+public final Class getClass()
 ```
 
-Gets or sets the items.
+**Returns:** Class
 
-### getXfov() {#getXfov}
+### getXfov() {#getxfov}
+
+Returns the items.
+
 ```java
 public final TargetableFloat getXfov()
 ```
 
-Gets or sets the items.
+**Returns:** the items.
 
-**Returns:** TargetableFloat
+### getYfov() {#getyfov}
 
-### setXfov(TargetableFloat value) {#setXfov-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat}
-```java
-public final void setXfov(TargetableFloat value)
-```
+Returns the items.
 
-Gets or sets the items.
-
-### getYfov() {#getYfov}
 ```java
 public final TargetableFloat getYfov()
 ```
 
-Gets or sets the items.
+**Returns:** the items.
 
-**Returns:** TargetableFloat
+### getZfar() {#getzfar}
 
-### setYfov(TargetableFloat value) {#setYfov-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat}
-```java
-public final void setYfov(TargetableFloat value)
-```
+Returns the z far. Contains a floating-point number that describes the distance to the far clipping plane.
 
-Gets or sets the items.
-
-### getZnear() {#getZnear}
-```java
-public final TargetableFloat getZnear()
-```
-
-Gets or sets the z near. Contains a floating-point number that describes the distance to the near clipping plane.
-
-**Returns:** TargetableFloat
-
-### setZnear(TargetableFloat value) {#setZnear-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat}
-```java
-public final void setZnear(TargetableFloat value)
-```
-
-Gets or sets the z near. Contains a floating-point number that describes the distance to the near clipping plane.
-
-### getZfar() {#getZfar}
 ```java
 public final TargetableFloat getZfar()
 ```
 
-Gets or sets the z far. Contains a floating-point number that describes the distance to the far clipping plane.
+**Returns:** the z far. Contains a floating-point number that describes the distance to the far clipping plane.
 
-**Returns:** TargetableFloat
+### getZnear() {#getznear}
 
-### setZfar(TargetableFloat value) {#setZfar-com.aspose.cad.fileformats.collada.fileparser.elements.TargetableFloat}
+Returns the z near. Contains a floating-point number that describes the distance to the near clipping plane.
+
+```java
+public final TargetableFloat getZnear()
+```
+
+**Returns:** the z near. Contains a floating-point number that describes the distance to the near clipping plane.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAspectRatio(TargetableFloat) {#setaspectratio}
+
+Sets the items.
+
+```java
+public final void setAspectRatio(TargetableFloat value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TargetableFloat | the items. |
+
+### setXfov(TargetableFloat) {#setxfov}
+
+Sets the items.
+
+```java
+public final void setXfov(TargetableFloat value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TargetableFloat | the items. |
+
+### setYfov(TargetableFloat) {#setyfov}
+
+Sets the items.
+
+```java
+public final void setYfov(TargetableFloat value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TargetableFloat | the items. |
+
+### setZfar(TargetableFloat) {#setzfar}
+
+Sets the z far. Contains a floating-point number that describes the distance to the far clipping plane.
+
 ```java
 public final void setZfar(TargetableFloat value)
 ```
 
-Gets or sets the z far. Contains a floating-point number that describes the distance to the far clipping plane.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TargetableFloat | the z far. Contains a floating-point number that describes the distance to the far clipping plane. |
+
+### setZnear(TargetableFloat) {#setznear}
+
+Sets the z near. Contains a floating-point number that describes the distance to the near clipping plane.
+
+```java
+public final void setZnear(TargetableFloat value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TargetableFloat | the z near. Contains a floating-point number that describes the distance to the near clipping plane. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

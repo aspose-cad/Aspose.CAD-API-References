@@ -1,102 +1,385 @@
-﻿---
-title: "Mesh"
-linktitle: "Mesh"
-second_title: "Aspose.CAD for Java"
-description: "The mesh."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/mesh/
 ---
+title: "Mesh Class"
+linktitle: "Mesh"
+articleTitle: "Mesh"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Mesh class. The mesh. The mesh element contains vertex and primitive information sufficient to describ..."
+type: docs
+weight: 820
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/mesh/"
+keywords: "Mesh, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Mesh class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The mesh.
+The mesh element contains vertex and primitive information sufficient to describe basic geometric meshes.
 
-The mesh. The mesh element contains vertex and primitive information sufficient to describe basic geometric meshes.
+```java
+public class Mesh extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Mesh()](#Mesh) |  |
+| [Mesh](#constructor)() | Initializes a new instance of the Mesh class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSource()](#getSource) | Gets or sets the source. The mesh element must contain one or more source elements. |
-| [setSource(Source[] value)](#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A) | Gets or sets the source. The mesh element must contain one or more source elements. |
-| [getVertices()](#getVertices) | Gets or sets the vertices. The mesh element must contain one vertices element. |
-| [setVertices(Vertices value)](#setVertices-com.aspose.cad.fileformats.collada.fileparser.elements.Vertices) | Gets or sets the vertices. The mesh element must contain one vertices element. |
-| [getItems()](#getItems) | Gets or sets the mesh items. |
-| [setItems(Object[] value)](#setItems-java.lang.Object:A) | Gets or sets the mesh items. |
-| [getExtra()](#getExtra) | Gets or sets the extra. The extra element may appear any number of times. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. The extra element may appear any number of times. |
+| [createPrimitive](#createprimitive)() | Creates a new [`MeshPrimitive`](../../com.aspose.cad.fileformats.glb/meshprimitive/) instance and adds it to the current `Mesh`. |
+| [equals](#equals)(Object) |  |
+| [equals](#equals_1)(Object) |  |
+| [getAllPrimitivesHaveJoints](#getallprimitiveshavejoints)() |  |
+| [getClass](#getclass)() |  |
+| [getClass](#getclass_1)() |  |
+| [getExtra](#getextra)() | Returns the extra. The extra element may appear any number of times. |
+| [getItems](#getitems)() | Returns the mesh items. |
+| [getMorphWeights](#getmorphweights)() |  |
+| [getMorphWeights_Rename_Namesake](#getmorphweights_rename_namesake)() |  |
+| [getPrimitives](#getprimitives)() |  |
+| [getSource](#getsource)() | Returns the source. The mesh element must contain one or more source elements. |
+| [getVertices](#getvertices)() | Returns the vertices. The mesh element must contain one vertices element. |
+| [getVisualParents](#getvisualparents)() |  |
+| [hashCode](#hashcode)() |  |
+| [hashCode](#hashcode_1)() |  |
+| [notify](#notify)() |  |
+| [notify](#notify_1)() |  |
+| [notifyAll](#notifyall)() |  |
+| [notifyAll](#notifyall_1)() |  |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. The extra element may appear any number of times. |
+| [setItems](#setitems)(Object[]) | Sets the mesh items. |
+| [setMorphWeights](#setmorphweights)(IGenericList&lt;Float&gt;) |  |
+| [setMorphWeights](#setmorphweights_1)(SparseWeight8) |  |
+| [setSource](#setsource)(Source[]) | Sets the source. The mesh element must contain one or more source elements. |
+| [setVertices](#setvertices)(Vertices) | Sets the vertices. The mesh element must contain one vertices element. |
+| [toString](#tostring)() |  |
+| [toString](#tostring_1)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+| [wait](#wait_3)() |  |
+| [wait](#wait_4)(long) |  |
+| [wait](#wait_5)(long, int) |  |
 
-### Mesh() {#Mesh}
+### Mesh() {#constructor}
+
+Initializes a new instance of the Mesh class.
+
+### createPrimitive() {#createprimitive}
+
+Creates a new [`MeshPrimitive`](../../com.aspose.cad.fileformats.glb/meshprimitive/) instance
+and adds it to the current [`Mesh`](../../com.aspose.cad.fileformats.glb/mesh/).
+
 ```java
-public Mesh()
+public MeshPrimitive createPrimitive()
 ```
 
-### getSource() {#getSource}
+**Returns:** A [`MeshPrimitive`](../../com.aspose.cad.fileformats.glb/meshprimitive/) instance.
+
+### equals(Object) {#equals}
+
 ```java
-public final Source[] getSource()
+public boolean equals(Object arg0)
 ```
 
-Gets or sets the source. The mesh element must contain one or more source elements.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** Source[]
+**Returns:** boolean
 
-### setSource(Source[] value) {#setSource-com.aspose.cad.fileformats.collada.fileparser.elements.Source:A}
+### equals(Object) {#equals_1}
+
 ```java
-public final void setSource(Source[] value)
+public boolean equals(Object arg0)
 ```
 
-Gets or sets the source. The mesh element must contain one or more source elements.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getVertices() {#getVertices}
+**Returns:** boolean
+
+### getAllPrimitivesHaveJoints() {#getallprimitiveshavejoints}
+
 ```java
-public final Vertices getVertices()
+public boolean getAllPrimitivesHaveJoints()
 ```
 
-Gets or sets the vertices. The mesh element must contain one vertices element.
+**Returns:** boolean
 
-**Returns:** Vertices
+### getClass() {#getclass}
 
-### setVertices(Vertices value) {#setVertices-com.aspose.cad.fileformats.collada.fileparser.elements.Vertices}
 ```java
-public final void setVertices(Vertices value)
+public final Class getClass()
 ```
 
-Gets or sets the vertices. The mesh element must contain one vertices element.
+**Returns:** Class
 
-### getItems() {#getItems}
+### getClass() {#getclass_1}
+
 ```java
-public final Object[] getItems()
+public final Class getClass()
 ```
 
-Gets or sets the mesh items.
+**Returns:** Class
 
-**Returns:** Object[]
+### getExtra() {#getextra}
 
-### setItems(Object[] value) {#setItems-java.lang.Object:A}
-```java
-public final void setItems(Object[] value)
-```
+Returns the extra. The extra element may appear any number of times.
 
-Gets or sets the mesh items.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra. The extra element may appear any number of times.
+**Returns:** the extra. The extra element may appear any number of times.
 
-**Returns:** Extra[]
+### getItems() {#getitems}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the mesh items.
+
+```java
+public final Object[] getItems()
+```
+
+**Returns:** the mesh items.
+
+### getMorphWeights() {#getmorphweights}
+
+```java
+public com.aspose.ms.System.Collections.Generic.IGenericList<Float> getMorphWeights()
+```
+
+**Returns:** IGenericList<Float>
+
+### getMorphWeights_Rename_Namesake() {#getmorphweights_rename_namesake}
+
+```java
+public com.aspose.ms.System.Collections.Generic.IGenericList<Float> getMorphWeights_Rename_Namesake()
+```
+
+**Returns:** IGenericList<Float>
+
+### getPrimitives() {#getprimitives}
+
+```java
+public com.aspose.ms.System.Collections.Generic.IGenericList<MeshPrimitive> getPrimitives()
+```
+
+**Returns:** IGenericList<[MeshPrimitive](../../com.aspose.cad.fileformats.glb/meshprimitive/)>
+
+### getSource() {#getsource}
+
+Returns the source. The mesh element must contain one or more source elements.
+
+```java
+public final Source[] getSource()
+```
+
+**Returns:** the source. The mesh element must contain one or more source elements.
+
+### getVertices() {#getvertices}
+
+Returns the vertices. The mesh element must contain one vertices element.
+
+```java
+public final Vertices getVertices()
+```
+
+**Returns:** the vertices. The mesh element must contain one vertices element.
+
+### getVisualParents() {#getvisualparents}
+
+```java
+public com.aspose.ms.System.Collections.Generic.IGenericEnumerable<Node> getVisualParents()
+```
+
+**Returns:** IGenericEnumerable<[Node](../../com.aspose.cad.fileformats.glb/node/)>
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### hashCode() {#hashcode_1}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notify() {#notify_1}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### notifyAll() {#notifyall_1}
+
+```java
+public final void notifyAll()
+```
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra. The extra element may appear any number of times.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra. The extra element may appear any number of times.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | The value to set. |
+
+### setItems(Object[]) {#setitems}
+
+Sets the mesh items.
+
+```java
+public final void setItems(Object[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Object[] | The value to set. |
+
+### setMorphWeights(IGenericList&lt;Float&gt;) {#setmorphweights}
+
+```java
+public void setMorphWeights(com.aspose.ms.System.Collections.Generic.IGenericList<Float> weights)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| weights | IGenericList<Float> |  |
+
+### setMorphWeights(SparseWeight8) {#setmorphweights_1}
+
+```java
+public void setMorphWeights(SparseWeight8 weights)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| weights | SparseWeight8 |  |
+
+### setSource(Source[]) {#setsource}
+
+Sets the source. The mesh element must contain one or more source elements.
+
+```java
+public final void setSource(Source[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Source[] | The value to set. |
+
+### setVertices(Vertices) {#setvertices}
+
+Sets the vertices. The mesh element must contain one vertices element.
+
+```java
+public final void setVertices(Vertices value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Vertices | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### toString() {#tostring_1}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### wait() {#wait_3}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_4}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_5}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

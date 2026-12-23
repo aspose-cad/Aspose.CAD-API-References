@@ -1,108 +1,220 @@
-﻿---
-title: "CadHatchBoundaryPathContainer"
-linktitle: "CadHatchBoundaryPathContainer"
-second_title: "Aspose.CAD for Java"
-description: "Boundary for hatch"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadhatchboundarypathcontainer/
 ---
+title: "CadHatchBoundaryPathContainer Class"
+linktitle: "CadHatchBoundaryPathContainer"
+articleTitle: "CadHatchBoundaryPathContainer"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.hatch.CadHatchBoundaryPathContainer class. Boundary for hatch"
+type: docs
+weight: 80
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadhatchboundarypathcontainer/"
+keywords: "CadHatchBoundaryPathContainer, com.aspose.cad.fileformats.cad.cadobjects.hatch, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadHatchBoundaryPathContainer class
 
 Boundary for hatch
 
+```java
+public class CadHatchBoundaryPathContainer
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadHatchBoundaryPathContainer()](#CadHatchBoundaryPathContainer) | Initializes a new instance of the CadHatchBoundaryPathContainer class. |
+| [CadHatchBoundaryPathContainer](#constructor)() | Initializes a new instance of the `CadHatchBoundaryPathContainer` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getBoundaryPath()](#getBoundaryPath) | Gets or sets the boundary path. |
-| [setBoundaryPath(List<ICadBoundaryPath> value)](#setBoundaryPath-java.util.List) | Gets or sets the boundary path. |
-| [getBoundaryObjectCount()](#getBoundaryObjectCount) | Gets or sets the boundary object count. |
-| [setBoundaryObjectCount(int value)](#setBoundaryObjectCount-int) | Gets or sets the boundary object count. |
-| [getSourceBoundaryObjects()](#getSourceBoundaryObjects) | Gets or sets the source boundary objects. |
-| [setSourceBoundaryObjects(List<String> value)](#setSourceBoundaryObjects-java.util.List) | Gets or sets the source boundary objects. |
-| [getPathType()](#getPathType) | Gets or sets the path type. |
-| [setPathType(int value)](#setPathType-int) | Gets or sets the path type. |
+| [equals](#equals)(Object) |  |
+| [getBoundaryObjectCount](#getboundaryobjectcount)() | Returns the boundary object count. |
+| [getBoundaryPath](#getboundarypath)() | Returns the boundary path. |
+| [getClass](#getclass)() |  |
+| [getPathType](#getpathtype)() | Returns the path type. |
+| [getSourceBoundaryObjects](#getsourceboundaryobjects)() | Returns the source boundary objects. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setBoundaryObjectCount](#setboundaryobjectcount)(int) | Sets the boundary object count. |
+| [setBoundaryPath](#setboundarypath)(List&lt;ICadBoundaryPath&gt;) | Sets the boundary path. |
+| [setPathType](#setpathtype)(int) | Sets the path type. |
+| [setSourceBoundaryObjects](#setsourceboundaryobjects)(List&lt;String&gt;) | Sets the source boundary objects. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadHatchBoundaryPathContainer() {#CadHatchBoundaryPathContainer}
+### CadHatchBoundaryPathContainer() {#constructor}
+
+Initializes a new instance of the [`CadHatchBoundaryPathContainer`](../cadhatchboundarypathcontainer/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadHatchBoundaryPathContainer()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadHatchBoundaryPathContainer class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getBoundaryPath() {#getBoundaryPath}
-```java
-public final List<ICadBoundaryPath> getBoundaryPath()
-```
+**Returns:** boolean
 
-Gets or sets the boundary path.
+### getBoundaryObjectCount() {#getboundaryobjectcount}
 
-**Returns:** List<ICadBoundaryPath>
+Returns the boundary object count.
 
-### setBoundaryPath(List<ICadBoundaryPath> value) {#setBoundaryPath-java.util.List}
-```java
-public final void setBoundaryPath(List<ICadBoundaryPath> value)
-```
-
-Gets or sets the boundary path.
-
-### getBoundaryObjectCount() {#getBoundaryObjectCount}
 ```java
 public final int getBoundaryObjectCount()
 ```
 
-Gets or sets the boundary object count.
+**Returns:** the boundary object count.
 
-**Returns:** int
+### getBoundaryPath() {#getboundarypath}
 
-### setBoundaryObjectCount(int value) {#setBoundaryObjectCount-int}
+Returns the boundary path.
+
 ```java
-public final void setBoundaryObjectCount(int value)
+public final List<ICadBoundaryPath> getBoundaryPath()
 ```
 
-Gets or sets the boundary object count.
+**Returns:** the boundary path.
 
-### getSourceBoundaryObjects() {#getSourceBoundaryObjects}
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getPathType() {#getpathtype}
+
+Returns the path type.
+
+```java
+public final int getPathType()
+```
+
+**Returns:** the path type.
+
+### getSourceBoundaryObjects() {#getsourceboundaryobjects}
+
+Returns the source boundary objects.
+
 ```java
 public final List<String> getSourceBoundaryObjects()
 ```
 
-Gets or sets the source boundary objects.
+**Returns:** The source boundary objects.
 
-**Returns:** List<String> - The source boundary objects.
+### hashCode() {#hashcode}
 
-### setSourceBoundaryObjects(List<String> value) {#setSourceBoundaryObjects-java.util.List}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBoundaryObjectCount(int) {#setboundaryobjectcount}
+
+Sets the boundary object count.
+
+```java
+public final void setBoundaryObjectCount(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setBoundaryPath(List&lt;ICadBoundaryPath&gt;) {#setboundarypath}
+
+Sets the boundary path.
+
+```java
+public final void setBoundaryPath(List<ICadBoundaryPath> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<ICadBoundaryPath> | The value to set. |
+
+### setPathType(int) {#setpathtype}
+
+Sets the path type.
+
+```java
+public final void setPathType(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The value to set. |
+
+### setSourceBoundaryObjects(List&lt;String&gt;) {#setsourceboundaryobjects}
+
+Sets the source boundary objects.
+
 ```java
 public final void setSourceBoundaryObjects(List<String> value)
 ```
-
-Gets or sets the source boundary objects.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | List<String> | The source boundary objects. |
 
-### getPathType() {#getPathType}
+### toString() {#tostring}
+
 ```java
-public final int getPathType()
+public String toString()
 ```
 
-Gets or sets the path type.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### setPathType(int value) {#setPathType-int}
 ```java
-public final void setPathType(int value)
+public final void wait()
 ```
 
-Gets or sets the path type.
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.hatch](../../com.aspose.cad.fileformats.cad.cadobjects.hatch/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,48 +1,150 @@
-﻿---
-title: "FxCommonColorOrTexture"
-linktitle: "FxCommonColorOrTexture"
-second_title: "Aspose.CAD for Java"
-description: "The FX common color or texture."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/fxcommoncolorortexture/
 ---
+title: "FxCommonColorOrTexture Class"
+linktitle: "FxCommonColorOrTexture"
+articleTitle: "FxCommonColorOrTexture"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.FxCommonColorOrTexture class. The FX common color or texture. A type that describes color attributes o..."
+type: docs
+weight: 430
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/fxcommoncolorortexture/"
+keywords: "FxCommonColorOrTexture, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## FxCommonColorOrTexture class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The FX common color or texture.
+A type that describes color attributes of fixed-function SHADER elements.
 
-The FX common color or texture. A type that describes color attributes of fixed-function SHADER elements.
+```java
+public class FxCommonColorOrTexture extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [FxCommonColorOrTexture()](#FxCommonColorOrTexture) |  |
+| [FxCommonColorOrTexture](#constructor)() | Initializes a new instance of the FxCommonColorOrTexture class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getItem()](#getItem) | Gets or sets the item. |
-| [setItem(Object value)](#setItem-java.lang.Object) | Gets or sets the item. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getItem](#getitem)() | Returns the item. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setItem](#setitem)(Object) | Sets the item. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### FxCommonColorOrTexture() {#FxCommonColorOrTexture}
+### FxCommonColorOrTexture() {#constructor}
+
+Initializes a new instance of the FxCommonColorOrTexture class.
+
+### equals(Object) {#equals}
+
 ```java
-public FxCommonColorOrTexture()
+public boolean equals(Object arg0)
 ```
 
-### getItem() {#getItem}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getItem() {#getitem}
+
+Returns the item.
+
 ```java
 public final Object getItem()
 ```
 
-Gets or sets the item.
+**Returns:** the item.
 
-**Returns:** Object
+### hashCode() {#hashcode}
 
-### setItem(Object value) {#setItem-java.lang.Object}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setItem(Object) {#setitem}
+
+Sets the item.
+
 ```java
 public final void setItem(Object value)
 ```
 
-Gets or sets the item.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Object | The value to set. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

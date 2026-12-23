@@ -1,25 +1,31 @@
-﻿---
-title: "IRasterImagePixelLoader"
-linktitle: "IRasterImagePixelLoader"
-second_title: "Aspose.CAD for Java"
-description: "The raster image pixel loader."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/irasterimagepixelloader/
 ---
-
-**Inheritance:** java.lang.Object, IRasterImageRawDataLoader
+title: "IRasterImagePixelLoader Interface"
+linktitle: "IRasterImagePixelLoader"
+articleTitle: "IRasterImagePixelLoader"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IRasterImagePixelLoader interface. The raster image pixel loader."
+type: docs
+weight: 500
+url: "/java/com.aspose.cad/irasterimagepixelloader/"
+product_version: "26.10"
+---
+## IRasterImagePixelLoader interface
 
 The raster image pixel loader.
 
+```java
+public interface IRasterImagePixelLoader extends IRasterImageRawDataLoader
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [loadPartialPixels(com.aspose.cad.Rectangle rectangle, IPartialPixelLoader partialPixelLoader)](#loadPartialPixels-com.aspose.cad.Rectangle-com.aspose.cad.IPartialPixelLoader) |  |
+| loadPartialPixels(Rectangle, IPartialPixelLoader) |  |
 
-### loadPartialPixels(com.aspose.cad.Rectangle rectangle, IPartialPixelLoader partialPixelLoader) {#loadPartialPixels-com.aspose.cad.Rectangle-com.aspose.cad.IPartialPixelLoader}
-```java
-void loadPartialPixels(com.aspose.cad.Rectangle rectangle, IPartialPixelLoader partialPixelLoader)
-```
+### See Also
+
+* interface [IRasterImageRawDataLoader](../irasterimagerawdataloader/)
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

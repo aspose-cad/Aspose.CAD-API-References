@@ -1,66 +1,174 @@
-﻿---
-title: "Surfaces"
-linktitle: "Surfaces"
-second_title: "Aspose.CAD for Java"
-description: "The surfaces."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/surfaces/
 ---
+title: "Surfaces Class"
+linktitle: "Surfaces"
+articleTitle: "Surfaces"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Surfaces class. The surfaces. Contains all surfaces that are used in a B-rep structure."
+type: docs
+weight: 1130
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/surfaces/"
+keywords: "Surfaces, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Surfaces class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The surfaces.
+Contains all surfaces that are used in a B-rep structure.
 
-The surfaces. Contains all surfaces that are used in a B-rep structure.
+```java
+public class Surfaces extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Surfaces()](#Surfaces) |  |
+| [Surfaces](#constructor)() | Initializes a new instance of the Surfaces class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSurface()](#getSurface) | Gets or sets the surfaces collection. |
-| [setSurface(Surface[] value)](#setSurface-com.aspose.cad.fileformats.collada.fileparser.elements.Surface:A) | Gets or sets the surfaces collection. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getSurface](#getsurface)() | Returns the surfaces collection. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setSurface](#setsurface)(Surface[]) | Sets the surfaces collection. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### Surfaces() {#Surfaces}
+### Surfaces() {#constructor}
+
+Initializes a new instance of the Surfaces class.
+
+### equals(Object) {#equals}
+
 ```java
-public Surfaces()
+public boolean equals(Object arg0)
 ```
 
-### getSurface() {#getSurface}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final Surface[] getSurface()
+public final Class getClass()
 ```
 
-Gets or sets the surfaces collection.
+**Returns:** Class
 
-**Returns:** Surface[]
+### getExtra() {#getextra}
 
-### setSurface(Surface[] value) {#setSurface-com.aspose.cad.fileformats.collada.fileparser.elements.Surface:A}
-```java
-public final void setSurface(Surface[] value)
-```
+Returns the extra.
 
-Gets or sets the surfaces collection.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getSurface() {#getsurface}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the surfaces collection.
+
+```java
+public final Surface[] getSurface()
+```
+
+**Returns:** the surfaces collection.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. |
+
+### setSurface(Surface[]) {#setsurface}
+
+Sets the surfaces collection.
+
+```java
+public final void setSurface(Surface[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Surface[] | the surfaces collection. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

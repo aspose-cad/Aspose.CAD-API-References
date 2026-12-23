@@ -1,58 +1,132 @@
-﻿---
-title: "EnumFxSamplerMinFilter"
-linktitle: "EnumFxSamplerMinFilter"
-second_title: "Aspose.CAD for Java"
-description: "The enumeration FX sampler min filter."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/enumfxsamplerminfilter/
 ---
+title: "EnumFxSamplerMinFilter Class"
+linktitle: "EnumFxSamplerMinFilter"
+articleTitle: "EnumFxSamplerMinFilter"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.EnumFxSamplerMinFilter class. The enumeration FX sampler min filter."
+type: docs
+weight: 340
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/enumfxsamplerminfilter/"
+keywords: "EnumFxSamplerMinFilter, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## EnumFxSamplerMinFilter class
 
 The enumeration FX sampler min filter.
 
+```java
+public final class EnumFxSamplerMinFilter
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [EnumFxSamplerMinFilter()](#EnumFxSamplerMinFilter) |  |
+| [EnumFxSamplerMinFilter](#constructor)() | Initializes a new instance of the EnumFxSamplerMinFilter class. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
 ## Fields
 
-| Field | Description |
+| Name | Description |
 | --- | --- |
-| [NEAREST](#NEAREST) | The nearest. |
-| [LINEAR](#LINEAR) | The linear. |
-| [ANISOTROPIC](#ANISOTROPIC) | The anisotropic. |
+| static ANISOTROPIC | The anisotropic. |
+| static LINEAR | The linear. |
+| static NEAREST | The nearest. |
 
-### EnumFxSamplerMinFilter() {#EnumFxSamplerMinFilter}
+### EnumFxSamplerMinFilter() {#constructor}
+
+Initializes a new instance of the EnumFxSamplerMinFilter class.
+
+### equals(Object) {#equals}
+
 ```java
-public EnumFxSamplerMinFilter()
+public boolean equals(Object arg0)
 ```
 
-### NEAREST {#NEAREST}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public static final String NEAREST
+public final Class getClass()
 ```
 
-The nearest.
+**Returns:** Class
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### LINEAR {#LINEAR}
 ```java
-public static final String LINEAR
+public int hashCode()
 ```
 
-The linear.
+**Returns:** int
 
-**Returns:** String
+### notify() {#notify}
 
-### ANISOTROPIC {#ANISOTROPIC}
 ```java
-public static final String ANISOTROPIC
+public final void notify()
 ```
 
-The anisotropic.
+### notifyAll() {#notifyall}
 
-**Returns:** String
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

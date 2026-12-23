@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.palettehelper"
 linktitle: "com.aspose.cad.palettehelper"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.palettehelper namespace offers utilities for manipulating and adjusting color palettes in CAD drawings, including the AdjustPalette class."
+articleTitle: "com.aspose.cad.palettehelper"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.palettehelper namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.palettehelper/
+url: "/java/com.aspose.cad.palettehelper/"
+keywords: "com.aspose.cad.palettehelper, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.palettehelper package
+The **com.aspose.cad.palettehelper** namespace provides classes.
 
-This namespace groups classes and enums that facilitate palette operations such as color conversion, scaling, and optimization for CAD files. Use AdjustPalette to programmatically modify palette entries to achieve desired visual results.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [AdjustPalette](./adjustpalette/) | Color palette adjustment class |
 

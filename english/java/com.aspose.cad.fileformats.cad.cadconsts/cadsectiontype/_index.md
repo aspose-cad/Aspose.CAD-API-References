@@ -1,119 +1,129 @@
-﻿---
-title: "CadSectionType"
-linktitle: "CadSectionType"
-second_title: "Aspose.CAD for Java"
-description: "Contains Section type"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadsectiontype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadSectionType Class"
+linktitle: "CadSectionType"
+articleTitle: "CadSectionType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadSectionType class. Contains Section type"
+type: docs
+weight: 480
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadsectiontype/"
+keywords: "CadSectionType, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadSectionType class
 
 Contains Section type
 
-## Enum Values
+```java
+public final class CadSectionType extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [NotSet](#NotSet) | Section is not set - default |
-| [Another](#Another) | Another section |
-| [HEADER](#HEADER) | Header string marker |
-| [TABLES](#TABLES) | Tables string marker |
-| [BLOCKS](#BLOCKS) | Blocks string marker |
-| [ENTITIES](#ENTITIES) | Entities string marker |
-| [CLASSES](#CLASSES) | Classes string marker |
-| [OBJECTS](#OBJECTS) | Objects string marker |
-| [THUMBNAILIMAGE](#THUMBNAILIMAGE) | Entities string marker |
-| [ACDSDATA](#ACDSDATA) | ACDS string marker |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### NotSet {#NotSet}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static ACDSDATA | ACDS string marker |
+| static Another | Another section |
+| static BLOCKS | Blocks string marker |
+| static CLASSES | Classes string marker |
+| static ENTITIES | Entities string marker |
+| static HEADER | Header string marker |
+| static NotSet | Section is not set - default |
+| static OBJECTS | Objects string marker |
+| static TABLES | Tables string marker |
+| static THUMBNAILIMAGE | Entities string marker |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int NotSet
+public boolean equals(Object arg0)
 ```
 
-Section is not set - default
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### Another {#Another}
+### notify() {#notify}
+
 ```java
-public static final int Another
+public final void notify()
 ```
 
-Another section
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### HEADER {#HEADER}
 ```java
-public static final int HEADER
+public final void notifyAll()
 ```
 
-Header string marker
+### toString() {#tostring}
 
-**Returns:** int
-
-### TABLES {#TABLES}
 ```java
-public static final int TABLES
+public String toString()
 ```
 
-Tables string marker
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
 
-### BLOCKS {#BLOCKS}
 ```java
-public static final int BLOCKS
+public final void wait()
 ```
 
-Blocks string marker
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### ENTITIES {#ENTITIES}
 ```java
-public static final int ENTITIES
+public final void wait(long arg0)
 ```
 
-Entities string marker
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### CLASSES {#CLASSES}
 ```java
-public static final int CLASSES
+public final void wait(long arg0, int arg1)
 ```
 
-Classes string marker
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### OBJECTS {#OBJECTS}
-```java
-public static final int OBJECTS
-```
-
-Objects string marker
-
-**Returns:** int
-
-### THUMBNAILIMAGE {#THUMBNAILIMAGE}
-```java
-public static final int THUMBNAILIMAGE
-```
-
-Entities string marker
-
-**Returns:** int
-
-### ACDSDATA {#ACDSDATA}
-```java
-public static final int ACDSDATA
-```
-
-ACDS string marker
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

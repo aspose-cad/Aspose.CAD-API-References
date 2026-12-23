@@ -1,169 +1,169 @@
-﻿---
-title: "DgnJustificationType"
-linktitle: "DgnJustificationType"
-second_title: "Aspose.CAD for Java"
-description: "Justification type"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn/dgnjustificationtype/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "DgnJustificationType Enum"
+linktitle: "DgnJustificationType"
+articleTitle: "DgnJustificationType"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.DgnJustificationType enum. Justification type"
+type: docs
+weight: 130
+url: "/java/com.aspose.cad.fileformats.dgn/dgnjustificationtype/"
+product_version: "26.10"
+---
+## DgnJustificationType enumeration
 
 Justification type
 
-## Enum Values
+```java
+public enum DgnJustificationType extends Enum<DgnJustificationType>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| LeftTop |  | Left Top justification |
+| LeftCenter |  | Left Center justification |
+| LeftBottom |  | Left Bottom justification |
+| LeftMarginTop |  | Left Margin Top justification |
+| LeftMarginCenter |  | Left Margin Center justification |
+| LeftMarginBottom |  | Left Margin Bottom justification |
+| CenterTop |  | Center Top justification |
+| CenterCenter |  | Center Center justification |
+| CenterBottom |  | Center Bottom justification |
+| RightMarginTop |  | Right Margin Top justification |
+| RightMarginCenter |  | Curve element justification |
+| RightMarginBottom |  | Right Margin Bottom justification |
+| RightTop |  | Right Top justification |
+| RightCenter |  | Right Center justification |
+| RightBottom |  | Right Bottom justification |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [LeftTop](#LeftTop) | Left Top justification |
-| [LeftCenter](#LeftCenter) | Left Center justification |
-| [LeftBottom](#LeftBottom) | Left Bottom justification |
-| [LeftMarginTop](#LeftMarginTop) | Left Margin Top justification |
-| [LeftMarginCenter](#LeftMarginCenter) | Left Margin Center justification |
-| [LeftMarginBottom](#LeftMarginBottom) | Left Margin Bottom justification |
-| [CenterTop](#CenterTop) | Center Top justification |
-| [CenterCenter](#CenterCenter) | Center Center justification |
-| [CenterBottom](#CenterBottom) | Center Bottom justification |
-| [RightMarginTop](#RightMarginTop) | Right Margin Top justification |
-| [RightMarginCenter](#RightMarginCenter) | Curve element justification |
-| [RightMarginBottom](#RightMarginBottom) | Right Margin Bottom justification |
-| [RightTop](#RightTop) | Right Top justification |
-| [RightCenter](#RightCenter) | Right Center justification |
-| [RightBottom](#RightBottom) | Right Bottom justification |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### LeftTop {#LeftTop}
+### equals(Object) {#equals}
+
 ```java
-public static final int LeftTop
+public boolean equals(Object arg0)
 ```
 
-Left Top justification
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### LeftCenter {#LeftCenter}
+### notify() {#notify}
+
 ```java
-public static final int LeftCenter
+public final void notify()
 ```
 
-Left Center justification
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### LeftBottom {#LeftBottom}
 ```java
-public static final int LeftBottom
+public final void notifyAll()
 ```
 
-Left Bottom justification
+### toString() {#tostring}
 
-**Returns:** int
-
-### LeftMarginTop {#LeftMarginTop}
 ```java
-public static final int LeftMarginTop
+public String toString()
 ```
 
-Left Margin Top justification
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### valueOf(String) {#valueof}
 
-### LeftMarginCenter {#LeftMarginCenter}
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
+
 ```java
-public static final int LeftMarginCenter
+public static DgnJustificationType valueOf(String name)
 ```
 
-Left Margin Center justification
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** int
+**Returns:** the enum constant with the specified name
 
-### LeftMarginBottom {#LeftMarginBottom}
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
+
+### values() {#values}
+
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
+
 ```java
-public static final int LeftMarginBottom
+public static DgnJustificationType[] values()
 ```
 
-Left Margin Bottom justification
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** int
+### wait() {#wait}
 
-### CenterTop {#CenterTop}
 ```java
-public static final int CenterTop
+public final void wait()
 ```
 
-Center Top justification
+### wait(long) {#wait_1}
 
-**Returns:** int
-
-### CenterCenter {#CenterCenter}
 ```java
-public static final int CenterCenter
+public final void wait(long arg0)
 ```
 
-Center Center justification
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** int
+### wait(long, int) {#wait_2}
 
-### CenterBottom {#CenterBottom}
 ```java
-public static final int CenterBottom
+public final void wait(long arg0, int arg1)
 ```
 
-Center Bottom justification
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** int
+### See Also
 
-### RightMarginTop {#RightMarginTop}
-```java
-public static final int RightMarginTop
-```
-
-Right Margin Top justification
-
-**Returns:** int
-
-### RightMarginCenter {#RightMarginCenter}
-```java
-public static final int RightMarginCenter
-```
-
-Curve element justification
-
-**Returns:** int
-
-### RightMarginBottom {#RightMarginBottom}
-```java
-public static final int RightMarginBottom
-```
-
-Right Margin Bottom justification
-
-**Returns:** int
-
-### RightTop {#RightTop}
-```java
-public static final int RightTop
-```
-
-Right Top justification
-
-**Returns:** int
-
-### RightCenter {#RightCenter}
-```java
-public static final int RightCenter
-```
-
-Right Center justification
-
-**Returns:** int
-
-### RightBottom {#RightBottom}
-```java
-public static final int RightBottom
-```
-
-Right Bottom justification
-
-**Returns:** int
+* namespace [com.aspose.cad.fileformats.dgn](../../com.aspose.cad.fileformats.dgn/)
+* assembly [Aspose.CAD](../../)
 

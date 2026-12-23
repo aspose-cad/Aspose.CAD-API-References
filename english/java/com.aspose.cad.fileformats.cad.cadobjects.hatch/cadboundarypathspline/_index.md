@@ -1,310 +1,424 @@
-﻿---
-title: "CadBoundaryPathSpline"
-linktitle: "CadBoundaryPathSpline"
-second_title: "Aspose.CAD for Java"
-description: "The Cad boundary path spline."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadboundarypathspline/
 ---
-
-**All Implemented Interfaces:** ICadBoundaryPathEntity
+title: "CadBoundaryPathSpline Class"
+linktitle: "CadBoundaryPathSpline"
+articleTitle: "CadBoundaryPathSpline"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.hatch.CadBoundaryPathSpline class. The Cad boundary path spline."
+type: docs
+weight: 50
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadboundarypathspline/"
+keywords: "CadBoundaryPathSpline, com.aspose.cad.fileformats.cad.cadobjects.hatch, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadBoundaryPathSpline class
 
 The Cad boundary path spline.
 
+```java
+public class CadBoundaryPathSpline implements ICadBoundaryPathEntity
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadBoundaryPathSpline()](#CadBoundaryPathSpline) |  |
+| [CadBoundaryPathSpline](#constructor)() | Initializes a new instance of the CadBoundaryPathSpline class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getDegree()](#getDegree) | Gets or sets the degree. |
-| [setDegree(int value)](#setDegree-int) | Gets or sets the degree. |
-| [getRational()](#getRational) | Gets or sets the rational |
-| [setRational(short value)](#setRational-short) | Gets or sets the rational |
-| [getPeriodirc()](#getPeriodirc) | Gets or sets the periodic |
-| [setPeriodirc(short value)](#setPeriodirc-short) | Gets or sets the periodic |
-| [getKnotsNumber()](#getKnotsNumber) | Gets or sets the knots number. |
-| [setKnotsNumber(short value)](#setKnotsNumber-short) | Gets or sets the knots number. |
-| [getKnotValues()](#getKnotValues) | Gets or sets the knot values. |
-| [setKnotValues(List<Double> value)](#setKnotValues-java.util.List) | Gets or sets the knot values. |
-| [getControlPointsNumber()](#getControlPointsNumber) | Gets or sets the control points number. |
-| [setControlPointsNumber(short value)](#setControlPointsNumber-short) | Gets or sets the control points number. |
-| [getControlPoints()](#getControlPoints) | Gets or sets the control points. |
-| [setControlPoints(List<Point2D> value)](#setControlPoints-java.util.List) | Gets or sets the control points. |
-| [getWeightParams()](#getWeightParams) | Gets or sets the weight parameter |
-| [setWeightParams(List<Double> value)](#setWeightParams-java.util.List) | Gets or sets the weight parameter |
-| [getFitPointsNumber()](#getFitPointsNumber) | Gets or sets the fit points number. |
-| [setFitPointsNumber(short value)](#setFitPointsNumber-short) | Gets or sets the fit points number. |
-| [getFitPoints()](#getFitPoints) | Gets or sets the fit points. |
-| [setFitPoints(List<Point2D> value)](#setFitPoints-java.util.List) | Gets or sets the fit points. |
-| [getStartTangent()](#getStartTangent) | Gets or sets the start tangent. |
-| [setStartTangent(Point2D value)](#setStartTangent-com.aspose.cad.fileformats.cad.cadobjects.hatch.Point2D) | Gets or sets the start tangent. |
-| [getEndTangent()](#getEndTangent) | Gets or sets the end tangent. |
-| [setEndTangent(Point2D value)](#setEndTangent-com.aspose.cad.fileformats.cad.cadobjects.hatch.Point2D) | Gets or sets the end tangent. |
-| [toCadBaseEntity()](#toCadBaseEntity) | Converet a boundary path entity to cad base entity. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getControlPoints](#getcontrolpoints)() | Returns the control points. |
+| [getControlPointsNumber](#getcontrolpointsnumber)() | Returns the control points number. |
+| [getDegree](#getdegree)() | Returns the degree. |
+| [getEndTangent](#getendtangent)() | Returns the end tangent. |
+| [getFitPoints](#getfitpoints)() | Returns the fit points. |
+| [getFitPointsNumber](#getfitpointsnumber)() | Returns the fit points number. |
+| [getKnotValues](#getknotvalues)() | Returns the knot values. |
+| [getKnotsNumber](#getknotsnumber)() | Returns the knots number. |
+| [getPeriodirc](#getperiodirc)() | Returns the periodic. |
+| [getRational](#getrational)() | Returns the rational. |
+| [getStartTangent](#getstarttangent)() | Returns the start tangent. |
+| [getWeightParams](#getweightparams)() | Returns the weight parameter |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setControlPoints](#setcontrolpoints)(List&lt;Point2D&gt;) | Sets the control points. |
+| [setControlPointsNumber](#setcontrolpointsnumber)(short) | Sets the control points number. |
+| [setDegree](#setdegree)(int) | Sets the degree. |
+| [setEndTangent](#setendtangent)(Point2D) | Sets the end tangent. |
+| [setFitPoints](#setfitpoints)(List&lt;Point2D&gt;) | Sets the fit points. |
+| [setFitPointsNumber](#setfitpointsnumber)(short) | Sets the fit points number. |
+| [setKnotValues](#setknotvalues)(List&lt;Double&gt;) | Sets the knot values. |
+| [setKnotsNumber](#setknotsnumber)(short) | Sets the knots number. |
+| [setPeriodirc](#setperiodirc)(short) | Sets the periodic |
+| [setRational](#setrational)(short) | Sets the rational |
+| [setStartTangent](#setstarttangent)(Point2D) | Sets the start tangent. |
+| [setWeightParams](#setweightparams)(List&lt;Double&gt;) | Sets the weight parameter |
+| [toCadBaseEntity](#tocadbaseentity)() | Converet a boundary path entity to cad base entity. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadBoundaryPathSpline() {#CadBoundaryPathSpline}
+### CadBoundaryPathSpline() {#constructor}
+
+Initializes a new instance of the CadBoundaryPathSpline class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadBoundaryPathSpline()
+public boolean equals(Object arg0)
 ```
-
-### getDegree() {#getDegree}
-```java
-public final int getDegree()
-```
-
-Gets or sets the degree.
-
-**Returns:** int
-
-### setDegree(int value) {#setDegree-int}
-```java
-public final void setDegree(int value)
-```
-
-Gets or sets the degree.
-
-### getRational() {#getRational}
-```java
-public final short getRational()
-```
-
-Gets or sets the rational
-
-**Returns:** short
-
-### setRational(short value) {#setRational-short}
-```java
-public final void setRational(short value)
-```
-
-Gets or sets the rational
-
-### getPeriodirc() {#getPeriodirc}
-```java
-public final short getPeriodirc()
-```
-
-Gets or sets the periodic
-
-**Returns:** short
-
-### setPeriodirc(short value) {#setPeriodirc-short}
-```java
-public final void setPeriodirc(short value)
-```
-
-Gets or sets the periodic
-
-### getKnotsNumber() {#getKnotsNumber}
-```java
-public final short getKnotsNumber()
-```
-
-Gets or sets the knots number.
-
-**Returns:** short - The knots number.
-
-### setKnotsNumber(short value) {#setKnotsNumber-short}
-```java
-public final void setKnotsNumber(short value)
-```
-
-Gets or sets the knots number.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | short | The knots number. |
+| arg0 | Object |  |
 
-### getKnotValues() {#getKnotValues}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final List<Double> getKnotValues()
+public final Class getClass()
 ```
 
-Gets or sets the knot values.
+**Returns:** Class
 
-**Returns:** List<Double> - The knot values.
+### getControlPoints() {#getcontrolpoints}
 
-### setKnotValues(List<Double> value) {#setKnotValues-java.util.List}
-```java
-public final void setKnotValues(List<Double> value)
-```
+Returns the control points.
 
-Gets or sets the knot values.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<Double> | The knot values. |
-
-### getControlPointsNumber() {#getControlPointsNumber}
-```java
-public final short getControlPointsNumber()
-```
-
-Gets or sets the control points number.
-
-**Returns:** short - The control points number.
-
-### setControlPointsNumber(short value) {#setControlPointsNumber-short}
-```java
-public final void setControlPointsNumber(short value)
-```
-
-Gets or sets the control points number.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The control points number. |
-
-### getControlPoints() {#getControlPoints}
 ```java
 public final List<Point2D> getControlPoints()
 ```
 
-Gets or sets the control points.
+**Returns:** The control points.
 
-**Returns:** List<Point2D> - The control points.
+### getControlPointsNumber() {#getcontrolpointsnumber}
 
-### setControlPoints(List<Point2D> value) {#setControlPoints-java.util.List}
+Returns the control points number.
+
+```java
+public final short getControlPointsNumber()
+```
+
+**Returns:** The control points number.
+
+### getDegree() {#getdegree}
+
+Returns the degree.
+
+```java
+public final int getDegree()
+```
+
+**Returns:** the degree.
+
+### getEndTangent() {#getendtangent}
+
+Returns the end tangent.
+
+```java
+public final Point2D getEndTangent()
+```
+
+**Returns:** The end tangent.
+
+### getFitPoints() {#getfitpoints}
+
+Returns the fit points.
+
+```java
+public final List<Point2D> getFitPoints()
+```
+
+**Returns:** The fit points.
+
+### getFitPointsNumber() {#getfitpointsnumber}
+
+Returns the fit points number.
+
+```java
+public final short getFitPointsNumber()
+```
+
+**Returns:** The fit points number.
+
+### getKnotValues() {#getknotvalues}
+
+Returns the knot values.
+
+```java
+public final List<Double> getKnotValues()
+```
+
+**Returns:** The knot values.
+
+### getKnotsNumber() {#getknotsnumber}
+
+Returns the knots number.
+
+```java
+public final short getKnotsNumber()
+```
+
+**Returns:** The knots number.
+
+### getPeriodirc() {#getperiodirc}
+
+Returns the periodic.
+
+```java
+public final short getPeriodirc()
+```
+
+**Returns:** the periodic.
+
+### getRational() {#getrational}
+
+Returns the rational.
+
+```java
+public final short getRational()
+```
+
+**Returns:** the rational.
+
+### getStartTangent() {#getstarttangent}
+
+Returns the start tangent.
+
+```java
+public final Point2D getStartTangent()
+```
+
+**Returns:** The start tangent.
+
+### getWeightParams() {#getweightparams}
+
+Returns the weight parameter
+
+```java
+public final List<Double> getWeightParams()
+```
+
+**Returns:** The weight parameter
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setControlPoints(List&lt;Point2D&gt;) {#setcontrolpoints}
+
+Sets the control points.
+
 ```java
 public final void setControlPoints(List<Point2D> value)
 ```
-
-Gets or sets the control points.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | List<Point2D> | The control points. |
 
-### getWeightParams() {#getWeightParams}
+### setControlPointsNumber(short) {#setcontrolpointsnumber}
+
+Sets the control points number.
+
 ```java
-public final List<Double> getWeightParams()
+public final void setControlPointsNumber(short value)
 ```
-
-Gets or sets the weight parameter
-
-**Returns:** List<Double> - The weight parameter
-
-### setWeightParams(List<Double> value) {#setWeightParams-java.util.List}
-```java
-public final void setWeightParams(List<Double> value)
-```
-
-Gets or sets the weight parameter
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | List<Double> | The weight parameter |
+| value | short | The control points number. |
 
-### getFitPointsNumber() {#getFitPointsNumber}
+### setDegree(int) {#setdegree}
+
+Sets the degree.
+
 ```java
-public final short getFitPointsNumber()
+public final void setDegree(int value)
 ```
-
-Gets or sets the fit points number.
-
-**Returns:** short - The fit points number.
-
-### setFitPointsNumber(short value) {#setFitPointsNumber-short}
-```java
-public final void setFitPointsNumber(short value)
-```
-
-Gets or sets the fit points number.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | short | The fit points number. |
+| value | int | The value to set. |
 
-### getFitPoints() {#getFitPoints}
-```java
-public final List<Point2D> getFitPoints()
-```
+### setEndTangent(Point2D) {#setendtangent}
 
-Gets or sets the fit points.
+Sets the end tangent.
 
-**Returns:** List<Point2D> - The fit points.
-
-### setFitPoints(List<Point2D> value) {#setFitPoints-java.util.List}
-```java
-public final void setFitPoints(List<Point2D> value)
-```
-
-Gets or sets the fit points.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<Point2D> | The fit points. |
-
-### getStartTangent() {#getStartTangent}
-```java
-public final Point2D getStartTangent()
-```
-
-Gets or sets the start tangent.
-
-**Returns:** Point2D - The start tangent.
-
-### setStartTangent(Point2D value) {#setStartTangent-com.aspose.cad.fileformats.cad.cadobjects.hatch.Point2D}
-```java
-public final void setStartTangent(Point2D value)
-```
-
-Gets or sets the start tangent.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Point2D | The start tangent. |
-
-### getEndTangent() {#getEndTangent}
-```java
-public final Point2D getEndTangent()
-```
-
-Gets or sets the end tangent.
-
-**Returns:** Point2D - The end tangent.
-
-### setEndTangent(Point2D value) {#setEndTangent-com.aspose.cad.fileformats.cad.cadobjects.hatch.Point2D}
 ```java
 public final void setEndTangent(Point2D value)
 ```
-
-Gets or sets the end tangent.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Point2D | The end tangent. |
 
-### toCadBaseEntity() {#toCadBaseEntity}
+### setFitPoints(List&lt;Point2D&gt;) {#setfitpoints}
+
+Sets the fit points.
+
 ```java
-public final CadBaseEntity toCadBaseEntity()
+public final void setFitPoints(List<Point2D> value)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Point2D> | The fit points. |
+
+### setFitPointsNumber(short) {#setfitpointsnumber}
+
+Sets the fit points number.
+
+```java
+public final void setFitPointsNumber(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The fit points number. |
+
+### setKnotValues(List&lt;Double&gt;) {#setknotvalues}
+
+Sets the knot values.
+
+```java
+public final void setKnotValues(List<Double> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Double> | The knot values. |
+
+### setKnotsNumber(short) {#setknotsnumber}
+
+Sets the knots number.
+
+```java
+public final void setKnotsNumber(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The knots number. |
+
+### setPeriodirc(short) {#setperiodirc}
+
+Sets the periodic
+
+```java
+public final void setPeriodirc(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setRational(short) {#setrational}
+
+Sets the rational
+
+```java
+public final void setRational(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setStartTangent(Point2D) {#setstarttangent}
+
+Sets the start tangent.
+
+```java
+public final void setStartTangent(Point2D value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Point2D | The start tangent. |
+
+### setWeightParams(List&lt;Double&gt;) {#setweightparams}
+
+Sets the weight parameter
+
+```java
+public final void setWeightParams(List<Double> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Double> | The weight parameter |
+
+### toCadBaseEntity() {#tocadbaseentity}
 
 Converet a boundary path entity to cad base entity.
 
-**Returns:** CadBaseEntity - Cad base entity
+```java
+public final CadEntityBase toCadBaseEntity()
+```
+
+**Returns:** Cad base entity
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* interface [ICadBoundaryPathEntity](../icadboundarypathentity/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.hatch](../../com.aspose.cad.fileformats.cad.cadobjects.hatch/)
+* assembly [Aspose.CAD](../../)
 

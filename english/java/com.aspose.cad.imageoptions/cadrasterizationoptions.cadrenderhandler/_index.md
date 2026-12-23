@@ -1,50 +1,162 @@
-﻿---
-title: "CadRasterizationOptions.CadRenderHandler"
-linktitle: "CadRasterizationOptions.CadRenderHandler"
-second_title: "Aspose.CAD for Java"
-description: "Delegate to create handler to catch CadRenderResult"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/cadrasterizationoptions.cadrenderhandler/
 ---
+title: "CadRasterizationOptions.CadRenderHandler Class"
+linktitle: "CadRasterizationOptions.CadRenderHandler"
+articleTitle: "CadRasterizationOptions.CadRenderHandler"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.CadRasterizationOptions.CadRenderHandler class. Delegate to create handler to catch CadRenderResult"
+type: docs
+weight: 60
+url: "/java/com.aspose.cad.imageoptions/cadrasterizationoptions.cadrenderhandler/"
+keywords: "CadRasterizationOptions.CadRenderHandler, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadRasterizationOptions.CadRenderHandler class
 
-**Inheritance:** java.lang.Object, com.aspose.ms.System.MulticastDelegate
+Delegate to create handler to catch [CadRenderResult](../cadrenderresult/)
 
-Delegate to create handler to catch CadRenderResult
+```java
+public abstract static class CadRasterizationOptions.CadRenderHandler extends com.aspose.ms.System.MulticastDelegate
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadRenderHandler()](#CadRenderHandler) |  |
+| [CadRenderHandler](#constructor)() | Initializes a new instance of the CadRasterizationOptions.CadRenderHandler class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [invoke(CadRenderResult result)](#invoke-com.aspose.cad.imageoptions.CadRenderResult) |  |
-| [beginInvoke(CadRenderResult result, com.aspose.ms.System.AsyncCallback callback, Object state)](#beginInvoke-com.aspose.cad.imageoptions.CadRenderResult-com.aspose.ms.System.AsyncCallback-java.lang.Object) |  |
-| [endInvoke(com.aspose.ms.System.IAsyncResult result)](#endInvoke-com.aspose.ms.System.IAsyncResult) |  |
+| [beginInvoke](#begininvoke)(CadRenderResult, AsyncCallback, Object) |  |
+| [endInvoke](#endinvoke)(IAsyncResult) |  |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| abstract [invoke](#invoke)(CadRenderResult) |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadRenderHandler() {#CadRenderHandler}
-```java
-public CadRenderHandler()
-```
+### CadRenderHandler() {#constructor}
 
-### invoke(CadRenderResult result) {#invoke-com.aspose.cad.imageoptions.CadRenderResult}
-```java
-public abstract void invoke(CadRenderResult result)
-```
+Initializes a new instance of the CadRasterizationOptions.CadRenderHandler class.
 
-### beginInvoke(CadRenderResult result, com.aspose.ms.System.AsyncCallback callback, Object state) {#beginInvoke-com.aspose.cad.imageoptions.CadRenderResult-com.aspose.ms.System.AsyncCallback-java.lang.Object}
+### beginInvoke(CadRenderResult, AsyncCallback, Object) {#begininvoke}
+
 ```java
 public final com.aspose.ms.System.IAsyncResult beginInvoke(CadRenderResult result, com.aspose.ms.System.AsyncCallback callback, Object state)
 ```
 
-**Returns:** com.aspose.ms.System.IAsyncResult
+| Parameter | Type | Description |
+| --- | --- | --- |
+| result | CadRenderResult |  |
+| callback | AsyncCallback |  |
+| state | Object |  |
 
-### endInvoke(com.aspose.ms.System.IAsyncResult result) {#endInvoke-com.aspose.ms.System.IAsyncResult}
+**Returns:** IAsyncResult
+
+### endInvoke(IAsyncResult) {#endinvoke}
+
 ```java
 public final void endInvoke(com.aspose.ms.System.IAsyncResult result)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| result | IAsyncResult |  |
+
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### invoke(CadRenderResult) {#invoke}
+
+```java
+public abstract void invoke(CadRenderResult result)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| result | CadRenderResult |  |
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadRasterizationOptions](../cadrasterizationoptions/)
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

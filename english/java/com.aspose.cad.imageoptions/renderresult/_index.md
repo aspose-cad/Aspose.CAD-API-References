@@ -1,73 +1,179 @@
-﻿---
-title: "RenderResult"
-linktitle: "RenderResult"
-second_title: "Aspose.CAD for Java"
-description: "Represents information with results of rendering"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/renderresult/
 ---
+title: "RenderResult Class"
+linktitle: "RenderResult"
+articleTitle: "RenderResult"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.RenderResult class. Describes one error reported while loading or rendering an entity. The diagnostic consists of a human-readabl..."
+type: docs
+weight: 490
+url: "/java/com.aspose.cad.imageoptions/renderresult/"
+keywords: "RenderResult, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## RenderResult class
 
-Represents information with results of rendering
+Describes one error reported while loading or rendering an entity.
+The diagnostic consists of a human-readable message and a machine-readable
+[`RenderErrorCode`](../rendererrorcode/).
+
+```java
+public class RenderResult
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [RenderResult(String message, int renderCode)](#RenderResult-java.lang.String-int) | Initializes a new instance of the RenderResult class. |
+| [RenderResult](#constructor)(String, RenderErrorCode) | Initializes a new instance of the `RenderResult` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getMessage()](#getMessage) | Gets or sets string message |
-| [setMessage(String value)](#setMessage-java.lang.String) | Gets or sets string message |
-| [getRenderCode()](#getRenderCode) | Gets or sets code of error |
-| [setRenderCode(int value)](#setRenderCode-int) | Gets or sets code of error |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getMessage](#getmessage)() | Returns the diagnostic message. |
+| [getRenderCode](#getrendercode)() | Returns the error category. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setMessage](#setmessage)(String) | Sets the diagnostic message. |
+| [setRenderCode](#setrendercode)(RenderErrorCode) | Sets the error category. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### RenderResult(String message, int renderCode) {#RenderResult-java.lang.String-int}
-```java
-public RenderResult(String message, int renderCode)
-```
+### RenderResult(String, RenderErrorCode) {#constructor}
 
-Initializes a new instance of the RenderResult class.
-
-**Parameters:**
+Initializes a new instance of the [`RenderResult`](../renderresult/) class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | message | String | The message. |
-| renderCode | int | The render code. |
+| renderCode | RenderErrorCode | The render code. |
 
-### getMessage() {#getMessage}
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getMessage() {#getmessage}
+
+Returns the diagnostic message.
+
 ```java
 public String getMessage()
 ```
 
-Gets or sets string message
+**Returns:** the human-readable error message
 
-**Returns:** String
+### getRenderCode() {#getrendercode}
 
-### setMessage(String value) {#setMessage-java.lang.String}
+Returns the error category.
+
+```java
+public RenderErrorCode getRenderCode()
+```
+
+**Returns:** the rendering error code
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setMessage(String) {#setmessage}
+
+Sets the diagnostic message.
+
 ```java
 public void setMessage(String value)
 ```
 
-Gets or sets string message
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | human-readable error message |
 
-### getRenderCode() {#getRenderCode}
+### setRenderCode(RenderErrorCode) {#setrendercode}
+
+Sets the error category.
+
 ```java
-public int getRenderCode()
+public void setRenderCode(RenderErrorCode value)
 ```
 
-Gets or sets code of error
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RenderErrorCode | rendering error code |
 
-**Returns:** int
+### toString() {#tostring}
 
-### setRenderCode(int value) {#setRenderCode-int}
 ```java
-public void setRenderCode(int value)
+public String toString()
 ```
 
-Gets or sets code of error
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

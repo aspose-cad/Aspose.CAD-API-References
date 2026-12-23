@@ -1,51 +1,60 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.cad.cadobjects"
 linktitle: "com.aspose.cad.fileformats.cad.cadobjects"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.fileformats.cad.cadobjects namespace defines core CAD object models for geometric entities and block data in Aspose.CAD for Java."
+articleTitle: "com.aspose.cad.fileformats.cad.cadobjects"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.cad.cadobjects namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/"
+keywords: "com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.cad.cadobjects package
+The **com.aspose.cad.fileformats.cad.cadobjects** namespace provides classes.
 
-This reference details the classes and enumerations provided by the com.aspose.cad.fileformats.cad.cadobjects package, covering geometric primitives such as points, lines, faces, solids, and specialized objects for block representations and dynamic block management.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [Cad2DPoint](./cad2dpoint/) | The Cad 2d point. |
 | [Cad2LineAngularDimension](./cad2lineangulardimension/) | The Cad angle dimension. |
 | [Cad3DFace](./cad3dface/) | Class that describes 3DFACE entity |
 | [Cad3DPoint](./cad3dpoint/) | The Cad point. |
 | [Cad3DSolid](./cad3dsolid/) | Class describing Cad 3DSolid |
-| [CadAcDbAssocNetwork](./cadacdbassocnetwork/) | Class describing Ac Db Assoc Network. |
 | [CadAcDbBlockRepresentationData](./cadacdbblockrepresentationdata/) | Class describing ACDB_BLOCKREPRESENTATION_DATA object. |
 | [CadAcDbDynamicBlockPurgePreventerVersion](./cadacdbdynamicblockpurgepreventerversion/) | Class describing ACDB_DYNAMICBLOCKPURGEPREVENTER_VERSION object. |
 | [CadAcadEvaluationGraph](./cadacadevaluationgraph/) | Class describing ACAD_EVALUATION_GRAPH object. |
-| [CadAcadProxyEntity](./cadacadproxyentity/) | Class describing CadAcadProxyEntity |
+| [CadAcadEvaluationGraphEdge](./cadacadevaluationgraphedge/) | Class describing Edges of ACAD_EVALUATION_GRAPH object. |
+| [CadAcadEvaluationGraphNode](./cadacadevaluationgraphnode/) | Class describing Nodes of ACAD_EVALUATION_GRAPH object. |
+| [CadAcadProxyEntity](./cadacadproxyentity/) | Class describing CadAcadProxyEntity. |
 | [CadAcdsData](./cadacdsdata/) | Class describing CadAcdsData |
 | [CadAcdsRecord](./cadacdsrecord/) | Class describing CadAcdsRecord |
 | [CadAcdsSchema](./cadacdsschema/) | Class describing CadAcdsSchema |
 | [CadAcidBlockReferenceEntity](./cadacidblockreferenceentity/) | The Cad AcidBlockReferenceEntity |
+| [CadAcshBoxClass](./cadacshboxclass/) | Class describing CadAcshBoxClass object. |
+| [CadAcshConeClass](./cadacshconeclass/) | Class describing CadAcshConeClass object. |
+| [CadAcshCylinderClass](./cadacshcylinderclass/) | Class describing CadAcshCylinderClass object. |
 | [CadAcshHistoryClass](./cadacshhistoryclass/) | Class describing CadAcshHistoryClass object. |
+| [CadAcshHistoryNode](./cadacshhistorynode/) | Class describing CadAcshHistoryNode object. |
 | [CadAcshPyramidClass](./cadacshpyramidclass/) | Class describing CadAcshPyramidClass object. |
+| [CadAcshSphereClass](./cadacshsphereclass/) | Class describing CadAcshSphereClass object. |
+| [CadAcshTorusClass](./cadacshtorusclass/) | Class describing CadAcshTorusClass object. |
+| [CadAcshWedgeClass](./cadacshwedgeclass/) | Class describing CadAcshWedgeClass object. |
 | [CadAlignedDimension](./cadaligneddimension/) | The Cad aligned dimension. |
 | [CadAngularDimension](./cadangulardimension/) | The Cad angular dimension. |
 | [CadApplicationCodes](./cadapplicationcodes/) | The Cad Application Defined Codes |
 | [CadApplicationCodesContainer](./cadapplicationcodescontainer/) | The CadApplicationCodes Container |
 | [CadArc](./cadarc/) | Class describing Cad ARC |
-| [CadBase](./cadbase/) | Base class for Cad objects |
+| [CadArcLengthDimension](./cadarclengthdimension/) | The cad arc length dimension |
 | [CadBaseAcds](./cadbaseacds/) | Base class for Cad objects |
-| [CadBaseEntity](./cadbaseentity/) | The Cad base entity object. |
-| [CadBaseExtrudedEntity](./cadbaseextrudedentity/) | The Cad base extruded entity object. |
 | [CadBaseInfinityEntity](./cadbaseinfinityentity/) | Class describing CadBaseInfinityEntity |
 | [CadBaseObject](./cadbaseobject/) | Base class for Cad objects |
-| [CadBaseOwned](./cadbaseowned/) | The Cad base owned object. |
 | [CadBlockEntity](./cadblockentity/) | The Cad block entity. |
+| [CadBlockNameEntity](./cadblocknameentity/) | The BlockName Entity |
 | [CadBody](./cadbody/) | The Cad body. |
 | [CadBreakData](./cadbreakdata/) | Class describing CadBreakData object. |
 | [CadCellMargin](./cadcellmargin/) | Class describing CadCellMargin |
@@ -57,25 +66,28 @@ This reference details the classes and enumerations provided by the com.aspose.c
 | [CadCoordinationModel](./cadcoordinationmodel/) | Class describing Coordination Model |
 | [CadDbColor](./caddbcolor/) | Class describing DBCOLOR object. |
 | [CadDbEvalExpr](./caddbevalexpr/) | Class describing CadDbEvalExpr object. |
-| [CadDgnUnderlay](./caddgnunderlay/) | Class describing CadDgnUnderlay |
-| [CadDiametricDimension](./caddiametricdimension/) | The Cad diameter dimension. NOTE: This class is an exact copy of CadRadialDimension except sublca... |
+| [CadDgnUnderlay](./caddgnunderlay/) | Class describing CadDgnUnderlay. |
+| [CadDiametricDimension](./caddiametricdimension/) | The Cad diameter dimension. NOTE: This class is an exact copy of CadRadialDimension except sublcass name |
 | [CadDictionaryVar](./caddictionaryvar/) | Class describing DICTIONARYVAR object. |
 | [CadDimensionBase](./caddimensionbase/) | The CadDimension class |
 | [CadDimensionBaseR12](./caddimensionbaser12/) | Represents dimension in old R12 format which stores all points in one place |
 | [CadDimensionOrdinate](./caddimensionordinate/) | The Cad dimension ordinate. |
-| [CadDwfUnderlay](./caddwfunderlay/) | Class describing CadDwfUnderlay |
+| [CadDwfUnderlay](./caddwfunderlay/) | Class describing CadDwfUnderlay. |
 | [CadEllipse](./cadellipse/) | Class describing Cad ellipse |
+| [CadEmbeddedImage](./cadembeddedimage/) | Class describing Cad embedded image |
 | [CadEmbeddedObject](./cadembeddedobject/) | The Cad embedded object. |
 | [CadEmbeddedObjectContainer](./cadembeddedobjectcontainer/) | The embedded object Container |
+| [CadEntityBase](./cadentitybase/) | The Cad base entity object. |
+| [CadExtrudedEntityBase](./cadextrudedentitybase/) | The Cad base extruded entity object. |
 | [CadExtrudedSurface](./cadextrudedsurface/) | The Cad revolved surface. |
 | [CadFieldList](./cadfieldlist/) | Class describing CadFieldList object. |
 | [CadGeoData](./cadgeodata/) | Class describing GeoData object. |
 | [CadGridFormat](./cadgridformat/) | Class describing CadGridFormat |
 | [CadGroup](./cadgroup/) | Class describing CadGroup object. |
 | [CadHeader](./cadheader/) | Class describing Cad header |
-| [CadHeader.SummaryInfoWrapper](./cadheader.summaryinfowrapper/) | The summary info wrapper for Cad (Dxf and Dwg) header. |
 | [CadHelix](./cadhelix/) | Class describing CadHelix |
 | [CadInsertObject](./cadinsertobject/) | The Cad insert object. |
+| [CadJoggedDimension](./cadjoggeddimension/) | The cad jogged dimension |
 | [CadLayerFilter](./cadlayerfilter/) | Class describing LAYER_FILTER object. |
 | [CadLayout](./cadlayout/) | The Cad layout object. |
 | [CadLeader](./cadleader/) | Class describing Cad leader |
@@ -83,38 +95,47 @@ This reference details the classes and enumerations provided by the com.aspose.c
 | [CadLightList](./cadlightlist/) | Class describing LIGHTLIST object. |
 | [CadLine](./cadline/) | Class describing Cad line |
 | [CadLoftedSurface](./cadloftedsurface/) | The Cad lofted surface. |
-| [CadLwPolyline](./cadlwpolyline/) | Class describing Cad lwPoliline |
+| [CadLwPolyline](./cadlwpolyline/) | Class describing Cad lwPolyline |
 | [CadMLeader](./cadmleader/) | Class describing Cad multileader |
 | [CadMLeaderBlock](./cadmleaderblock/) | Class describing MLeader block |
+| [CadMLeaderContextBreak](./cadmleadercontextbreak/) | Class describing a single break of a multileader landing or multileader line. |
+| [CadMLeaderContextBreakInfo](./cadmleadercontextbreakinfo/) | Describes the breaks that belong to a single segment of a multileader line. |
 | [CadMLeaderContextData](./cadmleadercontextdata/) | Class describing context data for multileader |
 | [CadMLeaderLine](./cadmleaderline/) | Class describing Cad multileader line |
 | [CadMLeaderNode](./cadmleadernode/) | Class describing Cad multileader node |
 | [CadMLeaderStyle](./cadmleaderstyle/) | Class describing CadMLeaderStyle |
+| [CadMLeaderStyleObject](./cadmleaderstyleobject/) | The Cad MLeaderStyle. |
 | [CadMText](./cadmtext/) | Class describing Cad Mtext |
 | [CadMargin](./cadmargin/) | Class describing CadMargin |
-| [CadMaterial](./cadmaterial/) | Class describing CadMaterial |
+| [CadMaterial](./cadmaterial/) | Class describing CadMaterial. |
+| [CadMaterialColor](./cadmaterialcolor/) | Represents the color of a single material component, such as diffuse, ambient or specular. |
+| [CadMaterialMap](./cadmaterialmap/) | Represents a material component map that defines the texture source and controls how it is projected, tiled, and transformed on an object surface. |
 | [CadMesh](./cadmesh/) | Class describing CadMesh |
 | [CadMultiLine](./cadmultiline/) | The Cad multi line. |
 | [CadMultiLineVectorBlock](./cadmultilinevectorblock/) | Cad mline vector block |
 | [CadObjectAttribute](./cadobjectattribute/) | CadObjectAttribute |
+| [CadObjectBase](./cadobjectbase/) | Base class for Cad objects |
 | [CadObjectPtr](./cadobjectptr/) | Class describing OBJECT_PTR object. |
 | [CadObjectWithAcisData](./cadobjectwithacisdata/) | Base class for CAD entity which contains ACIS data |
 | [CadOle2Frame](./cadole2frame/) | The Cad OLE2FRAME. |
 | [CadOleFrame](./cadoleframe/) | The Cad OleFrame. |
-| [CadPdfUnderlay](./cadpdfunderlay/) | Class describing CadPdfUnderlay |
+| [CadOwnedObjectBase](./cadownedobjectbase/) | The Cad base owned object. |
+| [CadPdfUnderlay](./cadpdfunderlay/) | Class describing CadPdfUnderlay. |
 | [CadPlaneSurface](./cadplanesurface/) | The Cad surface base. |
 | [CadPlotSettings](./cadplotsettings/) | The Cad Plot Settings object. |
 | [CadPoint](./cadpoint/) | Class describing Cad Point |
-| [CadRadialDimension](./cadradialdimension/) | The Cad radial dimension. NOTE: This class is an exact copy of CadDiametricDimension except sublc... |
+| [CadRadialDimension](./cadradialdimension/) | The Cad radial dimension. NOTE: This class is an exact copy of CadDiametricDimension except sublcass name |
 | [CadRasterImage](./cadrasterimage/) | Class describing Cad raster image |
+| [CadRasterImageData](./cadrasterimagedata/) | The Cad raster image data object. |
 | [CadRasterImageDef](./cadrasterimagedef/) | The Cad aster image definition object. |
 | [CadRasterImageDefReactor](./cadrasterimagedefreactor/) | The Cad raster image definition reactor object. |
 | [CadRay](./cadray/) | Class describing CadRay |
-| [CadRegion](./cadregion/) | The region entity |
+| [CadRegion](./cadregion/) | The region entity. |
 | [CadRevolvedSurface](./cadrevolvedsurface/) | The Cad revolved surface. |
 | [CadRotatedDimension](./cadrotateddimension/) | The Cad rotated dimension. |
+| [CadScale](./cadscale/) | Class describing CadScale object. |
 | [CadSection](./cadsection/) | Class describing CadSection |
-| [CadSectionViewStyle](./cadsectionviewstyle/) | Class describing CadSectionViewStyle |
+| [CadSectionViewStyle](./cadsectionviewstyle/) | Class describing CadSectionViewStyle. |
 | [CadSeqend](./cadseqend/) | Class describing Cad SEQEND. For CadConsts.CadSubClassName.SEQEND type. |
 | [CadShape](./cadshape/) | The Cad surface. |
 | [CadSize](./cadsize/) | The Cad size |
@@ -129,7 +150,6 @@ This reference details the classes and enumerations provided by the com.aspose.c
 | [CadTableContent](./cadtablecontent/) | Class describing TABLECONTENT object. |
 | [CadTableFormat](./cadtableformat/) | Class describing CadTableFormat |
 | [CadTableGeometry](./cadtablegeometry/) | Class describing TABLEGEOMETRY object. |
-| [CadTableStyle](./cadtablestyle/) | Class describing CadTableStyle |
 | [CadText](./cadtext/) | Class describing Cad text |
 | [CadThumbnailImage](./cadthumbnailimage/) | The Cad ThumbnailImage entity. |
 | [CadTolerance](./cadtolerance/) | The Cad tolerance. |
@@ -138,23 +158,26 @@ This reference details the classes and enumerations provided by the com.aspose.c
 | [CadUnused](./cadunused/) | Represents CadUnused object. |
 | [CadVbaProject](./cadvbaproject/) | Class describing VBA_PROJECT object. |
 | [CadViewport](./cadviewport/) | The Cad view port. |
-| [CadVisualStyle](./cadvisualstyle/) | Class describing CadVisualStyle |
+| [CadVisualStyle](./cadvisualstyle/) | Class describing CadVisualStyle. |
+| [CadVloVlObject](./cadvlovlobject/) | Class describing VLO-VL object (unknown object). |
 | [CadWipeoutVariables](./cadwipeoutvariables/) | Class describing WIPEOUTVARIABLES object. |
 | [CadXLine](./cadxline/) | Class describing CadXLine |
 | [CadXRecord](./cadxrecord/) | Class describing CadXRecord |
 | [CadXdata](./cadxdata/) | The Cad xdata. |
 | [CadXdataContainer](./cadxdatacontainer/) | The Xdata Container |
+| [JavaDictionary](./javadictionary/) | Created by Yevgeniy on 05.12.2016. |
+| [UnderlayFlags](./underlayflags/) | Underlay Flags |
 
 ## Interfaces
 
-| Name | Description |
+| Interface | Description |
 | --- | --- |
+| [ICadObjectContainer](./icadobjectcontainer/) | Base interface for Cad objects |
 | [ISummaryInfo](./isummaryinfo/) | The Cad SummaryInfo interface. |
 
-## Enums
+## Enumeration
 
-| Name | Description |
+| Enumeration | Description |
 | --- | --- |
 | [CadClassTypeName](./cadclasstypename/) | The Cad class type names. |
-| [UnderlayFlags](./underlayflags/) | Underlay Flags |
 

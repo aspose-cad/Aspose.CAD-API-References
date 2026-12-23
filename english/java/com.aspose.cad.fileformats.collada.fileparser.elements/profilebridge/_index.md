@@ -1,120 +1,246 @@
-﻿---
-title: "ProfileBridge"
-linktitle: "ProfileBridge"
-second_title: "Aspose.CAD for Java"
-description: "The profile bridge."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/profilebridge/
 ---
+title: "ProfileBridge Class"
+linktitle: "ProfileBridge"
+articleTitle: "ProfileBridge"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.ProfileBridge class. The profile bridge. Bridge COLLADA FX to an external FX framework such as NVIDIA'..."
+type: docs
+weight: 970
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/profilebridge/"
+keywords: "ProfileBridge, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ProfileBridge class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The profile bridge.
+Bridge COLLADA FX to an external FX framework such as NVIDIA's CgFX or Microsoft's Direct3D FX
 
-The profile bridge. Bridge COLLADA FX to an external FX framework such as NVIDIA's CgFX or Microsoft's Direct3D FX
+```java
+public class ProfileBridge extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ProfileBridge()](#ProfileBridge) |  |
+| [ProfileBridge](#constructor)() | Initializes a new instance of the ProfileBridge class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAsset()](#getAsset) | Gets or sets the asset. |
-| [setAsset(Asset value)](#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset) | Gets or sets the asset. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
-| [getId()](#getId) | Gets or sets the id. |
-| [setId(String value)](#setId-java.lang.String) | Gets or sets the id. |
-| [getPlatform()](#getPlatform) | Gets or sets the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional |
-| [setPlatform(String value)](#setPlatform-java.lang.String) | Gets or sets the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional |
-| [getUrl()](#getUrl) | Gets or sets the url. The url to the file which we are bridging too. |
-| [setUrl(String value)](#setUrl-java.lang.String) | Gets or sets the url. The url to the file which we are bridging too. |
+| [equals](#equals)(Object) |  |
+| [getAsset](#getasset)() | Returns the asset. |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getId](#getid)() | Returns the id. |
+| [getPlatform](#getplatform)() | Returns the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional |
+| [getUrl](#geturl)() | Returns the url. The url to the file which we are bridging too. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAsset](#setasset)(Asset) | Sets the asset. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setId](#setid)(String) | Sets the id. |
+| [setPlatform](#setplatform)(String) | Sets the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional |
+| [setUrl](#seturl)(String) | Sets the url. The url to the file which we are bridging too. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ProfileBridge() {#ProfileBridge}
+### ProfileBridge() {#constructor}
+
+Initializes a new instance of the ProfileBridge class.
+
+### equals(Object) {#equals}
+
 ```java
-public ProfileBridge()
+public boolean equals(Object arg0)
 ```
 
-### getAsset() {#getAsset}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getAsset() {#getasset}
+
+Returns the asset.
+
 ```java
 public final Asset getAsset()
 ```
 
-Gets or sets the asset.
+**Returns:** the asset.
 
-**Returns:** Asset
+### getClass() {#getclass}
 
-### setAsset(Asset value) {#setAsset-com.aspose.cad.fileformats.collada.fileparser.elements.Asset}
 ```java
-public final void setAsset(Asset value)
+public final Class getClass()
 ```
 
-Gets or sets the asset.
+**Returns:** Class
 
-### getExtra() {#getExtra}
+### getExtra() {#getextra}
+
+Returns the extra.
+
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getId() {#getid}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
-```java
-public final void setExtra(Extra[] value)
-```
+Returns the id.
 
-Gets or sets the extra.
-
-### getId() {#getId}
 ```java
 public final String getId()
 ```
 
-Gets or sets the id.
+**Returns:** the id.
 
-**Returns:** String
+### getPlatform() {#getplatform}
 
-### setId(String value) {#setId-java.lang.String}
-```java
-public final void setId(String value)
-```
+Returns the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional
 
-Gets or sets the id.
-
-### getPlatform() {#getPlatform}
 ```java
 public final String getPlatform()
 ```
 
-Gets or sets the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional
+**Returns:** the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional.
 
-**Returns:** String
+### getUrl() {#geturl}
 
-### setPlatform(String value) {#setPlatform-java.lang.String}
-```java
-public final void setPlatform(String value)
-```
+Returns the url. The url to the file which we are bridging too.
 
-Gets or sets the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional
-
-### getUrl() {#getUrl}
 ```java
 public final String getUrl()
 ```
 
-Gets or sets the url. The url to the file which we are bridging too.
+**Returns:** the url. The url to the file which we are bridging too.
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### setUrl(String value) {#setUrl-java.lang.String}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAsset(Asset) {#setasset}
+
+Sets the asset.
+
+```java
+public final void setAsset(Asset value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Asset | the asset. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
+```java
+public final void setExtra(Extra[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. |
+
+### setId(String) {#setid}
+
+Sets the id.
+
+```java
+public final void setId(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the id. |
+
+### setPlatform(String) {#setplatform}
+
+Sets the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional
+
+```java
+public final void setPlatform(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the platform. The type of platform. This is a vendor-defined character string that indicates the platform or capability target for the technique. Optional. |
+
+### setUrl(String) {#seturl}
+
+Sets the url. The url to the file which we are bridging too.
+
 ```java
 public final void setUrl(String value)
 ```
 
-Gets or sets the url. The url to the file which we are bridging too.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | the url. The url to the file which we are bridging too. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

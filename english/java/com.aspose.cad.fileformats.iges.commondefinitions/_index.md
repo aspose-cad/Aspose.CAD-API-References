@@ -1,22 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.iges.commondefinitions"
 linktitle: "com.aspose.cad.fileformats.iges.commondefinitions"
-second_title: "Aspose.CAD for Java"
-description: "Provides core geometric and color definitions used by IGES file handling in Aspose.CAD for Java."
+articleTitle: "com.aspose.cad.fileformats.iges.commondefinitions"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.iges.commondefinitions namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.iges.commondefinitions/
+url: "/java/com.aspose.cad.fileformats.iges.commondefinitions/"
+keywords: "com.aspose.cad.fileformats.iges.commondefinitions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.iges.commondefinitions package
+The **com.aspose.cad.fileformats.iges.commondefinitions** namespace provides classes.
 
-The com.aspose.cad.fileformats.iges.commondefinitions namespace groups fundamental types that represent IGES entities such as colors and 3‑D points. These classes, including ColorRGB and Point3D, are used throughout the library to model geometric data and visual attributes.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [ColorRGB](./colorrgb/) | Structure that defines RGB color |
-| [Point3D](./point3d/) | Structure that defines a point in 3D space with X,Y and Z coordinates |
 

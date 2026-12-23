@@ -1,196 +1,292 @@
-﻿---
-title: "RawDataSettings"
-linktitle: "RawDataSettings"
-second_title: "Aspose.CAD for Java"
-description: "The raw data settings"
-type: docs
-weight: 10
-url: /java/com.aspose.cad/rawdatasettings/
 ---
+title: "RawDataSettings Class"
+linktitle: "RawDataSettings"
+articleTitle: "RawDataSettings"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.RawDataSettings class. The raw data settings"
+type: docs
+weight: 780
+url: "/java/com.aspose.cad/rawdatasettings/"
+keywords: "RawDataSettings, com.aspose.cad, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## RawDataSettings class
 
 The raw data settings
 
+```java
+public class RawDataSettings
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [RawDataSettings()](#RawDataSettings) |  |
+| [RawDataSettings](#constructor)() | Initializes a new instance of the RawDataSettings class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getPixelDataFormat()](#getPixelDataFormat) | Gets or sets the pixel data format |
-| [setPixelDataFormat(PixelDataFormat value)](#setPixelDataFormat-com.aspose.cad.PixelDataFormat) | Gets or sets the pixel data format |
-| [getColorPalette()](#getColorPalette) | Gets or sets the color palette |
-| [setColorPalette(com.aspose.cad.IColorPalette value)](#setColorPalette-com.aspose.cad.IColorPalette) | Gets or sets the color palette |
-| [getDitheringMethod()](#getDitheringMethod) | Gets or sets the dithering method to use for raw data conversion |
-| [setDitheringMethod(int value)](#setDitheringMethod-int) | Gets or sets the dithering method to use for raw data conversion |
-| [getIndexedColorConverter()](#getIndexedColorConverter) | Gets or sets the indexed color converter |
-| [setIndexedColorConverter(IIndexedColorConverter value)](#setIndexedColorConverter-com.aspose.cad.IIndexedColorConverter) | Gets or sets the indexed color converter |
-| [getCustomColorConverter()](#getCustomColorConverter) | Gets or sets the custom color converter |
-| [setCustomColorConverter(IColorConverter value)](#setCustomColorConverter-com.aspose.cad.IColorConverter) | Gets or sets the custom color converter |
-| [getFallbackIndex()](#getFallbackIndex) | Gets or sets the fallback index to use when palette index is out of bounds |
-| [setFallbackIndex(int value)](#setFallbackIndex-int) | Gets or sets the fallback index to use when palette index is out of bounds |
-| [getLineSize()](#getLineSize) | Gets or sets the pixels line size in bytes for raw data processing |
-| [setLineSize(int value)](#setLineSize-int) | Gets or sets the pixels line size in bytes for raw data processing |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getColorPalette](#getcolorpalette)() | Returns the color palette |
+| [getCustomColorConverter](#getcustomcolorconverter)() | Returns the custom color converter |
+| [getDitheringMethod](#getditheringmethod)() | Returns the dithering method to use for raw data conversion |
+| [getFallbackIndex](#getfallbackindex)() | Returns the fallback index to use when palette index is out of bounds |
+| [getIndexedColorConverter](#getindexedcolorconverter)() | Returns the indexed color converter |
+| [getLineSize](#getlinesize)() | Returns the pixels line size in bytes for raw data processing |
+| [getPixelDataFormat](#getpixeldataformat)() | Returns the pixel data format |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setColorPalette](#setcolorpalette)(IColorPalette) | Sets the color palette |
+| [setCustomColorConverter](#setcustomcolorconverter)(IColorConverter) | Sets the custom color converter |
+| [setDitheringMethod](#setditheringmethod)(DitheringMethods) | Sets the dithering method to use for raw data conversion |
+| [setFallbackIndex](#setfallbackindex)(int) | Sets the fallback index to use when palette index is out of bounds |
+| [setIndexedColorConverter](#setindexedcolorconverter)(IIndexedColorConverter) | Sets the indexed color converter |
+| [setLineSize](#setlinesize)(int) | Sets the pixels line size in bytes for raw data processing |
+| [setPixelDataFormat](#setpixeldataformat)(PixelDataFormat) | Sets the pixel data format |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### RawDataSettings() {#RawDataSettings}
+### RawDataSettings() {#constructor}
+
+Initializes a new instance of the RawDataSettings class.
+
+### equals(Object) {#equals}
+
 ```java
-public RawDataSettings()
+public boolean equals(Object arg0)
 ```
-
-### getPixelDataFormat() {#getPixelDataFormat}
-```java
-public PixelDataFormat getPixelDataFormat()
-```
-
-Gets or sets the pixel data format
-
-**Returns:** PixelDataFormat - The pixel data format
-
-### setPixelDataFormat(PixelDataFormat value) {#setPixelDataFormat-com.aspose.cad.PixelDataFormat}
-```java
-public void setPixelDataFormat(PixelDataFormat value)
-```
-
-Gets or sets the pixel data format
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | PixelDataFormat | The pixel data format |
+| arg0 | Object |  |
 
-### getColorPalette() {#getColorPalette}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public com.aspose.cad.IColorPalette getColorPalette()
+public final Class getClass()
 ```
 
-Gets or sets the color palette
+**Returns:** Class
 
-**Returns:** com.aspose.cad.IColorPalette - The color palette
+### getColorPalette() {#getcolorpalette}
 
-### setColorPalette(com.aspose.cad.IColorPalette value) {#setColorPalette-com.aspose.cad.IColorPalette}
+Returns the color palette
+
 ```java
-public void setColorPalette(com.aspose.cad.IColorPalette value)
+public IColorPalette getColorPalette()
 ```
 
-Gets or sets the color palette
+**Returns:** The color palette
 
-**Parameters:**
+### getCustomColorConverter() {#getcustomcolorconverter}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | com.aspose.cad.IColorPalette | The color palette |
+Returns the custom color converter
 
-### getDitheringMethod() {#getDitheringMethod}
-```java
-public int getDitheringMethod()
-```
-
-Gets or sets the dithering method to use for raw data conversion
-
-**Returns:** int - The dithering method to use for raw data conversion
-
-### setDitheringMethod(int value) {#setDitheringMethod-int}
-```java
-public void setDitheringMethod(int value)
-```
-
-Gets or sets the dithering method to use for raw data conversion
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The dithering method to use for raw data conversion |
-
-### getIndexedColorConverter() {#getIndexedColorConverter}
-```java
-public IIndexedColorConverter getIndexedColorConverter()
-```
-
-Gets or sets the indexed color converter
-
-**Returns:** IIndexedColorConverter - The indexed color converter
-
-### setIndexedColorConverter(IIndexedColorConverter value) {#setIndexedColorConverter-com.aspose.cad.IIndexedColorConverter}
-```java
-public void setIndexedColorConverter(IIndexedColorConverter value)
-```
-
-Gets or sets the indexed color converter
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | IIndexedColorConverter | The indexed color converter |
-
-### getCustomColorConverter() {#getCustomColorConverter}
 ```java
 public IColorConverter getCustomColorConverter()
 ```
 
-Gets or sets the custom color converter
+**Returns:** The custom color converter
 
-**Returns:** IColorConverter - The custom color converter
+### getDitheringMethod() {#getditheringmethod}
 
-### setCustomColorConverter(IColorConverter value) {#setCustomColorConverter-com.aspose.cad.IColorConverter}
+Returns the dithering method to use for raw data conversion
+
+```java
+public DitheringMethods getDitheringMethod()
+```
+
+**Returns:** The dithering method to use for raw data conversion
+
+### getFallbackIndex() {#getfallbackindex}
+
+Returns the fallback index to use when palette index is out of bounds
+
+```java
+public int getFallbackIndex()
+```
+
+**Returns:** The fallback index to use when palette index is out of bounds
+
+### getIndexedColorConverter() {#getindexedcolorconverter}
+
+Returns the indexed color converter
+
+```java
+public IIndexedColorConverter getIndexedColorConverter()
+```
+
+**Returns:** The indexed color converter
+
+### getLineSize() {#getlinesize}
+
+Returns the pixels line size in bytes for raw data processing
+
+```java
+public int getLineSize()
+```
+
+**Returns:** The pixels line size in bytes for raw data processing
+
+### getPixelDataFormat() {#getpixeldataformat}
+
+Returns the pixel data format
+
+```java
+public PixelDataFormat getPixelDataFormat()
+```
+
+**Returns:** The pixel data format
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setColorPalette(IColorPalette) {#setcolorpalette}
+
+Sets the color palette
+
+```java
+public void setColorPalette(IColorPalette value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IColorPalette | The color palette |
+
+### setCustomColorConverter(IColorConverter) {#setcustomcolorconverter}
+
+Sets the custom color converter
+
 ```java
 public void setCustomColorConverter(IColorConverter value)
 ```
-
-Gets or sets the custom color converter
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | IColorConverter | The custom color converter |
 
-### getFallbackIndex() {#getFallbackIndex}
+### setDitheringMethod(DitheringMethods) {#setditheringmethod}
+
+Sets the dithering method to use for raw data conversion
+
 ```java
-public int getFallbackIndex()
+public void setDitheringMethod(DitheringMethods value)
 ```
 
-Gets or sets the fallback index to use when palette index is out of bounds
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DitheringMethods | The dithering method to use for raw data conversion |
 
-**Returns:** int - The fallback index to use when palette index is out of bounds
+### setFallbackIndex(int) {#setfallbackindex}
 
-### setFallbackIndex(int value) {#setFallbackIndex-int}
+Sets the fallback index to use when palette index is out of bounds
+
 ```java
 public void setFallbackIndex(int value)
 ```
-
-Gets or sets the fallback index to use when palette index is out of bounds
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The fallback index to use when palette index is out of bounds |
 
-### getLineSize() {#getLineSize}
+### setIndexedColorConverter(IIndexedColorConverter) {#setindexedcolorconverter}
+
+Sets the indexed color converter
+
 ```java
-public int getLineSize()
+public void setIndexedColorConverter(IIndexedColorConverter value)
 ```
 
-Gets or sets the pixels line size in bytes for raw data processing
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IIndexedColorConverter | The indexed color converter |
 
-**Returns:** int - The pixels line size in bytes for raw data processing
+### setLineSize(int) {#setlinesize}
 
-### setLineSize(int value) {#setLineSize-int}
+Sets the pixels line size in bytes for raw data processing
+
 ```java
 public void setLineSize(int value)
 ```
 
-Gets or sets the pixels line size in bytes for raw data processing
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The pixels line size in bytes for raw data processing |
+
+### setPixelDataFormat(PixelDataFormat) {#setpixeldataformat}
+
+Sets the pixel data format
+
+```java
+public void setPixelDataFormat(PixelDataFormat value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PixelDataFormat | The pixel data format |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

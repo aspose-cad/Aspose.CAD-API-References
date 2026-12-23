@@ -1,25 +1,130 @@
-﻿---
-title: "Rotate"
-linktitle: "Rotate"
-second_title: "Aspose.CAD for Java"
-description: "The rotate."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/rotate/
 ---
+title: "Rotate Class"
+linktitle: "Rotate"
+articleTitle: "Rotate"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.Rotate class. The rotate. The rotate element contains an angle and a mathematical vector that represen..."
+type: docs
+weight: 1010
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/rotate/"
+keywords: "Rotate, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## Rotate class
 
-**Inheritance:** java.lang.Object, TargetableFloat4
+The rotate.
+The rotate element contains an angle and a mathematical vector that represents the axis of rotation.
 
-The rotate. The rotate element contains an angle and a mathematical vector that represents the axis of rotation.
+```java
+public class Rotate extends TargetableFloat4
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [Rotate()](#Rotate) |  |
+| [Rotate](#constructor)() | Initializes a new instance of the Rotate class. |
 
-### Rotate() {#Rotate}
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getSid](../../com.aspose.cad.fileformats.collada.fileparser.elements/targetablefloat4/#getsid)() | Returns the sid. |
+| [getText](../../com.aspose.cad.fileformats.collada.fileparser.elements/targetablefloat4/#gettext)() | Returns the value float4 as text. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setSid](../../com.aspose.cad.fileformats.collada.fileparser.elements/targetablefloat4/#setsid)(String) | Sets the sid. |
+| [setText](../../com.aspose.cad.fileformats.collada.fileparser.elements/targetablefloat4/#settext)(String) | Sets the value float4 as text. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
+
+### Rotate() {#constructor}
+
+Initializes a new instance of the Rotate class.
+
+### equals(Object) {#equals}
+
 ```java
-public Rotate()
+public boolean equals(Object arg0)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [TargetableFloat4](../targetablefloat4/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

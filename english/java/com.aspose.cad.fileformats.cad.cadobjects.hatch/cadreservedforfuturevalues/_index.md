@@ -1,100 +1,196 @@
-﻿---
-title: "CadReservedForFutureValues"
-linktitle: "CadReservedForFutureValues"
-second_title: "Aspose.CAD for Java"
-description: "The reserved for future values"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadreservedforfuturevalues/
 ---
+title: "CadReservedForFutureValues Class"
+linktitle: "CadReservedForFutureValues"
+articleTitle: "CadReservedForFutureValues"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.hatch.CadReservedForFutureValues class. The reserved for future values"
+type: docs
+weight: 110
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.hatch/cadreservedforfuturevalues/"
+keywords: "CadReservedForFutureValues, com.aspose.cad.fileformats.cad.cadobjects.hatch, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadReservedForFutureValues class
 
 The reserved for future values
 
+```java
+public class CadReservedForFutureValues
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadReservedForFutureValues()](#CadReservedForFutureValues) |  |
+| [CadReservedForFutureValues](#constructor)() | Initializes a new instance of the CadReservedForFutureValues class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAttribute463()](#getAttribute463) | Gets or sets the attribute 463. |
-| [setAttribute463(Double value)](#setAttribute463-java.lang.Double) | Gets or sets the attribute 463. |
-| [getAttribute63()](#getAttribute63) | Gets or sets the attribute63. |
-| [setAttribute63(Short value)](#setAttribute63-java.lang.Short) | Gets or sets the attribute63. |
-| [getAttribute421()](#getAttribute421) | Gets or sets the attribute421. |
-| [setAttribute421(Integer value)](#setAttribute421-java.lang.Integer) | Gets or sets the attribute421. |
+| [equals](#equals)(Object) |  |
+| [getAttribute421](#getattribute421)() | Returns the attribute421. |
+| [getAttribute463](#getattribute463)() | Returns the attribute 463. |
+| [getAttribute63](#getattribute63)() | Returns the attribute63. |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAttribute421](#setattribute421)(Integer) | Sets the attribute421. |
+| [setAttribute463](#setattribute463)(Double) | Sets the attribute 463. |
+| [setAttribute63](#setattribute63)(Short) | Sets the attribute63. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadReservedForFutureValues() {#CadReservedForFutureValues}
+### CadReservedForFutureValues() {#constructor}
+
+Initializes a new instance of the CadReservedForFutureValues class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadReservedForFutureValues()
+public boolean equals(Object arg0)
 ```
 
-### getAttribute463() {#getAttribute463}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getAttribute421() {#getattribute421}
+
+Returns the attribute421.
+
+```java
+public final Integer getAttribute421()
+```
+
+**Returns:** The attribute421.
+
+### getAttribute463() {#getattribute463}
+
+Returns the attribute 463.
+
 ```java
 public final Double getAttribute463()
 ```
 
-Gets or sets the attribute 463.
+**Returns:** The attribute 463.
 
-**Returns:** Double - The attribute 463.
+### getAttribute63() {#getattribute63}
 
-### setAttribute463(Double value) {#setAttribute463-java.lang.Double}
+Returns the attribute63.
+
+```java
+public final Short getAttribute63()
+```
+
+**Returns:** The attribute63.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAttribute421(Integer) {#setattribute421}
+
+Sets the attribute421.
+
+```java
+public final void setAttribute421(Integer value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Integer | The attribute421. |
+
+### setAttribute463(Double) {#setattribute463}
+
+Sets the attribute 463.
+
 ```java
 public final void setAttribute463(Double value)
 ```
-
-Gets or sets the attribute 463.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Double | The attribute 463. |
 
-### getAttribute63() {#getAttribute63}
-```java
-public final Short getAttribute63()
-```
+### setAttribute63(Short) {#setattribute63}
 
-Gets or sets the attribute63.
+Sets the attribute63.
 
-**Returns:** Short - The attribute63.
-
-### setAttribute63(Short value) {#setAttribute63-java.lang.Short}
 ```java
 public final void setAttribute63(Short value)
 ```
-
-Gets or sets the attribute63.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Short | The attribute63. |
 
-### getAttribute421() {#getAttribute421}
+### toString() {#tostring}
+
 ```java
-public final Integer getAttribute421()
+public String toString()
 ```
 
-Gets or sets the attribute421.
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** Integer - The attribute421.
+### wait() {#wait}
 
-### setAttribute421(Integer value) {#setAttribute421-java.lang.Integer}
 ```java
-public final void setAttribute421(Integer value)
+public final void wait()
 ```
 
-Gets or sets the attribute421.
+### wait(long) {#wait_1}
 
-**Parameters:**
+```java
+public final void wait(long arg0)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Integer | The attribute421. |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.hatch](../../com.aspose.cad.fileformats.cad.cadobjects.hatch/)
+* assembly [Aspose.CAD](../../)
 

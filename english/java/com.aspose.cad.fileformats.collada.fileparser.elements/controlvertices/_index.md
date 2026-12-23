@@ -1,66 +1,174 @@
-﻿---
-title: "ControlVertices"
-linktitle: "ControlVertices"
-second_title: "Aspose.CAD for Java"
-description: "The control vertices."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/controlvertices/
 ---
+title: "ControlVertices Class"
+linktitle: "ControlVertices"
+articleTitle: "ControlVertices"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.ControlVertices class. The control vertices. It is used to describe the CVs of the spline."
+type: docs
+weight: 210
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/controlvertices/"
+keywords: "ControlVertices, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## ControlVertices class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The control vertices.
+It is used to describe the CVs of the spline.
 
-The control vertices. It is used to describe the CVs of the spline.
+```java
+public class ControlVertices extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [ControlVertices()](#ControlVertices) |  |
+| [ControlVertices](#constructor)() | Initializes a new instance of the ControlVertices class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getInput()](#getInput) | Gets or sets the input. |
-| [setInput(InputLocal[] value)](#setInput-com.aspose.cad.fileformats.collada.fileparser.elements.InputLocal:A) | Gets or sets the input. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getExtra](#getextra)() | Returns the extra. |
+| [getInput](#getinput)() | Returns the input. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [setInput](#setinput)(InputLocal[]) | Sets the input. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### ControlVertices() {#ControlVertices}
+### ControlVertices() {#constructor}
+
+Initializes a new instance of the ControlVertices class.
+
+### equals(Object) {#equals}
+
 ```java
-public ControlVertices()
+public boolean equals(Object arg0)
 ```
 
-### getInput() {#getInput}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final InputLocal[] getInput()
+public final Class getClass()
 ```
 
-Gets or sets the input.
+**Returns:** Class
 
-**Returns:** InputLocal[]
+### getExtra() {#getextra}
 
-### setInput(InputLocal[] value) {#setInput-com.aspose.cad.fileformats.collada.fileparser.elements.InputLocal:A}
-```java
-public final void setInput(InputLocal[] value)
-```
+Returns the extra.
 
-Gets or sets the input.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### getInput() {#getinput}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+Returns the input.
+
+```java
+public final InputLocal[] getInput()
+```
+
+**Returns:** the input.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. |
+
+### setInput(InputLocal[]) {#setinput}
+
+Sets the input.
+
+```java
+public final void setInput(InputLocal[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | InputLocal[] | the input. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

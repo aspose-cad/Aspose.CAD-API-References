@@ -1,21 +1,24 @@
-﻿---
+---
 title: "com.aspose.cad.fileformats.obj.elements"
 linktitle: "com.aspose.cad.fileformats.obj.elements"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes that model Wavefront OBJ file elements, including faces, shapes, and the root container for CAD geometry."
+articleTitle: "com.aspose.cad.fileformats.obj.elements"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.fileformats.obj.elements namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.fileformats.obj.elements/
+url: "/java/com.aspose.cad.fileformats.obj.elements/"
+keywords: "com.aspose.cad.fileformats.obj.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.fileformats.obj.elements package
+The **com.aspose.cad.fileformats.obj.elements** namespace provides classes.
 
-The com.aspose.cad.fileformats.obj.elements namespace defines the object model used to parse and manipulate Wavefront OBJ files. It includes ObjRoot, ObjShape, and ObjFace, which represent the hierarchical structure of 3D geometry.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [ObjFace](./objface/) | The OBJ face. |
 | [ObjRoot](./objroot/) | ObjRoot class |

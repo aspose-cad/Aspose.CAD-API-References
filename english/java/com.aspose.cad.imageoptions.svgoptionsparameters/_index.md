@@ -1,35 +1,39 @@
-﻿---
+---
 title: "com.aspose.cad.imageoptions.svgoptionsparameters"
 linktitle: "com.aspose.cad.imageoptions.svgoptionsparameters"
-second_title: "Aspose.CAD for Java"
-description: "Provides classes and enums for configuring SVG export options and handling font resources in Aspose.CAD for Java."
+articleTitle: "com.aspose.cad.imageoptions.svgoptionsparameters"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.imageoptions.svgoptionsparameters namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.imageoptions.svgoptionsparameters/
+url: "/java/com.aspose.cad.imageoptions.svgoptionsparameters/"
+keywords: "com.aspose.cad.imageoptions.svgoptionsparameters, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.imageoptions.svgoptionsparameters package
+The **com.aspose.cad.imageoptions.svgoptionsparameters** namespace provides classes.
 
-The com.aspose.cad.imageoptions.svgoptionsparameters namespace groups the types used to fine‑tune SVG generation, including font storage strategies, color handling, and image format selection. It also defines a callback interface for managing external SVG resources during export.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
 | [FontStoringArgs](./fontstoringargs/) | Parameters for font storage in SVG |
 
 ## Interfaces
 
-| Name | Description |
+| Interface | Description |
 | --- | --- |
-| [ISvgResourceKeeperCallback](./isvgresourcekeepercallback/) | The svg callback interface |
+| [ISvgResourceKeeperCallback](./isvgresourcekeepercallback/) | Receives resources produced while a drawing is exported to SVG. Implement this interface when the application needs to choose between embedded and external images or fonts, redirect resource bytes to its own storage, or select the URI written into the generated SVG. |
 
-## Enums
+## Enumeration
 
-| Name | Description |
+| Enumeration | Description |
 | --- | --- |
-| [FontStoreType](./fontstoretype/) | The font store type |
+| [FontStoreType](./fontstoretype/) | Specifies how a font encountered during SVG export is stored. |
+| [GroupingMode](./groupingmode/) |  |
 | [SvgColorMode](./svgcolormode/) | Сolor mode for SVG images. |
-| [SvgImageType](./svgimagetype/) | Represents type of raster image within SVG image. |
+| [SvgImageType](./svgimagetype/) | Identifies the encoded raster-image format passed to an SVG resource callback. |
 

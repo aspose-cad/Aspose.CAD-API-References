@@ -1,436 +1,532 @@
-﻿---
-title: "CadSectionGeometrySettings"
-linktitle: "CadSectionGeometrySettings"
-second_title: "Aspose.CAD for Java"
-description: "The SectionGeometrySettings data"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.section/cadsectiongeometrysettings/
 ---
+title: "CadSectionGeometrySettings Class"
+linktitle: "CadSectionGeometrySettings"
+articleTitle: "CadSectionGeometrySettings"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.section.CadSectionGeometrySettings class. The SectionGeometrySettings data"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.section/cadsectiongeometrysettings/"
+keywords: "CadSectionGeometrySettings, com.aspose.cad.fileformats.cad.cadobjects.section, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadSectionGeometrySettings class
 
 The SectionGeometrySettings data
 
+```java
+public class CadSectionGeometrySettings
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadSectionGeometrySettings()](#CadSectionGeometrySettings) |  |
+| [CadSectionGeometrySettings](#constructor)() | Initializes a new instance of the CadSectionGeometrySettings class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSectionType()](#getSectionType) | Gets or sets the type of the section. |
-| [setSectionType(int value)](#setSectionType-int) | Gets or sets the type of the section. |
-| [getGeometryCount()](#getGeometryCount) | Gets or sets the geometry count. |
-| [setGeometryCount(int value)](#setGeometryCount-int) | Gets or sets the geometry count. |
-| [getBitflags()](#getBitflags) | Gets or sets the bitflags. |
-| [setBitflags(int value)](#setBitflags-int) | Gets or sets the bitflags. |
-| [getColorData()](#getColorData) | Gets or sets the color data. |
-| [setColorData(short value)](#setColorData-short) | Gets or sets the color data. |
-| [getLayerName()](#getLayerName) | Gets or sets the name of the layer. |
-| [setLayerName(String value)](#setLayerName-java.lang.String) | Gets or sets the name of the layer. |
-| [getLinetypeName()](#getLinetypeName) | Gets or sets the name of the linetype. |
-| [setLinetypeName(String value)](#setLinetypeName-java.lang.String) | Gets or sets the name of the linetype. |
-| [getLinetypeScale()](#getLinetypeScale) | Gets or sets the linetype scale. |
-| [setLinetypeScale(double value)](#setLinetypeScale-double) | Gets or sets the linetype scale. |
-| [getPlotstyleName()](#getPlotstyleName) | Gets or sets the name of the plotstyle. |
-| [setPlotstyleName(String value)](#setPlotstyleName-java.lang.String) | Gets or sets the name of the plotstyle. |
-| [getLineWeight()](#getLineWeight) | Gets or sets the line weight. |
-| [setLineWeight(short value)](#setLineWeight-short) | Gets or sets the line weight. |
-| [getFaceTransparency()](#getFaceTransparency) | Gets or sets the face transparency. |
-| [setFaceTransparency(short value)](#setFaceTransparency-short) | Gets or sets the face transparency. |
-| [getEdgeTransparency()](#getEdgeTransparency) | Gets or sets the edge transparency. |
-| [setEdgeTransparency(short value)](#setEdgeTransparency-short) | Gets or sets the edge transparency. |
-| [getHatchPatternType()](#getHatchPatternType) | Gets or sets the type of the hatch pattern. |
-| [setHatchPatternType(short value)](#setHatchPatternType-short) | Gets or sets the type of the hatch pattern. |
-| [getHatchPatternName()](#getHatchPatternName) | Gets or sets the name of the hatch pattern. |
-| [setHatchPatternName(String value)](#setHatchPatternName-java.lang.String) | Gets or sets the name of the hatch pattern. |
-| [getHatchAngle()](#getHatchAngle) | Gets or sets the hatch angle. |
-| [setHatchAngle(double value)](#setHatchAngle-double) | Gets or sets the hatch angle. |
-| [getHatchScale()](#getHatchScale) | Gets or sets the hatch scale. |
-| [setHatchScale(double value)](#setHatchScale-double) | Gets or sets the hatch scale. |
-| [getHatchSpacing()](#getHatchSpacing) | Gets or sets the hatch spacing. |
-| [setHatchSpacing(double value)](#setHatchSpacing-double) | Gets or sets the hatch spacing. |
-| [getSectionGeometrySettingsEndDataMarker()](#getSectionGeometrySettingsEndDataMarker) | Gets or sets the section geometry settings end data marker. |
-| [setSectionGeometrySettingsEndDataMarker(String value)](#setSectionGeometrySettingsEndDataMarker-java.lang.String) | Gets or sets the section geometry settings end data marker. |
+| [equals](#equals)(Object) |  |
+| [getBitflags](#getbitflags)() | Returns the bitflags. |
+| [getClass](#getclass)() |  |
+| [getColorData](#getcolordata)() | Returns the color data. |
+| [getEdgeTransparency](#getedgetransparency)() | Returns the edge transparency. |
+| [getFaceTransparency](#getfacetransparency)() | Returns the face transparency. |
+| [getGeometryCount](#getgeometrycount)() | Returns the geometry count. |
+| [getHatchAngle](#gethatchangle)() | Returns the hatch angle. |
+| [getHatchPatternName](#gethatchpatternname)() | Returns the name of the hatch pattern. |
+| [getHatchPatternType](#gethatchpatterntype)() | Returns the type of the hatch pattern. |
+| [getHatchScale](#gethatchscale)() | Returns the hatch scale. |
+| [getHatchSpacing](#gethatchspacing)() | Returns the hatch spacing. |
+| [getLayerName](#getlayername)() | Returns the name of the layer. |
+| [getLineWeight](#getlineweight)() | Returns the line weight. |
+| [getLinetypeName](#getlinetypename)() | Returns the name of the linetype. |
+| [getLinetypeScale](#getlinetypescale)() | Returns the linetype scale. |
+| [getPlotstyleName](#getplotstylename)() | Returns the name of the plotstyle. |
+| [getSectionGeometrySettingsEndDataMarker](#getsectiongeometrysettingsenddatamarker)() | Returns the section geometry settings end data marker. |
+| [getSectionType](#getsectiontype)() | Returns the type of the section. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setBitflags](#setbitflags)(int) | Sets the bitflags. |
+| [setColorData](#setcolordata)(short) | Sets the color data. |
+| [setEdgeTransparency](#setedgetransparency)(short) | Sets the edge transparency. |
+| [setFaceTransparency](#setfacetransparency)(short) | Sets the face transparency. |
+| [setGeometryCount](#setgeometrycount)(int) | Sets the geometry count. |
+| [setHatchAngle](#sethatchangle)(double) | Sets the hatch angle. |
+| [setHatchPatternName](#sethatchpatternname)(String) | Sets the name of the hatch pattern. |
+| [setHatchPatternType](#sethatchpatterntype)(short) | Sets the type of the hatch pattern. |
+| [setHatchScale](#sethatchscale)(double) | Sets the hatch scale. |
+| [setHatchSpacing](#sethatchspacing)(double) | Sets the hatch spacing. |
+| [setLayerName](#setlayername)(String) | Sets the name of the layer. |
+| [setLineWeight](#setlineweight)(short) | Sets the line weight. |
+| [setLinetypeName](#setlinetypename)(String) | Sets the name of the linetype. |
+| [setLinetypeScale](#setlinetypescale)(double) | Sets the linetype scale. |
+| [setPlotstyleName](#setplotstylename)(String) | Sets the name of the plotstyle. |
+| [setSectionGeometrySettingsEndDataMarker](#setsectiongeometrysettingsenddatamarker)(String) | Sets the section geometry settings end data marker. |
+| [setSectionType](#setsectiontype)(int) | Sets the type of the section. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadSectionGeometrySettings() {#CadSectionGeometrySettings}
+### CadSectionGeometrySettings() {#constructor}
+
+Initializes a new instance of the CadSectionGeometrySettings class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadSectionGeometrySettings()
+public boolean equals(Object arg0)
 ```
-
-### getSectionType() {#getSectionType}
-```java
-public final int getSectionType()
-```
-
-Gets or sets the type of the section.
-
-**Returns:** int - The type of the section.
-
-### setSectionType(int value) {#setSectionType-int}
-```java
-public final void setSectionType(int value)
-```
-
-Gets or sets the type of the section.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The type of the section. |
+| arg0 | Object |  |
 
-### getGeometryCount() {#getGeometryCount}
-```java
-public final int getGeometryCount()
-```
+**Returns:** boolean
 
-Gets or sets the geometry count.
+### getBitflags() {#getbitflags}
 
-**Returns:** int - The geometry count.
+Returns the bitflags.
 
-### setGeometryCount(int value) {#setGeometryCount-int}
-```java
-public final void setGeometryCount(int value)
-```
-
-Gets or sets the geometry count.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The geometry count. |
-
-### getBitflags() {#getBitflags}
 ```java
 public final int getBitflags()
 ```
 
-Gets or sets the bitflags.
+**Returns:** The bitflags.
 
-**Returns:** int - The bitflags.
+### getClass() {#getclass}
 
-### setBitflags(int value) {#setBitflags-int}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getColorData() {#getcolordata}
+
+Returns the color data.
+
+```java
+public final short getColorData()
+```
+
+**Returns:** The color data.
+
+### getEdgeTransparency() {#getedgetransparency}
+
+Returns the edge transparency.
+
+```java
+public final short getEdgeTransparency()
+```
+
+**Returns:** The edge transparency.
+
+### getFaceTransparency() {#getfacetransparency}
+
+Returns the face transparency.
+
+```java
+public final short getFaceTransparency()
+```
+
+**Returns:** The face transparency.
+
+### getGeometryCount() {#getgeometrycount}
+
+Returns the geometry count.
+
+```java
+public final int getGeometryCount()
+```
+
+**Returns:** The geometry count.
+
+### getHatchAngle() {#gethatchangle}
+
+Returns the hatch angle.
+
+```java
+public final double getHatchAngle()
+```
+
+**Returns:** The hatch angle.
+
+### getHatchPatternName() {#gethatchpatternname}
+
+Returns the name of the hatch pattern.
+
+```java
+public final String getHatchPatternName()
+```
+
+**Returns:** The name of the hatch pattern.
+
+### getHatchPatternType() {#gethatchpatterntype}
+
+Returns the type of the hatch pattern.
+
+```java
+public final short getHatchPatternType()
+```
+
+**Returns:** The type of the hatch pattern.
+
+### getHatchScale() {#gethatchscale}
+
+Returns the hatch scale.
+
+```java
+public final double getHatchScale()
+```
+
+**Returns:** The hatch scale.
+
+### getHatchSpacing() {#gethatchspacing}
+
+Returns the hatch spacing.
+
+```java
+public final double getHatchSpacing()
+```
+
+**Returns:** The hatch spacing.
+
+### getLayerName() {#getlayername}
+
+Returns the name of the layer.
+
+```java
+public final String getLayerName()
+```
+
+**Returns:** The name of the layer.
+
+### getLineWeight() {#getlineweight}
+
+Returns the line weight.
+
+```java
+public final short getLineWeight()
+```
+
+**Returns:** The line weight.
+
+### getLinetypeName() {#getlinetypename}
+
+Returns the name of the linetype.
+
+```java
+public final String getLinetypeName()
+```
+
+**Returns:** The name of the linetype.
+
+### getLinetypeScale() {#getlinetypescale}
+
+Returns the linetype scale.
+
+```java
+public final double getLinetypeScale()
+```
+
+**Returns:** The linetype scale.
+
+### getPlotstyleName() {#getplotstylename}
+
+Returns the name of the plotstyle.
+
+```java
+public final String getPlotstyleName()
+```
+
+**Returns:** The name of the plotstyle.
+
+### getSectionGeometrySettingsEndDataMarker() {#getsectiongeometrysettingsenddatamarker}
+
+Returns the section geometry settings end data marker.
+
+```java
+public final String getSectionGeometrySettingsEndDataMarker()
+```
+
+**Returns:** The section geometry settings end data marker.
+
+### getSectionType() {#getsectiontype}
+
+Returns the type of the section.
+
+```java
+public final int getSectionType()
+```
+
+**Returns:** The type of the section.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBitflags(int) {#setbitflags}
+
+Sets the bitflags.
+
 ```java
 public final void setBitflags(int value)
 ```
-
-Gets or sets the bitflags.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The bitflags. |
 
-### getColorData() {#getColorData}
-```java
-public final short getColorData()
-```
+### setColorData(short) {#setcolordata}
 
-Gets or sets the color data.
+Sets the color data.
 
-**Returns:** short - The color data.
-
-### setColorData(short value) {#setColorData-short}
 ```java
 public final void setColorData(short value)
 ```
-
-Gets or sets the color data.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The color data. |
 
-### getLayerName() {#getLayerName}
-```java
-public final String getLayerName()
-```
+### setEdgeTransparency(short) {#setedgetransparency}
 
-Gets or sets the name of the layer.
+Sets the edge transparency.
 
-**Returns:** String - The name of the layer.
-
-### setLayerName(String value) {#setLayerName-java.lang.String}
-```java
-public final void setLayerName(String value)
-```
-
-Gets or sets the name of the layer.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the layer. |
-
-### getLinetypeName() {#getLinetypeName}
-```java
-public final String getLinetypeName()
-```
-
-Gets or sets the name of the linetype.
-
-**Returns:** String - The name of the linetype.
-
-### setLinetypeName(String value) {#setLinetypeName-java.lang.String}
-```java
-public final void setLinetypeName(String value)
-```
-
-Gets or sets the name of the linetype.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the linetype. |
-
-### getLinetypeScale() {#getLinetypeScale}
-```java
-public final double getLinetypeScale()
-```
-
-Gets or sets the linetype scale.
-
-**Returns:** double - The linetype scale.
-
-### setLinetypeScale(double value) {#setLinetypeScale-double}
-```java
-public final void setLinetypeScale(double value)
-```
-
-Gets or sets the linetype scale.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | double | The linetype scale. |
-
-### getPlotstyleName() {#getPlotstyleName}
-```java
-public final String getPlotstyleName()
-```
-
-Gets or sets the name of the plotstyle.
-
-**Returns:** String - The name of the plotstyle.
-
-### setPlotstyleName(String value) {#setPlotstyleName-java.lang.String}
-```java
-public final void setPlotstyleName(String value)
-```
-
-Gets or sets the name of the plotstyle.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the plotstyle. |
-
-### getLineWeight() {#getLineWeight}
-```java
-public final short getLineWeight()
-```
-
-Gets or sets the line weight.
-
-**Returns:** short - The line weight.
-
-### setLineWeight(short value) {#setLineWeight-short}
-```java
-public final void setLineWeight(short value)
-```
-
-Gets or sets the line weight.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The line weight. |
-
-### getFaceTransparency() {#getFaceTransparency}
-```java
-public final short getFaceTransparency()
-```
-
-Gets or sets the face transparency.
-
-**Returns:** short - The face transparency.
-
-### setFaceTransparency(short value) {#setFaceTransparency-short}
-```java
-public final void setFaceTransparency(short value)
-```
-
-Gets or sets the face transparency.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The face transparency. |
-
-### getEdgeTransparency() {#getEdgeTransparency}
-```java
-public final short getEdgeTransparency()
-```
-
-Gets or sets the edge transparency.
-
-**Returns:** short - The edge transparency.
-
-### setEdgeTransparency(short value) {#setEdgeTransparency-short}
 ```java
 public final void setEdgeTransparency(short value)
 ```
-
-Gets or sets the edge transparency.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The edge transparency. |
 
-### getHatchPatternType() {#getHatchPatternType}
+### setFaceTransparency(short) {#setfacetransparency}
+
+Sets the face transparency.
+
 ```java
-public final short getHatchPatternType()
+public final void setFaceTransparency(short value)
 ```
-
-Gets or sets the type of the hatch pattern.
-
-**Returns:** short - The type of the hatch pattern.
-
-### setHatchPatternType(short value) {#setHatchPatternType-short}
-```java
-public final void setHatchPatternType(short value)
-```
-
-Gets or sets the type of the hatch pattern.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | short | The type of the hatch pattern. |
+| value | short | The face transparency. |
 
-### getHatchPatternName() {#getHatchPatternName}
+### setGeometryCount(int) {#setgeometrycount}
+
+Sets the geometry count.
+
 ```java
-public final String getHatchPatternName()
+public final void setGeometryCount(int value)
 ```
-
-Gets or sets the name of the hatch pattern.
-
-**Returns:** String - The name of the hatch pattern.
-
-### setHatchPatternName(String value) {#setHatchPatternName-java.lang.String}
-```java
-public final void setHatchPatternName(String value)
-```
-
-Gets or sets the name of the hatch pattern.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The name of the hatch pattern. |
+| value | int | The geometry count. |
 
-### getHatchAngle() {#getHatchAngle}
-```java
-public final double getHatchAngle()
-```
+### setHatchAngle(double) {#sethatchangle}
 
-Gets or sets the hatch angle.
+Sets the hatch angle.
 
-**Returns:** double - The hatch angle.
-
-### setHatchAngle(double value) {#setHatchAngle-double}
 ```java
 public final void setHatchAngle(double value)
 ```
-
-Gets or sets the hatch angle.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double | The hatch angle. |
 
-### getHatchScale() {#getHatchScale}
+### setHatchPatternName(String) {#sethatchpatternname}
+
+Sets the name of the hatch pattern.
+
 ```java
-public final double getHatchScale()
+public final void setHatchPatternName(String value)
 ```
 
-Gets or sets the hatch scale.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The name of the hatch pattern. |
 
-**Returns:** double - The hatch scale.
+### setHatchPatternType(short) {#sethatchpatterntype}
 
-### setHatchScale(double value) {#setHatchScale-double}
+Sets the type of the hatch pattern.
+
+```java
+public final void setHatchPatternType(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The type of the hatch pattern. |
+
+### setHatchScale(double) {#sethatchscale}
+
+Sets the hatch scale.
+
 ```java
 public final void setHatchScale(double value)
 ```
-
-Gets or sets the hatch scale.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double | The hatch scale. |
 
-### getHatchSpacing() {#getHatchSpacing}
-```java
-public final double getHatchSpacing()
-```
+### setHatchSpacing(double) {#sethatchspacing}
 
-Gets or sets the hatch spacing.
+Sets the hatch spacing.
 
-**Returns:** double - The hatch spacing.
-
-### setHatchSpacing(double value) {#setHatchSpacing-double}
 ```java
 public final void setHatchSpacing(double value)
 ```
-
-Gets or sets the hatch spacing.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double | The hatch spacing. |
 
-### getSectionGeometrySettingsEndDataMarker() {#getSectionGeometrySettingsEndDataMarker}
+### setLayerName(String) {#setlayername}
+
+Sets the name of the layer.
+
 ```java
-public final String getSectionGeometrySettingsEndDataMarker()
+public final void setLayerName(String value)
 ```
 
-Gets or sets the section geometry settings end data marker.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The name of the layer. |
 
-**Returns:** String - The section geometry settings end data marker.
+### setLineWeight(short) {#setlineweight}
 
-### setSectionGeometrySettingsEndDataMarker(String value) {#setSectionGeometrySettingsEndDataMarker-java.lang.String}
+Sets the line weight.
+
+```java
+public final void setLineWeight(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The line weight. |
+
+### setLinetypeName(String) {#setlinetypename}
+
+Sets the name of the linetype.
+
+```java
+public final void setLinetypeName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The name of the linetype. |
+
+### setLinetypeScale(double) {#setlinetypescale}
+
+Sets the linetype scale.
+
+```java
+public final void setLinetypeScale(double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The linetype scale. |
+
+### setPlotstyleName(String) {#setplotstylename}
+
+Sets the name of the plotstyle.
+
+```java
+public final void setPlotstyleName(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The name of the plotstyle. |
+
+### setSectionGeometrySettingsEndDataMarker(String) {#setsectiongeometrysettingsenddatamarker}
+
+Sets the section geometry settings end data marker.
+
 ```java
 public final void setSectionGeometrySettingsEndDataMarker(String value)
 ```
 
-Gets or sets the section geometry settings end data marker.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The section geometry settings end data marker. |
+
+### setSectionType(int) {#setsectiontype}
+
+Sets the type of the section.
+
+```java
+public final void setSectionType(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The type of the section. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.section](../../com.aspose.cad.fileformats.cad.cadobjects.section/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,432 +1,726 @@
-﻿---
-title: "CadAttDef"
-linktitle: "CadAttDef"
-second_title: "Aspose.CAD for Java"
-description: "Class describing Cad AttributeDefinitions"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.attentities/cadattdef/
 ---
-
-**Inheritance:** java.lang.Object, CadXrecordObject
-
-**All Implemented Interfaces:** com.aspose.ms.System.ICloneable, Cloneable
+title: "CadAttDef Class"
+linktitle: "CadAttDef"
+articleTitle: "CadAttDef"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.attentities.CadAttDef class. Class describing Cad AttributeDefinitions"
+type: docs
+weight: 20
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.attentities/cadattdef/"
+keywords: "CadAttDef, com.aspose.cad.fileformats.cad.cadobjects.attentities, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadAttDef class
 
 Class describing Cad AttributeDefinitions
 
+```java
+public class CadAttDef extends CadXrecordObject implements com.aspose.ms.System.ICloneable, Cloneable
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadAttDef()](#CadAttDef) | Initializes a new instance of the CadAttDef class. |
+| [CadAttDef](#constructor)() | Initializes a new instance of the `CadAttDef` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getTypeName()](#getTypeName) | Gets the name of the type. |
-| [getExtrusionDirection()](#getExtrusionDirection) | Gets or sets the extrusion direction. |
-| [setExtrusionDirection(Cad3DPoint value)](#setExtrusionDirection-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the extrusion direction. |
-| [getMultiText()](#getMultiText) | Gets or sets the multi text. |
-| [setMultiText(CadMText value)](#setMultiText-com.aspose.cad.fileformats.cad.cadobjects.CadMText) | Gets or sets the multi text. |
-| [getVersionNumber()](#getVersionNumber) | Gets or sets the version number. |
-| [setVersionNumber(Short value)](#setVersionNumber-java.lang.Short) | Gets or sets the version number. |
-| [getLockPositionFlag()](#getLockPositionFlag) | Gets or sets the lock position flag. |
-| [setLockPositionFlag(short value)](#setLockPositionFlag-short) | Gets or sets the lock position flag. |
-| [getDefaultString()](#getDefaultString) | Gets or sets the default string. |
-| [setDefaultString(String value)](#setDefaultString-java.lang.String) | Gets or sets the default string. |
-| [getFieldLength()](#getFieldLength) | Gets or sets the field length. |
-| [setFieldLength(short value)](#setFieldLength-short) | Gets or sets the field length. |
-| [getFirstAlignment()](#getFirstAlignment) | Gets or sets the first alignment. |
-| [setFirstAlignment(Cad3DPoint value)](#setFirstAlignment-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the first alignment. |
-| [getFlags()](#getFlags) | Gets or sets the flags. |
-| [setFlags(short value)](#setFlags-short) | Gets or sets the flags. |
-| [getGenerationFlag()](#getGenerationFlag) | Gets or sets the generation flag. |
-| [setGenerationFlag(short value)](#setGenerationFlag-short) | Gets or sets the generation flag. |
-| [getHorizontalAlignment()](#getHorizontalAlignment) | Gets or sets the horizontal alignment. |
-| [setHorizontalAlignment(short value)](#setHorizontalAlignment-short) | Gets or sets the horizontal alignment. |
-| [getId()](#getId) | Gets or sets the id. |
-| [setId(String value)](#setId-java.lang.String) | Gets or sets the id. |
-| [getObliqueAngle()](#getObliqueAngle) | Gets or sets the oblique angle. |
-| [setObliqueAngle(double value)](#setObliqueAngle-double) | Gets or sets the oblique angle. |
-| [getPromptString()](#getPromptString) | Gets or sets the prompt string. |
-| [setPromptString(String value)](#setPromptString-java.lang.String) | Gets or sets the prompt string. |
-| [getRotationAngle()](#getRotationAngle) | Gets or sets the rotation angle. |
-| [setRotationAngle(double value)](#setRotationAngle-double) | Gets or sets the rotation angle. |
-| [getScaleX()](#getScaleX) | Gets or sets the scale x. |
-| [setScaleX(double value)](#setScaleX-double) | Gets or sets the scale x. |
-| [getSecondAlignment()](#getSecondAlignment) | Gets or sets the second alignment. |
-| [setSecondAlignment(Cad3DPoint value)](#setSecondAlignment-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint) | Gets or sets the second alignment. |
-| [getStyleName()](#getStyleName) | Gets or sets the style name. |
-| [setStyleName(String value)](#setStyleName-java.lang.String) | Gets or sets the style name. |
-| [getTextHeight()](#getTextHeight) | Gets or sets the text height. |
-| [setTextHeight(double value)](#setTextHeight-double) | Gets or sets the text height. |
-| [getThickness()](#getThickness) | Gets or sets the thickness. |
-| [setThickness(double value)](#setThickness-double) | Gets or sets the thickness. |
-| [getVerticalJustification()](#getVerticalJustification) | Gets or sets the vertical justification. |
-| [setVerticalJustification(short value)](#setVerticalJustification-short) | Gets or sets the vertical justification. |
-| [deepClone()](#deepClone) | Clones current object |
+| [deepClone](#deepclone)() | Clones current object |
+| [equals](#equals)(Object) |  |
+| [getAnnotationScales](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getannotationscales)() | Returns the distinct annotation scales bound to this entity. |
+| [getApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getapplicationcodescontainer)() | Returns the application defined codes container. |
+| [getArea](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getarea)() | Returns the area of the entity. |
+| [getAssocViewPortHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getassocviewporthandle)() | Returns of the associated view port handle. |
+| [getAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattribute102values)() | Returns the attribute102 values. |
+| [getAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattributes)() | Returns the attributes. |
+| [getBounds](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getbounds)() | Minimal and maximal points of entity. Filled after GetBounds is called for CadImage. |
+| [getChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getchildobjects)() | Returns the child entities that make up the current entity. |
+| [getChilds](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getColorHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorhandle)() | Returns the color handle. |
+| [getColorId](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorid)() | Returns the color id (ACI color) of the entity. |
+| [getColorName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorname)() | Returns the name of the color. |
+| [getColorValue](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getcolorvalue)() | Returns the true color value (RGB) of the entity. |
+| [getCurrentAnnotationScale](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#getcurrentannotationscale)() | Returns the current annotation scale. |
+| [getDefaultString](#getdefaultstring)() | Returns the default string. |
+| [getDefinitionTagString](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#getdefinitiontagstring)() | Returns the definition tag string. |
+| [getDuplicateRecordCloningFlag](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#getduplicaterecordcloningflag)() | Returns the duplicate record cloning flag. |
+| [getEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getembeddedobjectscontainer)() | Returns the embedded objects container. |
+| [getEntmode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getentmode)() | Returns the entity mode. |
+| [getExtrusionDirection](#getextrusiondirection)() | Returns the extrusion direction. |
+| [getFieldLength](#getfieldlength)() | Returns the field length. |
+| [getFirstAlignment](#getfirstalignment)() | Returns the first alignment. |
+| [getFlags](#getflags)() | Returns the flags. |
+| [getGenerationFlag](#getgenerationflag)() | Returns the generation flag. |
+| [getGroupHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getgrouphandle)() | The group handle. |
+| [getHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#gethardowner)() | Returns the hard owner. |
+| [getHardPointerIds](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#gethardpointerids)() | Returns the hard pointer ids. |
+| [getHorizontalAlignment](#gethorizontalalignment)() | Returns the horizontal alignment. |
+| [getHyperlink](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#gethyperlink)() | Returns a hyperlink to an entity and displays the hyperlink name or description (if one is specified). |
+| [getId](#getid)() | Returns the id. |
+| [getLType](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getltype)() | Returns a value the current linetype of the entity. |
+| [getLayerName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlayername)() | Returns the name of the layer the entity belongs to. |
+| [getLayoutTabName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlayouttabname)() | Returns the name of the layout tab. |
+| [getLength](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlength)() | Returns the length of the entity. |
+| [getLineScale](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlinescale)() | Returns the linetype scale factor of the entity. |
+| [getLineTypeName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlinetypename)() | Returns the name of the line type based on the `LType` value. |
+| [getLineWeight](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getlineweight)() | Returns the line weight for the entity. |
+| [getLockPositionFlag](#getlockpositionflag)() | Returns the lock position flag. |
+| [getMTextFlag](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#getmtextflag)() | Returns the m text flag. |
+| [getMaterial](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getmaterial)() | Returns the material. |
+| [getMultiText](#getmultitext)() | Returns the multi text. |
+| [getNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getnumreactors)() | The Numreactors. |
+| [getObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getobjecthandle)() | Returns the object handle. |
+| [getObliqueAngle](#getobliqueangle)() | Returns the oblique angle. |
+| [getPlotStyle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getplotstyle)() | Returns the plot style. Returns the plot style handle. |
+| [getPlotStyleFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getplotstyleflag)() | Returns a value the current plot style of the entity. |
+| [getPromptString](#getpromptstring)() | Returns the prompt string. |
+| [getProxyBytesCount](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getproxybytescount)() | Returns the proxy bytes count. |
+| [getProxyData](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getproxydata)() | Returns the proxy data. |
+| [getReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getreactors)() | Get or sets the reactors handle. |
+| [getRotationAngle](#getrotationangle)() | Returns the rotation angle. |
+| [getScaleX](#getscalex)() | Returns the scale x. |
+| [getSecondAlignment](#getsecondalignment)() | Returns the second alignment. |
+| [getSecondaryAttributesOrAttributeDefinitionsNumber](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#getsecondaryattributesorattributedefinitionsnumber)() | Returns the secondary attributes or attribute definitions number. |
+| [getShadowMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getshadowmode)() | Returns the shadow mode. |
+| [getSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getsoftowner)() | Returns the soft owner. |
+| [getSpaceMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getspacemode)() | Returns a value indicating which space the entity belongs to. |
+| [getStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getstorageflag)() | Returns a value indicating that this entity has associated binary data in the data store. |
+| [getStyleName](#getstylename)() | Returns the style name. |
+| [getTextHeight](#gettextheight)() | Returns the text height. |
+| [getThickness](#getthickness)() | Returns the thickness. |
+| [getTransparency](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#gettransparency)() | Returns the transparency value for the entity. |
+| [getTypeName](#gettypename)() | Returns the name of the type. |
+| [getUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getuid)() | Identifier to use if object handle doesn't work. Done as method not to disturb FileComparer's property comparer |
+| [getVersionNumber](#getversionnumber)() | Returns the version number. |
+| [getVerticalJustification](#getverticaljustification)() | Returns the vertical justification. |
+| [getVisible](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getvisible)() | Gets or sets a value indicating whether this [`CadEntityBase`](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/) is visible. |
+| [getXDirMissingFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#getxdirmissingflag)() | Returns a value indicating that no XDictionary handle is stored for this entity. |
+| [getXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getxdatacontainer)() | Returns the xdata container. |
+| [hashCode](#hashcode)() |  |
+| [isAssocViewPortHandleSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#isassocviewporthandleset)() | Returns a value indicating whether associated view port handle is set. |
+| [isByLayer](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#isbylayer)() | Returns a value indicating that the entity has linetype set by layer. |
+| [isNoLinks](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#isnolinks)() | Returns a value indicating that the entity has no links. |
+| [isReallyLockedFlag](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#isreallylockedflag)() | Returns the is really locked flag. |
+| [isSoftOwnerSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#issoftownerset)() | Returns a value indicating whether soft owner is set. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application defined codes container. |
+| [setAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattribute102values)(List&lt;CadCodeValue&gt;) | Sets the attribute102 values. |
+| [setAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattributes)(List&lt;CadObjectAttribute&gt;) | Sets the attributes. |
+| [setBounds](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setbounds)(List&lt;Cad3DPoint&gt;) | Minimal and maximal points of entity. Filled after GetBounds is called for CadImage. |
+| [setByLayer](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setbylayer)(boolean) | Sets a value indicating that the entity has linetype set by layer. |
+| [setChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setchildobjects)(List&lt;CadEntityBase&gt;) | Sets the child entities that make up the current entity. |
+| [setColorHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorhandle)(String) | Sets the color handle. |
+| [setColorId](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorid)(short) | Sets the color id (ACI color) of the entity. |
+| [setColorName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorname)(String) | Sets the name of the color. |
+| [setColorValue](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setcolorvalue)(Integer) | Sets the true color value (RGB) of the entity. |
+| [setCurrentAnnotationScale](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#setcurrentannotationscale)(Double) | Sets the current annotation scale. |
+| [setDefaultString](#setdefaultstring)(String) | Sets the default string. |
+| [setDefinitionTagString](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#setdefinitiontagstring)(String) | Sets the definition tag string. |
+| [setDuplicateRecordCloningFlag](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#setduplicaterecordcloningflag)(Short) | Sets the duplicate record cloning flag. |
+| [setEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setembeddedobjectscontainer)(CadEmbeddedObjectContainer) | Sets the embedded objects container. |
+| [setEntmode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setentmode)(byte) | Sets the entity mode |
+| [setExtrusionDirection](#setextrusiondirection)(Cad3DPoint) | Sets the extrusion direction. |
+| [setFieldLength](#setfieldlength)(short) | Sets the field length. |
+| [setFirstAlignment](#setfirstalignment)(Cad3DPoint) | Sets the first alignment. |
+| [setFlags](#setflags)(short) | Sets the flags. |
+| [setGenerationFlag](#setgenerationflag)(short) | Sets the generation flag. |
+| [setGroupHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setgrouphandle)(String) | The group handle |
+| [setHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#sethardowner)(String) | Sets the hard owner. |
+| [setHardPointerIds](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#sethardpointerids)(List&lt;String&gt;) | Sets the hard pointer ids. |
+| [setHorizontalAlignment](#sethorizontalalignment)(short) | Sets the horizontal alignment. |
+| [setHyperlink](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#sethyperlink)(String) | Sets a hyperlink to an entity and displays the hyperlink name or description (if one is specified). |
+| [setId](#setid)(String) | Sets the id. |
+| [setLType](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setltype)(byte) | Sets a value the current linetype of the entity. |
+| [setLayerName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlayername)(String) | Sets the name of the layer the entity belongs to. |
+| [setLayoutTabName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlayouttabname)(String) | Sets the name of the layout tab. |
+| [setLineScale](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlinescale)(double) | Sets the linetype scale factor of the entity. |
+| [setLineTypeName](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlinetypename)(String) | Sets the name of the line type based on the `LType` value. |
+| [setLineWeight](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setlineweight)(short) | Sets the line weight for the entity. |
+| [setLockPositionFlag](#setlockpositionflag)(short) | Sets the lock position flag. |
+| [setMTextFlag](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#setmtextflag)(Short) | Sets the m text flag. |
+| [setMaterial](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setmaterial)(String) | Sets the material. |
+| [setMultiText](#setmultitext)(CadMText) | Sets the multi text. |
+| [setNoLinks](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setnolinks)(boolean) | Sets a value indicating that the entity has no links. |
+| [setNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setnumreactors)(int) | The Numreactors |
+| [setObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setobjecthandle)(String) | Sets the object handle. |
+| [setObliqueAngle](#setobliqueangle)(double) | Sets the oblique angle. |
+| [setPlotStyle](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setplotstyle)(String) | Sets the plot style. Sets the plot style handle. |
+| [setPlotStyleFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setplotstyleflag)(byte) | Sets a value the current plot style of the entity |
+| [setPromptString](#setpromptstring)(String) | Sets the prompt string. |
+| [setProxyBytesCount](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setproxybytescount)(Integer) | Sets the proxy bytes count. |
+| [setProxyData](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setproxydata)(byte[]) | Sets the proxy data. |
+| [setReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setreactors)(List&lt;String&gt;) | Get or sets the reactors handle |
+| [setReallyLockedFlag](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#setreallylockedflag)(Short) | Sets the is really locked flag. |
+| [setRotationAngle](#setrotationangle)(double) | Sets the rotation angle. |
+| [setScaleX](#setscalex)(double) | Sets the scale x. |
+| [setSecondAlignment](#setsecondalignment)(Cad3DPoint) | Sets the second alignment. |
+| [setSecondaryAttributesOrAttributeDefinitionsNumber](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/cadxrecordobject/#setsecondaryattributesorattributedefinitionsnumber)(Short) | Sets the secondary attributes or attribute definitions number. |
+| [setShadowMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setshadowmode)(CadShadowMode) | Sets the shadow mode. |
+| [setSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setsoftowner)(String) | Sets the soft owner. |
+| [setSpaceMode](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setspacemode)(CadEntitySpaceMode) | Sets a value indicating which space the entity belongs to. |
+| [setStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setstorageflag)(boolean) | Sets a value indicating that this entity has associated binary data in the data store. |
+| [setStyleName](#setstylename)(String) | Sets the style name. |
+| [setTextHeight](#settextheight)(double) | Sets the text height. |
+| [setThickness](#setthickness)(double) | Sets the thickness. |
+| [setTransparency](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#settransparency)(Integer) | Sets the transparency value for the entity. |
+| [setUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setuid)(String) | Sets |
+| [setVersionNumber](#setversionnumber)(Short) | Sets the version number. |
+| [setVerticalJustification](#setverticaljustification)(short) | Sets the vertical justification. |
+| [setVisible](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setvisible)(short) | Sets a value indicating whether this [`CadEntityBase`](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/) is visible. |
+| [setXDirMissingFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadentitybase/#setxdirmissingflag)(boolean) | Sets a value indicating that no XDictionary handle is stored for this entity. |
+| [setXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setxdatacontainer)(CadXdataContainer) | Sets the xdata container. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadAttDef() {#CadAttDef}
+### CadAttDef() {#constructor}
+
+Initializes a new instance of the [`CadAttDef`](../cadattdef/) class.
+
+### deepClone() {#deepclone}
+
+Clones current object
+
 ```java
-public CadAttDef()
+public final Object deepClone()
 ```
 
-Initializes a new instance of the CadAttDef class.
+**Returns:** Clone of current object
 
-### getTypeName() {#getTypeName}
+### equals(Object) {#equals}
+
 ```java
-public int getTypeName()
+public boolean equals(Object arg0)
 ```
 
-Gets the name of the type.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** int - The name of the type.
+**Returns:** boolean
 
-### getExtrusionDirection() {#getExtrusionDirection}
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDefaultString() {#getdefaultstring}
+
+Returns the default string.
+
+```java
+public final String getDefaultString()
+```
+
+**Returns:** the default string.
+
+### getExtrusionDirection() {#getextrusiondirection}
+
+Returns the extrusion direction.
+
 ```java
 public Cad3DPoint getExtrusionDirection()
 ```
 
-Gets or sets the extrusion direction.
+**Returns:** the extrusion direction.
 
-**Returns:** Cad3DPoint
+### getFieldLength() {#getfieldlength}
 
-### setExtrusionDirection(Cad3DPoint value) {#setExtrusionDirection-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
+Returns the field length.
+
 ```java
-public void setExtrusionDirection(Cad3DPoint value)
+public final short getFieldLength()
 ```
 
-Gets or sets the extrusion direction.
+**Returns:** the field length.
 
-### getMultiText() {#getMultiText}
+### getFirstAlignment() {#getfirstalignment}
+
+Returns the first alignment.
+
 ```java
-public final CadMText getMultiText()
+public final Cad3DPoint getFirstAlignment()
 ```
 
-Gets or sets the multi text.
+**Returns:** the first alignment.
 
-**Returns:** CadMText - The multi text.
+### getFlags() {#getflags}
 
-### setMultiText(CadMText value) {#setMultiText-com.aspose.cad.fileformats.cad.cadobjects.CadMText}
+Returns the flags.
+
 ```java
-public final void setMultiText(CadMText value)
+public final short getFlags()
 ```
 
-Gets or sets the multi text.
+**Returns:** the flags.
 
-**Parameters:**
+### getGenerationFlag() {#getgenerationflag}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | CadMText | The multi text. |
+Returns the generation flag.
 
-### getVersionNumber() {#getVersionNumber}
 ```java
-public final Short getVersionNumber()
+public final short getGenerationFlag()
 ```
 
-Gets or sets the version number.
+**Returns:** the generation flag.
 
-**Returns:** Short - The version number.
+### getHorizontalAlignment() {#gethorizontalalignment}
 
-### setVersionNumber(Short value) {#setVersionNumber-java.lang.Short}
+Returns the horizontal alignment.
+
 ```java
-public final void setVersionNumber(Short value)
+public final short getHorizontalAlignment()
 ```
 
-Gets or sets the version number.
+**Returns:** the horizontal alignment.
 
-**Parameters:**
+### getId() {#getid}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The version number. |
+Returns the id.
 
-### getLockPositionFlag() {#getLockPositionFlag}
+```java
+public final String getId()
+```
+
+**Returns:** the id.
+
+### getLockPositionFlag() {#getlockpositionflag}
+
+Returns the lock position flag.
+
 ```java
 public final short getLockPositionFlag()
 ```
 
-Gets or sets the lock position flag.
+**Returns:** The lock position flag.
 
-**Returns:** short - The lock position flag.
+### getMultiText() {#getmultitext}
 
-### setLockPositionFlag(short value) {#setLockPositionFlag-short}
+Returns the multi text.
+
+```java
+public final CadMText getMultiText()
+```
+
+**Returns:** The multi text.
+
+### getObliqueAngle() {#getobliqueangle}
+
+Returns the oblique angle.
+
+```java
+public final double getObliqueAngle()
+```
+
+**Returns:** the oblique angle.
+
+### getPromptString() {#getpromptstring}
+
+Returns the prompt string.
+
+```java
+public final String getPromptString()
+```
+
+**Returns:** the prompt string.
+
+### getRotationAngle() {#getrotationangle}
+
+Returns the rotation angle.
+
+```java
+public final double getRotationAngle()
+```
+
+**Returns:** the rotation angle.
+
+### getScaleX() {#getscalex}
+
+Returns the scale x.
+
+```java
+public final double getScaleX()
+```
+
+**Returns:** the scale x.
+
+### getSecondAlignment() {#getsecondalignment}
+
+Returns the second alignment.
+
+```java
+public final Cad3DPoint getSecondAlignment()
+```
+
+**Returns:** the second alignment.
+
+### getStyleName() {#getstylename}
+
+Returns the style name.
+
+```java
+public final String getStyleName()
+```
+
+**Returns:** the style name.
+
+### getTextHeight() {#gettextheight}
+
+Returns the text height.
+
+```java
+public final double getTextHeight()
+```
+
+**Returns:** the text height.
+
+### getThickness() {#getthickness}
+
+Returns the thickness.
+
+```java
+public final double getThickness()
+```
+
+**Returns:** the thickness.
+
+### getTypeName() {#gettypename}
+
+Returns the name of the type.
+
+```java
+public CadEntityTypeName getTypeName()
+```
+
+**Returns:** The name of the type.
+
+### getVersionNumber() {#getversionnumber}
+
+Returns the version number.
+
+```java
+public final Short getVersionNumber()
+```
+
+**Returns:** The version number.
+
+### getVerticalJustification() {#getverticaljustification}
+
+Returns the vertical justification.
+
+```java
+public final short getVerticalJustification()
+```
+
+**Returns:** the vertical justification.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDefaultString(String) {#setdefaultstring}
+
+Sets the default string.
+
+```java
+public final void setDefaultString(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setExtrusionDirection(Cad3DPoint) {#setextrusiondirection}
+
+Sets the extrusion direction.
+
+```java
+public void setExtrusionDirection(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setFieldLength(short) {#setfieldlength}
+
+Sets the field length.
+
+```java
+public final void setFieldLength(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setFirstAlignment(Cad3DPoint) {#setfirstalignment}
+
+Sets the first alignment.
+
+```java
+public final void setFirstAlignment(Cad3DPoint value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
+
+### setFlags(short) {#setflags}
+
+Sets the flags.
+
+```java
+public final void setFlags(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setGenerationFlag(short) {#setgenerationflag}
+
+Sets the generation flag.
+
+```java
+public final void setGenerationFlag(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setHorizontalAlignment(short) {#sethorizontalalignment}
+
+Sets the horizontal alignment.
+
+```java
+public final void setHorizontalAlignment(short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
+
+### setId(String) {#setid}
+
+Sets the id.
+
+```java
+public final void setId(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setLockPositionFlag(short) {#setlockpositionflag}
+
+Sets the lock position flag.
+
 ```java
 public final void setLockPositionFlag(short value)
 ```
-
-Gets or sets the lock position flag.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | short | The lock position flag. |
 
-### getDefaultString() {#getDefaultString}
+### setMultiText(CadMText) {#setmultitext}
+
+Sets the multi text.
+
 ```java
-public final String getDefaultString()
+public final void setMultiText(CadMText value)
 ```
 
-Gets or sets the default string.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadMText | The multi text. |
 
-**Returns:** String
+### setObliqueAngle(double) {#setobliqueangle}
 
-### setDefaultString(String value) {#setDefaultString-java.lang.String}
-```java
-public final void setDefaultString(String value)
-```
+Sets the oblique angle.
 
-Gets or sets the default string.
-
-### getFieldLength() {#getFieldLength}
-```java
-public final short getFieldLength()
-```
-
-Gets or sets the field length.
-
-**Returns:** short
-
-### setFieldLength(short value) {#setFieldLength-short}
-```java
-public final void setFieldLength(short value)
-```
-
-Gets or sets the field length.
-
-### getFirstAlignment() {#getFirstAlignment}
-```java
-public final Cad3DPoint getFirstAlignment()
-```
-
-Gets or sets the first alignment.
-
-**Returns:** Cad3DPoint
-
-### setFirstAlignment(Cad3DPoint value) {#setFirstAlignment-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
-```java
-public final void setFirstAlignment(Cad3DPoint value)
-```
-
-Gets or sets the first alignment.
-
-### getFlags() {#getFlags}
-```java
-public final short getFlags()
-```
-
-Gets or sets the flags.
-
-**Returns:** short
-
-### setFlags(short value) {#setFlags-short}
-```java
-public final void setFlags(short value)
-```
-
-Gets or sets the flags.
-
-### getGenerationFlag() {#getGenerationFlag}
-```java
-public final short getGenerationFlag()
-```
-
-Gets or sets the generation flag.
-
-**Returns:** short
-
-### setGenerationFlag(short value) {#setGenerationFlag-short}
-```java
-public final void setGenerationFlag(short value)
-```
-
-Gets or sets the generation flag.
-
-### getHorizontalAlignment() {#getHorizontalAlignment}
-```java
-public final short getHorizontalAlignment()
-```
-
-Gets or sets the horizontal alignment.
-
-**Returns:** short
-
-### setHorizontalAlignment(short value) {#setHorizontalAlignment-short}
-```java
-public final void setHorizontalAlignment(short value)
-```
-
-Gets or sets the horizontal alignment.
-
-### getId() {#getId}
-```java
-public final String getId()
-```
-
-Gets or sets the id.
-
-**Returns:** String
-
-### setId(String value) {#setId-java.lang.String}
-```java
-public final void setId(String value)
-```
-
-Gets or sets the id.
-
-### getObliqueAngle() {#getObliqueAngle}
-```java
-public final double getObliqueAngle()
-```
-
-Gets or sets the oblique angle.
-
-**Returns:** double
-
-### setObliqueAngle(double value) {#setObliqueAngle-double}
 ```java
 public final void setObliqueAngle(double value)
 ```
 
-Gets or sets the oblique angle.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
 
-### getPromptString() {#getPromptString}
-```java
-public final String getPromptString()
-```
+### setPromptString(String) {#setpromptstring}
 
-Gets or sets the prompt string.
+Sets the prompt string.
 
-**Returns:** String
-
-### setPromptString(String value) {#setPromptString-java.lang.String}
 ```java
 public final void setPromptString(String value)
 ```
 
-Gets or sets the prompt string.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
 
-### getRotationAngle() {#getRotationAngle}
-```java
-public final double getRotationAngle()
-```
+### setRotationAngle(double) {#setrotationangle}
 
-Gets or sets the rotation angle.
+Sets the rotation angle.
 
-**Returns:** double
-
-### setRotationAngle(double value) {#setRotationAngle-double}
 ```java
 public final void setRotationAngle(double value)
 ```
 
-Gets or sets the rotation angle.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
 
-### getScaleX() {#getScaleX}
-```java
-public final double getScaleX()
-```
+### setScaleX(double) {#setscalex}
 
-Gets or sets the scale x.
+Sets the scale x.
 
-**Returns:** double
-
-### setScaleX(double value) {#setScaleX-double}
 ```java
 public final void setScaleX(double value)
 ```
 
-Gets or sets the scale x.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
 
-### getSecondAlignment() {#getSecondAlignment}
-```java
-public final Cad3DPoint getSecondAlignment()
-```
+### setSecondAlignment(Cad3DPoint) {#setsecondalignment}
 
-Gets or sets the second alignment.
+Sets the second alignment.
 
-**Returns:** Cad3DPoint
-
-### setSecondAlignment(Cad3DPoint value) {#setSecondAlignment-com.aspose.cad.fileformats.cad.cadobjects.Cad3DPoint}
 ```java
 public final void setSecondAlignment(Cad3DPoint value)
 ```
 
-Gets or sets the second alignment.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Cad3DPoint | The value to set. |
 
-### getStyleName() {#getStyleName}
-```java
-public final String getStyleName()
-```
+### setStyleName(String) {#setstylename}
 
-Gets or sets the style name.
+Sets the style name.
 
-**Returns:** String
-
-### setStyleName(String value) {#setStyleName-java.lang.String}
 ```java
 public final void setStyleName(String value)
 ```
 
-Gets or sets the style name.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
 
-### getTextHeight() {#getTextHeight}
-```java
-public final double getTextHeight()
-```
+### setTextHeight(double) {#settextheight}
 
-Gets or sets the text height.
+Sets the text height.
 
-**Returns:** double
-
-### setTextHeight(double value) {#setTextHeight-double}
 ```java
 public final void setTextHeight(double value)
 ```
 
-Gets or sets the text height.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
 
-### getThickness() {#getThickness}
-```java
-public final double getThickness()
-```
+### setThickness(double) {#setthickness}
 
-Gets or sets the thickness.
+Sets the thickness.
 
-**Returns:** double
-
-### setThickness(double value) {#setThickness-double}
 ```java
 public final void setThickness(double value)
 ```
 
-Gets or sets the thickness.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The value to set. |
 
-### getVerticalJustification() {#getVerticalJustification}
+### setVersionNumber(Short) {#setversionnumber}
+
+Sets the version number.
+
 ```java
-public final short getVerticalJustification()
+public final void setVersionNumber(Short value)
 ```
 
-Gets or sets the vertical justification.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | The version number. |
 
-**Returns:** short
+### setVerticalJustification(short) {#setverticaljustification}
 
-### setVerticalJustification(short value) {#setVerticalJustification-short}
+Sets the vertical justification.
+
 ```java
 public final void setVerticalJustification(short value)
 ```
 
-Gets or sets the vertical justification.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | short | The value to set. |
 
-### deepClone() {#deepClone}
+### toString() {#tostring}
+
 ```java
-public final Object deepClone()
+public String toString()
 ```
 
-Clones current object
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** Object - Clone of current object
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadXrecordObject](../cadxrecordobject/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.attentities](../../com.aspose.cad.fileformats.cad.cadobjects.attentities/)
+* assembly [Aspose.CAD](../../)
 

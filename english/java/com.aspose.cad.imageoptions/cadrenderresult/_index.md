@@ -1,50 +1,148 @@
-﻿---
-title: "CadRenderResult"
-linktitle: "CadRenderResult"
-second_title: "Aspose.CAD for Java"
-description: "Represents result of rendering"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.imageoptions/cadrenderresult/
 ---
+title: "CadRenderResult Class"
+linktitle: "CadRenderResult"
+articleTitle: "CadRenderResult"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.imageoptions.CadRenderResult class. Result passed to CadRasterizationOptions.CadRenderHandler after rendering. It reports non-fatal failures f..."
+type: docs
+weight: 70
+url: "/java/com.aspose.cad.imageoptions/cadrenderresult/"
+keywords: "CadRenderResult, com.aspose.cad.imageoptions, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadRenderResult class
 
-Represents result of rendering
+Result passed to [`CadRasterizationOptions.CadRenderHandler`](../cadrasterizationoptions.cadrenderhandler/) after rendering.
+It reports non-fatal failures for individual entities; an empty failure list indicates
+that rendering completed successfully.
+
+```java
+public class CadRenderResult
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadRenderResult()](#CadRenderResult) | Initializes a new instance of CadRenderResult |
+| [CadRenderResult](#constructor)() | Initializes a new instance of `CadRenderResult` |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getFailures()](#getFailures) | List of rendering errors |
-| [isRenderComplete()](#isRenderComplete) | Gets a value indicating whether rendering is successful |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getFailures](#getfailures)() | Returns rendering errors collected during the operation. |
+| [hashCode](#hashcode)() |  |
+| [isRenderComplete](#isrendercomplete)() | Indicates whether rendering completed without reported entity failures. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadRenderResult() {#CadRenderResult}
+### CadRenderResult() {#constructor}
+
+Initializes a new instance of [`CadRenderResult`](../cadrenderresult/)
+
+### equals(Object) {#equals}
+
 ```java
-public CadRenderResult()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of CadRenderResult
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getFailures() {#getFailures}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getFailures() {#getfailures}
+
+Returns rendering errors collected during the operation.
+
 ```java
 public final List<RenderResult> getFailures()
 ```
 
-List of rendering errors
+**Returns:** rendering errors; empty when rendering completed successfully
 
-**Returns:** List<RenderResult>
+### hashCode() {#hashcode}
 
-### isRenderComplete() {#isRenderComplete}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### isRenderComplete() {#isrendercomplete}
+
+Indicates whether rendering completed without reported entity failures.
+
 ```java
 public final boolean isRenderComplete()
 ```
 
-Gets a value indicating whether rendering is successful
+**Returns:** `true` when [`CadRenderResult.getFailures()`](#getfailures) is empty
 
-**Returns:** boolean
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.imageoptions](../../com.aspose.cad.imageoptions/)
+* assembly [Aspose.CAD](../../)
 

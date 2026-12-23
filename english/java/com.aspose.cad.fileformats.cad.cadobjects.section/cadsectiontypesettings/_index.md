@@ -1,294 +1,388 @@
-﻿---
-title: "CadSectionTypeSettings"
-linktitle: "CadSectionTypeSettings"
-second_title: "Aspose.CAD for Java"
-description: "The SectionTypeSettings data"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.section/cadsectiontypesettings/
 ---
+title: "CadSectionTypeSettings Class"
+linktitle: "CadSectionTypeSettings"
+articleTitle: "CadSectionTypeSettings"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.section.CadSectionTypeSettings class. The SectionTypeSettings data"
+type: docs
+weight: 50
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.section/cadsectiontypesettings/"
+keywords: "CadSectionTypeSettings, com.aspose.cad.fileformats.cad.cadobjects.section, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadSectionTypeSettings class
 
 The SectionTypeSettings data
 
+```java
+public class CadSectionTypeSettings
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadSectionTypeSettings()](#CadSectionTypeSettings) | Initializes a new instance of the CadSectionTypeSettings class. |
+| [CadSectionTypeSettings](#constructor)() | Initializes a new instance of the `CadSectionTypeSettings` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getSectionGeometrySettings()](#getSectionGeometrySettings) | Gets or sets the section geometry settings. |
-| [setSectionGeometrySettings(CadSectionGeometrySettings value)](#setSectionGeometrySettings-com.aspose.cad.fileformats.cad.cadobjects.section.CadSectionGeometrySettings) | Gets or sets the section geometry settings. |
-| [getSectionTypeSettingsMarker()](#getSectionTypeSettingsMarker) | Gets or sets the section type settings marker. |
-| [setSectionTypeSettingsMarker(String value)](#setSectionTypeSettingsMarker-java.lang.String) | Gets or sets the section type settings marker. |
-| [getSectionType()](#getSectionType) | Gets or sets the type of the section. |
-| [setSectionType(int value)](#setSectionType-int) | Gets or sets the type of the section. |
-| [getGenerationOptionFlag()](#getGenerationOptionFlag) | Gets or sets the generation option flag. |
-| [setGenerationOptionFlag(int value)](#setGenerationOptionFlag-int) | Gets or sets the generation option flag. |
-| [getSourceObjectsNumber()](#getSourceObjectsNumber) | Gets or sets the source objects number. |
-| [setSourceObjectsNumber(int value)](#setSourceObjectsNumber-int) | Gets or sets the source objects number. |
-| [getSoftPointerIds()](#getSoftPointerIds) | Gets or sets the soft pointer ids. |
-| [setSoftPointerIds(List<String> value)](#setSoftPointerIds-java.util.List) | Gets or sets the soft pointer ids. |
-| [getDestinationBlockObjectHandle()](#getDestinationBlockObjectHandle) | Gets or sets the destination block object handle. |
-| [setDestinationBlockObjectHandle(String value)](#setDestinationBlockObjectHandle-java.lang.String) | Gets or sets the destination block object handle. |
-| [getDestinationFileName()](#getDestinationFileName) | Gets or sets the name of the destination file. |
-| [setDestinationFileName(String value)](#setDestinationFileName-java.lang.String) | Gets or sets the name of the destination file. |
-| [getGenerationSettingsNumber()](#getGenerationSettingsNumber) | Gets or sets the generation settings number. |
-| [setGenerationSettingsNumber(int value)](#setGenerationSettingsNumber-int) | Gets or sets the generation settings number. |
-| [getSectionGeometrySettingsDataMarker()](#getSectionGeometrySettingsDataMarker) | Gets or sets the section geometry settings data marker. |
-| [setSectionGeometrySettingsDataMarker(String value)](#setSectionGeometrySettingsDataMarker-java.lang.String) | Gets or sets the section geometry settings data marker. |
-| [getSectionTypeSettingsEndMarker()](#getSectionTypeSettingsEndMarker) | Gets or sets the section type settings end marker. |
-| [setSectionTypeSettingsEndMarker(String value)](#setSectionTypeSettingsEndMarker-java.lang.String) | Gets or sets the section type settings end marker. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getDestinationBlockObjectHandle](#getdestinationblockobjecthandle)() | Returns the destination block object handle. |
+| [getDestinationFileName](#getdestinationfilename)() | Returns the name of the destination file. |
+| [getGenerationOptionFlag](#getgenerationoptionflag)() | Returns the generation option flag. |
+| [getGenerationSettingsNumber](#getgenerationsettingsnumber)() | Returns the generation settings number. |
+| [getSectionGeometrySettings](#getsectiongeometrysettings)() | Returns the section geometry settings. |
+| [getSectionGeometrySettingsDataMarker](#getsectiongeometrysettingsdatamarker)() | Returns the section geometry settings data marker. |
+| [getSectionType](#getsectiontype)() | Returns the type of the section. |
+| [getSectionTypeSettingsEndMarker](#getsectiontypesettingsendmarker)() | Returns the section type settings end marker. |
+| [getSectionTypeSettingsMarker](#getsectiontypesettingsmarker)() | Returns the section type settings marker. |
+| [getSoftPointerIds](#getsoftpointerids)() | Returns the soft pointer ids. |
+| [getSourceObjectsNumber](#getsourceobjectsnumber)() | Returns the source objects number. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setDestinationBlockObjectHandle](#setdestinationblockobjecthandle)(String) | Sets the destination block object handle. |
+| [setDestinationFileName](#setdestinationfilename)(String) | Sets the name of the destination file. |
+| [setGenerationOptionFlag](#setgenerationoptionflag)(int) | Sets the generation option flag. |
+| [setGenerationSettingsNumber](#setgenerationsettingsnumber)(int) | Sets the generation settings number. |
+| [setSectionGeometrySettings](#setsectiongeometrysettings)(CadSectionGeometrySettings) | Sets the section geometry settings. |
+| [setSectionGeometrySettingsDataMarker](#setsectiongeometrysettingsdatamarker)(String) | Sets the section geometry settings data marker. |
+| [setSectionType](#setsectiontype)(int) | Sets the type of the section. |
+| [setSectionTypeSettingsEndMarker](#setsectiontypesettingsendmarker)(String) | Sets the section type settings end marker. |
+| [setSectionTypeSettingsMarker](#setsectiontypesettingsmarker)(String) | Sets the section type settings marker. |
+| [setSoftPointerIds](#setsoftpointerids)(List&lt;String&gt;) | Sets the soft pointer ids. |
+| [setSourceObjectsNumber](#setsourceobjectsnumber)(int) | Sets the source objects number. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadSectionTypeSettings() {#CadSectionTypeSettings}
+### CadSectionTypeSettings() {#constructor}
+
+Initializes a new instance of the [`CadSectionTypeSettings`](../cadsectiontypesettings/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadSectionTypeSettings()
+public boolean equals(Object arg0)
 ```
-
-Initializes a new instance of the CadSectionTypeSettings class.
-
-### getSectionGeometrySettings() {#getSectionGeometrySettings}
-```java
-public final CadSectionGeometrySettings getSectionGeometrySettings()
-```
-
-Gets or sets the section geometry settings.
-
-**Returns:** CadSectionGeometrySettings - The section geometry settings.
-
-### setSectionGeometrySettings(CadSectionGeometrySettings value) {#setSectionGeometrySettings-com.aspose.cad.fileformats.cad.cadobjects.section.CadSectionGeometrySettings}
-```java
-public final void setSectionGeometrySettings(CadSectionGeometrySettings value)
-```
-
-Gets or sets the section geometry settings.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | CadSectionGeometrySettings | The section geometry settings. |
+| arg0 | Object |  |
 
-### getSectionTypeSettingsMarker() {#getSectionTypeSettingsMarker}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public final String getSectionTypeSettingsMarker()
+public final Class getClass()
 ```
 
-Gets or sets the section type settings marker.
+**Returns:** Class
 
-**Returns:** String - The section type settings marker.
+### getDestinationBlockObjectHandle() {#getdestinationblockobjecthandle}
 
-### setSectionTypeSettingsMarker(String value) {#setSectionTypeSettingsMarker-java.lang.String}
-```java
-public final void setSectionTypeSettingsMarker(String value)
-```
+Returns the destination block object handle.
 
-Gets or sets the section type settings marker.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The section type settings marker. |
-
-### getSectionType() {#getSectionType}
-```java
-public final int getSectionType()
-```
-
-Gets or sets the type of the section.
-
-**Returns:** int - The type of the section.
-
-### setSectionType(int value) {#setSectionType-int}
-```java
-public final void setSectionType(int value)
-```
-
-Gets or sets the type of the section.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The type of the section. |
-
-### getGenerationOptionFlag() {#getGenerationOptionFlag}
-```java
-public final int getGenerationOptionFlag()
-```
-
-Gets or sets the generation option flag.
-
-**Returns:** int - The generation option flag.
-
-### setGenerationOptionFlag(int value) {#setGenerationOptionFlag-int}
-```java
-public final void setGenerationOptionFlag(int value)
-```
-
-Gets or sets the generation option flag.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The generation option flag. |
-
-### getSourceObjectsNumber() {#getSourceObjectsNumber}
-```java
-public final int getSourceObjectsNumber()
-```
-
-Gets or sets the source objects number.
-
-**Returns:** int - The source objects number.
-
-### setSourceObjectsNumber(int value) {#setSourceObjectsNumber-int}
-```java
-public final void setSourceObjectsNumber(int value)
-```
-
-Gets or sets the source objects number.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The source objects number. |
-
-### getSoftPointerIds() {#getSoftPointerIds}
-```java
-public final List<String> getSoftPointerIds()
-```
-
-Gets or sets the soft pointer ids.
-
-**Returns:** List<String> - The soft pointer ids.
-
-### setSoftPointerIds(List<String> value) {#setSoftPointerIds-java.util.List}
-```java
-public final void setSoftPointerIds(List<String> value)
-```
-
-Gets or sets the soft pointer ids.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<String> | The soft pointer ids. |
-
-### getDestinationBlockObjectHandle() {#getDestinationBlockObjectHandle}
 ```java
 public final String getDestinationBlockObjectHandle()
 ```
 
-Gets or sets the destination block object handle.
+**Returns:** The destination block object handle.
 
-**Returns:** String - The destination block object handle.
+### getDestinationFileName() {#getdestinationfilename}
 
-### setDestinationBlockObjectHandle(String value) {#setDestinationBlockObjectHandle-java.lang.String}
+Returns the name of the destination file.
+
+```java
+public final String getDestinationFileName()
+```
+
+**Returns:** The name of the destination file.
+
+### getGenerationOptionFlag() {#getgenerationoptionflag}
+
+Returns the generation option flag.
+
+```java
+public final int getGenerationOptionFlag()
+```
+
+**Returns:** The generation option flag.
+
+### getGenerationSettingsNumber() {#getgenerationsettingsnumber}
+
+Returns the generation settings number.
+
+```java
+public final int getGenerationSettingsNumber()
+```
+
+**Returns:** The generation settings number.
+
+### getSectionGeometrySettings() {#getsectiongeometrysettings}
+
+Returns the section geometry settings.
+
+```java
+public final CadSectionGeometrySettings getSectionGeometrySettings()
+```
+
+**Returns:** The section geometry settings.
+
+### getSectionGeometrySettingsDataMarker() {#getsectiongeometrysettingsdatamarker}
+
+Returns the section geometry settings data marker.
+
+```java
+public final String getSectionGeometrySettingsDataMarker()
+```
+
+**Returns:** The section geometry settings data marker.
+
+### getSectionType() {#getsectiontype}
+
+Returns the type of the section.
+
+```java
+public final int getSectionType()
+```
+
+**Returns:** The type of the section.
+
+### getSectionTypeSettingsEndMarker() {#getsectiontypesettingsendmarker}
+
+Returns the section type settings end marker.
+
+```java
+public final String getSectionTypeSettingsEndMarker()
+```
+
+**Returns:** The section type settings end marker.
+
+### getSectionTypeSettingsMarker() {#getsectiontypesettingsmarker}
+
+Returns the section type settings marker.
+
+```java
+public final String getSectionTypeSettingsMarker()
+```
+
+**Returns:** The section type settings marker.
+
+### getSoftPointerIds() {#getsoftpointerids}
+
+Returns the soft pointer ids.
+
+```java
+public final List<String> getSoftPointerIds()
+```
+
+**Returns:** The soft pointer ids.
+
+### getSourceObjectsNumber() {#getsourceobjectsnumber}
+
+Returns the source objects number.
+
+```java
+public final int getSourceObjectsNumber()
+```
+
+**Returns:** The source objects number.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setDestinationBlockObjectHandle(String) {#setdestinationblockobjecthandle}
+
+Sets the destination block object handle.
+
 ```java
 public final void setDestinationBlockObjectHandle(String value)
 ```
-
-Gets or sets the destination block object handle.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The destination block object handle. |
 
-### getDestinationFileName() {#getDestinationFileName}
-```java
-public final String getDestinationFileName()
-```
+### setDestinationFileName(String) {#setdestinationfilename}
 
-Gets or sets the name of the destination file.
+Sets the name of the destination file.
 
-**Returns:** String - The name of the destination file.
-
-### setDestinationFileName(String value) {#setDestinationFileName-java.lang.String}
 ```java
 public final void setDestinationFileName(String value)
 ```
-
-Gets or sets the name of the destination file.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The name of the destination file. |
 
-### getGenerationSettingsNumber() {#getGenerationSettingsNumber}
+### setGenerationOptionFlag(int) {#setgenerationoptionflag}
+
+Sets the generation option flag.
+
 ```java
-public final int getGenerationSettingsNumber()
+public final void setGenerationOptionFlag(int value)
 ```
 
-Gets or sets the generation settings number.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The generation option flag. |
 
-**Returns:** int - The generation settings number.
+### setGenerationSettingsNumber(int) {#setgenerationsettingsnumber}
 
-### setGenerationSettingsNumber(int value) {#setGenerationSettingsNumber-int}
+Sets the generation settings number.
+
 ```java
 public final void setGenerationSettingsNumber(int value)
 ```
-
-Gets or sets the generation settings number.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The generation settings number. |
 
-### getSectionGeometrySettingsDataMarker() {#getSectionGeometrySettingsDataMarker}
+### setSectionGeometrySettings(CadSectionGeometrySettings) {#setsectiongeometrysettings}
+
+Sets the section geometry settings.
+
 ```java
-public final String getSectionGeometrySettingsDataMarker()
+public final void setSectionGeometrySettings(CadSectionGeometrySettings value)
 ```
 
-Gets or sets the section geometry settings data marker.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadSectionGeometrySettings | The section geometry settings. |
 
-**Returns:** String - The section geometry settings data marker.
+### setSectionGeometrySettingsDataMarker(String) {#setsectiongeometrysettingsdatamarker}
 
-### setSectionGeometrySettingsDataMarker(String value) {#setSectionGeometrySettingsDataMarker-java.lang.String}
+Sets the section geometry settings data marker.
+
 ```java
 public final void setSectionGeometrySettingsDataMarker(String value)
 ```
-
-Gets or sets the section geometry settings data marker.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The section geometry settings data marker. |
 
-### getSectionTypeSettingsEndMarker() {#getSectionTypeSettingsEndMarker}
+### setSectionType(int) {#setsectiontype}
+
+Sets the type of the section.
+
 ```java
-public final String getSectionTypeSettingsEndMarker()
+public final void setSectionType(int value)
 ```
 
-Gets or sets the section type settings end marker.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The type of the section. |
 
-**Returns:** String - The section type settings end marker.
+### setSectionTypeSettingsEndMarker(String) {#setsectiontypesettingsendmarker}
 
-### setSectionTypeSettingsEndMarker(String value) {#setSectionTypeSettingsEndMarker-java.lang.String}
+Sets the section type settings end marker.
+
 ```java
 public final void setSectionTypeSettingsEndMarker(String value)
 ```
 
-Gets or sets the section type settings end marker.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The section type settings end marker. |
+
+### setSectionTypeSettingsMarker(String) {#setsectiontypesettingsmarker}
+
+Sets the section type settings marker.
+
+```java
+public final void setSectionTypeSettingsMarker(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The section type settings marker. |
+
+### setSoftPointerIds(List&lt;String&gt;) {#setsoftpointerids}
+
+Sets the soft pointer ids.
+
+```java
+public final void setSoftPointerIds(List<String> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<String> | The soft pointer ids. |
+
+### setSourceObjectsNumber(int) {#setsourceobjectsnumber}
+
+Sets the source objects number.
+
+```java
+public final void setSourceObjectsNumber(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The source objects number. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.section](../../com.aspose.cad.fileformats.cad.cadobjects.section/)
+* assembly [Aspose.CAD](../../)
 

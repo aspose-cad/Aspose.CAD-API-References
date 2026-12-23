@@ -1,66 +1,174 @@
-﻿---
-title: "SurfaceCurves"
-linktitle: "SurfaceCurves"
-second_title: "Aspose.CAD for Java"
-description: "The surface curves."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.collada.fileparser.elements/surfacecurves/
 ---
+title: "SurfaceCurves Class"
+linktitle: "SurfaceCurves"
+articleTitle: "SurfaceCurves"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.collada.fileparser.elements.SurfaceCurves class. The surface curves. The curves in the parametric space of the surface on which th..."
+type: docs
+weight: 1120
+url: "/java/com.aspose.cad.fileformats.collada.fileparser.elements/surfacecurves/"
+keywords: "SurfaceCurves, com.aspose.cad.fileformats.collada.fileparser.elements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## SurfaceCurves class
 
-**Inheritance:** java.lang.Object, ColladaElement
+The surface curves.
+The curves in the parametric space of the surface on which they lie.
 
-The surface curves. The curves in the parametric space of the surface on which they lie.
+```java
+public class SurfaceCurves extends ColladaElement
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [SurfaceCurves()](#SurfaceCurves) |  |
+| [SurfaceCurves](#constructor)() | Initializes a new instance of the SurfaceCurves class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getCurve()](#getCurve) | Gets or sets the curve. Describes a single 2D curve. |
-| [setCurve(Curve[] value)](#setCurve-com.aspose.cad.fileformats.collada.fileparser.elements.Curve:A) | Gets or sets the curve. Describes a single 2D curve. |
-| [getExtra()](#getExtra) | Gets or sets the extra. |
-| [setExtra(Extra[] value)](#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A) | Gets or sets the extra. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getCurve](#getcurve)() | Returns the curve. Describes a single 2D curve. |
+| [getExtra](#getextra)() | Returns the extra. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setCurve](#setcurve)(Curve[]) | Sets the curve. Describes a single 2D curve. |
+| [setExtra](#setextra)(Extra[]) | Sets the extra. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### SurfaceCurves() {#SurfaceCurves}
+### SurfaceCurves() {#constructor}
+
+Initializes a new instance of the SurfaceCurves class.
+
+### equals(Object) {#equals}
+
 ```java
-public SurfaceCurves()
+public boolean equals(Object arg0)
 ```
 
-### getCurve() {#getCurve}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getCurve() {#getcurve}
+
+Returns the curve. Describes a single 2D curve.
+
 ```java
 public final Curve[] getCurve()
 ```
 
-Gets or sets the curve. Describes a single 2D curve.
+**Returns:** the curve. Describes a single 2D curve.
 
-**Returns:** Curve[]
+### getExtra() {#getextra}
 
-### setCurve(Curve[] value) {#setCurve-com.aspose.cad.fileformats.collada.fileparser.elements.Curve:A}
-```java
-public final void setCurve(Curve[] value)
-```
+Returns the extra.
 
-Gets or sets the curve. Describes a single 2D curve.
-
-### getExtra() {#getExtra}
 ```java
 public final Extra[] getExtra()
 ```
 
-Gets or sets the extra.
+**Returns:** the extra.
 
-**Returns:** Extra[]
+### hashCode() {#hashcode}
 
-### setExtra(Extra[] value) {#setExtra-com.aspose.cad.fileformats.collada.fileparser.elements.Extra:A}
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setCurve(Curve[]) {#setcurve}
+
+Sets the curve. Describes a single 2D curve.
+
+```java
+public final void setCurve(Curve[] value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Curve[] | the curve. Describes a single 2D curve. |
+
+### setExtra(Extra[]) {#setextra}
+
+Sets the extra.
+
 ```java
 public final void setExtra(Extra[] value)
 ```
 
-Gets or sets the extra.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Extra[] | the extra. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ColladaElement](../colladaelement/)
+* namespace [com.aspose.cad.fileformats.collada.fileparser.elements](../../com.aspose.cad.fileformats.collada.fileparser.elements/)
+* assembly [Aspose.CAD](../../)
 

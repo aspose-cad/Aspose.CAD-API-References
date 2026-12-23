@@ -1,24 +1,36 @@
-﻿---
+---
 title: "com.aspose.cad.cadexceptions.imageformats"
 linktitle: "com.aspose.cad.cadexceptions.imageformats"
-second_title: "Aspose.CAD for Java"
-description: "The com.aspose.cad.cadexceptions.imageformats namespace defines exception types specific to CAD image format processing."
+articleTitle: "com.aspose.cad.cadexceptions.imageformats"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.cadexceptions.imageformats namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.cadexceptions.imageformats/
+url: "/java/com.aspose.cad.cadexceptions.imageformats/"
+keywords: "com.aspose.cad.cadexceptions.imageformats, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.cadexceptions.imageformats package
+The **com.aspose.cad.cadexceptions.imageformats** namespace provides classes.
 
-This namespace groups the core CadException class and its specialized derivatives—IfcImageException, IgesImageException, and PsdImageResourceException—used to signal errors while handling specific CAD image formats. These exceptions enable precise error handling and debugging for format‑specific operations within Aspose.CAD for Java.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
+| [BmpImageException](./bmpimageexception/) | The bmp image exception. |
 | [CadException](./cadexception/) | The Cad exception. |
+| [DicomImageException](./dicomimageexception/) | The Dicom image exception. |
+| [GifImageException](./gifimageexception/) | The Gif image exception. |
 | [IfcImageException](./ifcimageexception/) | Ifc image exception |
 | [IgesImageException](./igesimageexception/) | Iges image exception |
+| [Jpeg2000Exception](./jpeg2000exception/) | Exceptions for Jpeg files |
+| [JpegException](./jpegexception/) | Exceptions for Jpeg files |
+| [MetafilesException](./metafilesexception/) | This exception is thrown if any errors with metafiles are detected. |
+| [PngImageException](./pngimageexception/) | The png image exception. |
+| [PsdImageException](./psdimageexception/) | The psd image exception. |
 | [PsdImageResourceException](./psdimageresourceexception/) | The psd image resource exception. |
+| [TiffImageException](./tiffimageexception/) | The Tiff image exception |
 

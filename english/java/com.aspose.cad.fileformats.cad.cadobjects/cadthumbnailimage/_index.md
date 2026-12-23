@@ -1,78 +1,172 @@
-﻿---
-title: "CadThumbnailImage"
-linktitle: "CadThumbnailImage"
-second_title: "Aspose.CAD for Java"
-description: "The Cad ThumbnailImage entity."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadthumbnailimage/
 ---
+title: "CadThumbnailImage Class"
+linktitle: "CadThumbnailImage"
+articleTitle: "CadThumbnailImage"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadThumbnailImage class. The Cad ThumbnailImage entity."
+type: docs
+weight: 1350
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadthumbnailimage/"
+keywords: "CadThumbnailImage, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadThumbnailImage class
 
 The Cad ThumbnailImage entity.
 
+```java
+public class CadThumbnailImage
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadThumbnailImage()](#CadThumbnailImage) | Initializes a new instance of the CadThumbnailImage class. |
+| [CadThumbnailImage](#constructor)() | Initializes a new instance of the `CadThumbnailImage` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getBytesNumber()](#getBytesNumber) | Gets or sets the bytes number. |
-| [setBytesNumber(int value)](#setBytesNumber-int) | Gets or sets the bytes number. |
-| [getPreviewImageData()](#getPreviewImageData) | Gets or sets the preview image data. |
-| [setPreviewImageData(byte[] value)](#setPreviewImageData-byte:A) | Gets or sets the preview image data. |
+| [equals](#equals)(Object) |  |
+| [getBytesNumber](#getbytesnumber)() | Returns the bytes number. |
+| [getClass](#getclass)() |  |
+| [getPreviewImageData](#getpreviewimagedata)() | Returns the preview image data. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setBytesNumber](#setbytesnumber)(int) | Sets the bytes number. |
+| [setPreviewImageData](#setpreviewimagedata)(byte[]) | Sets the preview image data. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadThumbnailImage() {#CadThumbnailImage}
+### CadThumbnailImage() {#constructor}
+
+Initializes a new instance of the [`CadThumbnailImage`](../cadthumbnailimage/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadThumbnailImage()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadThumbnailImage class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getBytesNumber() {#getBytesNumber}
+**Returns:** boolean
+
+### getBytesNumber() {#getbytesnumber}
+
+Returns the bytes number.
+
 ```java
 public final int getBytesNumber()
 ```
 
-Gets or sets the bytes number.
+**Returns:** The bytes number.
 
-**Returns:** int - The bytes number.
+### getClass() {#getclass}
 
-### setBytesNumber(int value) {#setBytesNumber-int}
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getPreviewImageData() {#getpreviewimagedata}
+
+Returns the preview image data.
+
+```java
+public final byte[] getPreviewImageData()
+```
+
+**Returns:** The preview image data.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setBytesNumber(int) {#setbytesnumber}
+
+Sets the bytes number.
+
 ```java
 public final void setBytesNumber(int value)
 ```
-
-Gets or sets the bytes number.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The bytes number. |
 
-### getPreviewImageData() {#getPreviewImageData}
-```java
-public final byte[] getPreviewImageData()
-```
+### setPreviewImageData(byte[]) {#setpreviewimagedata}
 
-Gets or sets the preview image data.
+Sets the preview image data.
 
-**Returns:** byte[] - The preview image data.
-
-### setPreviewImageData(byte[] value) {#setPreviewImageData-byte:A}
 ```java
 public final void setPreviewImageData(byte[] value)
 ```
 
-Gets or sets the preview image data.
-
-**Parameters:**
-
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | byte[] | The preview image data. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

@@ -1,360 +1,460 @@
-﻿---
-title: "CadFieldData"
-linktitle: "CadFieldData"
-second_title: "Aspose.CAD for Java"
-description: "The Field data"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects.field/cadfielddata/
 ---
+title: "CadFieldData Class"
+linktitle: "CadFieldData"
+articleTitle: "CadFieldData"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.field.CadFieldData class. The Field data"
+type: docs
+weight: 30
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects.field/cadfielddata/"
+keywords: "CadFieldData, com.aspose.cad.fileformats.cad.cadobjects.field, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadFieldData class
 
 The Field data
 
+```java
+public class CadFieldData
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadFieldData()](#CadFieldData) | Initializes a new instance of the CadFieldData class. |
+| [CadFieldData](#constructor)() | Initializes a new instance of the `CadFieldData` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getAttribute001()](#getAttribute001) | Gets or sets the attribute 1. |
-| [setAttribute001(String value)](#setAttribute001-java.lang.String) | Gets or sets the attribute 1. |
-| [getAttribute300()](#getAttribute300) | Gets or sets the attribute 300. |
-| [setAttribute300(String value)](#setAttribute300-java.lang.String) | Gets or sets the attribute 300. |
-| [getAttribute302()](#getAttribute302) | Gets or sets the attribute 302. |
-| [setAttribute302(String value)](#setAttribute302-java.lang.String) | Gets or sets the attribute 302. |
-| [getAttribute304()](#getAttribute304) | Gets or sets the attribute304. |
-| [setAttribute304(String value)](#setAttribute304-java.lang.String) | Gets or sets the attribute304. |
-| [getEvaluatedCacheKeyString()](#getEvaluatedCacheKeyString) | Gets the evaluated cache key string. |
-| [setEvaluatedCacheKeyString(String value)](#setEvaluatedCacheKeyString-java.lang.String) | Gets the evaluated cache key string. |
-| [getBinaryData()](#getBinaryData) | Gets or sets the binary data. |
-| [setBinaryData(byte[] value)](#setBinaryData-byte:A) | Gets or sets the binary data. |
-| [getBinaryDataBufferSize()](#getBinaryDataBufferSize) | Gets or sets the size of the binary data buffer. |
-| [setBinaryDataBufferSize(Integer value)](#setBinaryDataBufferSize-java.lang.Integer) | Gets or sets the size of the binary data buffer. |
-| [getValueId()](#getValueId) | Gets or sets the value identifier. |
-| [setValueId(String value)](#setValueId-java.lang.String) | Gets or sets the value identifier. |
-| [getDoubleValue()](#getDoubleValue) | Gets or sets the double value. |
-| [setDoubleValue(Double value)](#setDoubleValue-java.lang.Double) | Gets or sets the double value. |
-| [getLongValue()](#getLongValue) | Gets or sets the long value. |
-| [setLongValue(Integer value)](#setLongValue-java.lang.Integer) | Gets or sets the long value. |
-| [getFieldValueDataType()](#getFieldValueDataType) | Gets or sets the type of the field value data. |
-| [setFieldValueDataType(int value)](#setFieldValueDataType-int) | Gets or sets the type of the field value data. |
-| [getAttribute93()](#getAttribute93) | Gets or sets the attribute 93. |
-| [setAttribute93(Integer value)](#setAttribute93-java.lang.Integer) | Gets or sets the attribute 93. |
-| [getAttribute94()](#getAttribute94) | Gets or sets the attribute94. |
-| [setAttribute94(Integer value)](#setAttribute94-java.lang.Integer) | Gets or sets the attribute94. |
-| [getFieldDataKeyString()](#getFieldDataKeyString) | Gets or sets the area parameters. |
-| [setFieldDataKeyString(String value)](#setFieldDataKeyString-java.lang.String) | Gets or sets the area parameters. |
+| [equals](#equals)(Object) |  |
+| [getAttribute001](#getattribute001)() | Returns the attribute 1. |
+| [getAttribute300](#getattribute300)() | Returns the attribute 300. |
+| [getAttribute302](#getattribute302)() | Returns the attribute 302. |
+| [getAttribute304](#getattribute304)() | Returns the attribute304. |
+| [getAttribute93](#getattribute93)() | Returns the attribute 93. |
+| [getAttribute94](#getattribute94)() | Returns the attribute94. |
+| [getBinaryData](#getbinarydata)() | Returns the binary data. |
+| [getBinaryDataBufferSize](#getbinarydatabuffersize)() | Returns the size of the binary data buffer. |
+| [getClass](#getclass)() |  |
+| [getDoubleValue](#getdoublevalue)() | Returns the double value. |
+| [getEvaluatedCacheKeyString](#getevaluatedcachekeystring)() | Returns the evaluated cache key string. |
+| [getFieldDataKeyString](#getfielddatakeystring)() | Returns the area parameters. |
+| [getFieldValueDataType](#getfieldvaluedatatype)() | Returns the type of the field value data. |
+| [getLongValue](#getlongvalue)() | Returns the long value. |
+| [getValueId](#getvalueid)() | Returns the value identifier. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAttribute001](#setattribute001)(String) | Sets the attribute 1. |
+| [setAttribute300](#setattribute300)(String) | Sets the attribute 300. |
+| [setAttribute302](#setattribute302)(String) | Sets the attribute 302. |
+| [setAttribute304](#setattribute304)(String) | Sets the attribute304. |
+| [setAttribute93](#setattribute93)(Integer) | Sets the attribute 93. |
+| [setAttribute94](#setattribute94)(Integer) | Sets the attribute94. |
+| [setBinaryData](#setbinarydata)(byte[]) | Sets the binary data. |
+| [setBinaryDataBufferSize](#setbinarydatabuffersize)(Integer) | Sets the size of the binary data buffer. |
+| [setDoubleValue](#setdoublevalue)(Double) | Sets the double value. |
+| [setEvaluatedCacheKeyString](#setevaluatedcachekeystring)(String) | Sets the evaluated cache key string. |
+| [setFieldDataKeyString](#setfielddatakeystring)(String) | Sets the area parameters. |
+| [setFieldValueDataType](#setfieldvaluedatatype)(int) | Sets the type of the field value data. |
+| [setLongValue](#setlongvalue)(Integer) | Sets the long value. |
+| [setValueId](#setvalueid)(String) | Sets the value identifier. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadFieldData() {#CadFieldData}
+### CadFieldData() {#constructor}
+
+Initializes a new instance of the [`CadFieldData`](../cadfielddata/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadFieldData()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the CadFieldData class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getAttribute001() {#getAttribute001}
+**Returns:** boolean
+
+### getAttribute001() {#getattribute001}
+
+Returns the attribute 1.
+
 ```java
 public final String getAttribute001()
 ```
 
-Gets or sets the attribute 1.
+**Returns:** The attribute 1.
 
-**Returns:** String - The attribute 1.
+### getAttribute300() {#getattribute300}
 
-### setAttribute001(String value) {#setAttribute001-java.lang.String}
+Returns the attribute 300.
+
+```java
+public final String getAttribute300()
+```
+
+**Returns:** The attribute 300.
+
+### getAttribute302() {#getattribute302}
+
+Returns the attribute 302.
+
+```java
+public final String getAttribute302()
+```
+
+**Returns:** The attribute 302.
+
+### getAttribute304() {#getattribute304}
+
+Returns the attribute304.
+
+```java
+public final String getAttribute304()
+```
+
+**Returns:** The attribute304.
+
+### getAttribute93() {#getattribute93}
+
+Returns the attribute 93.
+
+```java
+public final Integer getAttribute93()
+```
+
+**Returns:** The attribute 93.
+
+### getAttribute94() {#getattribute94}
+
+Returns the attribute94.
+
+```java
+public final Integer getAttribute94()
+```
+
+**Returns:** The attribute94.
+
+### getBinaryData() {#getbinarydata}
+
+Returns the binary data.
+
+```java
+public final byte[] getBinaryData()
+```
+
+**Returns:** The binary data.
+
+### getBinaryDataBufferSize() {#getbinarydatabuffersize}
+
+Returns the size of the binary data buffer.
+
+```java
+public final Integer getBinaryDataBufferSize()
+```
+
+**Returns:** The size of the binary data buffer.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getDoubleValue() {#getdoublevalue}
+
+Returns the double value.
+
+```java
+public final Double getDoubleValue()
+```
+
+**Returns:** The double value.
+
+### getEvaluatedCacheKeyString() {#getevaluatedcachekeystring}
+
+Returns the evaluated cache key string.
+
+```java
+public final String getEvaluatedCacheKeyString()
+```
+
+**Returns:** The evaluated cache key string.
+
+### getFieldDataKeyString() {#getfielddatakeystring}
+
+Returns the area parameters.
+
+```java
+public final String getFieldDataKeyString()
+```
+
+**Returns:** the area parameters.
+
+### getFieldValueDataType() {#getfieldvaluedatatype}
+
+Returns the type of the field value data.
+
+```java
+public final int getFieldValueDataType()
+```
+
+**Returns:** The type of the field value data.
+
+### getLongValue() {#getlongvalue}
+
+Returns the long value.
+
+```java
+public final Integer getLongValue()
+```
+
+**Returns:** The long value.
+
+### getValueId() {#getvalueid}
+
+Returns the value identifier.
+
+```java
+public final String getValueId()
+```
+
+**Returns:** The value identifier.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAttribute001(String) {#setattribute001}
+
+Sets the attribute 1.
+
 ```java
 public final void setAttribute001(String value)
 ```
-
-Gets or sets the attribute 1.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The attribute 1. |
 
-### getAttribute300() {#getAttribute300}
-```java
-public final String getAttribute300()
-```
+### setAttribute300(String) {#setattribute300}
 
-Gets or sets the attribute 300.
+Sets the attribute 300.
 
-**Returns:** String - The attribute 300.
-
-### setAttribute300(String value) {#setAttribute300-java.lang.String}
 ```java
 public final void setAttribute300(String value)
 ```
-
-Gets or sets the attribute 300.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The attribute 300. |
 
-### getAttribute302() {#getAttribute302}
-```java
-public final String getAttribute302()
-```
+### setAttribute302(String) {#setattribute302}
 
-Gets or sets the attribute 302.
+Sets the attribute 302.
 
-**Returns:** String - The attribute 302.
-
-### setAttribute302(String value) {#setAttribute302-java.lang.String}
 ```java
 public final void setAttribute302(String value)
 ```
-
-Gets or sets the attribute 302.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The attribute 302. |
 
-### getAttribute304() {#getAttribute304}
-```java
-public final String getAttribute304()
-```
+### setAttribute304(String) {#setattribute304}
 
-Gets or sets the attribute304.
+Sets the attribute304.
 
-**Returns:** String - The attribute304.
-
-### setAttribute304(String value) {#setAttribute304-java.lang.String}
 ```java
 public final void setAttribute304(String value)
 ```
-
-Gets or sets the attribute304.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The attribute304. |
 
-### getEvaluatedCacheKeyString() {#getEvaluatedCacheKeyString}
-```java
-public final String getEvaluatedCacheKeyString()
-```
+### setAttribute93(Integer) {#setattribute93}
 
-Gets the evaluated cache key string.
+Sets the attribute 93.
 
-**Returns:** String - The evaluated cache key string.
-
-### setEvaluatedCacheKeyString(String value) {#setEvaluatedCacheKeyString-java.lang.String}
-```java
-public final void setEvaluatedCacheKeyString(String value)
-```
-
-Gets the evaluated cache key string.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The evaluated cache key string. |
-
-### getBinaryData() {#getBinaryData}
-```java
-public final byte[] getBinaryData()
-```
-
-Gets or sets the binary data.
-
-**Returns:** byte[] - The binary data.
-
-### setBinaryData(byte[] value) {#setBinaryData-byte:A}
-```java
-public final void setBinaryData(byte[] value)
-```
-
-Gets or sets the binary data.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | byte[] | The binary data. |
-
-### getBinaryDataBufferSize() {#getBinaryDataBufferSize}
-```java
-public final Integer getBinaryDataBufferSize()
-```
-
-Gets or sets the size of the binary data buffer.
-
-**Returns:** Integer - The size of the binary data buffer.
-
-### setBinaryDataBufferSize(Integer value) {#setBinaryDataBufferSize-java.lang.Integer}
-```java
-public final void setBinaryDataBufferSize(Integer value)
-```
-
-Gets or sets the size of the binary data buffer.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Integer | The size of the binary data buffer. |
-
-### getValueId() {#getValueId}
-```java
-public final String getValueId()
-```
-
-Gets or sets the value identifier.
-
-**Returns:** String - The value identifier.
-
-### setValueId(String value) {#setValueId-java.lang.String}
-```java
-public final void setValueId(String value)
-```
-
-Gets or sets the value identifier.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The value identifier. |
-
-### getDoubleValue() {#getDoubleValue}
-```java
-public final Double getDoubleValue()
-```
-
-Gets or sets the double value.
-
-**Returns:** Double - The double value.
-
-### setDoubleValue(Double value) {#setDoubleValue-java.lang.Double}
-```java
-public final void setDoubleValue(Double value)
-```
-
-Gets or sets the double value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The double value. |
-
-### getLongValue() {#getLongValue}
-```java
-public final Integer getLongValue()
-```
-
-Gets or sets the long value.
-
-**Returns:** Integer - The long value.
-
-### setLongValue(Integer value) {#setLongValue-java.lang.Integer}
-```java
-public final void setLongValue(Integer value)
-```
-
-Gets or sets the long value.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Integer | The long value. |
-
-### getFieldValueDataType() {#getFieldValueDataType}
-```java
-public final int getFieldValueDataType()
-```
-
-Gets or sets the type of the field value data.
-
-**Returns:** int - The type of the field value data.
-
-### setFieldValueDataType(int value) {#setFieldValueDataType-int}
-```java
-public final void setFieldValueDataType(int value)
-```
-
-Gets or sets the type of the field value data.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | int | The type of the field value data. |
-
-### getAttribute93() {#getAttribute93}
-```java
-public final Integer getAttribute93()
-```
-
-Gets or sets the attribute 93.
-
-**Returns:** Integer - The attribute 93.
-
-### setAttribute93(Integer value) {#setAttribute93-java.lang.Integer}
 ```java
 public final void setAttribute93(Integer value)
 ```
-
-Gets or sets the attribute 93.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Integer | The attribute 93. |
 
-### getAttribute94() {#getAttribute94}
-```java
-public final Integer getAttribute94()
-```
+### setAttribute94(Integer) {#setattribute94}
 
-Gets or sets the attribute94.
+Sets the attribute94.
 
-**Returns:** Integer - The attribute94.
-
-### setAttribute94(Integer value) {#setAttribute94-java.lang.Integer}
 ```java
 public final void setAttribute94(Integer value)
 ```
-
-Gets or sets the attribute94.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Integer | The attribute94. |
 
-### getFieldDataKeyString() {#getFieldDataKeyString}
+### setBinaryData(byte[]) {#setbinarydata}
+
+Sets the binary data.
+
 ```java
-public final String getFieldDataKeyString()
+public final void setBinaryData(byte[] value)
 ```
 
-Gets or sets the area parameters.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | byte[] | The binary data. |
 
-**Returns:** String
+### setBinaryDataBufferSize(Integer) {#setbinarydatabuffersize}
 
-### setFieldDataKeyString(String value) {#setFieldDataKeyString-java.lang.String}
+Sets the size of the binary data buffer.
+
+```java
+public final void setBinaryDataBufferSize(Integer value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Integer | The size of the binary data buffer. |
+
+### setDoubleValue(Double) {#setdoublevalue}
+
+Sets the double value.
+
+```java
+public final void setDoubleValue(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | The double value. |
+
+### setEvaluatedCacheKeyString(String) {#setevaluatedcachekeystring}
+
+Sets the evaluated cache key string.
+
+```java
+public final void setEvaluatedCacheKeyString(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The evaluated cache key string. |
+
+### setFieldDataKeyString(String) {#setfielddatakeystring}
+
+Sets the area parameters.
+
 ```java
 public final void setFieldDataKeyString(String value)
 ```
 
-Gets or sets the area parameters.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value to set. |
+
+### setFieldValueDataType(int) {#setfieldvaluedatatype}
+
+Sets the type of the field value data.
+
+```java
+public final void setFieldValueDataType(int value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | The type of the field value data. |
+
+### setLongValue(Integer) {#setlongvalue}
+
+Sets the long value.
+
+```java
+public final void setLongValue(Integer value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Integer | The long value. |
+
+### setValueId(String) {#setvalueid}
+
+Sets the value identifier.
+
+```java
+public final void setValueId(String value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | String | The value identifier. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadobjects.field](../../com.aspose.cad.fileformats.cad.cadobjects.field/)
+* assembly [Aspose.CAD](../../)
 

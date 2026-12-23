@@ -1,21 +1,27 @@
-﻿---
+---
 title: "com.aspose.cad.exif"
 linktitle: "com.aspose.cad.exif"
-second_title: "Aspose.CAD for Java"
-description: "Provides Java classes for reading, editing, and writing EXIF metadata associated with CAD files, including JPEG EXIF data."
+articleTitle: "com.aspose.cad.exif"
+second_title: "Aspose.CAD for Java API Reference"
+description: "The com.aspose.cad.exif namespace provides classes."
 type: docs
 weight: 10
-url: /java/com.aspose.cad.exif/
+url: "/java/com.aspose.cad.exif/"
+keywords: "com.aspose.cad.exif, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
 ---
+## Overview
 
-## com.aspose.cad.exif package
+The **com.aspose.cad.exif** namespace provides classes.
 
-The com.aspose.cad.exif namespace groups types that enable access to EXIF information embedded in CAD drawings, primarily JPEG images. These classes allow you to retrieve camera settings, timestamps, and other metadata for processing or preservation.
-
+Part of the [Aspose.CAD for Java](../) API reference.
 
 ## Classes
 
-| Name | Description |
+| Class | Description |
 | --- | --- |
+| [ExifData](./exifdata/) | EXIF data container. |
+| [ExifProperties](./exifproperties/) | Exif tags list |
 | [JpegExifData](./jpegexifdata/) | EXIF data container for jpeg files. |
+| [TiffDataTypeController](./tiffdatatypecontroller/) | Represents general class for working with tiff data types. |
 

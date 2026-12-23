@@ -1,29 +1,31 @@
-﻿---
-title: "IPartialRawDataLoader"
-linktitle: "IPartialRawDataLoader"
-second_title: "Aspose.CAD for Java"
-description: "The partial data loader."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/ipartialrawdataloader/
 ---
+title: "IPartialRawDataLoader Interface"
+linktitle: "IPartialRawDataLoader"
+articleTitle: "IPartialRawDataLoader"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.IPartialRawDataLoader interface. The partial data loader."
+type: docs
+weight: 470
+url: "/java/com.aspose.cad/ipartialrawdataloader/"
+product_version: "26.10"
+---
+## IPartialRawDataLoader interface
 
 The partial data loader.
 
+```java
+public interface IPartialRawDataLoader
+```
+
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [process(com.aspose.cad.Rectangle rectangle, byte[] data, com.aspose.cad.Point start, com.aspose.cad.Point end)](#process-com.aspose.cad.Rectangle-byte:A-com.aspose.cad.Point-com.aspose.cad.Point) |  |
-| [process(com.aspose.cad.Rectangle rectangle, byte[] data, com.aspose.cad.Point start, com.aspose.cad.Point end, LoadOptions loadOptions)](#process-com.aspose.cad.Rectangle-byte:A-com.aspose.cad.Point-com.aspose.cad.Point-com.aspose.cad.LoadOptions) |  |
+| process(Rectangle, byte[], Point, Point) |  |
+| process(Rectangle, byte[], Point, Point, LoadOptions) |  |
 
-### process(com.aspose.cad.Rectangle rectangle, byte[] data, com.aspose.cad.Point start, com.aspose.cad.Point end) {#process-com.aspose.cad.Rectangle-byte:A-com.aspose.cad.Point-com.aspose.cad.Point}
-```java
-void process(com.aspose.cad.Rectangle rectangle, byte[] data, com.aspose.cad.Point start, com.aspose.cad.Point end)
-```
+### See Also
 
-### process(com.aspose.cad.Rectangle rectangle, byte[] data, com.aspose.cad.Point start, com.aspose.cad.Point end, LoadOptions loadOptions) {#process-com.aspose.cad.Rectangle-byte:A-com.aspose.cad.Point-com.aspose.cad.Point-com.aspose.cad.LoadOptions}
-```java
-void process(com.aspose.cad.Rectangle rectangle, byte[] data, com.aspose.cad.Point start, com.aspose.cad.Point end, LoadOptions loadOptions)
-```
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

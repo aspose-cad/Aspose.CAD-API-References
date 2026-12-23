@@ -1,138 +1,140 @@
-﻿---
-title: "CadApplicationCodesContainerValues"
-linktitle: "CadApplicationCodesContainerValues"
-second_title: "Aspose.CAD for Java"
-description: "Constants values for containers code values"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadapplicationcodescontainervalues/
 ---
+title: "CadApplicationCodesContainerValues Class"
+linktitle: "CadApplicationCodesContainerValues"
+articleTitle: "CadApplicationCodesContainerValues"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadApplicationCodesContainerValues class. Constants values for containers code values"
+type: docs
+weight: 40
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadapplicationcodescontainervalues/"
+keywords: "CadApplicationCodesContainerValues, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadApplicationCodesContainerValues class
 
 Constants values for containers code values
 
+```java
+public class CadApplicationCodesContainerValues
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadApplicationCodesContainerValues()](#CadApplicationCodesContainerValues) |  |
+| [CadApplicationCodesContainerValues](#constructor)() | Initializes a new instance of the CadApplicationCodesContainerValues class. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
 ## Fields
 
-| Field | Description |
+| Name | Description |
 | --- | --- |
-| [VISUAL_STYLE](#VISUAL_STYLE) | The visual style |
-| [GRID_DISPLAY](#GRID_DISPLAY) | The grid display |
-| [GRID_MAJOR](#GRID_MAJOR) | The grid major |
-| [DEFAULT_LIGHTING](#DEFAULT_LIGHTING) | The default lighting |
-| [DEFAULT_LIGHTING_TYPE](#DEFAULT_LIGHTING_TYPE) | The default lighting type |
-| [BRIGHTNESS](#BRIGHTNESS) | The brightness |
-| [CONTRAST](#CONTRAST) | The contrast |
-| [DISPLAY_NAME](#DISPLAY_NAME) | The display name |
-| [FLAGS](#FLAGS) | The flags value |
-| [ACAD](#ACAD) | The acad prefix. |
-| [RTVS_PROPERTIES_PREFIX](#RTVS_PROPERTIES_PREFIX) | The RTVS properties prefix. |
+| static ACAD | The acad prefix. |
+| static BRIGHTNESS | The brightness |
+| static CONTRAST | The contrast |
+| static DEFAULT_LIGHTING | The default lighting |
+| static DEFAULT_LIGHTING_TYPE | The default lighting type |
+| static DISPLAY_NAME | The display name |
+| static FLAGS | The flags value |
+| static GRID_DISPLAY | The grid display |
+| static GRID_MAJOR | The grid major |
+| static RTVS_PROPERTIES_PREFIX | The RTVS properties prefix. |
+| static VISUAL_STYLE | The visual style |
 
-### CadApplicationCodesContainerValues() {#CadApplicationCodesContainerValues}
+### CadApplicationCodesContainerValues() {#constructor}
+
+Initializes a new instance of the CadApplicationCodesContainerValues class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadApplicationCodesContainerValues()
+public boolean equals(Object arg0)
 ```
 
-### VISUAL_STYLE {#VISUAL_STYLE}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public static final String VISUAL_STYLE
+public final Class getClass()
 ```
 
-The visual style
+**Returns:** Class
 
-**Returns:** String
+### hashCode() {#hashcode}
 
-### GRID_DISPLAY {#GRID_DISPLAY}
 ```java
-public static final String GRID_DISPLAY
+public int hashCode()
 ```
 
-The grid display
+**Returns:** int
 
-**Returns:** String
+### notify() {#notify}
 
-### GRID_MAJOR {#GRID_MAJOR}
 ```java
-public static final String GRID_MAJOR
+public final void notify()
 ```
 
-The grid major
+### notifyAll() {#notifyall}
 
-**Returns:** String
-
-### DEFAULT_LIGHTING {#DEFAULT_LIGHTING}
 ```java
-public static final String DEFAULT_LIGHTING
+public final void notifyAll()
 ```
 
-The default lighting
+### toString() {#tostring}
 
-**Returns:** String
-
-### DEFAULT_LIGHTING_TYPE {#DEFAULT_LIGHTING_TYPE}
 ```java
-public static final String DEFAULT_LIGHTING_TYPE
+public String toString()
 ```
 
-The default lighting type
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** String
+### wait() {#wait}
 
-### BRIGHTNESS {#BRIGHTNESS}
 ```java
-public static final String BRIGHTNESS
+public final void wait()
 ```
 
-The brightness
+### wait(long) {#wait_1}
 
-**Returns:** String
-
-### CONTRAST {#CONTRAST}
 ```java
-public static final String CONTRAST
+public final void wait(long arg0)
 ```
 
-The contrast
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** String
+### wait(long, int) {#wait_2}
 
-### DISPLAY_NAME {#DISPLAY_NAME}
 ```java
-public static final String DISPLAY_NAME
+public final void wait(long arg0, int arg1)
 ```
 
-The display name
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-**Returns:** String
+### See Also
 
-### FLAGS {#FLAGS}
-```java
-public static final String FLAGS
-```
-
-The flags value
-
-**Returns:** String
-
-### ACAD {#ACAD}
-```java
-public static final String ACAD
-```
-
-The acad prefix.
-
-**Returns:** String
-
-### RTVS_PROPERTIES_PREFIX {#RTVS_PROPERTIES_PREFIX}
-```java
-public static final String RTVS_PROPERTIES_PREFIX
-```
-
-The RTVS properties prefix.
-
-**Returns:** String
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

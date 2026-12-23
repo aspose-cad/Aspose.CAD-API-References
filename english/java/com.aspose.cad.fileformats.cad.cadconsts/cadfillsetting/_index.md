@@ -1,59 +1,123 @@
-﻿---
-title: "CadFillSetting"
-linktitle: "CadFillSetting"
-second_title: "Aspose.CAD for Java"
-description: "The Cad fill setting."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadconsts/cadfillsetting/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "CadFillSetting Class"
+linktitle: "CadFillSetting"
+articleTitle: "CadFillSetting"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadconsts.CadFillSetting class. The Cad fill setting."
+type: docs
+weight: 150
+url: "/java/com.aspose.cad.fileformats.cad.cadconsts/cadfillsetting/"
+keywords: "CadFillSetting, com.aspose.cad.fileformats.cad.cadconsts, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadFillSetting class
 
 The Cad fill setting.
 
-## Enum Values
+```java
+public final class CadFillSetting extends com.aspose.ms.System.Enum
+```
 
-| Field | Description |
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [FillOff](#FillOff) | The fill off. |
-| [UseBackgroundColor](#UseBackgroundColor) | The use background color. |
-| [UseWindowColor](#UseWindowColor) | The use window color. |
-| [UseTextFrame](#UseTextFrame) | The use text frame (R2018+) |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### FillOff {#FillOff}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static FillOff | The fill off. |
+| static UseBackgroundColor | The use background color. |
+| static UseTextFrame | The use text frame (R2018+) |
+| static UseWindowColor | The use window color. |
+
+### equals(Object) {#equals}
+
 ```java
-public static final int FillOff
+public boolean equals(Object arg0)
 ```
 
-The fill off.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
 
 **Returns:** int
 
-### UseBackgroundColor {#UseBackgroundColor}
+### notify() {#notify}
+
 ```java
-public static final int UseBackgroundColor
+public final void notify()
 ```
 
-The use background color.
+### notifyAll() {#notifyall}
 
-**Returns:** int
-
-### UseWindowColor {#UseWindowColor}
 ```java
-public static final int UseWindowColor
+public final void notifyAll()
 ```
 
-The use window color.
+### toString() {#tostring}
 
-**Returns:** int
-
-### UseTextFrame {#UseTextFrame}
 ```java
-public static final int UseTextFrame
+public String toString()
 ```
 
-The use text frame (R2018+)
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-**Returns:** int
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* namespace [com.aspose.cad.fileformats.cad.cadconsts](../../com.aspose.cad.fileformats.cad.cadconsts/)
+* assembly [Aspose.CAD](../../)
 

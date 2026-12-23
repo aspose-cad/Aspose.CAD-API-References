@@ -1,2216 +1,1625 @@
-﻿---
-title: "CadMaterial"
-linktitle: "CadMaterial"
-second_title: "Aspose.CAD for Java"
-description: "Class describing CadMaterial"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.cad.cadobjects/cadmaterial/
 ---
+title: "CadMaterial Class"
+linktitle: "CadMaterial"
+articleTitle: "CadMaterial"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.cad.cadobjects.CadMaterial class. Class describing CadMaterial."
+type: docs
+weight: 910
+url: "/java/com.aspose.cad.fileformats.cad.cadobjects/cadmaterial/"
+keywords: "CadMaterial, com.aspose.cad.fileformats.cad.cadobjects, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## CadMaterial class
 
-**Inheritance:** java.lang.Object, CadBaseObject
+Class describing CadMaterial.
 
-Class describing CadMaterial
+```java
+public class CadMaterial extends CadBaseObject
+```
 
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [CadMaterial()](#CadMaterial) | Initializes a new instance of the CadMaterial class. |
+| [CadMaterial](#constructor)() | Initializes a new instance of the `CadMaterial` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getMaterialName()](#getMaterialName) | Gets or sets the name of the material. |
-| [setMaterialName(String value)](#setMaterialName-java.lang.String) | Gets or sets the name of the material. |
-| [getDescription()](#getDescription) | Gets or sets the description. |
-| [setDescription(String value)](#setDescription-java.lang.String) | Gets or sets the description. |
-| [getAmbientColorMethod()](#getAmbientColorMethod) | Gets or sets the ambient color method. |
-| [setAmbientColorMethod(Short value)](#setAmbientColorMethod-java.lang.Short) | Gets or sets the ambient color method. |
-| [getAmbientColorFactor()](#getAmbientColorFactor) | Gets or sets the ambient color factor. |
-| [setAmbientColorFactor(Double value)](#setAmbientColorFactor-java.lang.Double) | Gets or sets the ambient color factor. |
-| [getAmbientColorValue()](#getAmbientColorValue) | Gets or sets the ambient color value. |
-| [setAmbientColorValue(int value)](#setAmbientColorValue-int) | Gets or sets the ambient color value. |
-| [getDiffuseColorMethod()](#getDiffuseColorMethod) | Gets or sets the diffuse color method. |
-| [setDiffuseColorMethod(Short value)](#setDiffuseColorMethod-java.lang.Short) | Gets or sets the diffuse color method. |
-| [getDiffuseColorFactor()](#getDiffuseColorFactor) | Gets or sets the diffuse color factor. |
-| [setDiffuseColorFactor(Double value)](#setDiffuseColorFactor-java.lang.Double) | Gets or sets the diffuse color factor. |
-| [getDiffuseColorValue()](#getDiffuseColorValue) | Gets or sets the diffuse color value. |
-| [setDiffuseColorValue(int value)](#setDiffuseColorValue-int) | Gets or sets the diffuse color value. |
-| [getDiffuseMapBlendFactor()](#getDiffuseMapBlendFactor) | Gets or sets the diffuse map blend factor. |
-| [setDiffuseMapBlendFactor(Double value)](#setDiffuseMapBlendFactor-java.lang.Double) | Gets or sets the diffuse map blend factor. |
-| [getDiffuseMapSource()](#getDiffuseMapSource) | Gets or sets the diffuse map source. |
-| [setDiffuseMapSource(Short value)](#setDiffuseMapSource-java.lang.Short) | Gets or sets the diffuse map source. |
-| [getDiffuseMapFileName()](#getDiffuseMapFileName) | Gets or sets the name of the diffuse map file. |
-| [setDiffuseMapFileName(String value)](#setDiffuseMapFileName-java.lang.String) | Gets or sets the name of the diffuse map file. |
-| [getDiffuseMapMapperProjectionMethod()](#getDiffuseMapMapperProjectionMethod) | Gets or sets the diffuse map mapper projection method. |
-| [setDiffuseMapMapperProjectionMethod(Short value)](#setDiffuseMapMapperProjectionMethod-java.lang.Short) | Gets or sets the diffuse map mapper projection method. |
-| [getTilingMethod()](#getTilingMethod) | Gets or sets the tiling method. |
-| [setTilingMethod(Short value)](#setTilingMethod-java.lang.Short) | Gets or sets the tiling method. |
-| [getAutoTransformMethod()](#getAutoTransformMethod) | Gets or sets the automatic transform method. |
-| [setAutoTransformMethod(Short value)](#setAutoTransformMethod-java.lang.Short) | Gets or sets the automatic transform method. |
-| [getDiffuseTransformMatrix()](#getDiffuseTransformMatrix) | Gets or sets the diffuse transform matrix. |
-| [setDiffuseTransformMatrix(List<Double> value)](#setDiffuseTransformMatrix-java.util.List) | Gets or sets the diffuse transform matrix. |
-| [getSpecularGlossFactor()](#getSpecularGlossFactor) | Gets or sets the specular gloss factor. |
-| [setSpecularGlossFactor(Double value)](#setSpecularGlossFactor-java.lang.Double) | Gets or sets the specular gloss factor. |
-| [getSpecularColorMethod()](#getSpecularColorMethod) | Gets or sets the specular color method. |
-| [setSpecularColorMethod(Short value)](#setSpecularColorMethod-java.lang.Short) | Gets or sets the specular color method. |
-| [getSpecularColorFactor()](#getSpecularColorFactor) | Gets or sets the specular color factor. |
-| [setSpecularColorFactor(Double value)](#setSpecularColorFactor-java.lang.Double) | Gets or sets the specular color factor. |
-| [getSpecularColorValue()](#getSpecularColorValue) | Gets or sets the specular color value. |
-| [setSpecularColorValue(int value)](#setSpecularColorValue-int) | Gets or sets the specular color value. |
-| [getSpecularMapBlendFactor()](#getSpecularMapBlendFactor) | Gets or sets the specular map blend factor. |
-| [setSpecularMapBlendFactor(Double value)](#setSpecularMapBlendFactor-java.lang.Double) | Gets or sets the specular map blend factor. |
-| [getSpecularMapSource()](#getSpecularMapSource) | Gets or sets the specular map source. |
-| [setSpecularMapSource(Short value)](#setSpecularMapSource-java.lang.Short) | Gets or sets the specular map source. |
-| [getSpecularMapFileName()](#getSpecularMapFileName) | Gets or sets the name of the specular map file. |
-| [setSpecularMapFileName(String value)](#setSpecularMapFileName-java.lang.String) | Gets or sets the name of the specular map file. |
-| [getSpecularMapMapperProjectionMethod()](#getSpecularMapMapperProjectionMethod) | Gets or sets the specular map mapper projection method. |
-| [setSpecularMapMapperProjectionMethod(Short value)](#setSpecularMapMapperProjectionMethod-java.lang.Short) | Gets or sets the specular map mapper projection method. |
-| [getSpecularMapMapperTilingMethod()](#getSpecularMapMapperTilingMethod) | Gets or sets the specular map mapper tiling method. |
-| [setSpecularMapMapperTilingMethod(Short value)](#setSpecularMapMapperTilingMethod-java.lang.Short) | Gets or sets the specular map mapper tiling method. |
-| [getSpecularMapMapperAutoTransformMethod()](#getSpecularMapMapperAutoTransformMethod) | Gets or sets the specular map mapper automatic transform method. |
-| [setSpecularMapMapperAutoTransformMethod(Short value)](#setSpecularMapMapperAutoTransformMethod-java.lang.Short) | Gets or sets the specular map mapper automatic transform method. |
-| [getSpecularMapMapperTransformMatrix()](#getSpecularMapMapperTransformMatrix) | Gets or sets the specular map mapper transform matrix. |
-| [setSpecularMapMapperTransformMatrix(List<Double> value)](#setSpecularMapMapperTransformMatrix-java.util.List) | Gets or sets the specular map mapper transform matrix. |
-| [getReflectionMapBlendFactor()](#getReflectionMapBlendFactor) | Gets or sets the reflection map blend factor. |
-| [setReflectionMapBlendFactor(Double value)](#setReflectionMapBlendFactor-java.lang.Double) | Gets or sets the reflection map blend factor. |
-| [getReflectionMapSource()](#getReflectionMapSource) | Gets or sets the reflection map source. |
-| [setReflectionMapSource(Short value)](#setReflectionMapSource-java.lang.Short) | Gets or sets the reflection map source. |
-| [getReflectionMapFileName()](#getReflectionMapFileName) | Gets or sets the name of the reflection map file. |
-| [setReflectionMapFileName(String value)](#setReflectionMapFileName-java.lang.String) | Gets or sets the name of the reflection map file. |
-| [getReflectionMapMapperProjectionMethod()](#getReflectionMapMapperProjectionMethod) | Gets or sets the reflection map mapper projection method. |
-| [setReflectionMapMapperProjectionMethod(Short value)](#setReflectionMapMapperProjectionMethod-java.lang.Short) | Gets or sets the reflection map mapper projection method. |
-| [getReflectionMapMapperTilingMethod()](#getReflectionMapMapperTilingMethod) | Gets or sets the reflection map mapper tiling method. |
-| [setReflectionMapMapperTilingMethod(Short value)](#setReflectionMapMapperTilingMethod-java.lang.Short) | Gets or sets the reflection map mapper tiling method. |
-| [getReflectionMapMapperAutoTransformMethod()](#getReflectionMapMapperAutoTransformMethod) | Gets or sets the reflection map mapper automatic transform method. |
-| [setReflectionMapMapperAutoTransformMethod(Short value)](#setReflectionMapMapperAutoTransformMethod-java.lang.Short) | Gets or sets the reflection map mapper automatic transform method. |
-| [getReflectionMapMapperTransformMatrix()](#getReflectionMapMapperTransformMatrix) | Gets or sets the reflection map mapper transform matrix. |
-| [setReflectionMapMapperTransformMatrix(List<Double> value)](#setReflectionMapMapperTransformMatrix-java.util.List) | Gets or sets the reflection map mapper transform matrix. |
-| [getOpacityPercent()](#getOpacityPercent) | Gets or sets the opacity percent. |
-| [setOpacityPercent(Double value)](#setOpacityPercent-java.lang.Double) | Gets or sets the opacity percent. |
-| [getOpacityMapBlendFactor()](#getOpacityMapBlendFactor) | Gets or sets the opacity map blend factor. |
-| [setOpacityMapBlendFactor(Double value)](#setOpacityMapBlendFactor-java.lang.Double) | Gets or sets the opacity map blend factor. |
-| [getOpacityMapSource()](#getOpacityMapSource) | Gets or sets the opacity map source. |
-| [setOpacityMapSource(Short value)](#setOpacityMapSource-java.lang.Short) | Gets or sets the opacity map source. |
-| [getOpacityMapFileName()](#getOpacityMapFileName) | Gets or sets the name of the opacity map file. |
-| [setOpacityMapFileName(String value)](#setOpacityMapFileName-java.lang.String) | Gets or sets the name of the opacity map file. |
-| [getOpacityMapMapperProjectionMethod()](#getOpacityMapMapperProjectionMethod) | Gets or sets the opacity map mapper projection method. |
-| [setOpacityMapMapperProjectionMethod(Short value)](#setOpacityMapMapperProjectionMethod-java.lang.Short) | Gets or sets the opacity map mapper projection method. |
-| [getOpacityMapMapperTilingMethod()](#getOpacityMapMapperTilingMethod) | Gets or sets the opacity map mapper tiling method. |
-| [setOpacityMapMapperTilingMethod(Short value)](#setOpacityMapMapperTilingMethod-java.lang.Short) | Gets or sets the opacity map mapper tiling method. |
-| [getOpacityMapMapperAutoTransformMethod()](#getOpacityMapMapperAutoTransformMethod) | Gets or sets the opacity map mapper automatic transform method. |
-| [setOpacityMapMapperAutoTransformMethod(Short value)](#setOpacityMapMapperAutoTransformMethod-java.lang.Short) | Gets or sets the opacity map mapper automatic transform method. |
-| [getOpacityMapMapperTransformMatrix()](#getOpacityMapMapperTransformMatrix) | Gets or sets the opacity map mapper transform matrix. |
-| [setOpacityMapMapperTransformMatrix(List<Double> value)](#setOpacityMapMapperTransformMatrix-java.util.List) | Gets or sets the opacity map mapper transform matrix. |
-| [getBumpMapBlendFactor()](#getBumpMapBlendFactor) | Gets or sets the bump map blend factor. |
-| [setBumpMapBlendFactor(Double value)](#setBumpMapBlendFactor-java.lang.Double) | Gets or sets the bump map blend factor. |
-| [getBumpMapSource()](#getBumpMapSource) | Gets or sets the bump map source. |
-| [setBumpMapSource(Short value)](#setBumpMapSource-java.lang.Short) | Gets or sets the bump map source. |
-| [getBumpMapFileName()](#getBumpMapFileName) | Gets or sets the name of the bump map file. |
-| [setBumpMapFileName(String value)](#setBumpMapFileName-java.lang.String) | Gets or sets the name of the bump map file. |
-| [getBumpMapMapperProjectionMethod()](#getBumpMapMapperProjectionMethod) | Gets or sets the bump map mapper projection method. |
-| [setBumpMapMapperProjectionMethod(Short value)](#setBumpMapMapperProjectionMethod-java.lang.Short) | Gets or sets the bump map mapper projection method. |
-| [getBumpMapMapperTilingMethod()](#getBumpMapMapperTilingMethod) | Gets or sets the bump map mapper tiling method. |
-| [setBumpMapMapperTilingMethod(Short value)](#setBumpMapMapperTilingMethod-java.lang.Short) | Gets or sets the bump map mapper tiling method. |
-| [getBumpMapMapperAutoTransformMethod()](#getBumpMapMapperAutoTransformMethod) | Gets or sets the bump map mapper automatic transform method. |
-| [setBumpMapMapperAutoTransformMethod(short value)](#setBumpMapMapperAutoTransformMethod-short) | Gets or sets the bump map mapper automatic transform method. |
-| [getBumpMapMapperTransformMatrix()](#getBumpMapMapperTransformMatrix) | Gets or sets the bump map mapper transform matrix. |
-| [setBumpMapMapperTransformMatrix(List<Double> value)](#setBumpMapMapperTransformMatrix-java.util.List) | Gets or sets the bump map mapper transform matrix. |
-| [getRefractionIndex()](#getRefractionIndex) | Gets or sets the index of the refraction. |
-| [setRefractionIndex(Double value)](#setRefractionIndex-java.lang.Double) | Gets or sets the index of the refraction. |
-| [getRefractionMapBlendFactor()](#getRefractionMapBlendFactor) | Gets or sets the refraction map blend factor. |
-| [setRefractionMapBlendFactor(Double value)](#setRefractionMapBlendFactor-java.lang.Double) | Gets or sets the refraction map blend factor. |
-| [getRefractionMapSource()](#getRefractionMapSource) | Gets or sets the refraction map source. |
-| [setRefractionMapSource(short value)](#setRefractionMapSource-short) | Gets or sets the refraction map source. |
-| [getRefractionMapFileName()](#getRefractionMapFileName) | Gets or sets the name of the refraction map file. |
-| [setRefractionMapFileName(String value)](#setRefractionMapFileName-java.lang.String) | Gets or sets the name of the refraction map file. |
-| [getRefractionMapMapperProjectionMethod()](#getRefractionMapMapperProjectionMethod) | Gets or sets the refraction map mapper projection method. |
-| [setRefractionMapMapperProjectionMethod(Short value)](#setRefractionMapMapperProjectionMethod-java.lang.Short) | Gets or sets the refraction map mapper projection method. |
-| [getRefractionMapMapperTilingMethod()](#getRefractionMapMapperTilingMethod) | Gets or sets the refraction map mapper tiling method. |
-| [setRefractionMapMapperTilingMethod(Short value)](#setRefractionMapMapperTilingMethod-java.lang.Short) | Gets or sets the refraction map mapper tiling method. |
-| [getRefractionMapMapperAutoTransformMethod()](#getRefractionMapMapperAutoTransformMethod) | Gets or sets the refraction map mapper automatic transform method. |
-| [setRefractionMapMapperAutoTransformMethod(Short value)](#setRefractionMapMapperAutoTransformMethod-java.lang.Short) | Gets or sets the refraction map mapper automatic transform method. |
-| [getRefractionMapMapperTransformMatrix()](#getRefractionMapMapperTransformMatrix) | Gets or sets the refraction map mapper transform matrix. |
-| [setRefractionMapMapperTransformMatrix(List<Double> value)](#setRefractionMapMapperTransformMatrix-java.util.List) | Gets or sets the refraction map mapper transform matrix. |
-| [getColorBleedScale()](#getColorBleedScale) | Gets or sets the color bleed scale. |
-| [setColorBleedScale(Double value)](#setColorBleedScale-java.lang.Double) | Gets or sets the color bleed scale. |
-| [getIndirectDumpScale()](#getIndirectDumpScale) | Gets or sets the indirect dump scale. |
-| [setIndirectDumpScale(Double value)](#setIndirectDumpScale-java.lang.Double) | Gets or sets the indirect dump scale. |
-| [getReflectanceScale()](#getReflectanceScale) | Gets or sets the reflectance scale. |
-| [setReflectanceScale(Double value)](#setReflectanceScale-java.lang.Double) | Gets or sets the reflectance scale. |
-| [getTransmittanceScale()](#getTransmittanceScale) | Gets or sets the transmittance scale. |
-| [setTransmittanceScale(Double value)](#setTransmittanceScale-java.lang.Double) | Gets or sets the transmittance scale. |
-| [getTwoSidedMaterial()](#getTwoSidedMaterial) | Gets or sets the two sided material. |
-| [setTwoSidedMaterial(Boolean value)](#setTwoSidedMaterial-java.lang.Boolean) | Gets or sets the two sided material. |
-| [getLuminance()](#getLuminance) | Gets or sets the luminance. |
-| [setLuminance(Double value)](#setLuminance-java.lang.Double) | Gets or sets the luminance. |
-| [getLuminanceMode()](#getLuminanceMode) | Gets or sets the luminance mode. |
-| [setLuminanceMode(Short value)](#setLuminanceMode-java.lang.Short) | Gets or sets the luminance mode. |
-| [getNormalMapMethod()](#getNormalMapMethod) | Gets or sets the normal map method. |
-| [setNormalMapMethod(Short value)](#setNormalMapMethod-java.lang.Short) | Gets or sets the normal map method. |
-| [getNormalMapStrength()](#getNormalMapStrength) | Gets or sets the normal map strength. |
-| [setNormalMapStrength(Double value)](#setNormalMapStrength-java.lang.Double) | Gets or sets the normal map strength. |
-| [getNormalMapBlendFactor()](#getNormalMapBlendFactor) | Gets or sets the normal map blend factor. |
-| [setNormalMapBlendFactor(Double value)](#setNormalMapBlendFactor-java.lang.Double) | Gets or sets the normal map blend factor. |
-| [getNormalMapSource()](#getNormalMapSource) | Gets or sets the normal map source. |
-| [setNormalMapSource(Short value)](#setNormalMapSource-java.lang.Short) | Gets or sets the normal map source. |
-| [getNormalMapSourceFileName()](#getNormalMapSourceFileName) | Gets or sets the name of the normal map source file. |
-| [setNormalMapSourceFileName(String value)](#setNormalMapSourceFileName-java.lang.String) | Gets or sets the name of the normal map source file. |
-| [getNormalMapperProjection()](#getNormalMapperProjection) | Gets or sets the normal mapper projection. |
-| [setNormalMapperProjection(Short value)](#setNormalMapperProjection-java.lang.Short) | Gets or sets the normal mapper projection. |
-| [getNormalMapperTiling()](#getNormalMapperTiling) | Gets or sets the normal mapper tiling. |
-| [setNormalMapperTiling(Short value)](#setNormalMapperTiling-java.lang.Short) | Gets or sets the normal mapper tiling. |
-| [getNormalMapperAutoTransform()](#getNormalMapperAutoTransform) | Gets or sets the normal mapper automatic transform. |
-| [setNormalMapperAutoTransform(Short value)](#setNormalMapperAutoTransform-java.lang.Short) | Gets or sets the normal mapper automatic transform. |
-| [getNormalMapperTransform()](#getNormalMapperTransform) | Gets or sets the normal mapper transform. |
-| [setNormalMapperTransform(Double value)](#setNormalMapperTransform-java.lang.Double) | Gets or sets the normal mapper transform. |
-| [getMaterialsAnonymous()](#getMaterialsAnonymous) | Gets or sets the materials anonymous. |
-| [setMaterialsAnonymous(Boolean value)](#setMaterialsAnonymous-java.lang.Boolean) | Gets or sets the materials anonymous. |
-| [getGlobalIlluminationMode()](#getGlobalIlluminationMode) | Gets or sets the global illumination mode. |
-| [setGlobalIlluminationMode(Short value)](#setGlobalIlluminationMode-java.lang.Short) | Gets or sets the global illumination mode. |
-| [getFinalGatherMode()](#getFinalGatherMode) | Gets or sets the final gather mode. |
-| [setFinalGatherMode(Short value)](#setFinalGatherMode-java.lang.Short) | Gets or sets the final gather mode. |
-| [getGenProcName()](#getGenProcName) | Gets or sets the name of the gen proc. |
-| [setGenProcName(String value)](#setGenProcName-java.lang.String) | Gets or sets the name of the gen proc. |
-| [getGenProcValBool()](#getGenProcValBool) | Gets or sets the gen proc value bool. |
-| [setGenProcValBool(Boolean value)](#setGenProcValBool-java.lang.Boolean) | Gets or sets the gen proc value bool. |
-| [getGenProcValInt()](#getGenProcValInt) | Gets or sets the gen proc value int. |
-| [setGenProcValInt(Short value)](#setGenProcValInt-java.lang.Short) | Gets or sets the gen proc value int. |
-| [getGenProcValReal()](#getGenProcValReal) | Gets or sets the gen proc value real. |
-| [setGenProcValReal(Double value)](#setGenProcValReal-java.lang.Double) | Gets or sets the gen proc value real. |
-| [getGenProcValText()](#getGenProcValText) | Gets or sets the gen proc value text. |
-| [setGenProcValText(String value)](#setGenProcValText-java.lang.String) | Gets or sets the gen proc value text. |
-| [getGenProcTableEnd()](#getGenProcTableEnd) | Gets or sets the gen proc table end. |
-| [setGenProcTableEnd(Boolean value)](#setGenProcTableEnd-java.lang.Boolean) | Gets or sets the gen proc table end. |
-| [getGenProcValColorIndex()](#getGenProcValColorIndex) | Gets or sets the index of the gen proc value color. |
-| [setGenProcValColorIndex(Integer value)](#setGenProcValColorIndex-java.lang.Integer) | Gets or sets the index of the gen proc value color. |
-| [getGenProcValColorRGB()](#getGenProcValColorRGB) | Gets or sets the gen proc value color RGB. |
-| [setGenProcValColorRGB(Integer value)](#setGenProcValColorRGB-java.lang.Integer) | Gets or sets the gen proc value color RGB. |
-| [getGenProcValColorName()](#getGenProcValColorName) | Gets or sets the name of the gen proc value color. |
-| [setGenProcValColorName(String value)](#setGenProcValColorName-java.lang.String) | Gets or sets the name of the gen proc value color. |
-| [getMapUTile()](#getMapUTile) | Gets or sets the map u tile. |
-| [setMapUTile(Short value)](#setMapUTile-java.lang.Short) | Gets or sets the map u tile. |
-| [getTranslucence()](#getTranslucence) | Gets or sets the translucence. |
-| [setTranslucence(Double value)](#setTranslucence-java.lang.Double) | Gets or sets the translucence. |
-| [getSelfIlluminaton()](#getSelfIlluminaton) | Gets or sets the self illuminaton. |
-| [setSelfIlluminaton(Integer value)](#setSelfIlluminaton-java.lang.Integer) | Gets or sets the self illuminaton. |
-| [getReflectivity()](#getReflectivity) | Gets or sets the reflectivity. |
-| [setReflectivity(Double value)](#setReflectivity-java.lang.Double) | Gets or sets the reflectivity. |
-| [getIlluminationModel()](#getIlluminationModel) | Gets or sets the illumination model. |
-| [setIlluminationModel(Integer value)](#setIlluminationModel-java.lang.Integer) | Gets or sets the illumination model. |
-| [getChannelFlags()](#getChannelFlags) | Gets or sets the channel flags. |
-| [setChannelFlags(Integer value)](#setChannelFlags-java.lang.Integer) | Gets or sets the channel flags. |
-| [getAttribute282()](#getAttribute282) | Gets or sets the 282 attribute. |
-| [setAttribute282(Short value)](#setAttribute282-java.lang.Short) | Gets or sets the 282 attribute. |
+| [equals](#equals)(Object) |  |
+| [getAmbientColor](#getambientcolor)() | Returns the ambient color component of the material. |
+| [getApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getapplicationcodescontainer)() | Returns the application defined codes container. |
+| [getAttribute097](#getattribute097)() | Returns the attribute97. |
+| [getAttribute098](#getattribute098)() | Returns the attribute098. |
+| [getAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattribute102values)() | Returns the attribute102 values. |
+| [getAttribute277](#getattribute277)() | Returns the attribute277. |
+| [getAttribute280](#getattribute280)() | Returns the attribute280. |
+| [getAttribute281](#getattribute281)() | Returns the attribute281. |
+| [getAttribute466](#getattribute466)() | Returns the attribute466. |
+| [getAttribute467](#getattribute467)() | Returns the attribute467. |
+| [getAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getattributes)() | Returns the attributes. |
+| [getBumpMap](#getbumpmap)() | Returns the bump map of the material. |
+| [getChannelFlags](#getchannelflags)() | Returns the channel flags. |
+| [getChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#getchildobjects)() | Returns the child objects. |
+| [getClass](#getclass)() |  |
+| [getColorBleedScale](#getcolorbleedscale)() | Returns the color bleed scale. |
+| [getDescription](#getdescription)() | Returns the description. |
+| [getDiffuseColor](#getdiffusecolor)() | Returns the diffuse color component of the material. |
+| [getDiffuseMap](#getdiffusemap)() | Returns the diffuse map of the material. |
+| [getEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getembeddedobjectscontainer)() | Returns the embedded objects container. |
+| [getFinalGatherMode](#getfinalgathermode)() | Returns the final gather mode. |
+| [getGenProcName](#getgenprocname)() | Returns the name of the gen proc. |
+| [getGenProcTableEnd](#getgenproctableend)() | Returns the gen proc table end. |
+| [getGenProcValBool](#getgenprocvalbool)() | Returns the gen proc value bool. |
+| [getGenProcValColorIndex](#getgenprocvalcolorindex)() | Returns the index of the gen proc value color. |
+| [getGenProcValColorName](#getgenprocvalcolorname)() | Returns the name of the gen proc value color. |
+| [getGenProcValColorRGB](#getgenprocvalcolorrgb)() | Returns the gen proc value color RGB. |
+| [getGenProcValInt](#getgenprocvalint)() | Returns the gen proc value int. |
+| [getGenProcValReal](#getgenprocvalreal)() | Returns the gen proc value real. |
+| [getGenProcValText](#getgenprocvaltext)() | Returns the gen proc value text. |
+| [getGlobalIlluminationMode](#getglobalilluminationmode)() | Returns the global illumination mode. |
+| [getHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#gethardowner)() | Returns the hard owner. |
+| [getIlluminationModel](#getilluminationmodel)() | Returns the illumination model. |
+| [getIndirectDumpScale](#getindirectdumpscale)() | Returns the indirect dump scale. |
+| [getLuminance](#getluminance)() | Returns the luminance. |
+| [getLuminanceMode](#getluminancemode)() | Returns the luminance mode. |
+| [getMapUTile](#getmaputile)() | Returns the map u tile. |
+| [getMaterialName](#getmaterialname)() | Returns the name of the material. |
+| [getMaterialsAnonymous](#getmaterialsanonymous)() | Returns the materials anonymous. |
+| [getMode](#getmode)() | Returns the 282 attribute. |
+| [getNormalMapBlendFactor](#getnormalmapblendfactor)() | Returns the normal map blend factor. |
+| [getNormalMapMethod](#getnormalmapmethod)() | Returns the normal map method. |
+| [getNormalMapSource](#getnormalmapsource)() | Returns the normal map source. |
+| [getNormalMapSourceFileName](#getnormalmapsourcefilename)() | Returns the name of the normal map source file. |
+| [getNormalMapStrength](#getnormalmapstrength)() | Returns the normal map strength. |
+| [getNormalMapperAutoTransform](#getnormalmapperautotransform)() | Returns the normal mapper automatic transform. |
+| [getNormalMapperProjection](#getnormalmapperprojection)() | Returns the normal mapper projection. |
+| [getNormalMapperTiling](#getnormalmappertiling)() | Returns the normal mapper tiling. |
+| [getNormalMapperTransform](#getnormalmappertransform)() | Returns the normal mapper transform. |
+| [getNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getnumreactors)() | The Numreactors. |
+| [getObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getobjecthandle)() | Returns the object handle. |
+| [getOpacityMap](#getopacitymap)() | Returns the opacity map of the material. |
+| [getOpacityPercent](#getopacitypercent)() | Returns the opacity percent. |
+| [getReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getreactors)() | Get or sets the reactors handle. |
+| [getReflectanceScale](#getreflectancescale)() | Returns the reflectance scale. |
+| [getReflectionMap](#getreflectionmap)() | Returns the reflection map of the material. |
+| [getReflectivity](#getreflectivity)() | Returns the reflectivity. |
+| [getRefractionIndex](#getrefractionindex)() | Returns the index of the refraction. |
+| [getRefractionMap](#getrefractionmap)() | Returns the refraction map of the material. |
+| [getSelfIllumination](#getselfillumination)() | Returns the self illuminaton. |
+| [getSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getsoftowner)() | Returns the soft owner. |
+| [getSpecularColor](#getspecularcolor)() | Returns the specular color component of the material. |
+| [getSpecularGlossFactor](#getspecularglossfactor)() | Returns the specular gloss factor. |
+| [getSpecularMap](#getspecularmap)() | Returns the specular map of the material. |
+| [getStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#getstorageflag)() | Returns a value indicating that this entity has associated binary data in the data store. |
+| [getTranslucence](#gettranslucence)() | Returns the translucence. |
+| [getTransmittanceScale](#gettransmittancescale)() | Returns the transmittance scale. |
+| [getTwoSidedMaterial](#gettwosidedmaterial)() | Returns the two sided material. |
+| [getTypeName](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#gettypename)() | Returns the name of the type. |
+| [getUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getuid)() | Identifier to use if object handle doesn't work. Done as method not to disturb FileComparer's property comparer |
+| [getXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#getxdatacontainer)() | Returns the xdata container. |
+| [hashCode](#hashcode)() |  |
+| [isSoftOwnerSet](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#issoftownerset)() | Returns a value indicating whether soft owner is set. |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [setAmbientColor](#setambientcolor)(CadMaterialColor) | Sets the ambient color component of the material. |
+| [setApplicationCodesContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setapplicationcodescontainer)(CadApplicationCodesContainer) | Sets the application defined codes container. |
+| [setAttribute097](#setattribute097)(Long) | Sets the attribute97. |
+| [setAttribute098](#setattribute098)(Long) | Sets the attribute098. |
+| [setAttribute102Values](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattribute102values)(List&lt;CadCodeValue&gt;) | Sets the attribute102 values. |
+| [setAttribute277](#setattribute277)(Short) | Sets the attribute277. |
+| [setAttribute280](#setattribute280)(Short) | Sets the attribute280. |
+| [setAttribute281](#setattribute281)(Short) | Sets the attribute281. |
+| [setAttribute466](#setattribute466)(List&lt;Double&gt;) | Sets the attribute466. |
+| [setAttribute467](#setattribute467)(Double) | Sets the attribute467. |
+| [setAttributes](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setattributes)(List&lt;CadObjectAttribute&gt;) | Sets the attributes. |
+| [setBumpMap](#setbumpmap)(CadMaterialMap) | Sets the bump map of the material. |
+| [setChannelFlags](#setchannelflags)(Byte) | Sets the channel flags. |
+| [setChildObjects](../../com.aspose.cad.fileformats.cad.cadobjects/cadbaseobject/#setchildobjects)(List&lt;CadObjectBase&gt;) | Sets the child objects. |
+| [setColorBleedScale](#setcolorbleedscale)(Double) | Sets the color bleed scale. |
+| [setDescription](#setdescription)(String) | Sets the description. |
+| [setDiffuseColor](#setdiffusecolor)(CadMaterialColor) | Sets the diffuse color component of the material. |
+| [setDiffuseMap](#setdiffusemap)(CadMaterialMap) | Sets the diffuse map of the material. |
+| [setEmbeddedObjectsContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setembeddedobjectscontainer)(CadEmbeddedObjectContainer) | Sets the embedded objects container. |
+| [setFinalGatherMode](#setfinalgathermode)(Short) | Sets the final gather mode. |
+| [setGenProcName](#setgenprocname)(String) | Sets the name of the gen proc. |
+| [setGenProcTableEnd](#setgenproctableend)(Boolean) | Sets the gen proc table end. |
+| [setGenProcValBool](#setgenprocvalbool)(Boolean) | Sets the gen proc value bool. |
+| [setGenProcValColorIndex](#setgenprocvalcolorindex)(Integer) | Sets the index of the gen proc value color. |
+| [setGenProcValColorName](#setgenprocvalcolorname)(String) | Sets the name of the gen proc value color. |
+| [setGenProcValColorRGB](#setgenprocvalcolorrgb)(Integer) | Sets the gen proc value color RGB. |
+| [setGenProcValInt](#setgenprocvalint)(Short) | Sets the gen proc value int. |
+| [setGenProcValReal](#setgenprocvalreal)(Double) | Sets the gen proc value real. |
+| [setGenProcValText](#setgenprocvaltext)(String) | Sets the gen proc value text. |
+| [setGlobalIlluminationMode](#setglobalilluminationmode)(Short) | Sets the global illumination mode. |
+| [setHardOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#sethardowner)(String) | Sets the hard owner. |
+| [setIlluminationModel](#setilluminationmodel)(CadMaterialIlluminationModel) | Sets the illumination model. |
+| [setIndirectDumpScale](#setindirectdumpscale)(Double) | Sets the indirect dump scale. |
+| [setLuminance](#setluminance)(Double) | Sets the luminance. |
+| [setLuminanceMode](#setluminancemode)(Short) | Sets the luminance mode. |
+| [setMapUTile](#setmaputile)(Short) | Sets the map u tile. |
+| [setMaterialName](#setmaterialname)(String) | Sets the name of the material. |
+| [setMaterialsAnonymous](#setmaterialsanonymous)(Boolean) | Sets the materials anonymous. |
+| [setMode](#setmode)(CadMaterialMode) | Sets the 282 attribute. |
+| [setNormalMapBlendFactor](#setnormalmapblendfactor)(Double) | Sets the normal map blend factor. |
+| [setNormalMapMethod](#setnormalmapmethod)(Short) | Sets the normal map method. |
+| [setNormalMapSource](#setnormalmapsource)(Short) | Sets the normal map source. |
+| [setNormalMapSourceFileName](#setnormalmapsourcefilename)(String) | Sets the name of the normal map source file. |
+| [setNormalMapStrength](#setnormalmapstrength)(Double) | Sets the normal map strength. |
+| [setNormalMapperAutoTransform](#setnormalmapperautotransform)(Short) | Sets the normal mapper automatic transform. |
+| [setNormalMapperProjection](#setnormalmapperprojection)(Short) | Sets the normal mapper projection. |
+| [setNormalMapperTiling](#setnormalmappertiling)(Short) | Sets the normal mapper tiling. |
+| [setNormalMapperTransform](#setnormalmappertransform)(Double) | Sets the normal mapper transform. |
+| [setNumreactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setnumreactors)(int) | The Numreactors |
+| [setObjectHandle](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setobjecthandle)(String) | Sets the object handle. |
+| [setOpacityMap](#setopacitymap)(CadMaterialMap) | Sets the opacity map of the material. |
+| [setOpacityPercent](#setopacitypercent)(Double) | Sets the opacity percent. |
+| [setReactors](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setreactors)(List&lt;String&gt;) | Get or sets the reactors handle |
+| [setReflectanceScale](#setreflectancescale)(Double) | Sets the reflectance scale. |
+| [setReflectionMap](#setreflectionmap)(CadMaterialMap) | Sets the reflection map of the material. |
+| [setReflectivity](#setreflectivity)(Double) | Sets the reflectivity. |
+| [setRefractionIndex](#setrefractionindex)(Double) | Sets the index of the refraction. |
+| [setRefractionMap](#setrefractionmap)(CadMaterialMap) | Sets the refraction map of the material. |
+| [setSelfIllumination](#setselfillumination)(Double) | Sets the self illuminaton. |
+| [setSoftOwner](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setsoftowner)(String) | Sets the soft owner. |
+| [setSpecularColor](#setspecularcolor)(CadMaterialColor) | Sets the specular color component of the material. |
+| [setSpecularGlossFactor](#setspecularglossfactor)(Double) | Sets the specular gloss factor. |
+| [setSpecularMap](#setspecularmap)(CadMaterialMap) | Sets the specular map of the material. |
+| [setStorageFlag](../../com.aspose.cad.fileformats.cad.cadobjects/cadownedobjectbase/#setstorageflag)(boolean) | Sets a value indicating that this entity has associated binary data in the data store. |
+| [setTranslucence](#settranslucence)(Double) | Sets the translucence. |
+| [setTransmittanceScale](#settransmittancescale)(Double) | Sets the transmittance scale. |
+| [setTwoSidedMaterial](#settwosidedmaterial)(Boolean) | Sets the two sided material. |
+| [setUID](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setuid)(String) | Sets |
+| [setXdataContainer](../../com.aspose.cad.fileformats.cad.cadobjects/cadobjectbase/#setxdatacontainer)(CadXdataContainer) | Sets the xdata container. |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### CadMaterial() {#CadMaterial}
+### CadMaterial() {#constructor}
+
+Initializes a new instance of the [`CadMaterial`](../cadmaterial/) class.
+
+### equals(Object) {#equals}
+
 ```java
-public CadMaterial()
+public boolean equals(Object arg0)
 ```
-
-Initializes a new instance of the CadMaterial class.
-
-### getMaterialName() {#getMaterialName}
-```java
-public final String getMaterialName()
-```
-
-Gets or sets the name of the material.
-
-**Returns:** String - The name of the material.
-
-### setMaterialName(String value) {#setMaterialName-java.lang.String}
-```java
-public final void setMaterialName(String value)
-```
-
-Gets or sets the name of the material.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The name of the material. |
+| arg0 | Object |  |
 
-### getDescription() {#getDescription}
+**Returns:** boolean
+
+### getAmbientColor() {#getambientcolor}
+
+Returns the ambient color component of the material.
+
+```java
+public final CadMaterialColor getAmbientColor()
+```
+
+**Returns:** the ambient color component of the material.
+
+### getAttribute097() {#getattribute097}
+
+Returns the attribute97.
+
+```java
+public final Long getAttribute097()
+```
+
+**Returns:** The attribute97.
+
+### getAttribute098() {#getattribute098}
+
+Returns the attribute098.
+
+```java
+public final Long getAttribute098()
+```
+
+**Returns:** The attribute098.
+
+### getAttribute277() {#getattribute277}
+
+Returns the attribute277.
+
+```java
+public final Short getAttribute277()
+```
+
+**Returns:** The attribute277.
+
+### getAttribute280() {#getattribute280}
+
+Returns the attribute280.
+
+```java
+public final Short getAttribute280()
+```
+
+**Returns:** The attribute280.
+
+### getAttribute281() {#getattribute281}
+
+Returns the attribute281.
+
+```java
+public final Short getAttribute281()
+```
+
+**Returns:** The attribute281.
+
+### getAttribute466() {#getattribute466}
+
+Returns the attribute466.
+
+```java
+public final List<Double> getAttribute466()
+```
+
+**Returns:** The attribute466.
+
+### getAttribute467() {#getattribute467}
+
+Returns the attribute467.
+
+```java
+public final Double getAttribute467()
+```
+
+**Returns:** The attribute467.
+
+### getBumpMap() {#getbumpmap}
+
+Returns the bump map of the material.
+
+```java
+public final CadMaterialMap getBumpMap()
+```
+
+**Returns:** the bump map of the material.
+
+### getChannelFlags() {#getchannelflags}
+
+Returns the channel flags.
+
+```java
+public final Byte getChannelFlags()
+```
+
+**Returns:** The channel flags.
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getColorBleedScale() {#getcolorbleedscale}
+
+Returns the color bleed scale.
+
+The color bleed scale.
+
+```java
+public final Double getColorBleedScale()
+```
+
+**Returns:** the color bleed scale.
+
+### getDescription() {#getdescription}
+
+Returns the description.
+
 ```java
 public final String getDescription()
 ```
 
-Gets or sets the description.
+**Returns:** The description.
 
-**Returns:** String - The description.
+### getDiffuseColor() {#getdiffusecolor}
 
-### setDescription(String value) {#setDescription-java.lang.String}
+Returns the diffuse color component of the material.
+
+```java
+public final CadMaterialColor getDiffuseColor()
+```
+
+**Returns:** the diffuse color component of the material.
+
+### getDiffuseMap() {#getdiffusemap}
+
+Returns the diffuse map of the material.
+
+```java
+public final CadMaterialMap getDiffuseMap()
+```
+
+**Returns:** the diffuse map of the material.
+
+### getFinalGatherMode() {#getfinalgathermode}
+
+Returns the final gather mode.
+
+The final gather mode.
+
+```java
+public final Short getFinalGatherMode()
+```
+
+**Returns:** the final gather mode.
+
+### getGenProcName() {#getgenprocname}
+
+Returns the name of the gen proc.
+
+The name of the gen proc.
+
+```java
+public final String getGenProcName()
+```
+
+**Returns:** the name of the gen proc.
+
+### getGenProcTableEnd() {#getgenproctableend}
+
+Returns the gen proc table end.
+
+The gen proc table end.
+
+```java
+public final Boolean getGenProcTableEnd()
+```
+
+**Returns:** the gen proc table end.
+
+### getGenProcValBool() {#getgenprocvalbool}
+
+Returns the gen proc value bool.
+
+The gen proc value bool.
+
+```java
+public final Boolean getGenProcValBool()
+```
+
+**Returns:** the gen proc value bool.
+
+### getGenProcValColorIndex() {#getgenprocvalcolorindex}
+
+Returns the index of the gen proc value color.
+
+The index of the gen proc value color.
+
+```java
+public final Integer getGenProcValColorIndex()
+```
+
+**Returns:** the index of the gen proc value color.
+
+### getGenProcValColorName() {#getgenprocvalcolorname}
+
+Returns the name of the gen proc value color.
+
+The name of the gen proc value color.
+
+```java
+public final String getGenProcValColorName()
+```
+
+**Returns:** the name of the gen proc value color.
+
+### getGenProcValColorRGB() {#getgenprocvalcolorrgb}
+
+Returns the gen proc value color RGB.
+
+The gen proc value color RGB.
+
+```java
+public final Integer getGenProcValColorRGB()
+```
+
+**Returns:** the gen proc value color RGB.
+
+### getGenProcValInt() {#getgenprocvalint}
+
+Returns the gen proc value int.
+
+The gen proc value int.
+
+```java
+public final Short getGenProcValInt()
+```
+
+**Returns:** the gen proc value int.
+
+### getGenProcValReal() {#getgenprocvalreal}
+
+Returns the gen proc value real.
+
+The gen proc value real.
+
+```java
+public final Double getGenProcValReal()
+```
+
+**Returns:** the gen proc value real.
+
+### getGenProcValText() {#getgenprocvaltext}
+
+Returns the gen proc value text.
+
+The gen proc value text.
+
+```java
+public final String getGenProcValText()
+```
+
+**Returns:** the gen proc value text.
+
+### getGlobalIlluminationMode() {#getglobalilluminationmode}
+
+Returns the global illumination mode.
+
+The global illumination mode.
+
+```java
+public final Short getGlobalIlluminationMode()
+```
+
+**Returns:** the global illumination mode.
+
+### getIlluminationModel() {#getilluminationmodel}
+
+Returns the illumination model.
+
+```java
+public final CadMaterialIlluminationModel getIlluminationModel()
+```
+
+**Returns:** The illumination model.
+
+### getIndirectDumpScale() {#getindirectdumpscale}
+
+Returns the indirect dump scale.
+
+The indirect dump scale.
+
+```java
+public final Double getIndirectDumpScale()
+```
+
+**Returns:** the indirect dump scale.
+
+### getLuminance() {#getluminance}
+
+Returns the luminance.
+
+The luminance.
+
+```java
+public final Double getLuminance()
+```
+
+**Returns:** the luminance.
+
+### getLuminanceMode() {#getluminancemode}
+
+Returns the luminance mode.
+
+The luminance mode.
+
+```java
+public final Short getLuminanceMode()
+```
+
+**Returns:** the luminance mode.
+
+### getMapUTile() {#getmaputile}
+
+Returns the map u tile.
+
+The map u tile.
+
+```java
+public final Short getMapUTile()
+```
+
+**Returns:** the map u tile.
+
+### getMaterialName() {#getmaterialname}
+
+Returns the name of the material.
+
+```java
+public final String getMaterialName()
+```
+
+**Returns:** The name of the material.
+
+### getMaterialsAnonymous() {#getmaterialsanonymous}
+
+Returns the materials anonymous.
+
+The materials anonymous.
+
+```java
+public final Boolean getMaterialsAnonymous()
+```
+
+**Returns:** the materials anonymous.
+
+### getMode() {#getmode}
+
+Returns the 282 attribute.
+
+```java
+public final CadMaterialMode getMode()
+```
+
+**Returns:** The 282 attribute.
+
+### getNormalMapBlendFactor() {#getnormalmapblendfactor}
+
+Returns the normal map blend factor.
+
+The normal map blend factor.
+
+```java
+public final Double getNormalMapBlendFactor()
+```
+
+**Returns:** the normal map blend factor.
+
+### getNormalMapMethod() {#getnormalmapmethod}
+
+Returns the normal map method.
+
+The normal map method.
+
+```java
+public final Short getNormalMapMethod()
+```
+
+**Returns:** the normal map method.
+
+### getNormalMapSource() {#getnormalmapsource}
+
+Returns the normal map source.
+
+The normal map source.
+
+```java
+public final Short getNormalMapSource()
+```
+
+**Returns:** the normal map source.
+
+### getNormalMapSourceFileName() {#getnormalmapsourcefilename}
+
+Returns the name of the normal map source file.
+
+The name of the normal map source file.
+
+```java
+public final String getNormalMapSourceFileName()
+```
+
+**Returns:** the name of the normal map source file.
+
+### getNormalMapStrength() {#getnormalmapstrength}
+
+Returns the normal map strength.
+
+The normal map strength.
+
+```java
+public final Double getNormalMapStrength()
+```
+
+**Returns:** the normal map strength.
+
+### getNormalMapperAutoTransform() {#getnormalmapperautotransform}
+
+Returns the normal mapper automatic transform.
+
+The normal mapper automatic transform.
+
+```java
+public final Short getNormalMapperAutoTransform()
+```
+
+**Returns:** the normal mapper automatic transform.
+
+### getNormalMapperProjection() {#getnormalmapperprojection}
+
+Returns the normal mapper projection.
+
+The normal mapper projection.
+
+```java
+public final Short getNormalMapperProjection()
+```
+
+**Returns:** the normal mapper projection.
+
+### getNormalMapperTiling() {#getnormalmappertiling}
+
+Returns the normal mapper tiling.
+
+The normal mapper tiling.
+
+```java
+public final Short getNormalMapperTiling()
+```
+
+**Returns:** the normal mapper tiling.
+
+### getNormalMapperTransform() {#getnormalmappertransform}
+
+Returns the normal mapper transform.
+
+The normal mapper transform.
+
+```java
+public final Double getNormalMapperTransform()
+```
+
+**Returns:** the normal mapper transform.
+
+### getOpacityMap() {#getopacitymap}
+
+Returns the opacity map of the material.
+
+```java
+public final CadMaterialMap getOpacityMap()
+```
+
+**Returns:** the opacity map of the material.
+
+### getOpacityPercent() {#getopacitypercent}
+
+Returns the opacity percent.
+
+```java
+public final Double getOpacityPercent()
+```
+
+**Returns:** The opacity percent.
+
+### getReflectanceScale() {#getreflectancescale}
+
+Returns the reflectance scale.
+
+The reflectance scale.
+
+```java
+public final Double getReflectanceScale()
+```
+
+**Returns:** the reflectance scale.
+
+### getReflectionMap() {#getreflectionmap}
+
+Returns the reflection map of the material.
+
+```java
+public final CadMaterialMap getReflectionMap()
+```
+
+**Returns:** the reflection map of the material.
+
+### getReflectivity() {#getreflectivity}
+
+Returns the reflectivity.
+
+The reflectivity.
+
+```java
+public final Double getReflectivity()
+```
+
+**Returns:** the reflectivity.
+
+### getRefractionIndex() {#getrefractionindex}
+
+Returns the index of the refraction.
+
+The index of the refraction.
+
+```java
+public final Double getRefractionIndex()
+```
+
+**Returns:** the index of the refraction.
+
+### getRefractionMap() {#getrefractionmap}
+
+Returns the refraction map of the material.
+
+```java
+public final CadMaterialMap getRefractionMap()
+```
+
+**Returns:** the refraction map of the material.
+
+### getSelfIllumination() {#getselfillumination}
+
+Returns the self illuminaton.
+
+```java
+public final Double getSelfIllumination()
+```
+
+**Returns:** The self illuminaton.
+
+### getSpecularColor() {#getspecularcolor}
+
+Returns the specular color component of the material.
+
+```java
+public final CadMaterialColor getSpecularColor()
+```
+
+**Returns:** the specular color component of the material.
+
+### getSpecularGlossFactor() {#getspecularglossfactor}
+
+Returns the specular gloss factor.
+
+```java
+public final Double getSpecularGlossFactor()
+```
+
+**Returns:** The specular gloss factor.
+
+### getSpecularMap() {#getspecularmap}
+
+Returns the specular map of the material.
+
+```java
+public final CadMaterialMap getSpecularMap()
+```
+
+**Returns:** the specular map of the material.
+
+### getTranslucence() {#gettranslucence}
+
+Returns the translucence.
+
+The translucence.
+
+```java
+public final Double getTranslucence()
+```
+
+**Returns:** the translucence.
+
+### getTransmittanceScale() {#gettransmittancescale}
+
+Returns the transmittance scale.
+
+The transmittance scale.
+
+```java
+public final Double getTransmittanceScale()
+```
+
+**Returns:** the transmittance scale.
+
+### getTwoSidedMaterial() {#gettwosidedmaterial}
+
+Returns the two sided material.
+
+The two sided material.
+
+```java
+public final Boolean getTwoSidedMaterial()
+```
+
+**Returns:** the two sided material.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### setAmbientColor(CadMaterialColor) {#setambientcolor}
+
+Sets the ambient color component of the material.
+
+```java
+public final void setAmbientColor(CadMaterialColor value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadMaterialColor | The value to set. |
+
+### setAttribute097(Long) {#setattribute097}
+
+Sets the attribute97.
+
+```java
+public final void setAttribute097(Long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Long | The attribute97. |
+
+### setAttribute098(Long) {#setattribute098}
+
+Sets the attribute098.
+
+```java
+public final void setAttribute098(Long value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Long | The attribute098. |
+
+### setAttribute277(Short) {#setattribute277}
+
+Sets the attribute277.
+
+```java
+public final void setAttribute277(Short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | The attribute277. |
+
+### setAttribute280(Short) {#setattribute280}
+
+Sets the attribute280.
+
+```java
+public final void setAttribute280(Short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | The attribute280. |
+
+### setAttribute281(Short) {#setattribute281}
+
+Sets the attribute281.
+
+```java
+public final void setAttribute281(Short value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Short | The attribute281. |
+
+### setAttribute466(List&lt;Double&gt;) {#setattribute466}
+
+Sets the attribute466.
+
+```java
+public final void setAttribute466(List<Double> value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | List<Double> | The attribute466. |
+
+### setAttribute467(Double) {#setattribute467}
+
+Sets the attribute467.
+
+```java
+public final void setAttribute467(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | The attribute467. |
+
+### setBumpMap(CadMaterialMap) {#setbumpmap}
+
+Sets the bump map of the material.
+
+```java
+public final void setBumpMap(CadMaterialMap value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadMaterialMap | The value to set. |
+
+### setChannelFlags(Byte) {#setchannelflags}
+
+Sets the channel flags.
+
+```java
+public final void setChannelFlags(Byte value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Byte | The channel flags. |
+
+### setColorBleedScale(Double) {#setcolorbleedscale}
+
+Sets the color bleed scale.
+
+The color bleed scale.
+
+```java
+public final void setColorBleedScale(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | the color bleed scale. |
+
+### setDescription(String) {#setdescription}
+
+Sets the description.
+
 ```java
 public final void setDescription(String value)
 ```
-
-Gets or sets the description.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | String | The description. |
 
-### getAmbientColorMethod() {#getAmbientColorMethod}
+### setDiffuseColor(CadMaterialColor) {#setdiffusecolor}
+
+Sets the diffuse color component of the material.
+
 ```java
-public final Short getAmbientColorMethod()
+public final void setDiffuseColor(CadMaterialColor value)
 ```
-
-Gets or sets the ambient color method.
-
-**Returns:** Short - The ambient color method.
-
-### setAmbientColorMethod(Short value) {#setAmbientColorMethod-java.lang.Short}
-```java
-public final void setAmbientColorMethod(Short value)
-```
-
-Gets or sets the ambient color method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The ambient color method. |
+| value | CadMaterialColor | The value to set. |
 
-### getAmbientColorFactor() {#getAmbientColorFactor}
+### setDiffuseMap(CadMaterialMap) {#setdiffusemap}
+
+Sets the diffuse map of the material.
+
 ```java
-public final Double getAmbientColorFactor()
+public final void setDiffuseMap(CadMaterialMap value)
 ```
-
-Gets or sets the ambient color factor.
-
-**Returns:** Double - The ambient color factor.
-
-### setAmbientColorFactor(Double value) {#setAmbientColorFactor-java.lang.Double}
-```java
-public final void setAmbientColorFactor(Double value)
-```
-
-Gets or sets the ambient color factor.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The ambient color factor. |
+| value | CadMaterialMap | The value to set. |
 
-### getAmbientColorValue() {#getAmbientColorValue}
+### setFinalGatherMode(Short) {#setfinalgathermode}
+
+Sets the final gather mode.
+
+The final gather mode.
+
 ```java
-public final int getAmbientColorValue()
+public final void setFinalGatherMode(Short value)
 ```
-
-Gets or sets the ambient color value.
-
-**Returns:** int - The ambient color value.
-
-### setAmbientColorValue(int value) {#setAmbientColorValue-int}
-```java
-public final void setAmbientColorValue(int value)
-```
-
-Gets or sets the ambient color value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The ambient color value. |
+| value | Short | the final gather mode. |
 
-### getDiffuseColorMethod() {#getDiffuseColorMethod}
+### setGenProcName(String) {#setgenprocname}
+
+Sets the name of the gen proc.
+
+The name of the gen proc.
+
 ```java
-public final Short getDiffuseColorMethod()
+public final void setGenProcName(String value)
 ```
-
-Gets or sets the diffuse color method.
-
-**Returns:** Short - The diffuse color method.
-
-### setDiffuseColorMethod(Short value) {#setDiffuseColorMethod-java.lang.Short}
-```java
-public final void setDiffuseColorMethod(Short value)
-```
-
-Gets or sets the diffuse color method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The diffuse color method. |
+| value | String | the name of the gen proc. |
 
-### getDiffuseColorFactor() {#getDiffuseColorFactor}
+### setGenProcTableEnd(Boolean) {#setgenproctableend}
+
+Sets the gen proc table end.
+
+The gen proc table end.
+
 ```java
-public final Double getDiffuseColorFactor()
+public final void setGenProcTableEnd(Boolean value)
 ```
-
-Gets or sets the diffuse color factor.
-
-**Returns:** Double - The diffuse color factor.
-
-### setDiffuseColorFactor(Double value) {#setDiffuseColorFactor-java.lang.Double}
-```java
-public final void setDiffuseColorFactor(Double value)
-```
-
-Gets or sets the diffuse color factor.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The diffuse color factor. |
+| value | Boolean | the gen proc table end. |
 
-### getDiffuseColorValue() {#getDiffuseColorValue}
+### setGenProcValBool(Boolean) {#setgenprocvalbool}
+
+Sets the gen proc value bool.
+
+The gen proc value bool.
+
 ```java
-public final int getDiffuseColorValue()
+public final void setGenProcValBool(Boolean value)
 ```
-
-Gets or sets the diffuse color value.
-
-**Returns:** int - The diffuse color value.
-
-### setDiffuseColorValue(int value) {#setDiffuseColorValue-int}
-```java
-public final void setDiffuseColorValue(int value)
-```
-
-Gets or sets the diffuse color value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The diffuse color value. |
+| value | Boolean | the gen proc value bool. |
 
-### getDiffuseMapBlendFactor() {#getDiffuseMapBlendFactor}
+### setGenProcValColorIndex(Integer) {#setgenprocvalcolorindex}
+
+Sets the index of the gen proc value color.
+
+The index of the gen proc value color.
+
 ```java
-public final Double getDiffuseMapBlendFactor()
+public final void setGenProcValColorIndex(Integer value)
 ```
-
-Gets or sets the diffuse map blend factor.
-
-**Returns:** Double - The diffuse map blend factor.
-
-### setDiffuseMapBlendFactor(Double value) {#setDiffuseMapBlendFactor-java.lang.Double}
-```java
-public final void setDiffuseMapBlendFactor(Double value)
-```
-
-Gets or sets the diffuse map blend factor.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The diffuse map blend factor. |
+| value | Integer | the index of the gen proc value color. |
 
-### getDiffuseMapSource() {#getDiffuseMapSource}
+### setGenProcValColorName(String) {#setgenprocvalcolorname}
+
+Sets the name of the gen proc value color.
+
+The name of the gen proc value color.
+
 ```java
-public final Short getDiffuseMapSource()
+public final void setGenProcValColorName(String value)
 ```
-
-Gets or sets the diffuse map source.
-
-**Returns:** Short - The diffuse map source.
-
-### setDiffuseMapSource(Short value) {#setDiffuseMapSource-java.lang.Short}
-```java
-public final void setDiffuseMapSource(Short value)
-```
-
-Gets or sets the diffuse map source.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The diffuse map source. |
+| value | String | the name of the gen proc value color. |
 
-### getDiffuseMapFileName() {#getDiffuseMapFileName}
+### setGenProcValColorRGB(Integer) {#setgenprocvalcolorrgb}
+
+Sets the gen proc value color RGB.
+
+The gen proc value color RGB.
+
 ```java
-public final String getDiffuseMapFileName()
+public final void setGenProcValColorRGB(Integer value)
 ```
-
-Gets or sets the name of the diffuse map file.
-
-**Returns:** String - The name of the diffuse map file.
-
-### setDiffuseMapFileName(String value) {#setDiffuseMapFileName-java.lang.String}
-```java
-public final void setDiffuseMapFileName(String value)
-```
-
-Gets or sets the name of the diffuse map file.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The name of the diffuse map file. |
+| value | Integer | the gen proc value color RGB. |
 
-### getDiffuseMapMapperProjectionMethod() {#getDiffuseMapMapperProjectionMethod}
+### setGenProcValInt(Short) {#setgenprocvalint}
+
+Sets the gen proc value int.
+
+The gen proc value int.
+
 ```java
-public final Short getDiffuseMapMapperProjectionMethod()
+public final void setGenProcValInt(Short value)
 ```
-
-Gets or sets the diffuse map mapper projection method.
-
-**Returns:** Short - The diffuse map mapper prn method.
-
-### setDiffuseMapMapperProjectionMethod(Short value) {#setDiffuseMapMapperProjectionMethod-java.lang.Short}
-```java
-public final void setDiffuseMapMapperProjectionMethod(Short value)
-```
-
-Gets or sets the diffuse map mapper projection method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The diffuse map mapper projection method. |
+| value | Short | the gen proc value int. |
 
-### getTilingMethod() {#getTilingMethod}
+### setGenProcValReal(Double) {#setgenprocvalreal}
+
+Sets the gen proc value real.
+
+The gen proc value real.
+
 ```java
-public final Short getTilingMethod()
+public final void setGenProcValReal(Double value)
 ```
-
-Gets or sets the tiling method.
-
-**Returns:** Short - The tiling method.
-
-### setTilingMethod(Short value) {#setTilingMethod-java.lang.Short}
-```java
-public final void setTilingMethod(Short value)
-```
-
-Gets or sets the tiling method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The tiling method. |
+| value | Double | the gen proc value real. |
 
-### getAutoTransformMethod() {#getAutoTransformMethod}
+### setGenProcValText(String) {#setgenprocvaltext}
+
+Sets the gen proc value text.
+
+The gen proc value text.
+
 ```java
-public final Short getAutoTransformMethod()
+public final void setGenProcValText(String value)
 ```
-
-Gets or sets the automatic transform method.
-
-**Returns:** Short - The automatic transform method.
-
-### setAutoTransformMethod(Short value) {#setAutoTransformMethod-java.lang.Short}
-```java
-public final void setAutoTransformMethod(Short value)
-```
-
-Gets or sets the automatic transform method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The automatic transform method. |
+| value | String | the gen proc value text. |
 
-### getDiffuseTransformMatrix() {#getDiffuseTransformMatrix}
+### setGlobalIlluminationMode(Short) {#setglobalilluminationmode}
+
+Sets the global illumination mode.
+
+The global illumination mode.
+
 ```java
-public final List<Double> getDiffuseTransformMatrix()
+public final void setGlobalIlluminationMode(Short value)
 ```
-
-Gets or sets the diffuse transform matrix.
-
-**Returns:** List<Double> - The diffuse transform matrix.
-
-### setDiffuseTransformMatrix(List<Double> value) {#setDiffuseTransformMatrix-java.util.List}
-```java
-public final void setDiffuseTransformMatrix(List<Double> value)
-```
-
-Gets or sets the diffuse transform matrix.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | List<Double> | The diffuse transform matrix. |
+| value | Short | the global illumination mode. |
 
-### getSpecularGlossFactor() {#getSpecularGlossFactor}
+### setIlluminationModel(CadMaterialIlluminationModel) {#setilluminationmodel}
+
+Sets the illumination model.
+
 ```java
-public final Double getSpecularGlossFactor()
+public final void setIlluminationModel(CadMaterialIlluminationModel value)
 ```
-
-Gets or sets the specular gloss factor.
-
-**Returns:** Double - The specular gloss factor.
-
-### setSpecularGlossFactor(Double value) {#setSpecularGlossFactor-java.lang.Double}
-```java
-public final void setSpecularGlossFactor(Double value)
-```
-
-Gets or sets the specular gloss factor.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The specular gloss factor. |
+| value | CadMaterialIlluminationModel | The illumination model. |
 
-### getSpecularColorMethod() {#getSpecularColorMethod}
+### setIndirectDumpScale(Double) {#setindirectdumpscale}
+
+Sets the indirect dump scale.
+
+The indirect dump scale.
+
 ```java
-public final Short getSpecularColorMethod()
+public final void setIndirectDumpScale(Double value)
 ```
-
-Gets or sets the specular color method.
-
-**Returns:** Short - The specular color method.
-
-### setSpecularColorMethod(Short value) {#setSpecularColorMethod-java.lang.Short}
-```java
-public final void setSpecularColorMethod(Short value)
-```
-
-Gets or sets the specular color method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The specular color method. |
+| value | Double | the indirect dump scale. |
 
-### getSpecularColorFactor() {#getSpecularColorFactor}
+### setLuminance(Double) {#setluminance}
+
+Sets the luminance.
+
+The luminance.
+
 ```java
-public final Double getSpecularColorFactor()
+public final void setLuminance(Double value)
 ```
-
-Gets or sets the specular color factor.
-
-**Returns:** Double - The specular color factor.
-
-### setSpecularColorFactor(Double value) {#setSpecularColorFactor-java.lang.Double}
-```java
-public final void setSpecularColorFactor(Double value)
-```
-
-Gets or sets the specular color factor.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The specular color factor. |
+| value | Double | the luminance. |
 
-### getSpecularColorValue() {#getSpecularColorValue}
+### setLuminanceMode(Short) {#setluminancemode}
+
+Sets the luminance mode.
+
+The luminance mode.
+
 ```java
-public final int getSpecularColorValue()
+public final void setLuminanceMode(Short value)
 ```
-
-Gets or sets the specular color value.
-
-**Returns:** int - The specular color value.
-
-### setSpecularColorValue(int value) {#setSpecularColorValue-int}
-```java
-public final void setSpecularColorValue(int value)
-```
-
-Gets or sets the specular color value.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The specular color value. |
+| value | Short | the luminance mode. |
 
-### getSpecularMapBlendFactor() {#getSpecularMapBlendFactor}
+### setMapUTile(Short) {#setmaputile}
+
+Sets the map u tile.
+
+The map u tile.
+
 ```java
-public final Double getSpecularMapBlendFactor()
+public final void setMapUTile(Short value)
 ```
-
-Gets or sets the specular map blend factor.
-
-**Returns:** Double - The specular map blend factor.
-
-### setSpecularMapBlendFactor(Double value) {#setSpecularMapBlendFactor-java.lang.Double}
-```java
-public final void setSpecularMapBlendFactor(Double value)
-```
-
-Gets or sets the specular map blend factor.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The specular map blend factor. |
+| value | Short | the map u tile. |
 
-### getSpecularMapSource() {#getSpecularMapSource}
+### setMaterialName(String) {#setmaterialname}
+
+Sets the name of the material.
+
 ```java
-public final Short getSpecularMapSource()
+public final void setMaterialName(String value)
 ```
-
-Gets or sets the specular map source.
-
-**Returns:** Short - The specular map source.
-
-### setSpecularMapSource(Short value) {#setSpecularMapSource-java.lang.Short}
-```java
-public final void setSpecularMapSource(Short value)
-```
-
-Gets or sets the specular map source.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The specular map source. |
+| value | String | The name of the material. |
 
-### getSpecularMapFileName() {#getSpecularMapFileName}
+### setMaterialsAnonymous(Boolean) {#setmaterialsanonymous}
+
+Sets the materials anonymous.
+
+The materials anonymous.
+
 ```java
-public final String getSpecularMapFileName()
+public final void setMaterialsAnonymous(Boolean value)
 ```
-
-Gets or sets the name of the specular map file.
-
-**Returns:** String - The name of the specular map file.
-
-### setSpecularMapFileName(String value) {#setSpecularMapFileName-java.lang.String}
-```java
-public final void setSpecularMapFileName(String value)
-```
-
-Gets or sets the name of the specular map file.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The name of the specular map file. |
+| value | Boolean | the materials anonymous. |
 
-### getSpecularMapMapperProjectionMethod() {#getSpecularMapMapperProjectionMethod}
+### setMode(CadMaterialMode) {#setmode}
+
+Sets the 282 attribute.
+
 ```java
-public final Short getSpecularMapMapperProjectionMethod()
+public final void setMode(CadMaterialMode value)
 ```
-
-Gets or sets the specular map mapper projection method.
-
-**Returns:** Short - The specular map mapper projection method.
-
-### setSpecularMapMapperProjectionMethod(Short value) {#setSpecularMapMapperProjectionMethod-java.lang.Short}
-```java
-public final void setSpecularMapMapperProjectionMethod(Short value)
-```
-
-Gets or sets the specular map mapper projection method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The specular map mapper projection method. |
+| value | CadMaterialMode | The 282 attribute. |
 
-### getSpecularMapMapperTilingMethod() {#getSpecularMapMapperTilingMethod}
+### setNormalMapBlendFactor(Double) {#setnormalmapblendfactor}
+
+Sets the normal map blend factor.
+
+The normal map blend factor.
+
 ```java
-public final Short getSpecularMapMapperTilingMethod()
+public final void setNormalMapBlendFactor(Double value)
 ```
-
-Gets or sets the specular map mapper tiling method.
-
-**Returns:** Short - The specular map mapper tiling method.
-
-### setSpecularMapMapperTilingMethod(Short value) {#setSpecularMapMapperTilingMethod-java.lang.Short}
-```java
-public final void setSpecularMapMapperTilingMethod(Short value)
-```
-
-Gets or sets the specular map mapper tiling method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The specular map mapper tiling method. |
+| value | Double | the normal map blend factor. |
 
-### getSpecularMapMapperAutoTransformMethod() {#getSpecularMapMapperAutoTransformMethod}
+### setNormalMapMethod(Short) {#setnormalmapmethod}
+
+Sets the normal map method.
+
+The normal map method.
+
 ```java
-public final Short getSpecularMapMapperAutoTransformMethod()
+public final void setNormalMapMethod(Short value)
 ```
-
-Gets or sets the specular map mapper automatic transform method.
-
-**Returns:** Short - The specular map mapper automatic transform method.
-
-### setSpecularMapMapperAutoTransformMethod(Short value) {#setSpecularMapMapperAutoTransformMethod-java.lang.Short}
-```java
-public final void setSpecularMapMapperAutoTransformMethod(Short value)
-```
-
-Gets or sets the specular map mapper automatic transform method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The specular map mapper automatic transform method. |
+| value | Short | the normal map method. |
 
-### getSpecularMapMapperTransformMatrix() {#getSpecularMapMapperTransformMatrix}
+### setNormalMapSource(Short) {#setnormalmapsource}
+
+Sets the normal map source.
+
+The normal map source.
+
 ```java
-public final List<Double> getSpecularMapMapperTransformMatrix()
+public final void setNormalMapSource(Short value)
 ```
-
-Gets or sets the specular map mapper transform matrix.
-
-**Returns:** List<Double> - The specular map mapper transform matrix.
-
-### setSpecularMapMapperTransformMatrix(List<Double> value) {#setSpecularMapMapperTransformMatrix-java.util.List}
-```java
-public final void setSpecularMapMapperTransformMatrix(List<Double> value)
-```
-
-Gets or sets the specular map mapper transform matrix.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | List<Double> | The specular map mapper transform matrix. |
+| value | Short | the normal map source. |
 
-### getReflectionMapBlendFactor() {#getReflectionMapBlendFactor}
+### setNormalMapSourceFileName(String) {#setnormalmapsourcefilename}
+
+Sets the name of the normal map source file.
+
+The name of the normal map source file.
+
 ```java
-public final Double getReflectionMapBlendFactor()
+public final void setNormalMapSourceFileName(String value)
 ```
-
-Gets or sets the reflection map blend factor.
-
-**Returns:** Double - The reflection map blend factor.
-
-### setReflectionMapBlendFactor(Double value) {#setReflectionMapBlendFactor-java.lang.Double}
-```java
-public final void setReflectionMapBlendFactor(Double value)
-```
-
-Gets or sets the reflection map blend factor.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The reflection map blend factor. |
+| value | String | the name of the normal map source file. |
 
-### getReflectionMapSource() {#getReflectionMapSource}
+### setNormalMapStrength(Double) {#setnormalmapstrength}
+
+Sets the normal map strength.
+
+The normal map strength.
+
 ```java
-public final Short getReflectionMapSource()
+public final void setNormalMapStrength(Double value)
 ```
-
-Gets or sets the reflection map source.
-
-**Returns:** Short - The reflection map source.
-
-### setReflectionMapSource(Short value) {#setReflectionMapSource-java.lang.Short}
-```java
-public final void setReflectionMapSource(Short value)
-```
-
-Gets or sets the reflection map source.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The reflection map source. |
+| value | Double | the normal map strength. |
 
-### getReflectionMapFileName() {#getReflectionMapFileName}
+### setNormalMapperAutoTransform(Short) {#setnormalmapperautotransform}
+
+Sets the normal mapper automatic transform.
+
+The normal mapper automatic transform.
+
 ```java
-public final String getReflectionMapFileName()
+public final void setNormalMapperAutoTransform(Short value)
 ```
-
-Gets or sets the name of the reflection map file.
-
-**Returns:** String - The name of the reflection map file.
-
-### setReflectionMapFileName(String value) {#setReflectionMapFileName-java.lang.String}
-```java
-public final void setReflectionMapFileName(String value)
-```
-
-Gets or sets the name of the reflection map file.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | String | The name of the reflection map file. |
+| value | Short | the normal mapper automatic transform. |
 
-### getReflectionMapMapperProjectionMethod() {#getReflectionMapMapperProjectionMethod}
+### setNormalMapperProjection(Short) {#setnormalmapperprojection}
+
+Sets the normal mapper projection.
+
+The normal mapper projection.
+
 ```java
-public final Short getReflectionMapMapperProjectionMethod()
+public final void setNormalMapperProjection(Short value)
 ```
-
-Gets or sets the reflection map mapper projection method.
-
-**Returns:** Short - The reflection map mapper projection method.
-
-### setReflectionMapMapperProjectionMethod(Short value) {#setReflectionMapMapperProjectionMethod-java.lang.Short}
-```java
-public final void setReflectionMapMapperProjectionMethod(Short value)
-```
-
-Gets or sets the reflection map mapper projection method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The reflection map mapper projection method. |
+| value | Short | the normal mapper projection. |
 
-### getReflectionMapMapperTilingMethod() {#getReflectionMapMapperTilingMethod}
+### setNormalMapperTiling(Short) {#setnormalmappertiling}
+
+Sets the normal mapper tiling.
+
+The normal mapper tiling.
+
 ```java
-public final Short getReflectionMapMapperTilingMethod()
+public final void setNormalMapperTiling(Short value)
 ```
-
-Gets or sets the reflection map mapper tiling method.
-
-**Returns:** Short - The reflection map mapper tiling method.
-
-### setReflectionMapMapperTilingMethod(Short value) {#setReflectionMapMapperTilingMethod-java.lang.Short}
-```java
-public final void setReflectionMapMapperTilingMethod(Short value)
-```
-
-Gets or sets the reflection map mapper tiling method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The reflection map mapper tiling method. |
+| value | Short | the normal mapper tiling. |
 
-### getReflectionMapMapperAutoTransformMethod() {#getReflectionMapMapperAutoTransformMethod}
+### setNormalMapperTransform(Double) {#setnormalmappertransform}
+
+Sets the normal mapper transform.
+
+The normal mapper transform.
+
 ```java
-public final Short getReflectionMapMapperAutoTransformMethod()
+public final void setNormalMapperTransform(Double value)
 ```
-
-Gets or sets the reflection map mapper automatic transform method.
-
-**Returns:** Short - The reflection map mapper automatic transform method.
-
-### setReflectionMapMapperAutoTransformMethod(Short value) {#setReflectionMapMapperAutoTransformMethod-java.lang.Short}
-```java
-public final void setReflectionMapMapperAutoTransformMethod(Short value)
-```
-
-Gets or sets the reflection map mapper automatic transform method.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The reflection map mapper automatic transform method. |
+| value | Double | the normal mapper transform. |
 
-### getReflectionMapMapperTransformMatrix() {#getReflectionMapMapperTransformMatrix}
+### setOpacityMap(CadMaterialMap) {#setopacitymap}
+
+Sets the opacity map of the material.
+
 ```java
-public final List<Double> getReflectionMapMapperTransformMatrix()
+public final void setOpacityMap(CadMaterialMap value)
 ```
-
-Gets or sets the reflection map mapper transform matrix.
-
-**Returns:** List<Double> - The reflection map mapper transform matrix.
-
-### setReflectionMapMapperTransformMatrix(List<Double> value) {#setReflectionMapMapperTransformMatrix-java.util.List}
-```java
-public final void setReflectionMapMapperTransformMatrix(List<Double> value)
-```
-
-Gets or sets the reflection map mapper transform matrix.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | List<Double> | The reflection map mapper transform matrix. |
+| value | CadMaterialMap | The value to set. |
 
-### getOpacityPercent() {#getOpacityPercent}
-```java
-public final Double getOpacityPercent()
-```
+### setOpacityPercent(Double) {#setopacitypercent}
 
-Gets or sets the opacity percent.
+Sets the opacity percent.
 
-**Returns:** Double - The opacity percent.
-
-### setOpacityPercent(Double value) {#setOpacityPercent-java.lang.Double}
 ```java
 public final void setOpacityPercent(Double value)
 ```
-
-Gets or sets the opacity percent.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | Double | The opacity percent. |
 
-### getOpacityMapBlendFactor() {#getOpacityMapBlendFactor}
-```java
-public final Double getOpacityMapBlendFactor()
-```
+### setReflectanceScale(Double) {#setreflectancescale}
 
-Gets or sets the opacity map blend factor.
+Sets the reflectance scale.
 
-**Returns:** Double - The opacity map blend factor.
+The reflectance scale.
 
-### setOpacityMapBlendFactor(Double value) {#setOpacityMapBlendFactor-java.lang.Double}
-```java
-public final void setOpacityMapBlendFactor(Double value)
-```
-
-Gets or sets the opacity map blend factor.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The opacity map blend factor. |
-
-### getOpacityMapSource() {#getOpacityMapSource}
-```java
-public final Short getOpacityMapSource()
-```
-
-Gets or sets the opacity map source.
-
-**Returns:** Short - The opacity map source.
-
-### setOpacityMapSource(Short value) {#setOpacityMapSource-java.lang.Short}
-```java
-public final void setOpacityMapSource(Short value)
-```
-
-Gets or sets the opacity map source.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The opacity map source. |
-
-### getOpacityMapFileName() {#getOpacityMapFileName}
-```java
-public final String getOpacityMapFileName()
-```
-
-Gets or sets the name of the opacity map file.
-
-**Returns:** String - The name of the opacity map file.
-
-### setOpacityMapFileName(String value) {#setOpacityMapFileName-java.lang.String}
-```java
-public final void setOpacityMapFileName(String value)
-```
-
-Gets or sets the name of the opacity map file.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the opacity map file. |
-
-### getOpacityMapMapperProjectionMethod() {#getOpacityMapMapperProjectionMethod}
-```java
-public final Short getOpacityMapMapperProjectionMethod()
-```
-
-Gets or sets the opacity map mapper projection method.
-
-**Returns:** Short - The opacity map mapper projection method.
-
-### setOpacityMapMapperProjectionMethod(Short value) {#setOpacityMapMapperProjectionMethod-java.lang.Short}
-```java
-public final void setOpacityMapMapperProjectionMethod(Short value)
-```
-
-Gets or sets the opacity map mapper projection method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The opacity map mapper projection method. |
-
-### getOpacityMapMapperTilingMethod() {#getOpacityMapMapperTilingMethod}
-```java
-public final Short getOpacityMapMapperTilingMethod()
-```
-
-Gets or sets the opacity map mapper tiling method.
-
-**Returns:** Short - The opacity map mapper tiling method.
-
-### setOpacityMapMapperTilingMethod(Short value) {#setOpacityMapMapperTilingMethod-java.lang.Short}
-```java
-public final void setOpacityMapMapperTilingMethod(Short value)
-```
-
-Gets or sets the opacity map mapper tiling method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The opacity map mapper tiling method. |
-
-### getOpacityMapMapperAutoTransformMethod() {#getOpacityMapMapperAutoTransformMethod}
-```java
-public final Short getOpacityMapMapperAutoTransformMethod()
-```
-
-Gets or sets the opacity map mapper automatic transform method.
-
-**Returns:** Short - The opacity map mapper automatic transform method.
-
-### setOpacityMapMapperAutoTransformMethod(Short value) {#setOpacityMapMapperAutoTransformMethod-java.lang.Short}
-```java
-public final void setOpacityMapMapperAutoTransformMethod(Short value)
-```
-
-Gets or sets the opacity map mapper automatic transform method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The opacity map mapper automatic transform method. |
-
-### getOpacityMapMapperTransformMatrix() {#getOpacityMapMapperTransformMatrix}
-```java
-public final List<Double> getOpacityMapMapperTransformMatrix()
-```
-
-Gets or sets the opacity map mapper transform matrix.
-
-**Returns:** List<Double> - The opacity map mapper transform matrix.
-
-### setOpacityMapMapperTransformMatrix(List<Double> value) {#setOpacityMapMapperTransformMatrix-java.util.List}
-```java
-public final void setOpacityMapMapperTransformMatrix(List<Double> value)
-```
-
-Gets or sets the opacity map mapper transform matrix.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<Double> | The opacity map mapper transform matrix. |
-
-### getBumpMapBlendFactor() {#getBumpMapBlendFactor}
-```java
-public final Double getBumpMapBlendFactor()
-```
-
-Gets or sets the bump map blend factor.
-
-**Returns:** Double - The bump map blend factor.
-
-### setBumpMapBlendFactor(Double value) {#setBumpMapBlendFactor-java.lang.Double}
-```java
-public final void setBumpMapBlendFactor(Double value)
-```
-
-Gets or sets the bump map blend factor.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The bump map blend factor. |
-
-### getBumpMapSource() {#getBumpMapSource}
-```java
-public final Short getBumpMapSource()
-```
-
-Gets or sets the bump map source.
-
-**Returns:** Short - The bump map source.
-
-### setBumpMapSource(Short value) {#setBumpMapSource-java.lang.Short}
-```java
-public final void setBumpMapSource(Short value)
-```
-
-Gets or sets the bump map source.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The bump map source. |
-
-### getBumpMapFileName() {#getBumpMapFileName}
-```java
-public final String getBumpMapFileName()
-```
-
-Gets or sets the name of the bump map file.
-
-**Returns:** String - The name of the bump map file.
-
-### setBumpMapFileName(String value) {#setBumpMapFileName-java.lang.String}
-```java
-public final void setBumpMapFileName(String value)
-```
-
-Gets or sets the name of the bump map file.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the bump map file. |
-
-### getBumpMapMapperProjectionMethod() {#getBumpMapMapperProjectionMethod}
-```java
-public final Short getBumpMapMapperProjectionMethod()
-```
-
-Gets or sets the bump map mapper projection method.
-
-**Returns:** Short - The bump map mapper projection method.
-
-### setBumpMapMapperProjectionMethod(Short value) {#setBumpMapMapperProjectionMethod-java.lang.Short}
-```java
-public final void setBumpMapMapperProjectionMethod(Short value)
-```
-
-Gets or sets the bump map mapper projection method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The bump map mapper projection method. |
-
-### getBumpMapMapperTilingMethod() {#getBumpMapMapperTilingMethod}
-```java
-public final Short getBumpMapMapperTilingMethod()
-```
-
-Gets or sets the bump map mapper tiling method.
-
-**Returns:** Short - The bump map mapper tiling method.
-
-### setBumpMapMapperTilingMethod(Short value) {#setBumpMapMapperTilingMethod-java.lang.Short}
-```java
-public final void setBumpMapMapperTilingMethod(Short value)
-```
-
-Gets or sets the bump map mapper tiling method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The bump map mapper tiling method. |
-
-### getBumpMapMapperAutoTransformMethod() {#getBumpMapMapperAutoTransformMethod}
-```java
-public final short getBumpMapMapperAutoTransformMethod()
-```
-
-Gets or sets the bump map mapper automatic transform method.
-
-**Returns:** short - The bump map mapper automatic transform method.
-
-### setBumpMapMapperAutoTransformMethod(short value) {#setBumpMapMapperAutoTransformMethod-short}
-```java
-public final void setBumpMapMapperAutoTransformMethod(short value)
-```
-
-Gets or sets the bump map mapper automatic transform method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The bump map mapper automatic transform method. |
-
-### getBumpMapMapperTransformMatrix() {#getBumpMapMapperTransformMatrix}
-```java
-public final List<Double> getBumpMapMapperTransformMatrix()
-```
-
-Gets or sets the bump map mapper transform matrix.
-
-**Returns:** List<Double> - The bump map mapper transform matrix.
-
-### setBumpMapMapperTransformMatrix(List<Double> value) {#setBumpMapMapperTransformMatrix-java.util.List}
-```java
-public final void setBumpMapMapperTransformMatrix(List<Double> value)
-```
-
-Gets or sets the bump map mapper transform matrix.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<Double> | The bump map mapper transform matrix. |
-
-### getRefractionIndex() {#getRefractionIndex}
-```java
-public final Double getRefractionIndex()
-```
-
-Gets or sets the index of the refraction.
-
-**Returns:** Double - The index of the refraction.
-
-### setRefractionIndex(Double value) {#setRefractionIndex-java.lang.Double}
-```java
-public final void setRefractionIndex(Double value)
-```
-
-Gets or sets the index of the refraction.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The index of the refraction. |
-
-### getRefractionMapBlendFactor() {#getRefractionMapBlendFactor}
-```java
-public final Double getRefractionMapBlendFactor()
-```
-
-Gets or sets the refraction map blend factor.
-
-**Returns:** Double - The refraction map blend factor.
-
-### setRefractionMapBlendFactor(Double value) {#setRefractionMapBlendFactor-java.lang.Double}
-```java
-public final void setRefractionMapBlendFactor(Double value)
-```
-
-Gets or sets the refraction map blend factor.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The refraction map blend factor. |
-
-### getRefractionMapSource() {#getRefractionMapSource}
-```java
-public final short getRefractionMapSource()
-```
-
-Gets or sets the refraction map source.
-
-**Returns:** short - The refraction map source.
-
-### setRefractionMapSource(short value) {#setRefractionMapSource-short}
-```java
-public final void setRefractionMapSource(short value)
-```
-
-Gets or sets the refraction map source.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | short | The refraction map source. |
-
-### getRefractionMapFileName() {#getRefractionMapFileName}
-```java
-public final String getRefractionMapFileName()
-```
-
-Gets or sets the name of the refraction map file.
-
-**Returns:** String - The name of the refraction map file.
-
-### setRefractionMapFileName(String value) {#setRefractionMapFileName-java.lang.String}
-```java
-public final void setRefractionMapFileName(String value)
-```
-
-Gets or sets the name of the refraction map file.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the refraction map file. |
-
-### getRefractionMapMapperProjectionMethod() {#getRefractionMapMapperProjectionMethod}
-```java
-public final Short getRefractionMapMapperProjectionMethod()
-```
-
-Gets or sets the refraction map mapper projection method.
-
-**Returns:** Short - The refraction map mapper projection method.
-
-### setRefractionMapMapperProjectionMethod(Short value) {#setRefractionMapMapperProjectionMethod-java.lang.Short}
-```java
-public final void setRefractionMapMapperProjectionMethod(Short value)
-```
-
-Gets or sets the refraction map mapper projection method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The refraction map mapper projection method. |
-
-### getRefractionMapMapperTilingMethod() {#getRefractionMapMapperTilingMethod}
-```java
-public final Short getRefractionMapMapperTilingMethod()
-```
-
-Gets or sets the refraction map mapper tiling method.
-
-**Returns:** Short - The refraction map mapper tiling method.
-
-### setRefractionMapMapperTilingMethod(Short value) {#setRefractionMapMapperTilingMethod-java.lang.Short}
-```java
-public final void setRefractionMapMapperTilingMethod(Short value)
-```
-
-Gets or sets the refraction map mapper tiling method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The refraction map mapper tiling method. |
-
-### getRefractionMapMapperAutoTransformMethod() {#getRefractionMapMapperAutoTransformMethod}
-```java
-public final Short getRefractionMapMapperAutoTransformMethod()
-```
-
-Gets or sets the refraction map mapper automatic transform method.
-
-**Returns:** Short - The refraction map mapper automatic transform method.
-
-### setRefractionMapMapperAutoTransformMethod(Short value) {#setRefractionMapMapperAutoTransformMethod-java.lang.Short}
-```java
-public final void setRefractionMapMapperAutoTransformMethod(Short value)
-```
-
-Gets or sets the refraction map mapper automatic transform method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The refraction map mapper automatic transform method. |
-
-### getRefractionMapMapperTransformMatrix() {#getRefractionMapMapperTransformMatrix}
-```java
-public final List<Double> getRefractionMapMapperTransformMatrix()
-```
-
-Gets or sets the refraction map mapper transform matrix.
-
-**Returns:** List<Double> - The refraction map mapper transform matrix.
-
-### setRefractionMapMapperTransformMatrix(List<Double> value) {#setRefractionMapMapperTransformMatrix-java.util.List}
-```java
-public final void setRefractionMapMapperTransformMatrix(List<Double> value)
-```
-
-Gets or sets the refraction map mapper transform matrix.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | List<Double> | The refraction map mapper transform matrix. |
-
-### getColorBleedScale() {#getColorBleedScale}
-```java
-public final Double getColorBleedScale()
-```
-
-Gets or sets the color bleed scale.
-
-**Returns:** Double - The color bleed scale.
-
-### setColorBleedScale(Double value) {#setColorBleedScale-java.lang.Double}
-```java
-public final void setColorBleedScale(Double value)
-```
-
-Gets or sets the color bleed scale.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The color bleed scale. |
-
-### getIndirectDumpScale() {#getIndirectDumpScale}
-```java
-public final Double getIndirectDumpScale()
-```
-
-Gets or sets the indirect dump scale.
-
-**Returns:** Double - The indirect dump scale.
-
-### setIndirectDumpScale(Double value) {#setIndirectDumpScale-java.lang.Double}
-```java
-public final void setIndirectDumpScale(Double value)
-```
-
-Gets or sets the indirect dump scale.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The indirect dump scale. |
-
-### getReflectanceScale() {#getReflectanceScale}
-```java
-public final Double getReflectanceScale()
-```
-
-Gets or sets the reflectance scale.
-
-**Returns:** Double - The reflectance scale.
-
-### setReflectanceScale(Double value) {#setReflectanceScale-java.lang.Double}
 ```java
 public final void setReflectanceScale(Double value)
 ```
 
-Gets or sets the reflectance scale.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | the reflectance scale. |
 
-**Parameters:**
+### setReflectionMap(CadMaterialMap) {#setreflectionmap}
+
+Sets the reflection map of the material.
+
+```java
+public final void setReflectionMap(CadMaterialMap value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The reflectance scale. |
+| value | CadMaterialMap | The value to set. |
 
-### getTransmittanceScale() {#getTransmittanceScale}
-```java
-public final Double getTransmittanceScale()
-```
+### setReflectivity(Double) {#setreflectivity}
 
-Gets or sets the transmittance scale.
+Sets the reflectivity.
 
-**Returns:** Double - The transmittance scale.
+The reflectivity.
 
-### setTransmittanceScale(Double value) {#setTransmittanceScale-java.lang.Double}
-```java
-public final void setTransmittanceScale(Double value)
-```
-
-Gets or sets the transmittance scale.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The transmittance scale. |
-
-### getTwoSidedMaterial() {#getTwoSidedMaterial}
-```java
-public final Boolean getTwoSidedMaterial()
-```
-
-Gets or sets the two sided material.
-
-**Returns:** Boolean - The two sided material.
-
-### setTwoSidedMaterial(Boolean value) {#setTwoSidedMaterial-java.lang.Boolean}
-```java
-public final void setTwoSidedMaterial(Boolean value)
-```
-
-Gets or sets the two sided material.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Boolean | The two sided material. |
-
-### getLuminance() {#getLuminance}
-```java
-public final Double getLuminance()
-```
-
-Gets or sets the luminance.
-
-**Returns:** Double - The luminance.
-
-### setLuminance(Double value) {#setLuminance-java.lang.Double}
-```java
-public final void setLuminance(Double value)
-```
-
-Gets or sets the luminance.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The luminance. |
-
-### getLuminanceMode() {#getLuminanceMode}
-```java
-public final Short getLuminanceMode()
-```
-
-Gets or sets the luminance mode.
-
-**Returns:** Short - The luminance mode.
-
-### setLuminanceMode(Short value) {#setLuminanceMode-java.lang.Short}
-```java
-public final void setLuminanceMode(Short value)
-```
-
-Gets or sets the luminance mode.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The luminance mode. |
-
-### getNormalMapMethod() {#getNormalMapMethod}
-```java
-public final Short getNormalMapMethod()
-```
-
-Gets or sets the normal map method.
-
-**Returns:** Short - The normal map method.
-
-### setNormalMapMethod(Short value) {#setNormalMapMethod-java.lang.Short}
-```java
-public final void setNormalMapMethod(Short value)
-```
-
-Gets or sets the normal map method.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The normal map method. |
-
-### getNormalMapStrength() {#getNormalMapStrength}
-```java
-public final Double getNormalMapStrength()
-```
-
-Gets or sets the normal map strength.
-
-**Returns:** Double - The normal map strength.
-
-### setNormalMapStrength(Double value) {#setNormalMapStrength-java.lang.Double}
-```java
-public final void setNormalMapStrength(Double value)
-```
-
-Gets or sets the normal map strength.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The normal map strength. |
-
-### getNormalMapBlendFactor() {#getNormalMapBlendFactor}
-```java
-public final Double getNormalMapBlendFactor()
-```
-
-Gets or sets the normal map blend factor.
-
-**Returns:** Double - The normal map blend factor.
-
-### setNormalMapBlendFactor(Double value) {#setNormalMapBlendFactor-java.lang.Double}
-```java
-public final void setNormalMapBlendFactor(Double value)
-```
-
-Gets or sets the normal map blend factor.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The normal map blend factor. |
-
-### getNormalMapSource() {#getNormalMapSource}
-```java
-public final Short getNormalMapSource()
-```
-
-Gets or sets the normal map source.
-
-**Returns:** Short - The normal map source.
-
-### setNormalMapSource(Short value) {#setNormalMapSource-java.lang.Short}
-```java
-public final void setNormalMapSource(Short value)
-```
-
-Gets or sets the normal map source.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The normal map source. |
-
-### getNormalMapSourceFileName() {#getNormalMapSourceFileName}
-```java
-public final String getNormalMapSourceFileName()
-```
-
-Gets or sets the name of the normal map source file.
-
-**Returns:** String - The name of the normal map source file.
-
-### setNormalMapSourceFileName(String value) {#setNormalMapSourceFileName-java.lang.String}
-```java
-public final void setNormalMapSourceFileName(String value)
-```
-
-Gets or sets the name of the normal map source file.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the normal map source file. |
-
-### getNormalMapperProjection() {#getNormalMapperProjection}
-```java
-public final Short getNormalMapperProjection()
-```
-
-Gets or sets the normal mapper projection.
-
-**Returns:** Short - The normal mapper projection.
-
-### setNormalMapperProjection(Short value) {#setNormalMapperProjection-java.lang.Short}
-```java
-public final void setNormalMapperProjection(Short value)
-```
-
-Gets or sets the normal mapper projection.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The normal mapper projection. |
-
-### getNormalMapperTiling() {#getNormalMapperTiling}
-```java
-public final Short getNormalMapperTiling()
-```
-
-Gets or sets the normal mapper tiling.
-
-**Returns:** Short - The normal mapper tiling.
-
-### setNormalMapperTiling(Short value) {#setNormalMapperTiling-java.lang.Short}
-```java
-public final void setNormalMapperTiling(Short value)
-```
-
-Gets or sets the normal mapper tiling.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The normal mapper tiling. |
-
-### getNormalMapperAutoTransform() {#getNormalMapperAutoTransform}
-```java
-public final Short getNormalMapperAutoTransform()
-```
-
-Gets or sets the normal mapper automatic transform.
-
-**Returns:** Short - The normal mapper automatic transform.
-
-### setNormalMapperAutoTransform(Short value) {#setNormalMapperAutoTransform-java.lang.Short}
-```java
-public final void setNormalMapperAutoTransform(Short value)
-```
-
-Gets or sets the normal mapper automatic transform.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The normal mapper automatic transform. |
-
-### getNormalMapperTransform() {#getNormalMapperTransform}
-```java
-public final Double getNormalMapperTransform()
-```
-
-Gets or sets the normal mapper transform.
-
-**Returns:** Double - The normal mapper transform.
-
-### setNormalMapperTransform(Double value) {#setNormalMapperTransform-java.lang.Double}
-```java
-public final void setNormalMapperTransform(Double value)
-```
-
-Gets or sets the normal mapper transform.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The normal mapper transform. |
-
-### getMaterialsAnonymous() {#getMaterialsAnonymous}
-```java
-public final Boolean getMaterialsAnonymous()
-```
-
-Gets or sets the materials anonymous.
-
-**Returns:** Boolean - The materials anonymous.
-
-### setMaterialsAnonymous(Boolean value) {#setMaterialsAnonymous-java.lang.Boolean}
-```java
-public final void setMaterialsAnonymous(Boolean value)
-```
-
-Gets or sets the materials anonymous.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Boolean | The materials anonymous. |
-
-### getGlobalIlluminationMode() {#getGlobalIlluminationMode}
-```java
-public final Short getGlobalIlluminationMode()
-```
-
-Gets or sets the global illumination mode.
-
-**Returns:** Short - The global illumination mode.
-
-### setGlobalIlluminationMode(Short value) {#setGlobalIlluminationMode-java.lang.Short}
-```java
-public final void setGlobalIlluminationMode(Short value)
-```
-
-Gets or sets the global illumination mode.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The global illumination mode. |
-
-### getFinalGatherMode() {#getFinalGatherMode}
-```java
-public final Short getFinalGatherMode()
-```
-
-Gets or sets the final gather mode.
-
-**Returns:** Short - The final gather mode.
-
-### setFinalGatherMode(Short value) {#setFinalGatherMode-java.lang.Short}
-```java
-public final void setFinalGatherMode(Short value)
-```
-
-Gets or sets the final gather mode.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The final gather mode. |
-
-### getGenProcName() {#getGenProcName}
-```java
-public final String getGenProcName()
-```
-
-Gets or sets the name of the gen proc.
-
-**Returns:** String - The name of the gen proc.
-
-### setGenProcName(String value) {#setGenProcName-java.lang.String}
-```java
-public final void setGenProcName(String value)
-```
-
-Gets or sets the name of the gen proc.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the gen proc. |
-
-### getGenProcValBool() {#getGenProcValBool}
-```java
-public final Boolean getGenProcValBool()
-```
-
-Gets or sets the gen proc value bool.
-
-**Returns:** Boolean - The gen proc value bool.
-
-### setGenProcValBool(Boolean value) {#setGenProcValBool-java.lang.Boolean}
-```java
-public final void setGenProcValBool(Boolean value)
-```
-
-Gets or sets the gen proc value bool.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Boolean | The gen proc value bool. |
-
-### getGenProcValInt() {#getGenProcValInt}
-```java
-public final Short getGenProcValInt()
-```
-
-Gets or sets the gen proc value int.
-
-**Returns:** Short - The gen proc value int.
-
-### setGenProcValInt(Short value) {#setGenProcValInt-java.lang.Short}
-```java
-public final void setGenProcValInt(Short value)
-```
-
-Gets or sets the gen proc value int.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The gen proc value int. |
-
-### getGenProcValReal() {#getGenProcValReal}
-```java
-public final Double getGenProcValReal()
-```
-
-Gets or sets the gen proc value real.
-
-**Returns:** Double - The gen proc value real.
-
-### setGenProcValReal(Double value) {#setGenProcValReal-java.lang.Double}
-```java
-public final void setGenProcValReal(Double value)
-```
-
-Gets or sets the gen proc value real.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The gen proc value real. |
-
-### getGenProcValText() {#getGenProcValText}
-```java
-public final String getGenProcValText()
-```
-
-Gets or sets the gen proc value text.
-
-**Returns:** String - The gen proc value text.
-
-### setGenProcValText(String value) {#setGenProcValText-java.lang.String}
-```java
-public final void setGenProcValText(String value)
-```
-
-Gets or sets the gen proc value text.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The gen proc value text. |
-
-### getGenProcTableEnd() {#getGenProcTableEnd}
-```java
-public final Boolean getGenProcTableEnd()
-```
-
-Gets or sets the gen proc table end.
-
-**Returns:** Boolean - The gen proc table end.
-
-### setGenProcTableEnd(Boolean value) {#setGenProcTableEnd-java.lang.Boolean}
-```java
-public final void setGenProcTableEnd(Boolean value)
-```
-
-Gets or sets the gen proc table end.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Boolean | The gen proc table end. |
-
-### getGenProcValColorIndex() {#getGenProcValColorIndex}
-```java
-public final Integer getGenProcValColorIndex()
-```
-
-Gets or sets the index of the gen proc value color.
-
-**Returns:** Integer - The index of the gen proc value color.
-
-### setGenProcValColorIndex(Integer value) {#setGenProcValColorIndex-java.lang.Integer}
-```java
-public final void setGenProcValColorIndex(Integer value)
-```
-
-Gets or sets the index of the gen proc value color.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Integer | The index of the gen proc value color. |
-
-### getGenProcValColorRGB() {#getGenProcValColorRGB}
-```java
-public final Integer getGenProcValColorRGB()
-```
-
-Gets or sets the gen proc value color RGB.
-
-**Returns:** Integer - The gen proc value color RGB.
-
-### setGenProcValColorRGB(Integer value) {#setGenProcValColorRGB-java.lang.Integer}
-```java
-public final void setGenProcValColorRGB(Integer value)
-```
-
-Gets or sets the gen proc value color RGB.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Integer | The gen proc value color RGB. |
-
-### getGenProcValColorName() {#getGenProcValColorName}
-```java
-public final String getGenProcValColorName()
-```
-
-Gets or sets the name of the gen proc value color.
-
-**Returns:** String - The name of the gen proc value color.
-
-### setGenProcValColorName(String value) {#setGenProcValColorName-java.lang.String}
-```java
-public final void setGenProcValColorName(String value)
-```
-
-Gets or sets the name of the gen proc value color.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | String | The name of the gen proc value color. |
-
-### getMapUTile() {#getMapUTile}
-```java
-public final Short getMapUTile()
-```
-
-Gets or sets the map u tile.
-
-**Returns:** Short - The map u tile.
-
-### setMapUTile(Short value) {#setMapUTile-java.lang.Short}
-```java
-public final void setMapUTile(Short value)
-```
-
-Gets or sets the map u tile.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Short | The map u tile. |
-
-### getTranslucence() {#getTranslucence}
-```java
-public final Double getTranslucence()
-```
-
-Gets or sets the translucence.
-
-**Returns:** Double - The translucence.
-
-### setTranslucence(Double value) {#setTranslucence-java.lang.Double}
-```java
-public final void setTranslucence(Double value)
-```
-
-Gets or sets the translucence.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Double | The translucence. |
-
-### getSelfIlluminaton() {#getSelfIlluminaton}
-```java
-public final Integer getSelfIlluminaton()
-```
-
-Gets or sets the self illuminaton.
-
-**Returns:** Integer - The self illuminaton.
-
-### setSelfIlluminaton(Integer value) {#setSelfIlluminaton-java.lang.Integer}
-```java
-public final void setSelfIlluminaton(Integer value)
-```
-
-Gets or sets the self illuminaton.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | Integer | The self illuminaton. |
-
-### getReflectivity() {#getReflectivity}
-```java
-public final Double getReflectivity()
-```
-
-Gets or sets the reflectivity.
-
-**Returns:** Double - The reflectivity.
-
-### setReflectivity(Double value) {#setReflectivity-java.lang.Double}
 ```java
 public final void setReflectivity(Double value)
 ```
 
-Gets or sets the reflectivity.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | the reflectivity. |
 
-**Parameters:**
+### setRefractionIndex(Double) {#setrefractionindex}
+
+Sets the index of the refraction.
+
+The index of the refraction.
+
+```java
+public final void setRefractionIndex(Double value)
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Double | The reflectivity. |
+| value | Double | the index of the refraction. |
 
-### getIlluminationModel() {#getIlluminationModel}
+### setRefractionMap(CadMaterialMap) {#setrefractionmap}
+
+Sets the refraction map of the material.
+
 ```java
-public final Integer getIlluminationModel()
+public final void setRefractionMap(CadMaterialMap value)
 ```
-
-Gets or sets the illumination model.
-
-**Returns:** Integer - The illumination model.
-
-### setIlluminationModel(Integer value) {#setIlluminationModel-java.lang.Integer}
-```java
-public final void setIlluminationModel(Integer value)
-```
-
-Gets or sets the illumination model.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Integer | The illumination model. |
+| value | CadMaterialMap | The value to set. |
 
-### getChannelFlags() {#getChannelFlags}
+### setSelfIllumination(Double) {#setselfillumination}
+
+Sets the self illuminaton.
+
 ```java
-public final Integer getChannelFlags()
+public final void setSelfIllumination(Double value)
 ```
-
-Gets or sets the channel flags.
-
-**Returns:** Integer - The channel flags.
-
-### setChannelFlags(Integer value) {#setChannelFlags-java.lang.Integer}
-```java
-public final void setChannelFlags(Integer value)
-```
-
-Gets or sets the channel flags.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Integer | The channel flags. |
+| value | Double | The self illuminaton. |
 
-### getAttribute282() {#getAttribute282}
+### setSpecularColor(CadMaterialColor) {#setspecularcolor}
+
+Sets the specular color component of the material.
+
 ```java
-public final Short getAttribute282()
+public final void setSpecularColor(CadMaterialColor value)
 ```
-
-Gets or sets the 282 attribute.
-
-**Returns:** Short - The 282 attribute.
-
-### setAttribute282(Short value) {#setAttribute282-java.lang.Short}
-```java
-public final void setAttribute282(Short value)
-```
-
-Gets or sets the 282 attribute.
-
-**Parameters:**
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Short | The 282 attribute. |
+| value | CadMaterialColor | The value to set. |
+
+### setSpecularGlossFactor(Double) {#setspecularglossfactor}
+
+Sets the specular gloss factor.
+
+```java
+public final void setSpecularGlossFactor(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | The specular gloss factor. |
+
+### setSpecularMap(CadMaterialMap) {#setspecularmap}
+
+Sets the specular map of the material.
+
+```java
+public final void setSpecularMap(CadMaterialMap value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CadMaterialMap | The value to set. |
+
+### setTranslucence(Double) {#settranslucence}
+
+Sets the translucence.
+
+The translucence.
+
+```java
+public final void setTranslucence(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | the translucence. |
+
+### setTransmittanceScale(Double) {#settransmittancescale}
+
+Sets the transmittance scale.
+
+The transmittance scale.
+
+```java
+public final void setTransmittanceScale(Double value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Double | the transmittance scale. |
+
+### setTwoSidedMaterial(Boolean) {#settwosidedmaterial}
+
+Sets the two sided material.
+
+The two sided material.
+
+```java
+public final void setTwoSidedMaterial(Boolean value)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Boolean | the two sided material. |
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [CadBaseObject](../cadbaseobject/)
+* namespace [com.aspose.cad.fileformats.cad.cadobjects](../../com.aspose.cad.fileformats.cad.cadobjects/)
+* assembly [Aspose.CAD](../../)
 

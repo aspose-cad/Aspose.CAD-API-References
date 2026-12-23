@@ -1,139 +1,244 @@
-﻿---
-title: "DgnTextElement"
-linktitle: "DgnTextElement"
-second_title: "Aspose.CAD for Java"
-description: "Represents text element"
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.dgn.dgnelements/dgntextelement/
 ---
-
-**Inheritance:** java.lang.Object, DgnDrawingElementBaseQuaternion
+title: "DgnTextElement Class"
+linktitle: "DgnTextElement"
+articleTitle: "DgnTextElement"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.dgn.dgnelements.DgnTextElement class. Represents text element"
+type: docs
+weight: 320
+url: "/java/com.aspose.cad.fileformats.dgn.dgnelements/dgntextelement/"
+keywords: "DgnTextElement, com.aspose.cad.fileformats.dgn.dgnelements, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## DgnTextElement class
 
 Represents text element
 
+```java
+public class DgnTextElement extends DgnDrawingElementBaseQuaternion
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [DgnTextElement(byte[] rawData, boolean is3DElementExpected)](#DgnTextElement-byte:A-boolean) | Initializes a new instance of the DgnTextElement class |
+| [DgnTextElement](#constructor)(byte[], boolean) | Initializes a new instance of the `DgnTextElement` class |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getFontId()](#getFontId) | Gets or sets font id |
-| [getJustification()](#getJustification) | Gets or sets justification |
-| [getLengthMultiplier()](#getLengthMultiplier) | Gets or sets char width in master units |
-| [getHeightMultiplier()](#getHeightMultiplier) | Gets or sets char height in master units |
-| [getRotation()](#getRotation) | Gets or sets counterclockwise rotation in degrees |
-| [getOrigin()](#getOrigin) | Gets or sets Bottom left corner of text |
-| [getText()](#getText) | Gets actual text |
-| [getTextSize()](#getTextSize) | Gets text size in UOR |
-| [getMinPoint()](#getMinPoint) | Gets the min point of object. |
-| [getMaxPoint()](#getMaxPoint) | Gets the max point of object. |
+| [equals](#equals)(Object) |  |
+| [getChilds](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getchilds)() | Gets the collection of a nested entities. |
+| [getClass](#getclass)() |  |
+| [getFontId](#getfontid)() | Returns font id |
+| [getHeightMultiplier](#getheightmultiplier)() | Returns char height in master units |
+| [getId](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getid)() | Gets the unique identifier of an object inside a drawing. |
+| [getJustification](#getjustification)() | Returns justification |
+| [getLengthMultiplier](#getlengthmultiplier)() | Returns char width in master units |
+| [getMaxPoint](#getmaxpoint)() | Returns the max point of object. |
+| [getMetadata](../../com.aspose.cad.fileformats.dgn.dgnelements/dgnelementbase/#getmetadata)() | Returns element metadata |
+| [getMinPoint](#getminpoint)() | Returns the min point of object. |
+| [getOrigin](#getorigin)() | Returns Bottom left corner of text |
+| [getQuaternionRotations](../../com.aspose.cad.fileformats.dgn.dgnelements/dgndrawingelementbasequaternion/#getquaternionrotations)() | Returns |
+| [getRotation](#getrotation)() | Returns counterclockwise rotation in degrees |
+| [getText](#gettext)() | Returns actual text |
+| [getTextSize](#gettextsize)() | Returns text size in UOR |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### DgnTextElement(byte[] rawData, boolean is3DElementExpected) {#DgnTextElement-byte:A-boolean}
-```java
-public DgnTextElement(byte[] rawData, boolean is3DElementExpected)
-```
+### DgnTextElement(byte[], boolean) {#constructor}
 
-Initializes a new instance of the DgnTextElement class
-
-**Parameters:**
+Initializes a new instance of the `DgnTextElement` class
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | rawData | byte[] | raw data |
 | is3DElementExpected | boolean | is 3D |
 
-### getFontId() {#getFontId}
+### equals(Object) {#equals}
+
+```java
+public boolean equals(Object arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
+
+**Returns:** boolean
+
+### getClass() {#getclass}
+
+```java
+public final Class getClass()
+```
+
+**Returns:** Class
+
+### getFontId() {#getfontid}
+
+Returns font id
+
 ```java
 public int getFontId()
 ```
 
-Gets or sets font id
+**Returns:** font id.
 
-**Returns:** int
+### getHeightMultiplier() {#getheightmultiplier}
 
-### getJustification() {#getJustification}
-```java
-public int getJustification()
-```
+Returns char height in master units
 
-Gets or sets justification
-
-**Returns:** int
-
-### getLengthMultiplier() {#getLengthMultiplier}
-```java
-public double getLengthMultiplier()
-```
-
-Gets or sets char width in master units
-
-**Returns:** double
-
-### getHeightMultiplier() {#getHeightMultiplier}
 ```java
 public double getHeightMultiplier()
 ```
 
-Gets or sets char height in master units
+**Returns:** char height in master units.
 
-**Returns:** double
+### getJustification() {#getjustification}
 
-### getRotation() {#getRotation}
+Returns justification
+
 ```java
-public double getRotation()
+public DgnJustificationType getJustification()
 ```
 
-Gets or sets counterclockwise rotation in degrees
+**Returns:** justification.
 
-**Returns:** double
+### getLengthMultiplier() {#getlengthmultiplier}
 
-### getOrigin() {#getOrigin}
+Returns char width in master units
+
 ```java
-public DgnPoint getOrigin()
+public double getLengthMultiplier()
 ```
 
-Gets or sets Bottom left corner of text
+**Returns:** char width in master units.
 
-**Returns:** DgnPoint
+### getMaxPoint() {#getmaxpoint}
 
-### getText() {#getText}
-```java
-public String getText()
-```
+Returns the max point of object.
 
-Gets actual text
-
-**Returns:** String
-
-### getTextSize() {#getTextSize}
-```java
-public com.aspose.cad.SizeF getTextSize()
-```
-
-Gets text size in UOR
-
-**Returns:** com.aspose.cad.SizeF
-
-### getMinPoint() {#getMinPoint}
-```java
-public Cad3DPoint getMinPoint()
-```
-
-Gets the min point of object.
-
-**Returns:** Cad3DPoint - Min point of object.
-
-### getMaxPoint() {#getMaxPoint}
 ```java
 public Cad3DPoint getMaxPoint()
 ```
 
-Gets the max point of object.
+**Returns:** Max point of object.
 
-**Returns:** Cad3DPoint - Max point of object.
+### getMinPoint() {#getminpoint}
+
+Returns the min point of object.
+
+```java
+public Cad3DPoint getMinPoint()
+```
+
+**Returns:** Min point of object.
+
+### getOrigin() {#getorigin}
+
+Returns Bottom left corner of text
+
+```java
+public DgnPoint getOrigin()
+```
+
+**Returns:** bottom left corner of text.
+
+### getRotation() {#getrotation}
+
+Returns counterclockwise rotation in degrees
+
+```java
+public double getRotation()
+```
+
+**Returns:** counterclockwise rotation in degrees.
+
+### getText() {#gettext}
+
+Returns actual text
+
+```java
+public String getText()
+```
+
+**Returns:** actual text.
+
+### getTextSize() {#gettextsize}
+
+Returns text size in UOR
+
+```java
+public SizeF getTextSize()
+```
+
+**Returns:** text size in UOR.
+
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [DgnDrawingElementBaseQuaternion](../dgndrawingelementbasequaternion/)
+* namespace [com.aspose.cad.fileformats.dgn.dgnelements](../../com.aspose.cad.fileformats.dgn.dgnelements/)
+* assembly [Aspose.CAD](../../)
 

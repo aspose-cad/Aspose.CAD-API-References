@@ -1,1049 +1,267 @@
-﻿---
-title: "FileFormat"
-linktitle: "FileFormat"
-second_title: "Aspose.CAD for Java"
-description: "One of supported CAD file formats."
-type: docs
-weight: 10
-url: /java/com.aspose.cad/fileformat/
 ---
-
-**Inheritance:** java.lang.Object, com.aspose.ms.System.Enum
+title: "FileFormat Enum"
+linktitle: "FileFormat"
+articleTitle: "FileFormat"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.FileFormat enum. One of supported CAD file formats."
+type: docs
+weight: 270
+url: "/java/com.aspose.cad/fileformat/"
+product_version: "26.10"
+---
+## FileFormat enumeration
 
 One of supported CAD file formats.
 
-## Enum Values
+```java
+public enum FileFormat extends Enum<FileFormat>
+```
 
-| Field | Description |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| Undefined |  | Undefined file format. |
+| Custom |  | Custom file format. |
+| Bmp |  | Bmp file format. |
+| Gif |  | Gif file format. |
+| Jpeg |  | Jpeg file format. |
+| Png |  | Png file format. |
+| Tiff |  | Tiff file format. |
+| Psd |  | Psd file format. |
+| Jpeg2000 |  | Jpeg2000 file format. |
+| Webp |  | The Webp file format. |
+| Emf |  | The Emf file format. |
+| Dicom |  | The Dicom file format. |
+| Svg |  | The Svg file format. |
+| Wmf |  | The Wmf file format. |
+| Dng |  | The Dng file format. |
+| Html5Canvas |  | The Html5 file format. |
+| Apng |  | The Apng file format. |
+| Tga |  | The Tga file format. |
+| Pdf |  | The PDF file format. |
+| CadR1_1 |  | The DWG Cad R1.1. |
+| CadR1_2 |  | The DWG Cad R1.2. |
+| CadR1_4 |  | The DWG Cad R1.4. |
+| CadR2_0 |  | The DWG Cad R2.0. |
+| CadR2_10 |  | The DWG Cad R2.10. |
+| CadR2_21 |  | The DWG Cad R2.21. |
+| CadR2_22 |  | The DWG Cad R2.22/AC1001. |
+| CadR2_5 |  | The DWG Cad R2.5. |
+| CadR2_6 |  | The DWG Cad R2.6. |
+| CadR9 |  | The DWG Cad R9. |
+| CadR010 |  | The DWG Cad R10. |
+| CadR011_012 |  | The DWG Cad R11/R12. |
+| CadR013 |  | The DWG Cad R13. |
+| CadR013c3 |  |  |
+| CadR014 |  | The DWG Cad R14. |
+| CadR2000 |  | The DWG Cad R2000. |
+| CadR2004 |  | The DWG Cad R2004. |
+| CadR2007 |  | The DWG Cad R2007. |
+| CadR2010 |  | The DWG Cad R2010. |
+| CadR2013 |  | The DWG Cad R2013. |
+| CadR2018 |  | The DWG Cad R2018. |
+| DgnV7 |  | The DGN v7 file format. |
+| DgnV8 |  | The DGN v8 format |
+| DgnV9 |  | The DGN v9 file format. |
+| DXFCadR010 |  | The DXF cad R10. |
+| DXFCadR012 |  | The DXF cad R12. |
+| DXFCadR014 |  | The DXF cad R14. |
+| DXFCadR015 |  | The DXF cad R15. |
+| DXFCadR021 |  | The DXF cad R021. |
+| DXFCadR0221 |  |  |
+| DXFCadR0222 |  | The DXF cad R022. |
+| DXFCadR025 |  | The DXF cad R025. |
+| DXFCadR026 |  | The DXF cad R026. |
+| DXFCadR9 |  | The DWT cad R9. |
+| DXFCadR10 |  | The DXF cad R10. |
+| DXFCadR11 |  | The DXF cad R11. |
+| DXFCadR13 |  | The DXF cad R13. |
+| DXFCadR14 |  | The DXF cad R14. |
+| DXFCadR2000 |  | The DXF cad R2000. |
+| DXFCadR2004 |  | The DXF cad R2004. |
+| DXFCadR2007 |  | The DXF cad R2007. |
+| DXFCadR2010 |  | The DXF cad R2010. |
+| DXFCadR2013 |  | The DXF cad R2013. |
+| IFC2X3 |  | The IFC 2x3 format. |
+| STL |  | The STL format. |
+| Dwf |  | The DWF format. |
+| IGES |  | The IGES format. |
+| Plt |  | The PLT format. |
+| DwtCadR1_1 |  | The DWT Cad R1.1. |
+| DwtCadR1_2 |  | The DWT Cad R1.2. |
+| DwtCadR1_4 |  | The DWT Cad R1.4. |
+| DwtCadR2_0 |  | The DWT Cad R2.0. |
+| DwtCadR2_10 |  | The DWT Cad R2.10. |
+| DwtCadR2_21 |  | The DWT Cad R2.21. |
+| DwtCadR2_22 |  | The DWT Cad R2.22/AC1001. |
+| DwtCadR2_5 |  | The DWT Cad R2.5. |
+| DwtCadR2_6 |  | The DWT Cad R2.6. |
+| DwtCadR9 |  | The DWT Cad R9. |
+| DwtCadR010 |  | The DWT Cad R10. |
+| DwtCadR011_012 |  | The DWT Cad R11/R12. |
+| DwtCadR013 |  | The DWT Cad R13. |
+| DwtCadR014 |  | The DWT Cad R14. |
+| DwtCadR2000 |  | The DWT Cad R2000. |
+| DwtCadR2004 |  | The DWT Cad R2004. |
+| DwtCadR2007 |  | The DWT Cad R2007. |
+| DwtCadR2010 |  | The DWT Cad R2010. |
+| DwtCadR2013 |  | The DWT Cad R2013. |
+| DwtCadR2018 |  | The DWT Cad R2018. |
+| CF2 |  | The CF2 file format |
+| OBJ |  | The OBJ file format |
+| IFC4 |  | The IFC version 4 file format |
+| FBX |  | Fbx file format. |
+| ApsGroup |  | psGroup - multi page APS + fonts serialized to XML |
+| Dwfx |  | The Dwfx file format |
+| Collada |  | COLLADA file format. |
+| DXB |  | The AutoDesk DXB 1.0 file format |
+| STP |  | The STP file format. |
+| CGM |  | The CGM file format. |
+| GLB |  | The GLB file format. |
+| GLTF |  | The GLTF file format. |
+| U3D |  | The Universal 3D (U3D) file format |
+| ThreeDS |  | The 3DS format. |
+| Draco |  | The 3DS format. |
+| PostScript |  | The PostScript format. |
+| SAT |  | The Standard ACIS Text format. |
+
+## Methods
+
+| Name | Description |
 | --- | --- |
-| [Undefined](#Undefined) | Undefined file format. |
-| [Custom](#Custom) | Custom file format. |
-| [Bmp](#Bmp) | Bmp (Dib) file format. |
-| [Gif](#Gif) | Gif file format. |
-| [Jpeg](#Jpeg) | Jpeg file format. |
-| [Png](#Png) | Png file format. |
-| [Tiff](#Tiff) | Tiff file format. |
-| [Psd](#Psd) | Psd file format. |
-| [Jpeg2000](#Jpeg2000) | Jpeg2000 file format |
-| [Djvu](#Djvu) | Djvu file format |
-| [Webp](#Webp) | The webp file format |
-| [Emf](#Emf) | The Emf/Emf+ file format |
-| [Dicom](#Dicom) | The dicom format |
-| [Svg](#Svg) | SVG file format |
-| [Wmf](#Wmf) | The Wmf file format |
-| [Dng](#Dng) | The DNG file format |
-| [Odg](#Odg) | The Open document graphic format |
-| [Cdr](#Cdr) | The CDR file format |
-| [Cmx](#Cmx) | The CMX file format |
-| [Otg](#Otg) | The otg file format |
-| [Html5Canvas](#Html5Canvas) | The Html5 Canvas format |
-| [Eps](#Eps) | The Encapsulated PostScript format |
-| [Apng](#Apng) | The animated Png file format. |
-| [Tga](#Tga) | The Truevision TGA file format. |
-| [Dxf](#Dxf) | The AutoCAD Drawing Exchange Format. |
-| [Emz](#Emz) | The emz, compressed emf |
-| [Wmz](#Wmz) | The WMZ, compressed wmf |
-| [Svgz](#Svgz) | The SVGZ, compressed svg |
-| [FOdg](#FOdg) | The fodg, flat odg format |
-| [Pdf](#Pdf) | PDF format |
-| [CadR010](#CadR010) | The CAD Release 1.0 file format. |
-| [CadR012](#CadR012) | The CAD Release 1.2 file format. |
-| [CadR014](#CadR014) | The CAD Release 1.4 file format. |
-| [CadR015](#CadR015) | The CAD Release 1.5 file format. |
-| [CadR021](#CadR021) | The CAD Release 2.1 file format. |
-| [CadR0221](#CadR0221) | The CAD Release 2.21 file format. |
-| [CadR0222](#CadR0222) | The CAD Release 2.22 file format. |
-| [CadR025](#CadR025) | The CAD Release 2.5 file format. |
-| [CadR026](#CadR026) | The CAD Release 2.6 file format. |
-| [CadR9](#CadR9) | The CAD Release 9 file format. |
-| [CadR10](#CadR10) | The CAD Release 10 file format. |
-| [CadR11](#CadR11) | The CAD Release 11 file format. |
-| [CadR13](#CadR13) | The CAD Release 13 file format. |
-| [CadR14](#CadR14) | The CAD Release 14 file format. |
-| [CadR2000](#CadR2000) | The CAD Release 2000 file format. |
-| [CadR2004](#CadR2004) | The CAD Release 2004 file format. |
-| [CadR2007](#CadR2007) | The CAD Release 2007 file format. |
-| [CadR2010](#CadR2010) | The CAD Release 2010 file format. |
-| [CadR2013](#CadR2013) | The CAD Release 2013 file format. |
-| [CadR2018](#CadR2018) | The CAD Release 2018 file format. |
-| [DgnV7](#DgnV7) | The Dgn version 7 file format. |
-| [DgnV8](#DgnV8) | The Dgn version 8 file format. |
-| [DgnV9](#DgnV9) | The Dgn version 9 file format. |
-| [DXFCadR010](#DXFCadR010) | The DXF CAD Release 1.0 file format. |
-| [DXFCadR012](#DXFCadR012) | The DXF CAD Release 1.2 file format. |
-| [DXFCadR014](#DXFCadR014) | The DXF CAD Release 1.4 file format. |
-| [DXFCadR015](#DXFCadR015) | The DXF CAD Release 1.5 file format. |
-| [DXFCadR021](#DXFCadR021) | The DXF CAD Release 2.1 file format. |
-| [DXFCadR0221](#DXFCadR0221) | The DXF CAD Release 2.21 file format. |
-| [DXFCadR0222](#DXFCadR0222) | The DXF CAD Release 2.22 file format. |
-| [DXFCadR025](#DXFCadR025) | The DXF CAD Release 2.5 file format. |
-| [DXFCadR026](#DXFCadR026) | The DXF CAD Release 2.6 file format. |
-| [DXFCadR9](#DXFCadR9) | The DXF CAD Release 9 file format. |
-| [DXFCadR10](#DXFCadR10) | The DXF CAD Release 10 file format. |
-| [DXFCadR11](#DXFCadR11) | The DXF CAD Release 11 file format. |
-| [DXFCadR13](#DXFCadR13) | The DXF CAD Release 13 file format. |
-| [DXFCadR14](#DXFCadR14) | The DXF CAD Release 14 file format. |
-| [DXFCadR2000](#DXFCadR2000) | The DXF CAD Release 2000 file format. |
-| [DXFCadR2004](#DXFCadR2004) | The DXF CAD Release 2004 file format. |
-| [DXFCadR2007](#DXFCadR2007) | The DXF CAD Release 2007 file format. |
-| [DXFCadR2010](#DXFCadR2010) | The DXF CAD Release 2010 file format. |
-| [DXFCadR2013](#DXFCadR2013) | The DXF CAD Release 2013 file format. |
-| [IFC2X3](#IFC2X3) | The IFC version 2X3 file format |
-| [STL](#STL) | The STL file format. |
-| [Dwf](#Dwf) | The Dwf file format |
-| [IGES](#IGES) | The IGES file format |
-| [Plt](#Plt) | The PLT file format |
-| [DwtCadR010](#DwtCadR010) | The DWT cad R010 |
-| [DwtCadR012](#DwtCadR012) | The DWT cad R012 |
-| [DwtCadR014](#DwtCadR014) | The DWT cad R014 |
-| [DwtCadR015](#DwtCadR015) | The DWT cad R015 |
-| [DwtCadR021](#DwtCadR021) | The DWT cad R021 |
-| [DwtCadR0221](#DwtCadR0221) | The DWT cad R0221 |
-| [DwtCadR0222](#DwtCadR0222) | The DWT cad R0222 |
-| [DwtCadR025](#DwtCadR025) | The DWT cad R025 |
-| [DwtCadR026](#DwtCadR026) | The DWT cad R026 |
-| [DwtCadR9](#DwtCadR9) | The DWT cad R9 |
-| [DwtCadR10](#DwtCadR10) | The DWT cad R10 |
-| [DwtCadR11](#DwtCadR11) | The DWT cad R11 |
-| [DwtCadR13](#DwtCadR13) | The DWT cad R13 |
-| [DwtCadR14](#DwtCadR14) | The DWT cad R14 |
-| [DwtCadR2000](#DwtCadR2000) | The DWT cad R2000 |
-| [DwtCadR2004](#DwtCadR2004) | The DWT cad R2004 |
-| [DwtCadR2007](#DwtCadR2007) | The DWT cad R2007 |
-| [DwtCadR2010](#DwtCadR2010) | The DWT cad R2010 |
-| [DwtCadR2013](#DwtCadR2013) | The DWT cad R2013 |
-| [CF2](#CF2) | The CF2 file format |
-| [OBJ](#OBJ) | The OBJ file format |
-| [IFC4](#IFC4) | The IFC version 4 file format |
-| [FBX](#FBX) | Fbx file format. |
-| [Dwfx](#Dwfx) | The Dwfx file format |
-| [Collada](#Collada) | COLLADA file format. |
-| [DXB](#DXB) | The AutoDesk DXB 1.0 file format |
-
-### Undefined {#Undefined}
-```java
-public static final long Undefined
-```
-
-Undefined file format.
-
-**Returns:** long
-
-### Custom {#Custom}
-```java
-public static final long Custom
-```
-
-Custom file format.
-
-**Returns:** long
-
-### Bmp {#Bmp}
-```java
-public static final long Bmp
-```
-
-Bmp (Dib) file format.
-
-**Returns:** long
-
-### Gif {#Gif}
-```java
-public static final long Gif
-```
-
-Gif file format.
-
-**Returns:** long
-
-### Jpeg {#Jpeg}
-```java
-public static final long Jpeg
-```
-
-Jpeg file format.
-
-**Returns:** long
-
-### Png {#Png}
-```java
-public static final long Png
-```
-
-Png file format.
-
-**Returns:** long
-
-### Tiff {#Tiff}
-```java
-public static final long Tiff
-```
-
-Tiff file format.
-
-**Returns:** long
-
-### Psd {#Psd}
-```java
-public static final long Psd
-```
-
-Psd file format.
-
-**Returns:** long
-
-### Jpeg2000 {#Jpeg2000}
-```java
-public static final long Jpeg2000
-```
-
-Jpeg2000 file format
-
-**Returns:** long
-
-### Djvu {#Djvu}
-```java
-public static final long Djvu
-```
-
-Djvu file format
-
-**Returns:** long
-
-### Webp {#Webp}
-```java
-public static final long Webp
-```
-
-The webp file format
-
-**Returns:** long
-
-### Emf {#Emf}
-```java
-public static final long Emf
-```
-
-The Emf/Emf+ file format
-
-**Returns:** long
-
-### Dicom {#Dicom}
-```java
-public static final long Dicom
-```
-
-The dicom format
-
-**Returns:** long
-
-### Svg {#Svg}
-```java
-public static final long Svg
-```
-
-SVG file format
-
-**Returns:** long
-
-### Wmf {#Wmf}
-```java
-public static final long Wmf
-```
-
-The Wmf file format
-
-**Returns:** long
-
-### Dng {#Dng}
-```java
-public static final long Dng
-```
-
-The DNG file format
-
-**Returns:** long
-
-### Odg {#Odg}
-```java
-public static final long Odg
-```
-
-The Open document graphic format
-
-**Returns:** long
-
-### Cdr {#Cdr}
-```java
-public static final long Cdr
-```
-
-The CDR file format
-
-**Returns:** long
-
-### Cmx {#Cmx}
-```java
-public static final long Cmx
-```
-
-The CMX file format
-
-**Returns:** long
-
-### Otg {#Otg}
-```java
-public static final long Otg
-```
-
-The otg file format
-
-**Returns:** long
-
-### Html5Canvas {#Html5Canvas}
-```java
-public static final long Html5Canvas
-```
-
-The Html5 Canvas format
-
-**Returns:** long
-
-### Eps {#Eps}
-```java
-public static final long Eps
-```
-
-The Encapsulated PostScript format
-
-**Returns:** long
-
-### Apng {#Apng}
-```java
-public static final long Apng
-```
-
-The animated Png file format.
-
-**Returns:** long
-
-### Tga {#Tga}
-```java
-public static final long Tga
-```
-
-The Truevision TGA file format.
-
-**Returns:** long
-
-### Dxf {#Dxf}
-```java
-public static final long Dxf
-```
-
-The AutoCAD Drawing Exchange Format.
-
-**Returns:** long
-
-### Emz {#Emz}
-```java
-public static final long Emz
-```
-
-The emz, compressed emf
-
-**Returns:** long
-
-### Wmz {#Wmz}
-```java
-public static final long Wmz
-```
-
-The WMZ, compressed wmf
-
-**Returns:** long
-
-### Svgz {#Svgz}
-```java
-public static final long Svgz
-```
-
-The SVGZ, compressed svg
-
-**Returns:** long
-
-### FOdg {#FOdg}
-```java
-public static final long FOdg
-```
-
-The fodg, flat odg format
-
-**Returns:** long
-
-### Pdf {#Pdf}
-```java
-public static final long Pdf
-```
-
-PDF format
-
-**Returns:** long
-
-### CadR010 {#CadR010}
-```java
-public static final long CadR010
-```
-
-The CAD Release 1.0 file format.
-
-**Returns:** long
-
-### CadR012 {#CadR012}
-```java
-public static final long CadR012
-```
-
-The CAD Release 1.2 file format.
-
-**Returns:** long
-
-### CadR014 {#CadR014}
-```java
-public static final long CadR014
-```
-
-The CAD Release 1.4 file format.
-
-**Returns:** long
-
-### CadR015 {#CadR015}
-```java
-public static final long CadR015
-```
-
-The CAD Release 1.5 file format.
-
-**Returns:** long
-
-### CadR021 {#CadR021}
-```java
-public static final long CadR021
-```
-
-The CAD Release 2.1 file format.
-
-**Returns:** long
-
-### CadR0221 {#CadR0221}
-```java
-public static final long CadR0221
-```
-
-The CAD Release 2.21 file format.
-
-**Returns:** long
-
-### CadR0222 {#CadR0222}
-```java
-public static final long CadR0222
-```
-
-The CAD Release 2.22 file format.
-
-**Returns:** long
-
-### CadR025 {#CadR025}
-```java
-public static final long CadR025
-```
-
-The CAD Release 2.5 file format.
-
-**Returns:** long
-
-### CadR026 {#CadR026}
-```java
-public static final long CadR026
-```
-
-The CAD Release 2.6 file format.
-
-**Returns:** long
-
-### CadR9 {#CadR9}
-```java
-public static final long CadR9
-```
-
-The CAD Release 9 file format.
-
-**Returns:** long
-
-### CadR10 {#CadR10}
-```java
-public static final long CadR10
-```
-
-The CAD Release 10 file format.
-
-**Returns:** long
-
-### CadR11 {#CadR11}
-```java
-public static final long CadR11
-```
-
-The CAD Release 11 file format.
-
-**Returns:** long
-
-### CadR13 {#CadR13}
-```java
-public static final long CadR13
-```
-
-The CAD Release 13 file format.
-
-**Returns:** long
-
-### CadR14 {#CadR14}
-```java
-public static final long CadR14
-```
-
-The CAD Release 14 file format.
-
-**Returns:** long
-
-### CadR2000 {#CadR2000}
-```java
-public static final long CadR2000
-```
-
-The CAD Release 2000 file format.
-
-**Returns:** long
-
-### CadR2004 {#CadR2004}
-```java
-public static final long CadR2004
-```
-
-The CAD Release 2004 file format.
-
-**Returns:** long
-
-### CadR2007 {#CadR2007}
-```java
-public static final long CadR2007
-```
-
-The CAD Release 2007 file format.
-
-**Returns:** long
-
-### CadR2010 {#CadR2010}
-```java
-public static final long CadR2010
-```
-
-The CAD Release 2010 file format.
-
-**Returns:** long
-
-### CadR2013 {#CadR2013}
-```java
-public static final long CadR2013
-```
-
-The CAD Release 2013 file format.
-
-**Returns:** long
-
-### CadR2018 {#CadR2018}
-```java
-public static final long CadR2018
-```
-
-The CAD Release 2018 file format.
-
-**Returns:** long
-
-### DgnV7 {#DgnV7}
-```java
-public static final long DgnV7
-```
-
-The Dgn version 7 file format.
-
-**Returns:** long
-
-### DgnV8 {#DgnV8}
-```java
-public static final long DgnV8
-```
-
-The Dgn version 8 file format.
-
-**Returns:** long
-
-### DgnV9 {#DgnV9}
-```java
-public static final long DgnV9
-```
-
-The Dgn version 9 file format.
-
-**Returns:** long
-
-### DXFCadR010 {#DXFCadR010}
-```java
-public static final long DXFCadR010
-```
-
-The DXF CAD Release 1.0 file format.
-
-**Returns:** long
-
-### DXFCadR012 {#DXFCadR012}
-```java
-public static final long DXFCadR012
-```
-
-The DXF CAD Release 1.2 file format.
-
-**Returns:** long
-
-### DXFCadR014 {#DXFCadR014}
-```java
-public static final long DXFCadR014
-```
-
-The DXF CAD Release 1.4 file format.
-
-**Returns:** long
-
-### DXFCadR015 {#DXFCadR015}
-```java
-public static final long DXFCadR015
-```
-
-The DXF CAD Release 1.5 file format.
-
-**Returns:** long
-
-### DXFCadR021 {#DXFCadR021}
-```java
-public static final long DXFCadR021
-```
-
-The DXF CAD Release 2.1 file format.
-
-**Returns:** long
-
-### DXFCadR0221 {#DXFCadR0221}
-```java
-public static final long DXFCadR0221
-```
-
-The DXF CAD Release 2.21 file format.
-
-**Returns:** long
-
-### DXFCadR0222 {#DXFCadR0222}
-```java
-public static final long DXFCadR0222
-```
-
-The DXF CAD Release 2.22 file format.
-
-**Returns:** long
-
-### DXFCadR025 {#DXFCadR025}
-```java
-public static final long DXFCadR025
-```
-
-The DXF CAD Release 2.5 file format.
-
-**Returns:** long
-
-### DXFCadR026 {#DXFCadR026}
-```java
-public static final long DXFCadR026
-```
-
-The DXF CAD Release 2.6 file format.
-
-**Returns:** long
-
-### DXFCadR9 {#DXFCadR9}
-```java
-public static final long DXFCadR9
-```
-
-The DXF CAD Release 9 file format.
-
-**Returns:** long
-
-### DXFCadR10 {#DXFCadR10}
-```java
-public static final long DXFCadR10
-```
-
-The DXF CAD Release 10 file format.
-
-**Returns:** long
-
-### DXFCadR11 {#DXFCadR11}
-```java
-public static final long DXFCadR11
-```
-
-The DXF CAD Release 11 file format.
-
-**Returns:** long
-
-### DXFCadR13 {#DXFCadR13}
-```java
-public static final long DXFCadR13
-```
-
-The DXF CAD Release 13 file format.
-
-**Returns:** long
-
-### DXFCadR14 {#DXFCadR14}
-```java
-public static final long DXFCadR14
-```
-
-The DXF CAD Release 14 file format.
-
-**Returns:** long
-
-### DXFCadR2000 {#DXFCadR2000}
-```java
-public static final long DXFCadR2000
-```
+| [equals](#equals)(Object) |  |
+| static [getBitmapsList](#getbitmapslist)() |  |
+| [getClass](#getclass)() |  |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [toString](#tostring)() |  |
+| static [valueOf](#valueof)(String) | Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
+| static [values](#values)() | Returns an array containing the constants of this enum type, in the order they are declared. This method may be used to iterate over the constants as follows: |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-The DXF CAD Release 2000 file format.
+### equals(Object) {#equals}
 
-**Returns:** long
-
-### DXFCadR2004 {#DXFCadR2004}
-```java
-public static final long DXFCadR2004
-```
-
-The DXF CAD Release 2004 file format.
-
-**Returns:** long
-
-### DXFCadR2007 {#DXFCadR2007}
-```java
-public static final long DXFCadR2007
-```
-
-The DXF CAD Release 2007 file format.
-
-**Returns:** long
-
-### DXFCadR2010 {#DXFCadR2010}
-```java
-public static final long DXFCadR2010
-```
-
-The DXF CAD Release 2010 file format.
-
-**Returns:** long
-
-### DXFCadR2013 {#DXFCadR2013}
-```java
-public static final long DXFCadR2013
-```
-
-The DXF CAD Release 2013 file format.
-
-**Returns:** long
-
-### IFC2X3 {#IFC2X3}
-```java
-public static final long IFC2X3
-```
-
-The IFC version 2X3 file format
-
-**Returns:** long
-
-### STL {#STL}
-```java
-public static final long STL
-```
-
-The STL file format.
-
-**Returns:** long
-
-### Dwf {#Dwf}
-```java
-public static final long Dwf
-```
-
-The Dwf file format
-
-**Returns:** long
-
-### IGES {#IGES}
-```java
-public static final long IGES
-```
-
-The IGES file format
-
-**Returns:** long
-
-### Plt {#Plt}
-```java
-public static final long Plt
-```
-
-The PLT file format
-
-**Returns:** long
-
-### DwtCadR010 {#DwtCadR010}
-```java
-public static final long DwtCadR010
-```
-
-The DWT cad R010
-
-**Returns:** long
-
-### DwtCadR012 {#DwtCadR012}
-```java
-public static final long DwtCadR012
-```
-
-The DWT cad R012
-
-**Returns:** long
-
-### DwtCadR014 {#DwtCadR014}
 ```java
-public static final long DwtCadR014
+public boolean equals(Object arg0)
 ```
 
-The DWT cad R014
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-**Returns:** long
+**Returns:** boolean
 
-### DwtCadR015 {#DwtCadR015}
-```java
-public static final long DwtCadR015
-```
-
-The DWT cad R015
-
-**Returns:** long
-
-### DwtCadR021 {#DwtCadR021}
-```java
-public static final long DwtCadR021
-```
-
-The DWT cad R021
-
-**Returns:** long
-
-### DwtCadR0221 {#DwtCadR0221}
-```java
-public static final long DwtCadR0221
-```
-
-The DWT cad R0221
-
-**Returns:** long
-
-### DwtCadR0222 {#DwtCadR0222}
-```java
-public static final long DwtCadR0222
-```
-
-The DWT cad R0222
-
-**Returns:** long
-
-### DwtCadR025 {#DwtCadR025}
-```java
-public static final long DwtCadR025
-```
-
-The DWT cad R025
-
-**Returns:** long
-
-### DwtCadR026 {#DwtCadR026}
-```java
-public static final long DwtCadR026
-```
-
-The DWT cad R026
+### getBitmapsList() {#getbitmapslist}
 
-**Returns:** long
-
-### DwtCadR9 {#DwtCadR9}
-```java
-public static final long DwtCadR9
-```
-
-The DWT cad R9
-
-**Returns:** long
-
-### DwtCadR10 {#DwtCadR10}
-```java
-public static final long DwtCadR10
-```
-
-The DWT cad R10
-
-**Returns:** long
-
-### DwtCadR11 {#DwtCadR11}
-```java
-public static final long DwtCadR11
-```
-
-The DWT cad R11
-
-**Returns:** long
-
-### DwtCadR13 {#DwtCadR13}
 ```java
-public static final long DwtCadR13
+public static com.aspose.ms.System.Collections.Generic.List<FileFormat> getBitmapsList()
 ```
 
-The DWT cad R13
+**Returns:** [List](https://docs.oracle.com/javase/8/docs/api/java/util/List.html)<[FileFormat](../../com.aspose.cad/fileformat/)>
 
-**Returns:** long
+### getClass() {#getclass}
 
-### DwtCadR14 {#DwtCadR14}
 ```java
-public static final long DwtCadR14
+public final Class getClass()
 ```
 
-The DWT cad R14
+**Returns:** Class
 
-**Returns:** long
+### hashCode() {#hashcode}
 
-### DwtCadR2000 {#DwtCadR2000}
 ```java
-public static final long DwtCadR2000
+public int hashCode()
 ```
 
-The DWT cad R2000
+**Returns:** int
 
-**Returns:** long
+### notify() {#notify}
 
-### DwtCadR2004 {#DwtCadR2004}
 ```java
-public static final long DwtCadR2004
+public final void notify()
 ```
-
-The DWT cad R2004
 
-**Returns:** long
+### notifyAll() {#notifyall}
 
-### DwtCadR2007 {#DwtCadR2007}
 ```java
-public static final long DwtCadR2007
+public final void notifyAll()
 ```
 
-The DWT cad R2007
+### toString() {#tostring}
 
-**Returns:** long
-
-### DwtCadR2010 {#DwtCadR2010}
 ```java
-public static final long DwtCadR2010
+public String toString()
 ```
-
-The DWT cad R2010
 
-**Returns:** long
-
-### DwtCadR2013 {#DwtCadR2013}
-```java
-public static final long DwtCadR2013
-```
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
-The DWT cad R2013
+### valueOf(String) {#valueof}
 
-**Returns:** long
+Returns the enum constant of this type with the specified name.
+The string must match exactly an identifier used to declare an
+enum constant in this type. (Extraneous whitespace characters are
+not permitted.)
 
-### CF2 {#CF2}
 ```java
-public static final long CF2
+public static FileFormat valueOf(String name)
 ```
 
-The CF2 file format
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | the name of the enum constant to be returned. |
 
-**Returns:** long
+**Returns:** the enum constant with the specified name
 
-### OBJ {#OBJ}
-```java
-public static final long OBJ
-```
+| Exception | Condition |
+| --- | --- |
+| [IllegalArgumentException](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) | if this enum type has no constant with the specified name |
+| [NullPointerException](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) | if the argument is null |
 
-The OBJ file format
+### values() {#values}
 
-**Returns:** long
+Returns an array containing the constants of this enum type, in
+the order they are declared. This method may be used to iterate
+over the constants as follows:
 
-### IFC4 {#IFC4}
 ```java
-public static final long IFC4
+public static FileFormat[] values()
 ```
 
-The IFC version 4 file format
+**Returns:** an array containing the constants of this enum type, in the order they are declared
 
-**Returns:** long
+### wait() {#wait}
 
-### FBX {#FBX}
 ```java
-public static final long FBX
+public final void wait()
 ```
-
-Fbx file format.
 
-**Returns:** long
+### wait(long) {#wait_1}
 
-### Dwfx {#Dwfx}
 ```java
-public static final long Dwfx
+public final void wait(long arg0)
 ```
 
-The Dwfx file format
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
 
-**Returns:** long
+### wait(long, int) {#wait_2}
 
-### Collada {#Collada}
 ```java
-public static final long Collada
+public final void wait(long arg0, int arg1)
 ```
 
-COLLADA file format.
-
-**Returns:** long
-
-### DXB {#DXB}
-```java
-public static final long DXB
-```
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
 
-The AutoDesk DXB 1.0 file format
+### See Also
 
-**Returns:** long
+* namespace [com.aspose.cad](../../com.aspose.cad/)
+* assembly [Aspose.CAD](../../)
 

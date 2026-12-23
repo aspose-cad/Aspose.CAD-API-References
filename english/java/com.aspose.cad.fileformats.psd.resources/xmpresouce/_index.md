@@ -1,70 +1,161 @@
-﻿---
-title: "XmpResouce"
-linktitle: "XmpResouce"
-second_title: "Aspose.CAD for Java"
-description: "Represents the XMP metadata resource."
-type: docs
-weight: 10
-url: /java/com.aspose.cad.fileformats.psd.resources/xmpresouce/
 ---
-
-**Inheritance:** java.lang.Object, ResourceBlock
+title: "XmpResouce Class"
+linktitle: "XmpResouce"
+articleTitle: "XmpResouce"
+second_title: "Aspose.CAD for Java API Reference"
+description: "com.aspose.cad.fileformats.psd.resources.XmpResouce class. Represents the XMP metadata resource."
+type: docs
+weight: 80
+url: "/java/com.aspose.cad.fileformats.psd.resources/xmpresouce/"
+keywords: "XmpResouce, com.aspose.cad.fileformats.psd.resources, Aspose.CAD for Java, Aspose.CAD API Reference"
+product_version: "26.10"
+---
+## XmpResouce class
 
 Represents the XMP metadata resource.
 
+```java
+public final class XmpResouce extends ResourceBlock
+```
+
 ## Constructors
 
-| Constructor | Description |
+| Name | Description |
 | --- | --- |
-| [XmpResouce()](#XmpResouce) | Initializes a new instance of the GridAndGuidesResouce class. |
+| [XmpResouce](#constructor)() | Initializes a new instance of the `GridAndGuidesResouce` class. |
 
 ## Methods
 
-| Method | Description |
+| Name | Description |
 | --- | --- |
-| [getXmpData()](#getXmpData) | Get or set XMP data container |
-| [setXmpData(com.aspose.cad.xmp.XmpPacketWrapper value)](#setXmpData-com.aspose.cad.xmp.XmpPacketWrapper) | Get or set XMP data container |
-| [getDataSize()](#getDataSize) | Gets the resource data size in bytes. |
-| [getMinimalVersion()](#getMinimalVersion) | Gets the minimal required psd version. |
+| [equals](#equals)(Object) |  |
+| [getClass](#getclass)() |  |
+| [getDataSize](#getdatasize)() | Returns the resource data size in bytes. |
+| [getID](../../com.aspose.cad.fileformats.psd/resourceblock/#getid)() | Returns the unique identifier for the resource. |
+| [getMinimalVersion](#getminimalversion)() | Returns the minimal required psd version. |
+| [getName](../../com.aspose.cad.fileformats.psd/resourceblock/#getname)() | Returns the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0). |
+| [getSignature](../../com.aspose.cad.fileformats.psd/resourceblock/#getsignature)() | Returns the resource signature. Should be always '8BIM'. |
+| [getSize](../../com.aspose.cad.fileformats.psd/resourceblock/#getsize)() | Returns the resource block size in bytes including its data. |
+| [hashCode](#hashcode)() |  |
+| [notify](#notify)() |  |
+| [notifyAll](#notifyall)() |  |
+| [save](../../com.aspose.cad.fileformats.psd/resourceblock/#save)(StreamContainer) | Saves the resource block to the specified stream. |
+| [setID](../../com.aspose.cad.fileformats.psd/resourceblock/#setid)(short) | Sets the unique identifier for the resource. |
+| [setName](../../com.aspose.cad.fileformats.psd/resourceblock/#setname)(String) | Sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0). |
+| [toString](#tostring)() |  |
+| [validateValues](../../com.aspose.cad.fileformats.psd/resourceblock/#validatevalues)() | Validates the resource values. |
+| [wait](#wait)() |  |
+| [wait](#wait_1)(long) |  |
+| [wait](#wait_2)(long, int) |  |
 
-### XmpResouce() {#XmpResouce}
+## Fields
+
+| Name | Description |
+| --- | --- |
+| static [RESOUCE_BLOCK_SIGNATURE](../../com.aspose.cad.fileformats.psd/resourceblock/) | The resource signature. |
+
+### XmpResouce() {#constructor}
+
+Initializes a new instance of the `GridAndGuidesResouce` class.
+
+### equals(Object) {#equals}
+
 ```java
-public XmpResouce()
+public boolean equals(Object arg0)
 ```
 
-Initializes a new instance of the GridAndGuidesResouce class.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | Object |  |
 
-### getXmpData() {#getXmpData}
+**Returns:** boolean
+
+### getClass() {#getclass}
+
 ```java
-public com.aspose.cad.xmp.XmpPacketWrapper getXmpData()
+public final Class getClass()
 ```
 
-Get or set XMP data container
+**Returns:** Class
 
-**Returns:** com.aspose.cad.xmp.XmpPacketWrapper
+### getDataSize() {#getdatasize}
 
-### setXmpData(com.aspose.cad.xmp.XmpPacketWrapper value) {#setXmpData-com.aspose.cad.xmp.XmpPacketWrapper}
-```java
-public void setXmpData(com.aspose.cad.xmp.XmpPacketWrapper value)
-```
+Returns the resource data size in bytes.
 
-Get or set XMP data container
-
-### getDataSize() {#getDataSize}
 ```java
 public int getDataSize()
 ```
 
-Gets the resource data size in bytes.
+**Returns:** The resource data size.
 
-**Returns:** int - The resource data size.
+### getMinimalVersion() {#getminimalversion}
 
-### getMinimalVersion() {#getMinimalVersion}
+Returns the minimal required psd version.
+
 ```java
 public int getMinimalVersion()
 ```
 
-Gets the minimal required psd version.
+**Returns:** The minimal psd version.
 
-**Returns:** int - The minimal psd version.
+### hashCode() {#hashcode}
+
+```java
+public int hashCode()
+```
+
+**Returns:** int
+
+### notify() {#notify}
+
+```java
+public final void notify()
+```
+
+### notifyAll() {#notifyall}
+
+```java
+public final void notifyAll()
+```
+
+### toString() {#tostring}
+
+```java
+public String toString()
+```
+
+**Returns:** [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
+### wait() {#wait}
+
+```java
+public final void wait()
+```
+
+### wait(long) {#wait_1}
+
+```java
+public final void wait(long arg0)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long, int) {#wait_2}
+
+```java
+public final void wait(long arg0, int arg1)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
+### See Also
+
+* class [ResourceBlock](../../com.aspose.cad.fileformats.psd/resourceblock/)
+* namespace [com.aspose.cad.fileformats.psd.resources](../../com.aspose.cad.fileformats.psd.resources/)
+* assembly [Aspose.CAD](../../)
 
